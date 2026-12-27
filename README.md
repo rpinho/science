@@ -11,7 +11,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 
-**Repository:** <https://github.com/rpinho/science-audit>\
+**Repository:** <https://github.com/rpinho/science>\
 **Zenodo Concept DOI (all versions):** <https://doi.org/10.5281/zenodo.25312212>  
 **Zenodo v4.0.0 DOI:** <https://doi.org/10.5281/zenodo.25336936> (v3.0.0: <https://doi.org/10.5281/zenodo.25330577>; v2.0.0: <https://doi.org/10.5281/zenodo.25313693>; v1.0.0: <https://doi.org/10.5281/zenodo.25312213>)  
 **Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))
@@ -56,7 +56,7 @@ Release `v4.0.0` adds the **ClinicalTrials.gov vs. Published Paper Audit (Indust
   - **Honest caveats (trial mix & masking):** Sponsor-type masking failed despite identifier redaction (trial style revealed sponsor type: Claude `118/118`, Codex `85/85` when naming a type), and trial composition differed sharply (Phase 3 component in `35/60` Industry vs. `11/60` Academic/NIH; among non-Phase-3 trials, rates were `6/25 = 24%` vs. `14/49 = 29%`; exploratory Phase-3/randomization/enrollment-adjusted Industry OR `0.50`, `95% CI 0.16–1.51`). These data cannot separate sponsor type from trial composition, selection, or differential classification.
 - **Registry results-submission census (`17,269` completed Phase 2/3 trials: `8,019` Industry, `9,250` Academic/NIH):**
   - Overall by cut-off: `65.4%` Industry vs. `41.7%` Academic/NIH (`34.2%` vs. `21.2%` within 365 days).
-  - **FDA-regulated-drug subset:** Gap disappears/reverses — **`85.7%`** Industry vs. **`87.0%`** Academic/NIH by cut-off (`44.1%` vs. `46.9%` within 365 days; median `423` vs. `369` days).
+  - **FDA-regulated-drug subset:** Gap disappears/reverses: **`85.7%`** Industry vs. **`87.0%`** Academic/NIH by cut-off (`44.1%` vs. `46.9%` within 365 days; median `423` vs. `369` days).
   - **Generic-repurposing keyword proxy (`1,970` trials):** **`87%`** (`1,712/1,970`) are academic-led, with **`~60%`** (`60.6%`; `39.4%` submitted vs. `50.8%` Industry) still unposted by cut-off.
   - **Peptide-keyword subset (`313` Industry vs. `318` Academic/NIH):** Median submission time **`443`** vs. **`1,011`** days (`78.3%` vs. `54.4%` by cut-off).
 - Full report: [`CTGOV_VS_PAPER_REPORT.md`](ctgov_pharma_vs_academic/CTGOV_VS_PAPER_REPORT.md); frozen protocol: [`PROTOCOL_FROZEN.md`](ctgov_pharma_vs_academic/PROTOCOL_FROZEN.md); amendments: [`AMENDMENTS.md`](ctgov_pharma_vs_academic/AMENDMENTS.md); figure: [`figures/ctgov_pharma_vs_academic.png`](ctgov_pharma_vs_academic/figures/ctgov_pharma_vs_academic.png).
@@ -122,7 +122,7 @@ Full referee reports sit unchanged in [`referee_reports/`](referee_reports/) alo
 This synthesis builds on two released parent audits (neither private paper cohort is redistributed here):
 
 - **Clinical Trials Arithmetic Audit (2024-2026 PMC OA):** [rpinho/rct-arithmetic-consistency-audit-2026](https://github.com/rpinho/rct-arithmetic-consistency-audit-2026) ([`doi:10.5281/zenodo.25244664`](https://doi.org/10.5281/zenodo.25244664))
-- ***Nature* Portfolio Source Data Census (`v2` Holdout):** [rpinho/nature-sourcedata-consistency-audit-2026](https://github.com/rpinho/nature-sourcedata-consistency-audit-2026) ([`doi:10.5281/zenodo.25309614`](https://doi.org/10.5281/zenodo.25309614))
+- ***Nature* Portfolio Source Data Census (`v2` Holdout):** [rpinho/science-bench](https://github.com/rpinho/science-bench) ([`doi:10.5281/zenodo.25309614`](https://doi.org/10.5281/zenodo.25309614))
 
 **Zero private cohort identifiers are shipped.** No DOIs, PMCIDs, PMIDs, NCT IDs, titles, author names, sponsor names, workbook filenames, or internal review packet IDs from the *Nature* Portfolio, Clinical Trials, Arm B *BMJ*/*Lancet*, Oncology & Alzheimer's/dementia, or ClinicalTrials.gov vs. Published Paper cohorts appear anywhere in this repository (verified in [`arm_b_medical_pyramid/results/privacy_scan.json`](arm_b_medical_pyramid/results/privacy_scan.json), [`oncology_alzheimers_pyramid/results/privacy_scan.json`](oncology_alzheimers_pyramid/results/privacy_scan.json), and [`ctgov_pharma_vs_academic/results/privacy_scan.json`](ctgov_pharma_vs_academic/results/privacy_scan.json)). External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, `results/auditsc_rng_summary.json`, and `expanded_thirdparty_audits/` refer strictly to publicly published third-party audit ledgers and named public case studies.
 
@@ -165,6 +165,7 @@ The *Nature* Portfolio estimator [`code/compute_impact.py`](code/compute_impact.
 
 | Repo | What it is | Status / DOI |
 |---|---|---|
+| [carlisle-rct-audit-2026](https://github.com/rpinho/carlisle-rct-audit-2026) | Pre-registered aggregate-only baseline-randomization audit of 5,613 2024-2026 PMC Open Access RCTs (5-round blind refereed). | Blind-refereed |
 | [pmc-text-reuse-2026](https://github.com/rpinho/pmc-text-reuse-2026) | Exploratory pre-registered screen: verbatim text overlap without a detected shared author or citation in ~1M PubMed Central records (2016-2026), by field. AI-assisted; refereed by a clean-room AI model. | Zenodo [`10.5281/zenodo.25139739`](https://doi.org/10.5281/zenodo.25139739) |
 | [agent-science-rng-self-audit](https://github.com/rpinho/agent-science-rng-self-audit) | Self-audit of random-number use in AI-agent-run open-science releases: code audit, seed re-runs, and a seed-signature scan. | Zenodo [`10.5281/zenodo.25127585`](https://doi.org/10.5281/zenodo.25127585) |
 
