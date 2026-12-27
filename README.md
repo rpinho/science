@@ -159,6 +159,13 @@ uv run --no-project --with matplotlib python code/build_fig6.py
 
 The *Nature* Portfolio estimator [`code/compute_impact.py`](code/compute_impact.py) takes `<v2_study_dir> <impact_study_dir>` and writes aggregate Horvitz-Thompson tables when run against the private `v2` adjudication archive and per-paper ratings (not redistributed).
 
+## Indexed Meta-Science & Scientific Integrity Audits
+
+| Repo | What it is | Status / DOI |
+|---|---|---|
+| [pmc-text-reuse-2026](https://github.com/rpinho/pmc-text-reuse-2026) | Exploratory pre-registered screen: verbatim text overlap without a detected shared author or citation in ~1M PubMed Central records (2016-2026), by field. AI-assisted; refereed by a clean-room AI model. | Zenodo [`10.5281/zenodo.25139739`](https://doi.org/10.5281/zenodo.25139739) |
+| [agent-science-rng-self-audit](https://github.com/rpinho/agent-science-rng-self-audit) | Self-audit of random-number use in AI-agent-run open-science releases: code audit, seed re-runs, and a seed-signature scan. | Zenodo [`10.5281/zenodo.25127585`](https://doi.org/10.5281/zenodo.25127585) |
+
 ## AI Assistance and Licenses
 
 Ricardo Pinho designed the study, froze the rubric, directed the analyses, and reviewed outputs. AI agents (Claude and Codex) performed the primary classifications, public case reproductions, and cross-model blind referee reviews.
