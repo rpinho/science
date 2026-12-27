@@ -1,3 +1,5 @@
+![rpinho/science: Open-Science Replication, Clinical Trial & Literature Audits](assets/social_preview.png)
+
 # The Conclusion-Impact Pyramid: Error Severity Across Six Scientific Audits
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
