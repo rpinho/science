@@ -1,0 +1,958 @@
+{
+  "study": "Top-Journal Statistical Forensics Census (2024-2026)",
+  "corpus": {
+    "total_papers_audited": 10581,
+    "by_journal": {
+      "Cell": 149,
+      "PLOS Biology": 1455,
+      "eLife": 2977,
+      "PNAS": 3000,
+      "Science Advances": 3000
+    },
+    "by_year": {
+      "2024": 3497,
+      "2025": 3576,
+      "2026": 3508
+    },
+    "papers_with_nhst_stats": 736,
+    "total_nhst_tests_recalculated": 11405,
+    "pretriage_syntax_exclusions": 6
+  },
+  "court_summary": {
+    "overall_verdict": "ACCEPT",
+    "models": [
+      "Blue: Claude Opus (claude -p)",
+      "Red: GPT-6.3 Astra (codex exec)",
+      "Blind Arbiter: Claude Sonnet (claude -p)"
+    ],
+    "total_verified_discrepancy_papers": 24,
+    "by_verdict": {
+      "VERIFIED_IMPOSSIBLE_STAT_TYPO": 16,
+      "VERIFIED_IRRECONCILABLE_REVERSAL": 5,
+      "VERIFIED_IMPOSSIBLE_PERCENTAGE": 3
+    },
+    "by_journal": {
+      "PLOS Biology": 2,
+      "eLife": 15,
+      "PNAS": 6,
+      "Science Advances": 1
+    },
+    "by_year": {
+      "2024": 8,
+      "2025": 12,
+      "2026": 4
+    },
+    "pubpeer_overlap_count": 0,
+    "crossref_correction_retraction_count": 0,
+    "unreported_count": 24,
+    "unreported_pct": 100.0,
+    "top_5_case_ids": [
+      "S21",
+      "S06",
+      "P03",
+      "S19",
+      "S12"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "S01",
+      "pmcid": "PMC12349703",
+      "doi": "10.1371/journal.pbio.3003321",
+      "journal": "PLOS Biology",
+      "pub_year": 2025,
+      "title": "The Tra/Dsx-JHBP axis controls female-specific gene expression and oviposition in locusts.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "t(3)=-1.756 gives p=.177. A one-digit slip to 3.756 gives p=.033.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "t",
+          "df1": 3.0,
+          "df2": null,
+          "stat_val": -1.756,
+          "p_op": "=",
+          "rep_p": 0.033,
+          "recalc_p_1t_min": 0.08863,
+          "raw_match": "t = -1.756, df = 3, p = 0.033",
+          "verbatim_paragraph": "To further investigate the effect of JH signaling on gene expression and the extensibility of ISM, we topically applied JHA to adult males on day 2 post-emergence. Our analysis revealed a significant increase in the expression levels of LmAbd-1 and LmAbd-6 at 6 h post-treatment (S15A Fig). Concurrently, the width of male ISM5 was significantly greater compared to the control group (t = \u22121.756, df = 3, p = 0.033) (S15B and S15B\u2032 Fig). Notably, both tensile strength and breaking strength were significantly reduced (t = 2.204, df = 18, p = 0.041) (S15C and S15C\u2032 Fig), whereas the elongation at break were significantly increased (t = \u22124.008, df = 18, p = 0.001) (S15C\u2033 Fig). These findings further support the conclusion that JH signaling enhances ISM extensibility by upregulating the expression of LmAbd-1 and LmAbd-6.",
+          "recalc_p_exact_2t": 0.177349,
+          "tail_type": "two_tailed"
+        }
+      ]
+    },
+    {
+      "case_id": "S02",
+      "pmcid": "PMC11556788",
+      "doi": "10.7554/elife.94908",
+      "journal": "eLife",
+      "pub_year": 2024,
+      "title": "A non-conducting role of the Ca&lt;sub&gt;v&lt;/sub&gt;1.4 Ca&lt;sup&gt;2+&lt;/sup&gt; channel drives homeostatic plasticity at the cone photoreceptor synapse.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "t(2)=0.582 gives p=.619. The transposition 5.082 gives p=.0366.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "t",
+          "df1": 2.0,
+          "df2": null,
+          "stat_val": 0.582,
+          "p_op": "=",
+          "rep_p": 0.0366,
+          "recalc_p_1t_min": 0.309576,
+          "raw_match": "t(2)=0.582, p=0.0366",
+          "verbatim_paragraph": "Figure 3\u2014figure supplement 1.Effect of ML218 on Cav1.4 and Cav3.2 in HEK293T cells.Cells were transfected with Cav1.4, \u03b22x13, and \u03b12\u03b4\u22124 (a\u2013d) or Cav3.2 (e\u2013h). (a, e) Representative ICa traces and I-V plots for ICa evoked by 50 ms steps to +10 mV (a) or 200 ms steps to \u201335 mV (e) from a holding voltage of \u201390 mV. Currents were recorded in the presence of vehicle (DMSO) or ML 218 (5 \u03bcM for Cav1.4 and 1 \u03bcM for Cav3.2). (b, f) Left, I-V relationships for data obtained as in a,e but using steps to various voltages in a single representative cell. Right, Boltzmann fit of the responses, normalized to the maximum ICa amplitude. (c, d, g, h) Graphs depicting the effect of ML 218 on Vhalf (c, g) and ICa amplitude (d, h) **W=\u221293.00, Z=\u22123.1366, p=0.0017; ***W=105.0, Z=3.8419, p=0.0001; both by Wilcoxon matched pairs signed rank test. *t(2)=0.582, p=0.0366 by paired t-test. Figure 3\u2014figure supplement 1\u2014source data 1.Traces corresponding to ICa are obtained in Figure 3\u2014figure supplement 1a, e, and values obtained from recordings that were used from analyses in Figure 3\u2014figure supplement 1b\u2013d, f-h.",
+          "recalc_p_exact_2t": 0.619431,
+          "tail_type": "two_tailed"
+        }
+      ]
+    },
+    {
+      "case_id": "S03",
+      "pmcid": "PMC11501206",
+      "doi": "10.7554/elife.90893",
+      "journal": "eLife",
+      "pub_year": 2024,
+      "title": "Increasing adult-born neurons protects mice from epilepsy.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "Printed means and SEMs rescue the t-test and the genotype effect. The interaction F=0.66, p=.009 is weakest: 7.66 reproduces p exactly but equals the adjacent sex effect, so its true value is unconfirmed.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "t",
+          "df1": 23.0,
+          "df2": null,
+          "stat_val": 0.3,
+          "p_op": "=",
+          "rep_p": 0.007,
+          "recalc_p_1t_min": 0.381555,
+          "raw_match": "t(23)=0.30, p=0.007",
+          "verbatim_paragraph": "The duration of SE was shorter in Cre+ mice compared to Cre- mice (Cre-: 280.5\u00b114.6 min, n=11; Cre+: 211.4\u00b117.2 min, n=14; Student\u2019s t-test, t(23)=0.30, p=0.007; Figure 1E2). When the sexes were separated, the effects of genotype were modest. A two-way ANOVA showed that the duration of SE was significantly affected by genotype (F(1,21)=6.7; p=0.017) but not sex (F(1,21)=5.04; p=0.487). Cre+ males showed a trend for a shorter SE duration compared to Cre- males (Cre- males: 280.1\u00b122.8 min, n=7; Cre+ males: 199.1\u00b124.1 min, n=9; Tukey\u2019s post-hoc test, p=0.078; Figure 1E4). Cre+ females had a mean SE duration that was shorter than Cre- females, but it was not a significant difference (Cre- females: 281.0\u00b111.8 min, n=4; Cre+ females: 233.4\u00b120.5 min, n=5; p=0.485; Figure 1E4). More females would have been useful, but the incidence of SE in females was only 42.8% if they were implanted with EEG electrodes (Figure 1\u2014figure supplement 2). In contrast, the incidence of SE in the unimplanted females was 100%, a significant difference by Fisher\u2019s exact test (p<0.0001; Figure 1\u2014figure supplement 2). In males, the incidence of SE was also significantly different in implanted and unimplanted mice (implanted males, 70.4%; unimplanted males, 100%; Fisher\u2019s exact test, p<0.0001, Figure 1\u2014figure supplement 2).",
+          "recalc_p_exact_2t": 0.766872,
+          "tail_type": "two_tailed"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 33.0,
+          "stat_val": 0.66,
+          "p_op": "=",
+          "rep_p": 0.009,
+          "raw_match": "F(1,33)=0.66, p=0.009",
+          "verbatim_paragraph": "Two-way ANOVA was then performed on data segregated by sex. For cluster duration, there was no effect of genotype (F(1,33)=3.36, p=0.076) but there was a main effect of sex (F(1,33)=7.66, p=0.009) and a significant interaction of genotype and sex (F(1,33)=0.66, p=0.009). Cre+ females had fewer days with \u22653 seizures than Cre- females (Cre- females: 6.3\u00b11.4 days; Cre+ females: 3.0\u00b10.4 days; Tukey\u2019s post-hoc test, p=0.009; Figure 4D3). These data suggest Cre+ females were protected from the peak of a cluster, when seizures increase above 3 /day.",
+          "recalc_p_exact": 0.422382,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 32.0,
+          "stat_val": 0.23,
+          "p_op": "<",
+          "rep_p": 0.0001,
+          "raw_match": "F(1,32)=0.23, p<0.0001",
+          "verbatim_paragraph": "Cre+ mice had significantly more hilar Prox1 cells than Cre- mice (Cre-: 19.6\u00b11.9 cells, n=18; Cre+: 60.5\u00b17.9 cells, n=18; Student\u2019s t-test, t(34)=5.76, p<0.001; Figure 6C1). A two-way ANOVA with genotype and sex as main factors showed no effect of sex (F(1,32)=0.28, p=0.595) but a significant effect of genotype (F(1,32)=0.23, p<0.0001) with more hilar Prox1 cells in female Cre+ than female Cre- mice (Cre- female: 18.2\u00b13.3 cells, n=7; Cre+ female: 57.0\u00b18.3 cells, n=9; Tukey\u2019s post-hoc test, p<0.001; Figure 6C2) and the same for males (Cre- male: 20.4\u00b12.4 cells, n=11; Cre+ male: 63.9\u00b114.0 cells, n=9; p=0.001; Figure 6C2).",
+          "recalc_p_exact": 0.634785,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S04",
+      "pmcid": "PMC11377036",
+      "doi": "10.7554/elife.97150",
+      "journal": "eLife",
+      "pub_year": 2024,
+      "title": "A robust brain network for sustained attention from adolescence to adulthood that predicts later substance use.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "Z=1.54 and Z=2.29 match each other's p-values when swapped. Which network was significant is unresolved from the text.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "z",
+          "df1": null,
+          "df2": null,
+          "stat_val": 1.54,
+          "p_op": "=",
+          "rep_p": 0.022,
+          "recalc_p_1t_min": 0.061173,
+          "raw_match": "Z = 1.54, P = 0.022",
+          "verbatim_paragraph": "At age 19, the R value for the positive network predicting ICV derived from Successful stop trials was higher when using predictive networks defined at 19 compared to those defined at 14 (Z=1.54, p=0.022), while the negative and combined networks did not show a significant difference (Z=0.85, p=0.398; Z=2.29, p=0.123). At age 23, R values for the positive and combined networks predicting ICV derived from Successful stop trials were higher when using predictive networks defined at 23 compared to those defined at 14 (Z=3.00, Z=2.48, all p<3.47e\u20139) or 19 (Z=2.52, Z=1.99, all p<0.005). However, the R value for the negative network at age 23 did not significantly differ when using predictive networks defined at 14 (Z=1.80, p=0.072) or 19 (Z=1.48, p=0.138).",
+          "recalc_p_exact_2t": 0.12356,
+          "tail_type": "two_tailed"
+        }
+      ]
+    },
+    {
+      "case_id": "S05",
+      "pmcid": "PMC11483128",
+      "doi": "10.7554/elife.92982",
+      "journal": "eLife",
+      "pub_year": 2024,
+      "title": "Hypothalamic representation of the imminence of predator threat detected by the vomeronasal organ in mice.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "F(4,47)=0.6604 gives p=.62. Read as R-squared it implies F=22.85, consistent with p<.0001. This is an inference; the supplementary statistics were not checked.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_GROSS_REVERSAL",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 4.0,
+          "df2": 47.0,
+          "stat_val": 0.6604,
+          "p_op": "<",
+          "rep_p": 0.0001,
+          "raw_match": "F(4, 47) = 0.6604, p<0.0001",
+          "verbatim_paragraph": "Predator cues in cat saliva induce context-dependent defensive behavior in mice.(A) A schematic diagram illustrating the elicitation of \u2018freeze\u2019 or \u2018flight\u2019 defensive behaviors in relation to distance. Adapted with permission from Blanchard and Blanchard, 1989. (B) A schematic illustration depicting a test chamber for evaluating defensive behaviors. (C) Raster plots displaying freezing episodes of individual mice exposed to a clean control swab (gray, n = 18), fresh saliva (green, n = 18), or old saliva (yellow, n = 15). The introduction of a clean, fresh, or old saliva swab into a mouse\u2019s cage is denoted as time 0. Red lines indicate the first contact with a swab for each mouse. (D) Latency to the first episode of contact with a swab. One-way ANOVA (F(2,48) = 5.166, p=0.0093) with Tukey\u2019s multiple-comparisons test (Ctrl vs. Fresh, p=0.0778; Ctrl vs. Old, p=0.5907; and Fresh vs. Old, p=0.0089). (E) The percentage of total freezing episodes after the first contact. One-way ANOVA (F(2,48) = 34.16, p<0.0001) with Tukey\u2019s multiple-comparisons test (Ctrl vs. Fresh, p<0.0001; Ctrl vs. Old, p=0.0468; and Fresh vs. Old, p<0.0001). (F) The percentage of total stretch sniff episodes. One-way ANOVA (F(2,48) = 2.307, p=0.1144). (G) The percentage of total direct investigation episodes. One-way ANOVA (F(2,48) = 25.17, p<0.0001) with Tukey\u2019s multiple-comparisons test (Ctrl vs. Fresh, p<0.0001; Ctrl vs. Old, p<0.0001; and Fresh vs. Old, p=0.5762). (H) Plasma ACTH concentrations following ex",
+          "recalc_p_exact": 0.622596,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S06",
+      "pmcid": "PMC11196106",
+      "doi": "10.7554/elife.94946",
+      "journal": "eLife",
+      "pub_year": 2024,
+      "title": "Visuo-motor updating in individuals with heightened autistic traits.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IRRECONCILABLE_REVERSAL",
+      "arbiter_rationale": "F(1,7)=2.52 gives p=.156, not .015; df (1,14) gives .135. No exact reconstruction found. The sentence recurs in the author response and counts once.",
+      "blue_defense_verdict": "UPHOLD_GROSS",
+      "red_verifier_verdict": "CONFIRMED_GROSS_REVERSAL",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 7.0,
+          "stat_val": 2.52,
+          "p_op": "=",
+          "rep_p": 0.015,
+          "raw_match": "F(1,7) = 2.52, p = 0.015",
+          "verbatim_paragraph": "Understanding how these biases might change over time could provide further insights into this mechanism. Specifically, we investigated whether participants exhibited any learning effects throughout the experiments. For data of Experiment 1 \u2013 motor updating \u2013 we divided our data into 10 separate bins of 30 trials each. We conducted a repeated measure analysis of variance (ANOVA) with the within-subject factor \u2018number of sessions\u2019 (two main sessions of 5 bins each, ~150 trials) and the between-subject factor \u2018group\u2019 (lower vs upper quartile of the AQ distribution). We found no main effect of \u2018number of sessions\u2019 (F(1,7) = 0.25, p = 0.66), a main effect of \u2018group\u2019 (F(1,7) = 2.52, p = 0.015), and no interaction between the two subsample of participants and the sessions tested (F(1,7) = 0.51, p = 0.49). Data of Experiment 2 \u2013 visual updating\u2013 were separated into three sessions. For each session, we extracted the PSE and we conducted a repeated measure ANOVA with within-subject factor \u2018sessions\u2019 and between-subject factor \u2018groups\u2019 (lower vs upper quartile of the AQ distribution). Also here we found no main effect of sessions (F(1,13) = 0.86, p = 0.39), a main effect of group (F(1,14) = 11.85, p = 0.004), and no interaction between the two subsample of participants and the sessions tested (F(1,13) = 0.20, p = 0.73). In conclusion, the current study found no evidence of learning effects across the experimental sessions. However, a significant main effect of group was observed in bot",
+          "recalc_p_exact": 0.156433,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S07",
+      "pmcid": "PMC12618005",
+      "doi": "10.7554/elife.99191",
+      "journal": "eLife",
+      "pub_year": 2025,
+      "title": "Elevated DNA damage without signs of aging in the short-sleeping Mexican cavefish.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "Decimal slip: F(1,12)=7.584 gives p=.0175.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 12.0,
+          "stat_val": 0.7584,
+          "p_op": "=",
+          "rep_p": 0.0175,
+          "raw_match": "F(1,12)=0.7584, p=0.0175",
+          "verbatim_paragraph": "Figure 5\u2014figure supplement 1.Aging-induced changes in gene expression.Multi-dimensional scaling plots of gene expression in young and aged surface fish and cavefish samples, in the gut (A) PC1 two-way ANOVA: (Treatment) F1,11=10.41, p=0.0081, (Population) F1,11=264, p<0.0001, (Interaction) F1,11=3.135, p=0.1043. PC2 two-way ANOVA: (Treatment) F1,11=8.257, p=0.0151, (Population) F1,11=0.594, p=0.4571, (Interaction) F1,11=7.113, p=0.0219. Heart (B) PC1 two-way ANOVA: (Treatment) F1,12=0.0302, p=0.8649, (Population) F1,12=0.8455, p=0.376, (Interaction) F1,12=0.9535, p=0.3481. PC2 two-way ANOVA: (Treatment) F1,12=7.354, p=0.0189, (Population) F1,12=0.7584, p=0.0175, (Interaction) F1,12=0.3345, p=0.5737. Liver (C) PC1 two-way ANOVA: (Treatment) F1,12=1.067, p=0.3219, (Population) F1,12=4.521, p=0.0549, (Interaction) F1,12=0.1329, p=0.7217. PC2 two-way ANOVA: (Treatment) F1,12=2.039, p=0.1788, (Population) F1,12=6.986, p=0.0214, (Interaction) F1,12=0.0419, p=0.8413. Muscle (D) PC1 two-way ANOVA: (Treatment) F1,12=0.5895, p=0.4574, (Population) F1,12=0.7313, p=0.4092, (Interaction) F1,12=0.01396, p=0.9079. PC2 two-way ANOVA: (Treatment) F1,12=0.15, p=0.7053, (Population) F1,12=89.42, p<0.0001, (Interaction) F1,12=0.009, p=0.9251.",
+          "recalc_p_exact": 0.400916,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S08",
+      "pmcid": "PMC12680374",
+      "doi": "10.7554/elife.89189",
+      "journal": "eLife",
+      "pub_year": 2025,
+      "title": "Sex differences in BNST signaling and BNST CRF in fear processing.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IRRECONCILABLE_REVERSAL",
+      "arbiter_rationale": "F(2,39)=1.190 gives p=.315 against p<.05, and the results text relies on the effect. The identical virus F suggests a copy error, but the true fear F is not printed. Figure source data not checked.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 2.0,
+          "df2": 39.0,
+          "stat_val": 1.19,
+          "p_op": "<",
+          "rep_p": 0.05,
+          "raw_match": "F(2, 39)=1.190, p<0.05",
+          "verbatim_paragraph": "Corticotropin-releasing factor (CRF) knockdown in the bed nucleus of the stria terminalis (BNST) does not modulate anxiety-like or vigilance behaviors after fear.(A) Surgical schematic and behavioral timeline. (B) Latency to feed in the novelty-induced suppression of feeding (NSF) test in males (two-way ANOVA, main effect of fear: F(2, 46)=15.24, p<0.0001, main effect of virus: F(1, 46)=1.808 ns, fear \u00d7 virus interaction F(2, 46)=2.972 ns, p=0.06). (C) Latency to feed in the novelty-induced suppression of feeding (NSF) test in females (two-way ANOVA, main effect of fear F(2, 39)=1.190, p<0.05, main effect of virus F(1, 39)=1.190 ns, fear \u00d7 virus interaction F(2, 39)=0.1847 ns). (D) Amount consumed during refeed test in males. (E) Amount consumed during refeed test in females. (F) Acoustic startle response in Ctrl mice (three-way RM ANOVA, main effect of dB: F(1.101, 30.83)=27.40, p<0.0001, virus: F(1, 28)=.0298 ns, sex: F(1, 28)=0.0167 ns). (G) Acoustic startle response in Full fear mice (three-way RM ANOVA, main effect of dB: F(1.701, 49.33)=126.3, p<0.0001, virus: F(1, 29)=3.590 ns, p=0.07, sex: F(1, 29)=5.260, p0.05, dB \u00d7 Sex F(2, 58)=5.717, p<0.01). (H) Acoustic startle response in Part fear mice (three-way RM ANOVA, main effect of dB: F(1.466, 41.05)=88.49, p<0.0001, virus: F(1, 28)=.0037 ns, sex: F(1, 28)=4.763, p<0.05, dB \u00d7 Sex F(2, 56)=3.965, p<0.05). (I) Acoustic startle response at 120 dB in males (two-way ANOVA, main effect of main effect of fear: F(2, 46) = 12.96 ",
+          "recalc_p_exact": 0.315025,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S09",
+      "pmcid": "PMC12563549",
+      "doi": "10.7554/elife.106873",
+      "journal": "eLife",
+      "pub_year": 2025,
+      "title": "Newly trained navigation and verbal memory skills in humans elicit changes in task-related networks but not brain structure.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "F=3.9 gives p=.0247, and the printed eta-squared values imply F of about 3.9.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 2.0,
+          "df2": 71.0,
+          "stat_val": 2.9,
+          "p_op": "=",
+          "rep_p": 0.025,
+          "raw_match": "F(2, 71)=2.9, p=0.025",
+          "verbatim_paragraph": "To quantify the learning rate for the Verbal Memory Transfer task, we employed a mixed-design ANOVA, with condition (Navigation/Verbal Memory/Video Control) as a between-subjects factor and session (pre/post) as a within-subjects factor. We found a main effect of session (F(1, 71)=3.21, p=0.078, \u03b72=0.014) and a significant interaction between condition and session (F(2, 71)=2.9, p=0.025, \u03b72=0.034). Paired-sample t-tests indicated that only the Verbal Memory group showed a significant increase in learning rate from pre-test to post-test (Figure 2b; Verbal Memory: t(25) = 3.32, p=0.003, Cohen\u2019s d=0.608; Navigation: t(26) = 0.488, p=0.63, Cohen\u2019s d=0.113; Video Control: t(20) = \u20130.55, p=0.588, Cohen\u2019s d=0.164). This effect remained significant after controlling for sex and site (see Appendix 1). These findings suggest that verbal memory training resulted in significant improvements from pre-test to post-test in the Verbal Memory Transfer task, specific to the Verbal Memory group.",
+          "recalc_p_exact": 0.061567,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S10",
+      "pmcid": "PMC12002797",
+      "doi": "10.7554/elife.92539",
+      "journal": "eLife",
+      "pub_year": 2025,
+      "title": "A neurocomputational account of the link between social perception and social action.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "Chi-square(2)=2.46 gives p=.29. R-squared=.40 with N=25 supports significance at .05 (F-test p=.0036), though not the printed p<.001. The deviance explanation is unconfirmed.",
+      "blue_defense_verdict": "DISMISS",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "chi2",
+          "df1": 2.0,
+          "df2": null,
+          "stat_val": 2.46,
+          "p_op": "<",
+          "rep_p": 0.001,
+          "raw_match": "\u03c72 (2, N = 25) = 2.46, p < 0.001",
+          "verbatim_paragraph": "Here, \u0394wother j represents an individual j\u2019s merit-related change in other-regard during altruistic choice (wother for high merit \u2212 low merit partners). We used two predictor variables: participants\u2019 behavioral merit sensitivity scores (Smerit j; estimated in the computational model of social perception) and participant-specific neural responses in the rTPJ obtained during merit inferences (merit \u2212 control) in the social perception task (all voxels of the rTPJ cluster, averaged across all voxels in the cluster, see Table 1). This allowed us to assess the additional predictive power of neural responses in the rTPJ, after controlling for behavioral merit sensitivity. The model\u2019s total explanatory power was substantial (R2 = 0.40) and significantly better than a null model with just an intercept (\u03c72 (2, N = 25) = 2.46, p < 0.001). We found that both model-based estimates of individuals\u2019 merit sensitivity and rTPJ responses reliably, independently, and to an equivalent degree predict changes in other-regard during social choice approximately 10 months later (Smerit: beta = 0.20, SE = 0.08, 95% CI [0.04, 0.36], t(22) = 2.50, p = 0.021; rTPJ: beta = 0.29, SE = 0.13, 95% CI [0.05, 0.54], t(22) = 2.34, p = 0.029). These findings indicate that neural correlates of merit inferences\u2014namely activity in the rTPJ\u2014predict context-dependent changes in other-regard during social action across time and contexts, above and beyond predictive information related to perceptual merit sensitivity.",
+          "recalc_p_exact": 0.292293,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S11",
+      "pmcid": "PMC11991700",
+      "doi": "10.7554/elife.95618",
+      "journal": "eLife",
+      "pub_year": 2025,
+      "title": "Diverging roles of TRPV1 and TRPM2 in warm-temperature detection.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "Two-genotype comparison: with 1 df, chi-square=4.13 gives p=.042.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "chi2",
+          "df1": 2.0,
+          "df2": null,
+          "stat_val": 4.13,
+          "p_op": "<",
+          "rep_p": 0.05,
+          "raw_match": "X2 (2) = 4.13, p<0.05",
+          "verbatim_paragraph": "High TRPV1 expression levels promote dynamic warm-temperature detection and enhance temperature preference.(A) Mean temperatures from all experiments and imaging sessions for wildtype (3 animals, 6 field of views [FOVs], 3133 cells) and Trpv1-OX (2 animals, 5 FOVs, 3754 cells) cultures. (B) Examples of normalized (\u0394F/F0) calcium responses of warm-sensitive neurons responding to any of the stimuli depicted in (A). 42 randomly sampled cells from each genotype. (C) Mean and SD of the three warm-temperature stimuli applied. The dotted line indicates the separation between the dynamic phase and the static phase (see Figure 3C). (D) Response initiation of all warm-sensitive neurons imaged from wildtype and Trpv1-OX animals. Each row represents an individual imaging session. Each triangle denotes the time point at which the cell responds to the stimulus, as shown in Figure 3B. Dotted line as in (C). (E) Density representation of response time points for each genotype and stimulus. Distributions were compared against wildtype using the Wilcoxon ranked sum test. (F) Density maps of all wildtype (n = 48) and Trpv1-OX (n = 12) animals in the chamber preference test (CPT) over time. (G) Mean proportion and SEM of time spent in the test chamber for animals shown in (F) over time, binned in 3-minute intervals. ANOVA over genotype (34\u00b0C: F(1,51) = 6.49, p<0.05), time (34\u00b0C: F(6.12,311.93) = 4.49, p<0.001; 38\u00b0C: F(4.71,240.22) = 28.27, p<0.001), and their interaction (38\u00b0C: F(4.71,240.22) = ",
+          "recalc_p_exact": 0.126818,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S12",
+      "pmcid": "PMC13075936",
+      "doi": "10.7554/elife.105951",
+      "journal": "eLife",
+      "pub_year": 2026,
+      "title": "Audiovisual cues must be predictable and win-paired to drive risky choice.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IRRECONCILABLE_REVERSAL",
+      "arbiter_rationale": "F(14,314)=0.44 gives p=.96, not .002. A slip to 2.44 gives p=.0028 at printed df and rounds to .002 only at the extreme of df rounding, so it is not a clean rescue.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_GROSS_REVERSAL",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 14.0,
+          "df2": 314.0,
+          "stat_val": 0.44,
+          "p_op": "=",
+          "rep_p": 0.002,
+          "raw_match": "F(14, 314)=0.44, p=0.002",
+          "verbatim_paragraph": "We next tested whether pairing salient audiovisual cues with outcomes on the rGT impacts flexibility in decision making when outcome values are updated. Reinforcer devaluation, in which subjects are sated on the sugar pellet reinforcer prior to task performance (presumably devaluing the outcome), is a common test of flexibility of decision making (Adams and Dickinson, 1981). We have previously employed this method to demonstrate that rats trained on the standard-cued task are insensitive to reinforcer devaluation (i.e., choice patterns do not shift despite devaluation of the sugar pellet reward; Hathaway et al., 2021). To determine which task variants resulted in inflexible choice patterns, a subset of rats (N=126) was subjected to the reinforcer devaluation test in which they received ad libitum access to sucrose pellets for 1 h prior to task performance. Data from the devaluation test were then compared to a separate baseline session during which no experimental manipulation occurred. A significant devaluation \u00d7 choice \u00d7 task effect was observed that was dependent on risk status (devaluation \u00d7 choice \u00d7 task \u00d7 risk status: F(14, 314)=0.44, p=0.002). This effect was marginally significant in risk-preferring rats (F(13,66) = 1.79, p=0.06). Effects broken down by task for risk-preferring animals can be found in Table 2; risk-preferring rats on the uncued, random-cued, and loss-cued tasks were grouped together due to low n (1\u20133 per task).",
+          "recalc_p_exact": 0.960743,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S13",
+      "pmcid": "PMC12991640",
+      "doi": "10.7554/elife.109003",
+      "journal": "eLife",
+      "pub_year": 2026,
+      "title": "Cardenolide toxin diversity impacts monarch butterfly growth and sequestration.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "The interaction has 5 numerator df: F(5,79)=2.43 gives p=.042.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 79.0,
+          "stat_val": 2.43,
+          "p_op": "=",
+          "rep_p": 0.042,
+          "raw_match": "F(1,79)=2.43, p=0.042",
+          "verbatim_paragraph": "The amount of frass excreted, a component of digestion, was differentially impacted by our cardenolide treatments; in particular, when consuming N,S-containing uscharin, less frass accumulated per leaf mass consumed than for the four other cardenolides (leaf mass consumed F1,79=180.48, p<0.001; treatment F5,79=2.48, p=0.036; interaction F1,79=2.43, p=0.042, Figure 2\u2014figure supplement 1B). Nonetheless, the efficiency of conversion of digested matter (ECD, the proportion of assimilated food converted to biomass; caterpillar growth/[ingested leaves \u2013 frass]) was not impacted by uscharin; rather, the cardenolides that stimulated feeding and growth also increased this conversion efficiency (up to >40%, F1,85=5.136, p<0.001, Figure 2B), while monarch caterpillars feeding on voruscharin and 15-hydroxy-calotropin (which showed lower growth) maintained low ECDs (\u224825%), equivalent to that of controls (Figure 2B).",
+          "recalc_p_exact": 0.12303,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S14",
+      "pmcid": "PMC12799211",
+      "doi": "10.7554/elife.106383",
+      "journal": "eLife",
+      "pub_year": 2026,
+      "title": "Hypothalamic deiodinase type-3 establishes the period of circannual interval timing in mammals.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "F(1,22)=3.85 gives p=.063, not <.01. The p likely belongs to the post-hoc marker in the same panel (**p<.01). This attribution is credible but not provable.",
+      "blue_defense_verdict": "UPHOLD_GROSS",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 22.0,
+          "stat_val": 3.85,
+          "p_op": "<",
+          "rep_p": 0.01,
+          "raw_match": "F(1,22) = 3.85; p < 0.01",
+          "verbatim_paragraph": "Somatostatin expression reflects programmed circannual interval timing that is dependent on Dio3 regulation of local triiodothyronine signaling.The experimental design in which short photoperiod (SP) exposure induced rheostatic reduction in body mass after 12 weeks, and then hamsters experienced either an overnight food restriction (FR) for 16 hr or maintained food ad libitum (AL) (a). SP induced a significant reduction in body mass (F1,22 = 3.85; p < 0.01) (b). Food restriction further reduced body mass (F1,22 = 25.46; p < 0.001) (c). Sst expression in the mediobasal hypothalamus was significantly increased in SP (F1,15 = 5.59; p < 0.05) but did not change after manipulations in nutritional availability (d). Npy expression was increased after food restriction (F1,15 = 6.12; p < 0.05) but did not change with SP exposure (e). Prolactin (Prl) expression in the pituitary gland was downregulated in response to SP (F1,20 = 28.53; p < 0.001), and insensitive to food restriction. Twelve weeks of SP were found to increase Sst expression in the hamster mediobasal hypothalamus, and levels were significantly reduced in response to a single triiodothyronine (T3) injection (g). *p < 0.05 and **p < 0.01 denote significant difference between SP and long photoperiod (LP) conditions (b). Letters denote significant difference between treatment groups (p < 0.05) (c\u2013g). Data presented in (b-g) are mean and standard error of the mean. Two-way repeated ANOVA was conducted on body mass values (b) a",
+          "recalc_p_exact": 0.062518,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S15",
+      "pmcid": "PMC11621741",
+      "doi": "10.1073/pnas.2409443121",
+      "journal": "PNAS",
+      "pub_year": 2024,
+      "title": "Differential modulation of pain and associated anxiety by GABAergic neuronal circuits in the lateral habenula.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "Seven F/P pairs are incompatible. Sidak comparisons are named and mismatches run in both directions, which points to post-hoc p-values beside omnibus F values.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 2.0,
+          "df2": 44.0,
+          "stat_val": 0.7464,
+          "p_op": "=",
+          "rep_p": 0.0107,
+          "raw_match": "F(2,44) = 0.7464, P = 0.0107",
+          "verbatim_paragraph": "Optogenetic activation of LHb GABAergic neurons alleviates pain-like and anxiety-like behaviors in pT-ION mice. (A) Diagram illustrating the pT-ION mouse model. (B) Schematic of the recording setup in acute slices. (C) Electrophysiological traces and summarized data from LHb GABAergic neurons in sham and pT-ION groups [two-tailed Student\u2019s t test, sham, n = 6 cells from 6 mice (3\u2642+3\u2640); pT-ION, n = 6 cells from 6 mice (3\u2642+3\u2640); amplitude, t10 = 4.744, P = 0.005; interevent intervals, t10 = 0.1454, P = 0.9275]. (D) Traces showing evoked action potentials in LHb GABAergic neurons from sham and pT-ION mice [two-way ANOVA, sham, n = 5 cells from 5 mice (3\u2642+2\u2640); pT-ION, n = 6 cells from 6 mice (3\u2642+3\u2640); F1,9 = 10.16, P = 0.0111]. (E and F) Schematics of surgical procedures and optogenetic stimulation protocol in pT-ION mice. (G) Image showing viral delivery for optogenetic targeting of LHb GABAergic neurons. (Scale bar, 200 \u03bcm). (H) ChR2-mediated stimulation significantly reduced mechanical allodynia in the orofacial V2 and V3 areas, and cold allodynia in the V3 area [two-way ANOVA followed by Sidak\u2019s multiple comparisons test, DIO-mCherry, n = 12 mice (8\u2642+4\u2640); DIO-ChR2, n = 12 mice (7\u2642+5\u2640); V2: F1.836,40.38 = 141.0, P < 0.001; V3 mechanical: F1.949,42.87 = 164.6, P < 0.0003; V3 cold: F2.294,50.47 = 83.51, P < 0.001]. (I) In the OFT, ChR2 stimulation increased the central time and central/total distance ratio, without affecting the total distance (two-way ANOVA followed by Sidak\u2019s mu",
+          "recalc_p_exact": 0.479977,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.737,
+          "df2": 38.22,
+          "stat_val": 2.669,
+          "p_op": "=",
+          "rep_p": 0.0064,
+          "raw_match": "F(1.737, 38.22) = 2.669, P = 0.0064",
+          "verbatim_paragraph": "Optogenetic activation of LHb GABAergic neurons alleviates pain-like and anxiety-like behaviors in pT-ION mice. (A) Diagram illustrating the pT-ION mouse model. (B) Schematic of the recording setup in acute slices. (C) Electrophysiological traces and summarized data from LHb GABAergic neurons in sham and pT-ION groups [two-tailed Student\u2019s t test, sham, n = 6 cells from 6 mice (3\u2642+3\u2640); pT-ION, n = 6 cells from 6 mice (3\u2642+3\u2640); amplitude, t10 = 4.744, P = 0.005; interevent intervals, t10 = 0.1454, P = 0.9275]. (D) Traces showing evoked action potentials in LHb GABAergic neurons from sham and pT-ION mice [two-way ANOVA, sham, n = 5 cells from 5 mice (3\u2642+2\u2640); pT-ION, n = 6 cells from 6 mice (3\u2642+3\u2640); F1,9 = 10.16, P = 0.0111]. (E and F) Schematics of surgical procedures and optogenetic stimulation protocol in pT-ION mice. (G) Image showing viral delivery for optogenetic targeting of LHb GABAergic neurons. (Scale bar, 200 \u03bcm). (H) ChR2-mediated stimulation significantly reduced mechanical allodynia in the orofacial V2 and V3 areas, and cold allodynia in the V3 area [two-way ANOVA followed by Sidak\u2019s multiple comparisons test, DIO-mCherry, n = 12 mice (8\u2642+4\u2640); DIO-ChR2, n = 12 mice (7\u2642+5\u2640); V2: F1.836,40.38 = 141.0, P < 0.001; V3 mechanical: F1.949,42.87 = 164.6, P < 0.0003; V3 cold: F2.294,50.47 = 83.51, P < 0.001]. (I) In the OFT, ChR2 stimulation increased the central time and central/total distance ratio, without affecting the total distance (two-way ANOVA followed by Sidak\u2019s mu",
+          "recalc_p_exact": 0.089105,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 14.0,
+          "stat_val": 1.32,
+          "p_op": "=",
+          "rep_p": 0.0029,
+          "raw_match": "F(1,14) = 1.320, P = 0.0029",
+          "verbatim_paragraph": "Optogenetic activation of LHb glutamatergic neurons induces pain-like and anxiety-like behaviors in sham mice. (A and B) Schematic depiction of virus injection, fiber-optic implantation sites, and the experimental design for optogenetic activation of LHb glutamatergic neurons in sham mice. (C) Activation via ChR2 in LHb glutamatergic neurons triggered mechanical allodynia in the orofacial V2 [two-way ANOVA followed by Sidak\u2019s multiple comparisons test, EYFP, n = 8 mice (8\u2642); ChR2, n = 8 mice (8\u2642); F1,14 = 1.320, P = 0.0029] and V3 areas (F1,14 = 0.3504, P = 0.0070), and cold allodynia in the V3 area (F1,14 = 18.05, P = 0.0094). (D) This optogenetic activation also resulted in a decrease in central time (F1,14 = 8.481, P = 0.0049) and central/total distance ratio (F1,14 = 4.270, P = 0.0004) in the OFT, while total distance remained unaffected (F1,14 = 4.336, P = 0.9968). (E) In the EPM, ChR2 activation reduced open-arm time percentage (F1,14 = 2.083, P = 0.0004) and open-arm distance percentage (F1,14 = 3.407, P = 0.0004), but did not significantly alter open-arm entries percentage (F1,14 = 2.608, P = 0.2353). (F and G) Diagram of experimental operations and sample traces of oIPSC and oEPSC from LHb glutamatergic neurons. (H and I) Data detailing the frequency and proportion of LHb glutamatergic neurons responding to optogenetic activation of LHb GABAergic neurons (oIPSC, one-way ANOVA followed by Holm\u2013Sidak\u2019s multiple comparisons test, n = 3 neurons from 3 mice (3\u2642); F2, 4 = ",
+          "recalc_p_exact": 0.269843,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 14.0,
+          "stat_val": 0.3504,
+          "p_op": "=",
+          "rep_p": 0.007,
+          "raw_match": "F(1,14) = 0.3504, P = 0.0070",
+          "verbatim_paragraph": "Optogenetic activation of LHb glutamatergic neurons induces pain-like and anxiety-like behaviors in sham mice. (A and B) Schematic depiction of virus injection, fiber-optic implantation sites, and the experimental design for optogenetic activation of LHb glutamatergic neurons in sham mice. (C) Activation via ChR2 in LHb glutamatergic neurons triggered mechanical allodynia in the orofacial V2 [two-way ANOVA followed by Sidak\u2019s multiple comparisons test, EYFP, n = 8 mice (8\u2642); ChR2, n = 8 mice (8\u2642); F1,14 = 1.320, P = 0.0029] and V3 areas (F1,14 = 0.3504, P = 0.0070), and cold allodynia in the V3 area (F1,14 = 18.05, P = 0.0094). (D) This optogenetic activation also resulted in a decrease in central time (F1,14 = 8.481, P = 0.0049) and central/total distance ratio (F1,14 = 4.270, P = 0.0004) in the OFT, while total distance remained unaffected (F1,14 = 4.336, P = 0.9968). (E) In the EPM, ChR2 activation reduced open-arm time percentage (F1,14 = 2.083, P = 0.0004) and open-arm distance percentage (F1,14 = 3.407, P = 0.0004), but did not significantly alter open-arm entries percentage (F1,14 = 2.608, P = 0.2353). (F and G) Diagram of experimental operations and sample traces of oIPSC and oEPSC from LHb glutamatergic neurons. (H and I) Data detailing the frequency and proportion of LHb glutamatergic neurons responding to optogenetic activation of LHb GABAergic neurons (oIPSC, one-way ANOVA followed by Holm\u2013Sidak\u2019s multiple comparisons test, n = 3 neurons from 3 mice (3\u2642); F2, 4 = ",
+          "recalc_p_exact": 0.563325,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 14.0,
+          "stat_val": 4.27,
+          "p_op": "=",
+          "rep_p": 0.0004,
+          "raw_match": "F(1,14) = 4.270, P = 0.0004",
+          "verbatim_paragraph": "Optogenetic activation of LHb glutamatergic neurons induces pain-like and anxiety-like behaviors in sham mice. (A and B) Schematic depiction of virus injection, fiber-optic implantation sites, and the experimental design for optogenetic activation of LHb glutamatergic neurons in sham mice. (C) Activation via ChR2 in LHb glutamatergic neurons triggered mechanical allodynia in the orofacial V2 [two-way ANOVA followed by Sidak\u2019s multiple comparisons test, EYFP, n = 8 mice (8\u2642); ChR2, n = 8 mice (8\u2642); F1,14 = 1.320, P = 0.0029] and V3 areas (F1,14 = 0.3504, P = 0.0070), and cold allodynia in the V3 area (F1,14 = 18.05, P = 0.0094). (D) This optogenetic activation also resulted in a decrease in central time (F1,14 = 8.481, P = 0.0049) and central/total distance ratio (F1,14 = 4.270, P = 0.0004) in the OFT, while total distance remained unaffected (F1,14 = 4.336, P = 0.9968). (E) In the EPM, ChR2 activation reduced open-arm time percentage (F1,14 = 2.083, P = 0.0004) and open-arm distance percentage (F1,14 = 3.407, P = 0.0004), but did not significantly alter open-arm entries percentage (F1,14 = 2.608, P = 0.2353). (F and G) Diagram of experimental operations and sample traces of oIPSC and oEPSC from LHb glutamatergic neurons. (H and I) Data detailing the frequency and proportion of LHb glutamatergic neurons responding to optogenetic activation of LHb GABAergic neurons (oIPSC, one-way ANOVA followed by Holm\u2013Sidak\u2019s multiple comparisons test, n = 3 neurons from 3 mice (3\u2642); F2, 4 = ",
+          "recalc_p_exact": 0.05781,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 14.0,
+          "stat_val": 2.083,
+          "p_op": "=",
+          "rep_p": 0.0004,
+          "raw_match": "F(1,14) = 2.083, P = 0.0004",
+          "verbatim_paragraph": "Optogenetic activation of LHb glutamatergic neurons induces pain-like and anxiety-like behaviors in sham mice. (A and B) Schematic depiction of virus injection, fiber-optic implantation sites, and the experimental design for optogenetic activation of LHb glutamatergic neurons in sham mice. (C) Activation via ChR2 in LHb glutamatergic neurons triggered mechanical allodynia in the orofacial V2 [two-way ANOVA followed by Sidak\u2019s multiple comparisons test, EYFP, n = 8 mice (8\u2642); ChR2, n = 8 mice (8\u2642); F1,14 = 1.320, P = 0.0029] and V3 areas (F1,14 = 0.3504, P = 0.0070), and cold allodynia in the V3 area (F1,14 = 18.05, P = 0.0094). (D) This optogenetic activation also resulted in a decrease in central time (F1,14 = 8.481, P = 0.0049) and central/total distance ratio (F1,14 = 4.270, P = 0.0004) in the OFT, while total distance remained unaffected (F1,14 = 4.336, P = 0.9968). (E) In the EPM, ChR2 activation reduced open-arm time percentage (F1,14 = 2.083, P = 0.0004) and open-arm distance percentage (F1,14 = 3.407, P = 0.0004), but did not significantly alter open-arm entries percentage (F1,14 = 2.608, P = 0.2353). (F and G) Diagram of experimental operations and sample traces of oIPSC and oEPSC from LHb glutamatergic neurons. (H and I) Data detailing the frequency and proportion of LHb glutamatergic neurons responding to optogenetic activation of LHb GABAergic neurons (oIPSC, one-way ANOVA followed by Holm\u2013Sidak\u2019s multiple comparisons test, n = 3 neurons from 3 mice (3\u2642); F2, 4 = ",
+          "recalc_p_exact": 0.170949,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 14.0,
+          "stat_val": 3.407,
+          "p_op": "=",
+          "rep_p": 0.0004,
+          "raw_match": "F(1,14) = 3.407, P = 0.0004",
+          "verbatim_paragraph": "Optogenetic activation of LHb glutamatergic neurons induces pain-like and anxiety-like behaviors in sham mice. (A and B) Schematic depiction of virus injection, fiber-optic implantation sites, and the experimental design for optogenetic activation of LHb glutamatergic neurons in sham mice. (C) Activation via ChR2 in LHb glutamatergic neurons triggered mechanical allodynia in the orofacial V2 [two-way ANOVA followed by Sidak\u2019s multiple comparisons test, EYFP, n = 8 mice (8\u2642); ChR2, n = 8 mice (8\u2642); F1,14 = 1.320, P = 0.0029] and V3 areas (F1,14 = 0.3504, P = 0.0070), and cold allodynia in the V3 area (F1,14 = 18.05, P = 0.0094). (D) This optogenetic activation also resulted in a decrease in central time (F1,14 = 8.481, P = 0.0049) and central/total distance ratio (F1,14 = 4.270, P = 0.0004) in the OFT, while total distance remained unaffected (F1,14 = 4.336, P = 0.9968). (E) In the EPM, ChR2 activation reduced open-arm time percentage (F1,14 = 2.083, P = 0.0004) and open-arm distance percentage (F1,14 = 3.407, P = 0.0004), but did not significantly alter open-arm entries percentage (F1,14 = 2.608, P = 0.2353). (F and G) Diagram of experimental operations and sample traces of oIPSC and oEPSC from LHb glutamatergic neurons. (H and I) Data detailing the frequency and proportion of LHb glutamatergic neurons responding to optogenetic activation of LHb GABAergic neurons (oIPSC, one-way ANOVA followed by Holm\u2013Sidak\u2019s multiple comparisons test, n = 3 neurons from 3 mice (3\u2642); F2, 4 = ",
+          "recalc_p_exact": 0.086171,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S16",
+      "pmcid": "PMC12745809",
+      "doi": "10.1073/pnas.2425024122",
+      "journal": "PNAS",
+      "pub_year": 2025,
+      "title": "Medial entorhinal VIP-expressing interneurons receive input from the thalamic anterior dorsal nucleus and are critical for spatial memory.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "The two one-sample statistics are swapped; means, SEMs and p-values confirm it.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "t",
+          "df1": 6.0,
+          "df2": null,
+          "stat_val": 0.414,
+          "p_op": "<",
+          "rep_p": 0.0001,
+          "recalc_p_1t_min": 0.34646,
+          "raw_match": "t = 0.414, df = 6, P < 0.0001",
+          "verbatim_paragraph": "As MEC VIP cells are densely connected with key memory and space-coding brain regions, we proceeded to assess the putative role of VIP cells in spatial memory (Fig. 4A). VIPtdTom mice were assessed on the MEC-dependent novel object location (NOL) task (11, 38\u201340). As previously reported, mice could discriminate an object\u2019s new location in the dissimilar condition but not in the extrasimilar condition (Fig. 4B, dissimilar: 0.33 \u00b1 0.04, one-sample t test: t = 0.414, df = 6, P < 0.0001; extrasimilar: \u22120.02 \u00b1 0.05, one-sample t test: t = 8.265, df = 8, P = 0.6933; t test dissimilar vs. extrasimilar: t = 5.484, df = 14, P = 0.0002). Differences in discrimination ratio were not driven by exploration time during the sampling or the test (Fig. 4C, exploration time\u2014sampling control: 35.82 \u00b1 4.63, extrasimilar: 34.23 \u00b1 2.41; dissimilar: 33.51 \u00b1 2.31, one-way ANOVA F(2, 19) = 0.1441, P = 0.8667; exploration time\u2014test control: 13.86 \u00b1 1.61, extrasimilar: 13.53 \u00b1 1.09, dissimilar: 15.89 \u00b1 1.31, one-way ANOVA F(2, 19) = 0.99, P = 0.39; and SI Appendix, Fig S5 B and C) or sex (SI Appendix, Fig. S5A). To determine whether VIP cells were activated during the NOL task, we imaged the expression of the c-Fos immediate early gene protein (41) 90 min after the test phase (Fig. 4 A and D). No difference in the c-Fos population was found between control and test conditions when looking at the total number of c-Fos+ cells in the MEC (Fig. 4E, behavioral control: 13,132 \u00b1 2041; dissimilar: 17,214 \u00b1 18",
+          "recalc_p_exact_2t": 0.693266,
+          "tail_type": "two_tailed"
+        }
+      ]
+    },
+    {
+      "case_id": "S17",
+      "pmcid": "PMC12718335",
+      "doi": "10.1073/pnas.2513076122",
+      "journal": "PNAS",
+      "pub_year": 2025,
+      "title": "Combination of Cas9 and adeno-associated vectors enables efficient in vivo knockdown of precise miRNAs in the rodent and primate brain.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "F(1,2)=11.89 gives p=.075. df (1,4), as in the companion test, gives p=.026, which satisfies P<.0309; a Bonferroni contrast is also possible.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 2.0,
+          "stat_val": 11.89,
+          "p_op": "<",
+          "rep_p": 0.0309,
+          "raw_match": "F (1, 2) = 11.89, P < 0.0309",
+          "verbatim_paragraph": "Expanding CRISPR-Cas9 approach to other species and miRNAs. (A) miR-124 sequence alignment from different vertebrate species reveals its evolutionary conservation. (B) AAV vectors used in the mouse can be used to inactivate marmoset miR-124 in the cortex. Using a similar approach as in the rodent, AAV-Cas9-miR-124g1 or AAV-Cas9-miR-124g4 were injected in the somatosensory cortex (A3b) of adult marmosets. After FANS and qPCR analysis, our results show a significant downregulation of this miRNA in the hemisphere injected with AAV-Cas9-miR-124g4 (n = 3, two-way ANOVA, F (1, 4) = 9.779, P < 0.0353; Bonferroni test). (C) CRISPR-Cas9 can be used in the mouse cortex to inactivate marmoset miR-218 in the cortex. Using a similar approach as for miR-124, AAV-Cas9-miR-218g1 or AAV-Cas9-miR-218g2 were injected in the motor cortex of adult mice. Our results show a significant downregulation of this miRNA in the hemisphere injected with AAV-Cas9-miR-218g2 compared to the empty vector (n = 3, two-way ANOVA, F (1, 2) = 11.89, P < 0.0309; Bonferroni test) but not for AAV-Cas9-miR-218g1 (n = 3, two-way ANOVA, F (1, 2) = 0.03937, P < 0.99; Bonferroni test).",
+          "recalc_p_exact": 0.074791,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S18",
+      "pmcid": "PMC12704721",
+      "doi": "10.1073/pnas.2511741122",
+      "journal": "PNAS",
+      "pub_year": 2025,
+      "title": "Erasable serum markers.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "The striatum group has n=6: F(1,5)=9.6001 gives p=.0269.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 3.0,
+          "stat_val": 9.6001,
+          "p_op": "=",
+          "rep_p": 0.0269,
+          "raw_match": "F(1, 3) = 9.6001, P = 0.0269",
+          "verbatim_paragraph": "feRMA provides an erasable signal that enables the monitoring of gene expression in multiple brain regions. (A) Experimental scheme for detecting gene expression in the brain using feRMA. Blood was collected from mice to establish the baseline luminescence level. Then, AAVs encoding Gluc-feRMA were injected into the striatum, hippocampus, or midbrain of the mice. At 1 to 3 wk after injection, blood was collected to measure the Gluc-feRMA signal. Immediately afterward, TEV protease was injected intravenously, and blood was collected 30 min later to verify the erasure of feRMA. (B) feRMA levels were normalized to the pre-AAV injection baseline, shown before and after TEV protease administration (striatum group, n = 6). (C) Representative images of ipsi- and contralateral showing the striatal expression of feRMA (red), expression of GFP mediated by an internal ribosome entry site (IRES) downstream of feRMA (green), and a nuclear costain (DAPI, blue) at the site of delivery. (D and E) Replication of the experiment described in panels B and C with feRMA expression in the CA1 region of the hippocampus (n = 4) and (F and G) the substantia nigra of the midbrain (n = 4). Blue circles indicate the target injection sites. The numbers between each bar refer to the fold change in feRMA signal following injection of TEV protease. Overall effects of TEV on the feRMA signal was assessed using a mixed-effects ANOVA for CP [F(1, 3) = 9.6001, P = 0.0269], CA1 [F(1, 3) = 46.8714, P = 0.0064], an",
+          "recalc_p_exact": 0.053362,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S19",
+      "pmcid": "PMC12625994",
+      "doi": "10.1073/pnas.2509072122",
+      "journal": "PNAS",
+      "pub_year": 2025,
+      "title": "Dynamic changes of dopamine neuron activity and plasticity at different stages of negative reinforcement learning.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IRRECONCILABLE_REVERSAL",
+      "arbiter_rationale": "F(8,306)=1.283 gives p=.252, not .0497, and the text relies on it. No clean reconstruction. Other F/p pairs in the same caption also disagree, so the p may come from a different output line.",
+      "blue_defense_verdict": "UPHOLD_GROSS",
+      "red_verifier_verdict": "CONFIRMED_GROSS_REVERSAL",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 8.0,
+          "df2": 306.0,
+          "stat_val": 1.283,
+          "p_op": "=",
+          "rep_p": 0.0497,
+          "raw_match": "F (8, 306) = 1.283, P = 0.0497",
+          "verbatim_paragraph": "Changes in DA neuron calcium activity and intrinsic excitability at different stages of NRL. (A) Representative calcium fluorescence signals of SNc-DANs at the onset of footshocks during the NRL process. (B, C, and D) Event-related fluorescence curves of SNc-DANs calcium signals at the onset of footshocks in the early (1 to 10 trials, B), Middle (21 to 30 trials, C), and late (41 to 50 trials, D) stages of the NRL process. (E) Representative calcium fluorescence signals of SNc-DANs at the termination of footshocks during the NRL process. (F, G, and H) Event-related fluorescence curves of SNc-DANs calcium signals at the termination of footshocks in the early (F), middle (G), and late (H) stages of the NRL process. (DAT-Cre mice: n = 8). (I) Number of spikes induced at different current steps [Two-way ANOVA; 1 to 50 trials vs. 1 to 10 trials, F (8, 324) = 3.908, P = 0.0002; 1 to 21 trials vs. 1 to 10 trials, F (8, 306) = 1.283, P = 0.0497]; (J) Statistical graph of the average instantaneous frequency [Two-way ANOVA; 1 to 50 trials vs. 1 to 10 trials, F (8, 324) = 4.828, P = 0.0061; 1 to 21 trials vs. 1 to 10 trials, F (8, 306) = 1.243, P = 0.2737]; (K) Bar graph of AP Rheobase [One-way ANOVA; F (3, 66) = 3.593, P < 0.001; 1 to 50 trials vs. 1 to 10 trials, P < 0.001; 1 to 21 trials vs. 1 to 10 trials, P = 0.4655]; Control, 19 neuron samples were obtained from 6 mice; 1 to 10 trials, 18 neuron samples were obtained from 3 mice; 1 to 21 trials, 17 neuron samples were obtained fro",
+          "recalc_p_exact": 0.251669,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S20",
+      "pmcid": "PMC12595489",
+      "doi": "10.1073/pnas.2518523122",
+      "journal": "PNAS",
+      "pub_year": 2025,
+      "title": "Automaticity speeds the retrieval of instances from the human hippocampus.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_STAT_TYPO",
+      "arbiter_rationale": "Printed df are wrong. Conventional repeated-measures df reproduce all four p-values and partial eta-squared values, so the inferences hold.",
+      "blue_defense_verdict": "DISMISS",
+      "red_verifier_verdict": "CONFIRMED_DISCREPANCY_TYPO",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 5.0,
+          "stat_val": 2.38,
+          "p_op": "=",
+          "rep_p": 0.048,
+          "raw_match": "F(1,5) = 2.38, P = 0.048",
+          "verbatim_paragraph": "Parallel to the decoding analyses presented previously, we next determined how granularly we could see the increase in ripple rates across learning. To examine this, we divided trials into six subsections, each containing 30 trials, and conducted a repeated-measures ANOVA with subsection as a factor on ripple rates during the immediate retrieval period. The results revealed a significant effect for the hippocampus, F(1,5) = 2.38, P = 0.048, \u03b7p2 = 0.15 (Fig. 2B); but not for the prefrontal cortex F(1,5) = 0.55, P = 0.735, \u03b7p2 = 0.05, and middle-temporal gyrus, F(1,5) = 1.2, P = 0.317, \u03b7p2 = 0.08 (SI Appendix, Fig. S3). Additionally, the change in ripple rate fit a linear model (R2 = 0.62), with a positive slope larger than zero (P = 0.033, one-tailed). That is, as the number of trials progressed, the ripple rate during the immediate retrieval period increased from early to late stage of learning the task, confirming a shift over time in the role of the hippocampus to speed memory retrieval after established automaticity. The linear increase in ripple rates in the hippocampus was driven by a sudden increase in the last bin (trials: 151 to 180), indicating a stable retrieval function for the hippocampus during this period. Overall, ripple rates in the hippocampus increased progressively as participants became more automatic at performing the task.",
+          "recalc_p_exact": 0.183542,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 5.0,
+          "stat_val": 3.52,
+          "p_op": "=",
+          "rep_p": 0.026,
+          "raw_match": "F(1,5) = 3.52, P = 0.026",
+          "verbatim_paragraph": "We first examined whether the main results from Experiment 1 could be replicated. Behaviorally, the four participants exhibited response errors of 4.90\u00b0, 3.78\u00b0, 7.35\u00b0, and 7.91\u00b0 in the early stage, and 4.68\u00b0, 3.72\u00b0, 5.30\u00b0, and 8.65\u00b0 in the late stage (Fig. 3B). Although three out of four participants showed reduced response errors in the late stage compared to the early stage, the differences did not reach statistical significance, t < 1. However, notably, in the early stage, the cued orientation was initially represented in the prefrontal cortex (364 to 676 ms) before being decoded from the hippocampus (800 to 1,076 ms; cluster-based permutation tests; P < 0.05, see Fig. 3C). This temporal hierarchy reversed in the late stage, with hippocampal representations preceding prefrontal ones (92 to 480 ms vs. 956 to 1,268 ms, respectively; cluster-based permutation tests; P < 0.05). This bidirectional temporal shift mirrors our core finding that increasingly rapid hippocampal decoding emerges as participants become more proficient at orientation reporting. Importantly, this pattern was observed across all participants (Fig. 3C), even for the one participant who did not exhibit a behavioral effect. Additionally, ripple rates in the hippocampus progressively increased during the immediate retrieval period as participants became more automatic in performing the task, F(1,5) = 3.52, P = 0.026, \u03b7p2 = 0.54, aligning with the observations from Experiment 1.",
+          "recalc_p_exact": 0.119463,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 8.0,
+          "stat_val": 4.48,
+          "p_op": "=",
+          "rep_p": 0.002,
+          "raw_match": "F(1,8) = 4.48, P = 0.002",
+          "verbatim_paragraph": "We further examined the data recorded across 9 training sessions. Behaviorally, the response errors for training sessions 1 to 9 were as follows: 9.93\u00b0, 5.39\u00b0, 5.84\u00b0, 6.56\u00b0, 5.39\u00b0, 5.01\u00b0, 4.31\u00b0, 6.63\u00b0, and 5.91\u00b0 (Fig. 4 A, Left panel). Response times for the same sessions were 1,563 ms, 1,514 ms, 1,397 ms, 1,328 ms, 1,335 ms, 1,303 ms, 1,193 ms, 1,172 ms, and 992 ms, respectively (Fig. 4 A, Right panel). We conducted repeated-measures ANOVAs on response errors and response times, with the number of training sessions as a factor. Significant effects were observed for response errors, F(1,8) = 4.48, P = 0.002, \u03b7p2 = 0.6, and response times, F(1,8) = 2.99, P = 0.018, \u03b7p2 = 0.5. As illustrated in Fig. 4 A, Left panel, participants\u2019 response errors already reached a plateau after the first training session in this simple orientation recall task. This was confirmed by follow-up comparisons: Response errors in the first training session were significantly larger than those in sessions two, three, five, seven, and nine, all ts > 3.3, ps < 0.046. In contrast, response times showed a significant linear decrease over training sessions (R2 = 0.97), with a positive slope significantly smaller than zero (P < 0.001). These findings suggest that while participants\u2019 accuracy stabilized early during training, their response speed continued to improve with extensive practice, indicating ongoing facilitation in task execution.",
+          "recalc_p_exact": 0.06718,
+          "tail_type": "upper_tail"
+        },
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 8.0,
+          "stat_val": 2.99,
+          "p_op": "=",
+          "rep_p": 0.018,
+          "raw_match": "F(1,8) = 2.99, P = 0.018",
+          "verbatim_paragraph": "We further examined the data recorded across 9 training sessions. Behaviorally, the response errors for training sessions 1 to 9 were as follows: 9.93\u00b0, 5.39\u00b0, 5.84\u00b0, 6.56\u00b0, 5.39\u00b0, 5.01\u00b0, 4.31\u00b0, 6.63\u00b0, and 5.91\u00b0 (Fig. 4 A, Left panel). Response times for the same sessions were 1,563 ms, 1,514 ms, 1,397 ms, 1,328 ms, 1,335 ms, 1,303 ms, 1,193 ms, 1,172 ms, and 992 ms, respectively (Fig. 4 A, Right panel). We conducted repeated-measures ANOVAs on response errors and response times, with the number of training sessions as a factor. Significant effects were observed for response errors, F(1,8) = 4.48, P = 0.002, \u03b7p2 = 0.6, and response times, F(1,8) = 2.99, P = 0.018, \u03b7p2 = 0.5. As illustrated in Fig. 4 A, Left panel, participants\u2019 response errors already reached a plateau after the first training session in this simple orientation recall task. This was confirmed by follow-up comparisons: Response errors in the first training session were significantly larger than those in sessions two, three, five, seven, and nine, all ts > 3.3, ps < 0.046. In contrast, response times showed a significant linear decrease over training sessions (R2 = 0.97), with a positive slope significantly smaller than zero (P < 0.001). These findings suggest that while participants\u2019 accuracy stabilized early during training, their response speed continued to improve with extensive practice, indicating ongoing facilitation in task execution.",
+          "recalc_p_exact": 0.122037,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "S21",
+      "pmcid": "PMC11378912",
+      "doi": "10.1126/sciadv.adn6247",
+      "journal": "Science Advances",
+      "pub_year": 2024,
+      "title": "Oscillatory-Quality of sleep spindles links brain state with sleep regulation and function.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IRRECONCILABLE_REVERSAL",
+      "arbiter_rationale": "F(1,2)=4.7 gives p=.162, and the design-consistent df (1,6) gives .073. The claimed interaction rests on this test.",
+      "blue_defense_verdict": "UPHOLD_GROSS",
+      "red_verifier_verdict": "CONFIRMED_GROSS_REVERSAL",
+      "discrepancies": [
+        {
+          "check": "GROSS_SIG_TO_NONSIG",
+          "stat_type": "F",
+          "df1": 1.0,
+          "df2": 2.0,
+          "stat_val": 4.7,
+          "p_op": "<",
+          "rep_p": 0.05,
+          "raw_match": "F(1,2) = 4.7, P < 0.05",
+          "verbatim_paragraph": "Next, we calculated the EMG response to auditory stimulation (i.e., sound versus sham) across spindle conditions (i.e., present versus absent). Considering epochs with sham stimuli (0 dB) only, we found that the EMG variance was significantly lower when spindles were present as compared to trials when spindles did not occur (mean difference = 1.09; F1,6 = 7.69, P < 0.05) (Fig. 7, C and D). This indicates that muscle activity is generally lower during spindle events. Notably, this mean difference in EMG variance was even greater during the \u201csound stimulation,\u201d when auditory stimulation (70 dB) was delivered at the time of spindles or outside spindle events (mean difference = 5.86, F1,6 = 7.12, P < 0.05), leading to a significant spindle condition (present versus absent) \u00d7 stimulation (sound versus sham) interaction (F1,2 = 4.7, P < 0.05) (Fig. 7D). These results suggest that, overall, the EMG response is lower at the time of spindle occurrence and the presence of spindles in S1 is related to an attenuated EMG response to auditory stimulation.",
+          "recalc_p_exact": 0.162448,
+          "tail_type": "upper_tail"
+        }
+      ]
+    },
+    {
+      "case_id": "P01",
+      "pmcid": "PMC13773464",
+      "doi": "10.1371/journal.pbio.3004098",
+      "journal": "PLOS Biology",
+      "pub_year": 2026,
+      "title": "Sperm phospholipase C signaling via PLC\u03b61 and PLC\u03b44 is essential for Ca2+ oscillations and fertility in mice.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_PERCENTAGE",
+      "arbiter_rationale": "30/35 is 85.7%, not 80%.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_GROSS_REVERSAL",
+      "discrepancies": [
+        {
+          "check": "IMPOSSIBLE_PERCENTAGE",
+          "k": 30,
+          "n": 35,
+          "reported_pct": 80.0,
+          "expected_pct": 85.71,
+          "abs_diff_pp": 5.71,
+          "raw_match": "30/35 (80%)",
+          "verbatim_paragraph": "10.1371/journal.pbio.3004098.t002Table 2ICSI and embryo development rates after utilizing a combination of gametes from WT, single and double KO.Genotype\u2640 \u00d7 \u2642PN2C4-8CMorulaBlsaWT \u00d7 WT30/35 (80%)30/30(100%)17/30(56%)14/30(46%)14/30(46%)WT \u00d7 Plc\u03b44\u2212/\u221233/38(87%)32/33(96%)14/33(42%)12/33 (36%)12/33(36%)WT \u00d7 Plc\u03b61\u2212/\u2212 - Plc\u03b44\u2212/\u22123/32****(9%)3/3 (100%)000****p < 0.0001, ANOVA with Tukey\u2019s post-hoc test.aDevelopment of Bls was calculated from the number of injected eggs."
+        }
+      ]
+    },
+    {
+      "case_id": "P02",
+      "pmcid": "PMC11658768",
+      "doi": "10.7554/elife.87517",
+      "journal": "eLife",
+      "pub_year": 2024,
+      "title": "Statistical analysis supports pervasive RNA subcellular localization and alternative 3' UTR regulation.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_PERCENTAGE",
+      "arbiter_rationale": "1194/2877 is 41.5%, not 51.6%. Which of the printed numbers is wrong is unknown.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_GROSS_REVERSAL",
+      "discrepancies": [
+        {
+          "check": "IMPOSSIBLE_PERCENTAGE",
+          "k": 1194,
+          "n": 2877,
+          "reported_pct": 51.6,
+          "expected_pct": 41.5,
+          "abs_diff_pp": 10.1,
+          "raw_match": "1194 of 2877 (51.6%)",
+          "verbatim_paragraph": "The Vizgen Brainmap dataset contains nine MERFISH experiments from three coronal sections of a mouse brain. Each section contains three adjacent cryotome slices from the same animal that are considered pseudo-biological replicates (Figure 3a: middle row). Approximately 70,000 cells and 649 genes, of which 165 were blank-code negative controls, were imaged. Cell-type annotations were not provided for this dataset, and instead, a simple clustering of cells by gene count from the spatial data was performed using Scanpy (Wolf et al., 2018) that resulted in 42 cell-type proxies (Methods, Brainmap clustering). Analysis of the three brain slices resulted in 158 (54.7%), and 159 (55.0%), 139 (48.1%), and 156 (54.0%) unique genes significant in at least one cell type for the peripheral, central, ra"
+        }
+      ]
+    },
+    {
+      "case_id": "P03",
+      "pmcid": "PMC12061474",
+      "doi": "10.7554/elife.96090",
+      "journal": "eLife",
+      "pub_year": 2025,
+      "title": "Characterisation and comparison of semen microbiota and bacterial load in men with infertility, recurrent miscarriage, or proven fertility.",
+      "pubpeer_comments": 0,
+      "crossref_correction_or_retraction": false,
+      "unreported_status": true,
+      "arbiter_verdict": "VERIFIED_IMPOSSIBLE_PERCENTAGE",
+      "arbiter_rationale": "Three rows sum to 110% (84, 88 and 85 should be about 74, 78 and 75). 5/41 is 12%, not 21%, and 36/41 is 88%, not 79%.",
+      "blue_defense_verdict": "TYPO_LIKELY",
+      "red_verifier_verdict": "CONFIRMED_GROSS_REVERSAL",
+      "discrepancies": [
+        {
+          "check": "IMPOSSIBLE_PERCENTAGE",
+          "k": 153,
+          "n": 208,
+          "reported_pct": 84.0,
+          "expected_pct": 73.56,
+          "abs_diff_pp": 10.44,
+          "raw_match": "153/208 (84%)",
+          "verbatim_paragraph": "Table 1.Patient demographics and notable parameters of seminal quality and function for controls and study subjects.Fisher\u2019s exact tests for all except age. Chi-squared test for age (n=223).FactorCategoriesControlsStudy casesp-Value DNA fragmentation index Low45/114 (40%)69/114 (60%)0.0002***High12/82 (15%)70/82 (85%) ROS <3.77 RLU/s53/143 (37%)90/143 (63%)0.02*>3.77 RLU/s5/33 (15%)28/33 (85%) Semen volume Optimal55/208 (26%)153/208 (84%)0.03*Suboptimal8/15 (53%)7/15 (47%) Age <3411/49 (22%)38/49 (88%)0.04*34\u20134131/124 (25%)93/124 (85%)>4121/50 (42%)29/50 (58%) Ethnicity Caucasian39/156 (25%)117/156 (75%)0.10Non-Caucasian24/67 (36%)43/67 (64%) Concentration >15 M/ml58/182 (32%)124/182 (68%)0.01*<15 M/ml5/41 (21%)36/41 (79%) Progressive motility >32%60/207 (29%)147/207 (71%)0.56<32%3/16 (19%"
+        },
+        {
+          "check": "IMPOSSIBLE_PERCENTAGE",
+          "k": 38,
+          "n": 49,
+          "reported_pct": 88.0,
+          "expected_pct": 77.55,
+          "abs_diff_pp": 10.45,
+          "raw_match": "38/49 (88%)",
+          "verbatim_paragraph": "Table 1.Patient demographics and notable parameters of seminal quality and function for controls and study subjects.Fisher\u2019s exact tests for all except age. Chi-squared test for age (n=223).FactorCategoriesControlsStudy casesp-Value DNA fragmentation index Low45/114 (40%)69/114 (60%)0.0002***High12/82 (15%)70/82 (85%) ROS <3.77 RLU/s53/143 (37%)90/143 (63%)0.02*>3.77 RLU/s5/33 (15%)28/33 (85%) Semen volume Optimal55/208 (26%)153/208 (84%)0.03*Suboptimal8/15 (53%)7/15 (47%) Age <3411/49 (22%)38/49 (88%)0.04*34\u20134131/124 (25%)93/124 (85%)>4121/50 (42%)29/50 (58%) Ethnicity Caucasian39/156 (25%)117/156 (75%)0.10Non-Caucasian24/67 (36%)43/67 (64%) Concentration >15 M/ml58/182 (32%)124/182 (68%)0.01*<15 M/ml5/41 (21%)36/41 (79%) Progressive motility >32%60/207 (29%)147/207 (71%)0.56<32%3/16 (19%"
+        },
+        {
+          "check": "IMPOSSIBLE_PERCENTAGE",
+          "k": 93,
+          "n": 124,
+          "reported_pct": 85.0,
+          "expected_pct": 75.0,
+          "abs_diff_pp": 10.0,
+          "raw_match": "93/124 (85%)",
+          "verbatim_paragraph": "Table 1.Patient demographics and notable parameters of seminal quality and function for controls and study subjects.Fisher\u2019s exact tests for all except age. Chi-squared test for age (n=223).FactorCategoriesControlsStudy casesp-Value DNA fragmentation index Low45/114 (40%)69/114 (60%)0.0002***High12/82 (15%)70/82 (85%) ROS <3.77 RLU/s53/143 (37%)90/143 (63%)0.02*>3.77 RLU/s5/33 (15%)28/33 (85%) Semen volume Optimal55/208 (26%)153/208 (84%)0.03*Suboptimal8/15 (53%)7/15 (47%) Age <3411/49 (22%)38/49 (88%)0.04*34\u20134131/124 (25%)93/124 (85%)>4121/50 (42%)29/50 (58%) Ethnicity Caucasian39/156 (25%)117/156 (75%)0.10Non-Caucasian24/67 (36%)43/67 (64%) Concentration >15 M/ml58/182 (32%)124/182 (68%)0.01*<15 M/ml5/41 (21%)36/41 (79%) Progressive motility >32%60/207 (29%)147/207 (71%)0.56<32%3/16 (19%"
+        },
+        {
+          "check": "IMPOSSIBLE_PERCENTAGE",
+          "k": 5,
+          "n": 41,
+          "reported_pct": 21.0,
+          "expected_pct": 12.2,
+          "abs_diff_pp": 8.8,
+          "raw_match": "5/41 (21%)",
+          "verbatim_paragraph": "Table 1.Patient demographics and notable parameters of seminal quality and function for controls and study subjects.Fisher\u2019s exact tests for all except age. Chi-squared test for age (n=223).FactorCategoriesControlsStudy casesp-Value DNA fragmentation index Low45/114 (40%)69/114 (60%)0.0002***High12/82 (15%)70/82 (85%) ROS <3.77 RLU/s53/143 (37%)90/143 (63%)0.02*>3.77 RLU/s5/33 (15%)28/33 (85%) Semen volume Optimal55/208 (26%)153/208 (84%)0.03*Suboptimal8/15 (53%)7/15 (47%) Age <3411/49 (22%)38/49 (88%)0.04*34\u20134131/124 (25%)93/124 (85%)>4121/50 (42%)29/50 (58%) Ethnicity Caucasian39/156 (25%)117/156 (75%)0.10Non-Caucasian24/67 (36%)43/67 (64%) Concentration >15 M/ml58/182 (32%)124/182 (68%)0.01*<15 M/ml5/41 (21%)36/41 (79%) Progressive motility >32%60/207 (29%)147/207 (71%)0.56<32%3/16 (19%"
+        },
+        {
+          "check": "IMPOSSIBLE_PERCENTAGE",
+          "k": 36,
+          "n": 41,
+          "reported_pct": 79.0,
+          "expected_pct": 87.8,
+          "abs_diff_pp": 8.8,
+          "raw_match": "36/41 (79%)",
+          "verbatim_paragraph": "Table 1.Patient demographics and notable parameters of seminal quality and function for controls and study subjects.Fisher\u2019s exact tests for all except age. Chi-squared test for age (n=223).FactorCategoriesControlsStudy casesp-Value DNA fragmentation index Low45/114 (40%)69/114 (60%)0.0002***High12/82 (15%)70/82 (85%) ROS <3.77 RLU/s53/143 (37%)90/143 (63%)0.02*>3.77 RLU/s5/33 (15%)28/33 (85%) Semen volume Optimal55/208 (26%)153/208 (84%)0.03*Suboptimal8/15 (53%)7/15 (47%) Age <3411/49 (22%)38/49 (88%)0.04*34\u20134131/124 (25%)93/124 (85%)>4121/50 (42%)29/50 (58%) Ethnicity Caucasian39/156 (25%)117/156 (75%)0.10Non-Caucasian24/67 (36%)43/67 (64%) Concentration >15 M/ml58/182 (32%)124/182 (68%)0.01*<15 M/ml5/41 (21%)36/41 (79%) Progressive motility >32%60/207 (29%)147/207 (71%)0.56<32%3/16 (19%"
+        }
+      ]
+    }
+  ]
+}

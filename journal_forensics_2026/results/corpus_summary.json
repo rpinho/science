@@ -1,0 +1,34 @@
+{
+  "total_harvested": 10581,
+  "total_ok_xml": 10581,
+  "by_journal": {
+    "Cell": 149,
+    "PLOS Biology": 1455,
+    "eLife": 2977,
+    "PNAS": 3000,
+    "Science Advances": 3000
+  },
+  "by_year": {
+    "2024": 3497,
+    "2025": 3576,
+    "2026": 3508
+  },
+  "papers_with_nhst": 736,
+  "total_nhst_tests": 11405,
+  "raw_finding_counts": {
+    "GROSS_NONSIG_TO_SIG": 43,
+    "DUPLICATED_TABLE_COLUMN": 5,
+    "GROSS_SIG_TO_NONSIG": 98,
+    "IMPOSSIBLE_STAT": 72,
+    "IMPOSSIBLE_PERCENTAGE": 10
+  },
+  "raw_paper_counts": {
+    "GROSS_NONSIG_TO_SIG": 34,
+    "DUPLICATED_TABLE_COLUMN": 5,
+    "GROSS_SIG_TO_NONSIG": 54,
+    "IMPOSSIBLE_STAT": 21,
+    "IMPOSSIBLE_PERCENTAGE": 5
+  },
+  "candidate_papers_count": 80,
+  "pubpeer_hits_among_candidates": 0
+}

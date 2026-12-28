@@ -1,0 +1,8 @@
+{
+  "PMC12463330": "Friedman test states df=2 in sentence; (5) is sample size N=5, and chi2(2)=7.6 gives p=0.0224 exact.",
+  "PMC12204627": "Notation chi2(2,488) means df=2, N=488 (not df=2,488); chi2(2)=27.6 gives p<0.0001.",
+  "PMC11602188": "Value 0.155 is Pillai's Trace (0-1), not the F-statistic.",
+  "PMC11081634": "Swapped df order F(504, 3) instead of F(3, 504); F(3, 504)=3.652 gives p=0.0126 exact.",
+  "PMC12916100": "Explicitly labeled one-tailed; F(1,29)=3.901 corresponds to t(29)=1.975, one-tailed p=0.0289=0.029.",
+  "PMC11621845": "Subscript (0.29, 0.07) is (beta, SE), not (df1, df2)."
+}
