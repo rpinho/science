@@ -1,0 +1,18 @@
+{
+  "study_id": "homelessness_interventions_audit_2026",
+  "version": "v4",
+  "media": "homelessness_audit_reel_v1_9x16.mp4",
+  "ai_broll": false,
+  "renderer": "src/render_reel_v1.py (procedural Python 3D perspective wireframe + PIL Gaussian bloom + dark-slate #0B1120 HUD)",
+  "narration": {
+    "voice": "Charon",
+    "speed": "1.0x natural (ffmpeg silence-trimmed pauses only, zero atempo)",
+    "script": "launch_v4/reel_vo_script.txt"
+  },
+  "sources": [
+    "Procedural 3D perspective wireframe geometry rendered in Python (numpy + Pillow)",
+    "US HUD Point-in-Time & Housing Inventory Count (2007-2025, 408 regions)",
+    "California State Auditor Report 2023-102.1 ($24B spending audit, 321,180 placements)",
+    "5 SCIENCE-BENCH audited randomized controlled trials (6,037 adults and families: Canada At Home/Chez Soi, Santa Clara Project Welcome Home, Denver Supportive Housing Social Impact Bond, VA HUD-VASH, HUD Family Options Study)"
+  ]
+}
