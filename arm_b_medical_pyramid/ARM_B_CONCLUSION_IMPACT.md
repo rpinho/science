@@ -99,7 +99,7 @@ The weighting choice moves the research-article figures by up to 0.8 points and 
 | Tier 1 | 52.2 % | 41.6–62.4 |
 | Tier 2 | 43.0 % | 32.6–53.5 |
 | Tier 3 | 4.9 % | 0.8–9.9 |
-| Tier U | 0.0 % | — |
+| Tier U | 0.0 % | - |
 
 The research-article domain gives nearly the same mix: 52.1 % / 44.3 % / 3.6 % / 0 %.
 
@@ -255,14 +255,14 @@ Points with the joint bootstrap 95 % CI. The pooled CP interval is added where t
 |---|---|---|
 | **Primary: frozen rubric + logged deviation D1 (adopted after the initial ratings, before adjudication) + ruling D4** | 1.56 % (0.14–3.40; pooled CP 0.44–4.23) | 15.36 % (10.85–20.27) |
 | S1: every `uncertain_up` paper promoted one tier | 4.95 % (2.26–7.98) | 19.03 % (14.00–24.25) |
-| S2: Tier 3 restricted to strict 3a (direction/significance/ranking/conclusion) | 0.47 % (pooled CP 0.01–2.61) | — |
-| S2b: strict 3a plus the 4 split papers whose higher rating included 3a | 2.37 % (0.47–4.72) | — |
+| S2: Tier 3 restricted to strict 3a (direction/significance/ranking/conclusion) | 0.47 % (pooled CP 0.01–2.61) | - |
+| S2b: strict 3a plus the 4 split papers whose higher rating included 3a | 2.37 % (0.47–4.72) | - |
 | S3: Tier U → Tier 1 / → Tier 3 | unchanged (no Tier U) | unchanged |
 | S4: adjudicator splits resolved to the higher tier | 4.88 % (2.16–7.88) | 16.30 % (11.62–21.23) |
 | S5a: Rater A (Claude) alone | 2.04 % (0.48–4.03) | 14.26 % (9.89–19.01) |
 | S5b: Rater B (Codex) alone | 6.91 % (3.72–10.44) | 16.37 % (11.69–21.31) |
 | S6: before ruling D4 (both raters' Tier 3 call kept) | 2.04 % (0.48–4.03; pooled CP 0.66–4.92) | 15.83 % (11.20–20.72) |
-| Any rated item touches the primary/headline result, any tier | 13.83 % (9.41–18.52) | — |
+| Any rated item touches the primary/headline result, any tier | 13.83 % (9.41–18.52) | - |
 
 S2b and S6 were added after the referee report, as was the pooled CP column for sensitivity rows (deviation D5). S2b is a classification-sensitivity point, not a pre-specified analysis.
 

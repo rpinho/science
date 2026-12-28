@@ -4,7 +4,7 @@
 [![License: CC-BY-4.0](https://img.shields.io/badge/License-CC--BY--4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ## One-Sentence Summary
-Auditing **274,497** primary-suspect FDA FAERS reports across Mounjaro, Zepbound, Ozempic, and Wegovy (openFDA index `2026-10-28`) shows that **11 of 14** crude side-effect gaps vanish or flip once you control for non-serious denominator inflation (`17.4%` vs `48.1%` serious), matched indication, and the common `2024–2026` calendar window—leaving **3 robust signals** across both weight-loss and diabetes cohorts.
+Auditing **274,497** primary-suspect FDA FAERS reports across Mounjaro, Zepbound, Ozempic, and Wegovy (openFDA index `2026-10-28`) shows that **11 of 14** crude side-effect gaps vanish or flip once you control for non-serious denominator inflation (`17.4%` vs `48.1%` serious), matched indication, and the common `2024–2026` calendar window - leaving **3 robust signals** across both weight-loss and diabetes cohorts.
 
 ## Key Results (2024–2026 Common Calendar Window, Serious Reports Only)
 

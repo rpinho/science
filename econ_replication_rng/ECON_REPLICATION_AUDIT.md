@@ -24,7 +24,7 @@ The screen processed 522 tabular files, 759 tables or spreadsheet sheets, 4,212,
 | RNG stream match | 0 / 105 | 0.0% | 0.0%–3.5% | 0.0%–3.5% |
 | Exact or affine columns | 40 / 158 | 25.3% | 19.2%–32.6% | 18.7%–32.8% |
 | Printed summary feasibility | 0 / 4 | 0.0% | 0.0%–49.0% | 0.0%–60.2% |
-| Linked summary mismatch | 0 / 0 | — | — | — |
+| Linked summary mismatch | 0 / 0 | - | - | - |
 | Input reference for review | 119 / 200 | 59.5% | 52.6%–66.1% | 52.3%–66.4% |
 
 The denominator changes with evaluability. Each numerator counts a deposit once per check, before adjudication. Binomial intervals summarize the observed coverage. Collection dependence, non-evaluability, inspection limits, and reviewer uncertainty remain outside these intervals.
