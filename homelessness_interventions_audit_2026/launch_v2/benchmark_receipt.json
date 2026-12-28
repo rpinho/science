@@ -1,0 +1,60 @@
+{
+  "topic": "US homelessness spending, HUD Point-in-Time counts, and Housing First randomized controlled trials",
+  "created_at": "2026-12-28T16:34:00Z",
+  "tone_notes": "High-engagement empirical policy posts on X (@cremieuxrecueil, @KeithNHumphreys, @washingtonpost) open directly on a concrete count or empirical contrast in plain English with zero hype, zero hashtags, and zero emoji bullets. By contrast, institutional threads with em dashes and emoji bullets (@USAFacts) underperform. Match the deadpan, numbers-first scorecard style while staying strictly non-partisan and citing primary RCT and HUD figures.",
+  "draft_slop_score": 1,
+  "reply_slop_scores": [1, 1],
+  "visual_slop_score": 1,
+  "visual_readability_pass": true,
+  "visual_audit_notes": "Inspected card1_homelessness_scorecard_v2_card_pal256.png (1600x900, 64.4 KB, 0.274x Q85 JPG) and homelessness_interventions_audit_v1_pal256.png via read_file: 5-row WORKS vs FAILS benchmark scorecard, zero text overlap, clean margins, warm-white Nature style, subtle @rpinho_sci bottom-right watermark.",
+  "benchmarks": [
+    {
+      "handle": "cremieuxrecueil",
+      "id": "2131867514045071733",
+      "url": "https://x.com/cremieuxrecueil/status/2131867514045071733",
+      "age_days": 15.8,
+      "likes": 1482,
+      "retweets": 177,
+      "replies": 19,
+      "views": 41752,
+      "slop_score": 1,
+      "text": "A paper in JAMA predicted that homeless encampment sweeps would cause a tragically huge number of deaths, overdoses, and hospitalizations.\n\nBut when cities actually did sweeps, none of that happened."
+    },
+    {
+      "handle": "KeithNHumphreys",
+      "id": "2132939961540210874",
+      "url": "https://x.com/KeithNHumphreys/status/2132939961540210874",
+      "age_days": 12.8,
+      "likes": 363,
+      "retweets": 85,
+      "replies": 37,
+      "views": 81042,
+      "slop_score": 1,
+      "text": "In @nytimes I write about how Housing First is failing people addicted to fentanyl and methamphetamine.\nhttps://www.nytimes.com/2026/12/15/opinion/housing-first-homeless-addiction.html"
+    },
+    {
+      "handle": "washingtonpost",
+      "id": "2125677163898651099",
+      "url": "https://x.com/washingtonpost/status/2125677163898651099",
+      "age_days": 32.9,
+      "likes": 167,
+      "retweets": 136,
+      "replies": 20,
+      "views": 28881,
+      "slop_score": 1,
+      "text": "The number of homeless students in the United States has reached an all-time high.\n\nPublic schools identified 1,553,989 children experiencing homelessness in the 2024-2025 school year, the most since national reporting began. https://wapo.st/3VIqc8g"
+    },
+    {
+      "handle": "USAFacts",
+      "id": "2097794746026475890",
+      "url": "https://x.com/USAFacts/status/2097794746026475890",
+      "age_days": 109.8,
+      "likes": 15,
+      "retweets": 3,
+      "replies": 4,
+      "views": 3958,
+      "slop_score": 3,
+      "text": "Nearly 22 out of every 10,000 Americans — 745,652 people — experienced homelessness in January 2025. Of that total, 36% were unsheltered.\n\nAnd demographics can shift the rate of homelessness a population experiences.\n\nBut what does the data miss?\n🔹 Public place counts miss those in cars/motels or those avoiding being counted, while service-based counts miss anyone who doesn't use those services.\n🔹 Sheltered counts can exclude people staying with family/friends, in foster care, or in justice facilities, and rural areas can struggle with staffing and infrastructure."
+    }
+  ]
+}

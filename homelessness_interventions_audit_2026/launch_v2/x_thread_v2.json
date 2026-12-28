@@ -1,0 +1,20 @@
+{
+  "study_id": "homelessness_interventions_audit_2026",
+  "version": "v2",
+  "account": "@rpinho_sci",
+  "doi": "10.5281/zenodo.25722760",
+  "repo_url": "https://github.com/rpinho/science/tree/main/homelessness_interventions_audit_2026",
+  "benchmark_receipt": "launch_v2/benchmark_receipt.json",
+  "post_1": {
+    "media": "launch_v2/card1_homelessness_scorecard_v2_card_pal256.png",
+    "text": "Does homelessness spending actually work? I audited 18 years of US data, 5 randomized trials (6,037 people), and California's $24B audit. Here is the scorecard of what works and what doesn't:\n\nWORKS:\n- Permanent housing + vouchers: 71%-86% housed; 46%-69% of costs offset in ER, shelter & jail bills.\n- Veteran vouchers: veteran homelessness fell 55.7% since 2009.\n\nFAILS:\n- Temporary shelters: 86% of CA placements, only 13% reached permanent homes.\n- Social workers without housing: zero lasting effect in the VA trial.\n- Untracked budgets: $24B spent, 2 of 5 audited programs cost-effective.\n\nUS homelessness still hit 745,652 despite doubling beds."
+  },
+  "reply_1": {
+    "media": "assets/homelessness_interventions_audit_v1_pal256.png",
+    "text": "Across 408 US regions (2007-2025), city+year fixed effects turn the naive permanent-bed link (+0.12) to null (+0.02, p=0.26). Descriptively, veteran counts fell 55.7% since 2009 (3.51:1 beds) vs +27.7% non-veteran (0.41:1), though veteran headcount also fell.\n\nhttps://github.com/rpinho/science/tree/main/homelessness_interventions_audit_2026\nhttps://doi.org/10.5281/zenodo.25722760"
+  },
+  "reply_2": {
+    "media": null,
+    "text": "5 RCTs (6,037 units): At Home/Chez Soi (N=2,148: 71% vs 29% housed, 46-69% offset), HUD Family Options (N=2,282: vouchers beat usual care; transitional did not), VA HUD-VASH (N=460: +25% days; case mgmt alone p=0.29), Santa Clara (N=423: 86% vs 36% placed), Denver SIB (N=724: 77% 3-yr retention, -27% jail). CA Auditor 2023-102.1: $24B spent, 2 of 5 audited programs cost-effective."
+  }
+}
