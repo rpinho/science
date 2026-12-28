@@ -1,0 +1,209 @@
+{
+  "total_randomized_units": 6037,
+  "total_individuals": 3755,
+  "total_families": 2282,
+  "cohorts_audited": 6,
+  "checks_passed": 21,
+  "checks_total": 21,
+  "all_arithmetic_checks_pass": true,
+  "results": {
+    "at_home_hn": {
+      "n_total": 950,
+      "registry": "ISRCTN42520374",
+      "arm_sum_check": true,
+      "aad_check": {
+        "hf_pct": 71,
+        "tau_pct": 29,
+        "diff_pp": 42,
+        "reported_aad_pp": 42,
+        "pass": true
+      },
+      "econ_sample_check": {
+        "num": 917,
+        "den": 950,
+        "calculated_pct": 96.53,
+        "reported_pct": 96.5,
+        "diff_pp": 0.03,
+        "pass": true
+      },
+      "cost_offset_check": {
+        "currency": "2016 CAD",
+        "net_cost_cad": 6311,
+        "reported_offset_pct": 69,
+        "published_add_days_per_yr": 151.3,
+        "calculated_icer_cad": 41.71,
+        "published_icer_cad": 41.73,
+        "pass": true
+      },
+      "verdict": "PASS_WITH_CAVEATS",
+      "key_caveat": "Goering 2011 protocol (ISRCTN42520374) pre-specified BOTH quality of life and days housed for economic analyses; Latimer 2020 reported cost/day housed (CAD 41.73) without a QALY ICER. QoL (ASMD 0.15, p<0.01) and functioning gains over 2 yrs attenuated by end of Yr 2. Missing data ~14% HF vs 18% TAU (multiple imputation)."
+    },
+    "at_home_mn": {
+      "n_total": 1198,
+      "registry": "ISRCTN42520374",
+      "arm_sum_check": true,
+      "econ_sample_check": {
+        "num": 1160,
+        "den": 1198,
+        "calculated_pct": 96.83,
+        "reported_pct": 96.8,
+        "diff_pp": 0.03,
+        "pass": true
+      },
+      "cost_offset_check": {
+        "currency": "2016 CAD",
+        "gross_cad": 14496,
+        "net_cad": 7868,
+        "calculated_offset_pct": 45.72,
+        "reported_offset_pct": 46,
+        "pass": true
+      },
+      "icer_check": {
+        "calculated_cad": 56.06,
+        "published_cad": 56.08,
+        "diff": -0.02,
+        "pass": true
+      },
+      "verdict": "PASS_WITH_CAVEATS",
+      "key_caveat": "Days housed was pre-specified alongside QoL in ISRCTN42520374; no QALY ICER was reported (generic EQ-5D was null, diff +0.10, p=0.95). Incarceration costs did NOT drive the 46% offset (jail/justice costs were +CAD 1,022, NS); offsets came from shelters, ambulatory care, supportive housing, and substance treatment. Missing-element rates 9.4% HF vs 14.8% TAU."
+    },
+    "hud_family_options": {
+      "n_total": 2282,
+      "unit": "families",
+      "registry": "HUD Data Collection & Analysis Plan (no external registry ID; launched 2010)",
+      "response_20mo": {
+        "num": 1857,
+        "den": 2282,
+        "calculated_pct": 81.38,
+        "reported_pct": 81.4,
+        "diff_pp": -0.02,
+        "pass": true
+      },
+      "response_37mo": {
+        "num": 1784,
+        "den": 2282,
+        "calculated_pct": 78.18,
+        "reported_pct": 78.2,
+        "diff_pp": -0.02,
+        "pass": true
+      },
+      "takeup_pct": {
+        "SUB_offered_type": 83.2,
+        "SUB_any_permanent": 88.4,
+        "CBRR": 58.5,
+        "PBTH": 53.2
+      },
+      "monthly_costs_usd": {
+        "ES": 4819,
+        "PBTH": 2706,
+        "SUB": 1172,
+        "CBRR": 880
+      },
+      "verdict": "PASS_WITH_CAVEATS",
+      "key_caveat": "Pre-specified HUD analysis plan (launched 2010, no external registry ID). 21.8% attrition by 37 mo. Asymmetric take-up (83.2% offered SUB / 88.4% any permanent subsidy vs 58.5% CBRR vs 53.2% PBTH) attenuates CBRR/PBTH ITT estimates. SUB reduced psychological distress (-0.99 p<0.01 at 20 mo; -0.73 p<0.10 at 37 mo) at +9% cost; CBRR cost 9% less than UC."
+    },
+    "va_hud_vash": {
+      "n_total": 460,
+      "registry": "Pre-ICMJE 2003 (no public registry mandate at launch)",
+      "arm_sum_check": true,
+      "cm_only_days_housed_pct": 7.0,
+      "cm_only_p": 0.29,
+      "followup_3yr_pct_by_arm": {
+        "HUD_VASH": 70,
+        "CM_only": 48,
+        "Std_Care": 40
+      },
+      "societal_cost_3yr_usd": 6200,
+      "icer_usd_per_day": 45,
+      "verdict": "CAVEAT",
+      "key_caveat": "Severe differential 3-yr follow-up attrition (70% HUD-VASH vs 48% CM-only vs 40% Std Care). CM-only arm (+7% days housed, p=0.29, n=90, 5.6% still received vouchers) is statistically inconclusive, not proof of 0% effect. Rosenheck 2003 found null psychiatric/substance outcomes, whereas Cheng et al. (2007) multiple-imputation reanalysis found significant alcohol/drug reductions."
+    },
+    "santa_clara_pwh": {
+      "n_total": 423,
+      "registry": "NCT02440360 (UCSF, PI Maria Raven, submitted 2015-05-05; primary outcome: stable tenancy)",
+      "arm_sum_check": true,
+      "abode_housed_check": {
+        "num": 169,
+        "den": 199,
+        "calculated_pct": 84.92,
+        "reported_pct": 84.9,
+        "diff_pp": 0.02,
+        "pass": true
+      },
+      "any_housed_check": {
+        "num": 172,
+        "den": 199,
+        "calculated_pct": 86.43,
+        "reported_pct": 86.0,
+        "diff_pp": 0.43,
+        "pass": true
+      },
+      "control_crossover_pct": 36.0,
+      "mortality_treatment": {
+        "num": 37,
+        "den": 199,
+        "calculated_pct": 18.59,
+        "reported_pct": 18.6,
+        "diff_pp": -0.01,
+        "pass": true
+      },
+      "mortality_control": {
+        "num": 33,
+        "den": 224,
+        "calculated_pct": 14.73,
+        "reported_pct": 14.7,
+        "diff_pp": 0.03,
+        "pass": true
+      },
+      "total_deaths": 70,
+      "verdict": "PASS_WITH_CAVEATS",
+      "key_caveat": "Properly pre-registered under NCT02440360 (note: NCT02581033 is an unrelated Australian Hepatitis B trial and does not appear in Raven 2020). 86% (172/199) is ITT placement in any housing (169/199 = 84.9% Abode); 28.8 mo (92.9%) is conditional on the 169 housed. 36% control crossover and 16.5% mortality (70/423) reduced power; psych ED (-38%) and shelter days (-70%) fell, while medical ED, inpatient, and jail were null."
+    },
+    "denver_sib": {
+      "n_total": 724,
+      "registry": "SIB evaluation contract (no public AEA/OSF/ClinicalTrials ID in 94-page final report)",
+      "arm_sum_check": true,
+      "located_check": {
+        "num": 325,
+        "den": 363,
+        "calculated_pct": 89.53,
+        "reported_pct": 90.0,
+        "diff_pp": -0.47,
+        "pass": true
+      },
+      "engaged_of_located_check": {
+        "num": 299,
+        "den": 325,
+        "calculated_pct": 92.0,
+        "reported_pct": 92.0,
+        "diff_pp": 0.0,
+        "pass": true
+      },
+      "housed_itt_check": {
+        "num": 285,
+        "den": 363,
+        "calculated_pct": 78.51,
+        "reported_pct": 79.0,
+        "diff_pp": -0.49,
+        "pass": true
+      },
+      "yr1_cond_living_calc_pct": 86.46,
+      "yr1_cond_check": true,
+      "yr3_cond_living_early_entrants_pct": 77.0,
+      "yr3_early_entrant_n": 243,
+      "itt_housing_assistance_days_3yr": 559.66,
+      "adjusted_3yr_mortality_pct": {
+        "treatment": 9,
+        "control": 7,
+        "significant": false
+      },
+      "cost_offset_usd_per_yr": 6876,
+      "gross_cost_range_usd_per_yr": [
+        12078,
+        15484
+      ],
+      "verdict": "CAVEAT",
+      "key_caveat": "No public AEA/OSF/ClinicalTrials ID in final report. Headline 86%/81%/77% retention is conditional on leasing up (285/363 = 78.5% overall; N=243 early entrants at Yr 3) AND surviving; valid ITT housing gain is +560 housing-assistance days over 3 yrs (654 vs 94). Adjusted 3-yr mortality 9% vs 7% (NS). Table B.1 notes baseline imbalances in Native American share (8% vs 4%) and prior shelter use. Jail days -27%, arrests -40%, shelter visits -40%, EMS null; US$6,876/yr offset (~50% of US$12.1k-15.5k gross cost)."
+    }
+  }
+}
