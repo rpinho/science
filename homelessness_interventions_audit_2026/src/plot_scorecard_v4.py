@@ -84,8 +84,8 @@ def main():
         (
             "DATA GAPS",
             "2 of 5",
-            "CA $24B Allocations & Interim Exits",
-            "2/5 programs likely cost-effective (3 lacked data); 13% interim exits housed"
+            "California $24B Audit (5 Years)",
+            "Only 2 of 5 programs proved cost-effective (3 lacked tracking data)"
         ),
     ]
 
