@@ -6,7 +6,7 @@
   "repo_url": "https://github.com/rpinho/science/tree/main/homelessness_interventions_audit_2026",
   "benchmark_receipt": "launch_v2/benchmark_receipt.json",
   "post_1": {
-    "media": "launch_v2/card1_homelessness_scorecard_v2_card_pal256.png",
+    "media": "launch_v2/card1_homelessness_scorecard_v3_card_pal256.png",
     "text": "Does homelessness spending actually work? I audited 18 years of US data, 5 randomized trials (6,037 people), and California's $24B audit. Here is the scorecard of what works and what doesn't:\n\nWORKS:\n- Permanent housing + vouchers: 71%-86% housed; 46%-69% of costs offset in ER, shelter & jail bills.\n- Veteran vouchers: veteran homelessness fell 55.7% since 2009.\n\nFAILS:\n- Temporary shelters: 86% of CA placements, only 13% reached permanent homes.\n- Social workers without housing: zero lasting effect in the VA trial.\n- Untracked budgets: $24B spent, 2 of 5 audited programs cost-effective.\n\nUS homelessness still hit 745,652 despite doubling beds."
   },
   "reply_1": {

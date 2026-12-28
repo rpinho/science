@@ -6,7 +6,7 @@
   "reply_slop_scores": [1, 1],
   "visual_slop_score": 1,
   "visual_readability_pass": true,
-  "visual_audit_notes": "Inspected card1_homelessness_scorecard_v2_card_pal256.png (1600x900, 64.4 KB, 0.274x Q85 JPG) and homelessness_interventions_audit_v1_pal256.png via read_file: 5-row WORKS vs FAILS benchmark scorecard, zero text overlap, clean margins, warm-white Nature style, subtle @rpinho_sci bottom-right watermark.",
+  "visual_audit_notes": "Inspected card1_homelessness_scorecard_v3_card_pal256.png (1200x900 4:3 phone-first, 62.4 KB, 0.226x Q85 JPG) and homelessness_interventions_audit_v1_pal256.png via read_file: 5-row green WORKS vs red FAILS tinted scorecard with huge KPIs, zero dead whitespace, zero overlap, warm-white Nature style, subtle @rpinho_sci bottom-right watermark.",
   "benchmarks": [
     {
       "handle": "cremieuxrecueil",
