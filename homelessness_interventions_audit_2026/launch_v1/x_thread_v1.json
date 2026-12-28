@@ -1,0 +1,19 @@
+{
+  "study_id": "homelessness_interventions_audit_2026",
+  "account": "@rpinho_sci",
+  "doi": "10.5281/zenodo.25722760",
+  "repo_url": "https://github.com/rpinho/science/tree/main/homelessness_interventions_audit_2026",
+  "benchmark_receipt": "launch_v1/benchmark_receipt.json",
+  "post_1": {
+    "media": "launch_v1/card1_homelessness_eli5_pal256.png",
+    "text": "The US more than doubled permanent housing beds from 189k to 408k since 2007, yet homelessness still hit 745,652 in 2025. Naive city charts make spending look useless because money follows need.\n\nAcross 5 randomized trials covering 6,037 people, direct housing and rent vouchers kept 71% to 86% housed (vs 29% to 36% usual care) and offset 46% to 69% of costs through lower shelter, ER, and jail use. Case management alone without housing failed (p = 0.29).\n\nBoth facts fit together: California spent $24B with 86% of unsheltered placements going to temporary shelters (13% permanent exit vs 84% from permanent housing)."
+  },
+  "reply_1": {
+    "media": "assets/homelessness_interventions_audit_v1_pal256.png",
+    "text": "Across 408 US regions (2007-2025), city+year fixed effects turn the naive permanent-bed link (+0.12) to null (+0.02, p=0.26). Descriptively, veteran counts fell 55.7% since 2009 (3.51:1 beds) vs +27.7% non-veteran (0.41:1), though veteran headcount also fell.\n\nhttps://github.com/rpinho/science/tree/main/homelessness_interventions_audit_2026\nhttps://doi.org/10.5281/zenodo.25722760"
+  },
+  "reply_2": {
+    "media": null,
+    "text": "5 RCTs (6,037 units): At Home/Chez Soi (N=2,148: 71% vs 29% housed, 46-69% offset), HUD Family Options (N=2,282: vouchers beat usual care; transitional did not), VA HUD-VASH (N=460: +25% days; case mgmt alone p=0.29), Santa Clara (N=423: 86% vs 36% placed), Denver SIB (N=724: 77% 3-yr retention, -27% jail). CA Auditor 2023-102.1: $24B spent, 2 of 5 audited programs cost-effective."
+  }
+}
