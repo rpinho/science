@@ -59,9 +59,9 @@ def main():
     rows = [
         (
             "WORKS",
-            "71-86%",
+            "2.4x MORE",
             "Housing First: Keeping People Housed",
-            "Canada: 71% vs 29% of days housed. Santa Clara: 86% vs 36% placed."
+            "Canada: 71% housed vs 29% usual care. Santa Clara: 86% vs 36% usual care."
         ),
         (
             "MIXED",
@@ -128,7 +128,7 @@ def main():
         )
 
         # Huge bold KPI underneath pill
-        kpi_fs = 28.5 if len(kpi) >= 6 else 31.0
+        kpi_fs = 24.0 if len(kpi) >= 8 else (28.5 if len(kpi) >= 6 else 31.0)
         ax.text(
             0.165, y0 + 0.043, kpi,
             fontsize=kpi_fs, fontweight="bold", color=fg_c,
