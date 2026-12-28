@@ -52,8 +52,8 @@ def main():
     )
     ax.text(
         0.032, 0.899,
-        "Audit of 5 randomized trials (6,037 units: 3,755 adults + 2,282 families) + CA $24B audit",
-        fontsize=14.1, color=MUTED, ha="left", va="top", family="DejaVu Sans"
+        "408 US regions (18 yrs, 6,937 region-years) + 321,180 CA placements + 5 audited RCTs (6,037 adults & families)",
+        fontsize=12.4, color=MUTED, ha="left", va="top", family="DejaVu Sans"
     )
 
     rows = [
@@ -73,7 +73,7 @@ def main():
             "MIXED",
             "VARIED",
             "Addiction, Mental Health & Quality of Life",
-            "Quality of life flat in Canada mod. need; lower distress in families"
+            "Quality of life flat in Canada (moderate-need); lower distress in families"
         ),
         (
             "UNPROVEN",
@@ -149,7 +149,7 @@ def main():
         )
         ax.text(
             0.306, ymid - 0.025, proof,
-            fontsize=13.9, color=BODY,
+            fontsize=13.5, color=BODY,
             ha="left", va="center", family="DejaVu Sans"
         )
 
