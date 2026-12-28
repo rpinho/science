@@ -59,7 +59,7 @@ def main():
     rows = [
         (
             "WORKS",
-            "+42 pp",
+            "71-86%",
             "Housing First: Keeping People Housed",
             "Canada: 71% vs 29% of days housed. Santa Clara: 86% vs 36% placed."
         ),
@@ -73,13 +73,13 @@ def main():
             "MIXED",
             "VARIED",
             "Addiction, Mental Health & Quality of Life",
-            "Generic QoL flat in Canada mod. need; lower distress & QoL gains elsewhere"
+            "Quality of life flat in Canada mod. need; lower distress in families"
         ),
         (
             "UNPROVEN",
-            "+7% NS",
+            "UNCLEAR",
             "Case Management Without Priority Vouchers",
-            "VA social workers without priority vouchers: +7% days housed (not sig.)"
+            "VA social workers without priority vouchers: +7% days housed (inconclusive)"
         ),
         (
             "DATA GAPS",
