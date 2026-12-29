@@ -1,0 +1,95 @@
+{
+  "snapshot_utc": "2026-12-29T14:34:26Z",
+  "accounts_loaded_total": 166,
+  "accounts_loaded_non_self": 165,
+  "accounts_with_tweets": 159,
+  "accounts_normalized_creators": 140,
+  "raw_tweets_total_loaded": 14838,
+  "raw_tweets_non_self": 14638,
+  "mature_roots_analyzed": 6484,
+  "mature_replies_to_others_whole_cohort": 4752,
+  "paired_reply_authors": 42,
+  "paired_media_replies": 191,
+  "paired_text_replies": 2181,
+  "privacy_controls": {
+    "chronological_order_shuffled_within_author": true,
+    "continuous_gaps_replaced_by_5_bins": true,
+    "exact_hours_replaced_by_6_et_blocks": true,
+    "rel_views_rounded_decimals": 1,
+    "z_log_views_rounded_decimals": 2,
+    "per_row_engagement_ratios_stripped": true,
+    "tweet_ids_and_timestamps_stripped": true,
+    "coarsened_tuple_singleton_pct": 44.8
+  },
+  "aggregate_outlier_engagement_ratios": {
+    "ge10x_med_bm_like": 0.19,
+    "ge10x_med_quote_like": 0.03,
+    "ordinary_0.5_2x_med_bm_like": 0.12,
+    "ordinary_0.5_2x_med_quote_like": 0.01
+  },
+  "by_niche": {
+    "ai_benchmarks_builders": {
+      "label": "AI Benchmarks & Builders",
+      "accounts_loaded": 42,
+      "accounts_normalized": 38,
+      "raw_tweets": 3829,
+      "mature_roots": 1268,
+      "med_roots_per_day": 1.33,
+      "p90_roots_per_day": 3.62
+    },
+    "astro_space": {
+      "label": "Astronomy & Space",
+      "accounts_loaded": 25,
+      "accounts_normalized": 22,
+      "raw_tweets": 2198,
+      "mature_roots": 1209,
+      "med_roots_per_day": 0.68,
+      "p90_roots_per_day": 2.82
+    },
+    "math_lean": {
+      "label": "Math & Lean 4",
+      "accounts_loaded": 19,
+      "accounts_normalized": 14,
+      "raw_tweets": 1566,
+      "mature_roots": 677,
+      "med_roots_per_day": 0.37,
+      "p90_roots_per_day": 4.16
+    },
+    "metascience_audits": {
+      "label": "Metascience & Audits",
+      "accounts_loaded": 20,
+      "accounts_normalized": 15,
+      "raw_tweets": 1726,
+      "mature_roots": 810,
+      "med_roots_per_day": 0.21,
+      "p90_roots_per_day": 7.15
+    },
+    "bio_protein_compbio": {
+      "label": "Bio & Protein Design",
+      "accounts_loaded": 25,
+      "accounts_normalized": 22,
+      "raw_tweets": 2313,
+      "mature_roots": 998,
+      "med_roots_per_day": 0.34,
+      "p90_roots_per_day": 3.95
+    },
+    "earth_ocean_physics_visuals": {
+      "label": "Earth, Ocean & Physics Visuals",
+      "accounts_loaded": 23,
+      "accounts_normalized": 19,
+      "raw_tweets": 1934,
+      "mature_roots": 1156,
+      "med_roots_per_day": 0.82,
+      "p90_roots_per_day": 10.15
+    },
+    "general_macro_tech": {
+      "label": "General Macro & Tech",
+      "accounts_loaded": 11,
+      "accounts_normalized": 10,
+      "raw_tweets": 1072,
+      "mature_roots": 366,
+      "med_roots_per_day": 2.85,
+      "p90_roots_per_day": 42.27
+    }
+  }
+}
