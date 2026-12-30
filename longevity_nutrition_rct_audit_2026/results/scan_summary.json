@@ -1,0 +1,59 @@
+{
+  "pubmed_records": 6489,
+  "previously_audited_dois": 4,
+  "pmc_oa_eligible": 5343,
+  "pmc_ids_queried": 5300,
+  "pmc_xml_downloaded": 5300,
+  "pmc_xml_parsed": 5300,
+  "pmc_scanned": 4650,
+  "raw_hits": {
+    "IMPOSSIBLE_COUNTS_PCT_DUP": 1947,
+    "TABLE_2X2_FLIP": 27,
+    "TABLE_MEAN_SD_FLIP": 556,
+    "CI_OUTSIDE": 12,
+    "CTGOV_PRIMARY_SWITCH": 12
+  },
+  "coverage": {
+    "tables": 15620,
+    "count_pairs": 10846,
+    "count_comparisons": 3619,
+    "sd_comparisons": 10735
+  },
+  "exclusion_list_unique": 12150,
+  "exclusion_list_sha256": "e2d4984521e15f9aeb12223f72a0b0dcfa4f9fb183ef7fca220fbb1088552d56",
+  "domains": {
+    "Longevity": 112,
+    "Supplements": 2424,
+    "Exercise": 1401,
+    "Diet": 713
+  },
+  "unique_dois": 4650,
+  "ctgov": {
+    "discovery_completed_with_results": 1067,
+    "nct_ids_extracted": 2027,
+    "nct_ids_resolved": 2023,
+    "unresolved": [
+      "NCT03121593",
+      "NCT05595762",
+      "NCT07237114",
+      "NCT69281903"
+    ],
+    "linked_with_posted_primary": 239,
+    "unique_trials_scanned": 3006,
+    "with_primary_p": 428,
+    "articles_with_primary_statements": 1426,
+    "raw_hits": 12
+  },
+  "ctgov_trials_scanned": 3006,
+  "disclosed_changes": 2,
+  "verified_level_3": 1,
+  "verified_level_2": 9,
+  "count_unit": "Verified counts are unique papers. Raw hits are screening instances, including related rows and repeated text.",
+  "pubpeer_unknown": 10,
+  "limitations": [
+    "The sample uses PubMed RCT indexing and PMC open-access filtering. It includes substudies and baseline analyses. Topic matches and peer review were not manually adjudicated for all papers.",
+    "Table screening depends on parseable HTML headers and cells. Flags include multi-category tests, repeated comparisons and adjusted analyses. Only curated records were verified.",
+    "The CT.gov screen uses current v2 records and text matching. It cannot establish the original registration or exclude all endpoint changes. NCT mentions may refer to other trials.",
+    "PubPeer required an interactive challenge. No comment count was inferred."
+  ]
+}

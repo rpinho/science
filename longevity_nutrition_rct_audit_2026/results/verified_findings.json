@@ -1,0 +1,1044 @@
+[
+  {
+    "pmcid": "PMC10916465",
+    "pmid": "38444064",
+    "doi": "10.1177/17455057241234524",
+    "title": "The role of probiotics in improving menstrual health in women with primary dysmenorrhoea: A randomized, double-blind, placebo-controlled trial (the PERIOD study)",
+    "journal": "Women's Health",
+    "year": 2024,
+    "corresponding_authors": [
+      {
+        "name": "Abdul Ghani Nur Azurah",
+        "email": "azurah@ppukm.ukm.edu.my"
+      }
+    ],
+    "xml_sha256": "aaaf97b7c0ab7ff8ed896c5fb3955e401ddc2652f6dd39e2aa28f11220d61009",
+    "level": 3,
+    "detector": "TABLE_MEAN_SD_FLIP",
+    "intervention": "Probiotic versus placebo for primary dysmenorrhea",
+    "endpoint": "Post-treatment verbal rating scale (VRS) severity, one component of the primary quality-of-life outcome",
+    "table": 1,
+    "rows": [
+      4,
+      5,
+      6
+    ],
+    "methods": "We calculated the mean scores for each life parameter and conducted an independent samples t-test to compare normally distributed data between the probiotic and placebo groups.",
+    "quotes": [
+      "The primary outcome was improvement in quality of life, reflected by the pain, severity, physical health, and mental health scores and frequency of NSAID use on the second day of menstruation before and after treatment.",
+      "severity score, using the VRS (grades 0–3)",
+      "The placebo group showed significantly lower VRS scores than the probiotic group.",
+      "The final analysis included 67 (93%) of the randomized women",
+      "We also used paired t-tests to compare baseline and post-treatment values within groups.",
+      "a two-sided type-1 error of 0.05"
+    ],
+    "interpretation": "The treatment comparison is on the After treatment row. Footnote a specifies an independent t-test, b marks paired changes. While the Results state that the placebo group showed significantly lower VRS scores than the probiotic group, the Abstract states there was no significant difference in quality of life scores between groups. Two-sided testing is supported by the sample-size section. Under an independent t-test (assuming one integer grade 0-3 per participant, sample SD, and nearest-tenth rounding), none of the 42 compatible arm-summary pairs reproduce p = 0.03 (minimum two-sided t-test p = 0.0895; minimum one-sided t-test p = 0.0447). Alternative explanations that cannot be ruled out without raw data include an unstated nonparametric Mann-Whitney test (used in Table 4; 17 of 567 compatible integer distribution pairs yield Mann-Whitney p near 0.03 without continuity correction), a mislabeled test column (the stated independent t-test also does not match the printed post-treatment p-values for Pain, Physical health, or Mental health), or a typographical error in the printed mean/SD. Table 4 also sums to 34 placebo participants (12 + 22) rather than 33, its pooled probiotic VRS change is at most 0.41 versus at least 0.45 implied by Table 2's printed 0.5, and it prints p = 0.03 for VRS change among NSAID users via Mann-Whitney. This check addresses a primary outcome component only and does not establish a treatment effect.",
+    "registry": [
+      {
+        "nct": "NCT04119011",
+        "sha256": "408ed9b9908225ff4459ba480ddbdebcbbcfc50532db0127764154e4582c30b0",
+        "primary": [
+          "pain score before treatment (visual analog scale VAS)",
+          "pain score after treatment (visual analog scale VAS)",
+          "severity score before treatment (verbal rating score)",
+          "severity score after treatment (verbal rating score)",
+          "Quality of life before treatment (Physical and mental health score assessed by SF12v2 questionnaire)",
+          "Quality of life after treatment (physical and mental health score assessed by SF12v2 questionnaire)",
+          "Frequency of Non-steroidal Anti-Inflammatory Drugs (NSAIDs) use between placebo and probiotic group"
+        ]
+      }
+    ],
+    "printed": {
+      "label": "Table 2.",
+      "caption": "Quality of life scores before and after treatment according to the treatment group (n = 67).",
+      "headers": [
+        "Quality of life",
+        "Mean (SD)",
+        "Probiotic (n = 34)",
+        "Placebo (n = 33)",
+        "p a"
+      ],
+      "footnotes": "SD: standard deviation; VAS: visual analog scale; VRS: verbal rating scale; SF12v2: Short-Form 12-item version 2; NSAID: nonsteroidal anti-inflammatory drug.aData were analyzed by independent t-test to determine differences between treatment groups.bp <0.05, paired t-test analysis within the treatment group.",
+      "cells": [
+        [
+          "Severity score (VRS)",
+          "Baseline",
+          "1.8 (0.7)",
+          "1.9 (0.7)",
+          ""
+        ],
+        [
+          "Severity score (VRS)",
+          "After treatment",
+          "1.3 (0.6)",
+          "1.1 (0.7)",
+          "0.03"
+        ],
+        [
+          "Severity score (VRS)",
+          "Changes",
+          "0.5 b (0.8)",
+          "0.8 b (0.9)",
+          ""
+        ]
+      ]
+    },
+    "recomputed": {
+      "printed_p": "0.03",
+      "n": [
+        34,
+        33
+      ],
+      "student": 0.213282184167761,
+      "welch": 0.21448079354159266,
+      "student_t": 1.25691553643352,
+      "welch_t": 1.2540054955067128,
+      "student_df": 65,
+      "welch_df": 62.89618960013823,
+      "distinct_summary_pairs": 42,
+      "minimum_two_sided_p": {
+        "student": 0.08947854819403607,
+        "welch": 0.09010424874910954
+      },
+      "minimum_one_sided_p": 0.044739274097018035
+    },
+    "domain": "Supplements",
+    "integrity": {
+      "doi": "10.1177/17455057241234524",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/38444064/",
+      "pubmed_types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.1177/17455057241234524",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.1177%2F17455057241234524",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC8066586",
+    "pmid": "33916192",
+    "doi": "10.3390/nu13041169",
+    "title": "The Effectiveness of Probiotic Lactobacillus rhamnosus and Lactobacillus casei Strains in Children with Atopic Dermatitis and Cow’s Milk Protein Allergy: A Multicenter, Randomized, Double Blind, Placebo Controlled Study",
+    "journal": "Nutrients",
+    "year": 2021,
+    "corresponding_authors": [
+      {
+        "name": "Bożena Cukrowska",
+        "email": "b.cukrowska@ipczd.pl"
+      }
+    ],
+    "xml_sha256": "202d02d9b32c0a14a5eede496ae27ce83a738513b5974bd48c2f80df83db3f5e",
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "Probiotic mixture versus placebo for atopic dermatitis",
+    "endpoint": "Deterioration after three months in the allergen-sensitized subgroup",
+    "table": 3,
+    "rows": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "methods": "The differences between the probiotic and placebo groups in terms of the sex and number of patients with clinical improvement/no improvement or exacerbation were evaluated with the use of Fisher’s exact test.",
+    "quotes": [
+      "The primary outcomes included changes in AD symptom severity assessed with the SCORAD index and changes in the proportion of children with clinical improvement/no improvement or deterioration (symptom exacerbation).",
+      "Allergen sensitization was detected in 48 out of 66 (72.7%) and 48 out of 68 (70.6%)",
+      "OR 12; 95% CI 0.02–1.06; p = 0.028"
+    ],
+    "ci_text": [
+      "OR 12; 95% CI 0.02–1.06"
+    ],
+    "interpretation": "The prose estimate lies above its interval. The table gives 0.12 with the same bounds, consistent with 1/48 versus 7/48. The Fisher row and p-value for OR are separately labeled. The finding concerns a subgroup of a primary outcome.",
+    "registry": [
+      {
+        "nct": "NCT04738565",
+        "sha256": "6cf6b8219379e61e97d4d181872b663b9baaf533dbdd1f5361447f5f6b84b0f4",
+        "primary": [
+          "Changes in severity of atopic dermatitis symptoms assessed with the use the SCORAD index",
+          "Changes in proportion of children with improvement or worsening of atopic dermatitis symptoms"
+        ]
+      }
+    ],
+    "printed": {
+      "label": "Table 4",
+      "caption": "The effect of the mixture of probiotic Lactobacillus ŁOCK strains on AD symptom improvement or exacerbation after 3 months of intervention.",
+      "headers": [
+        "Groups",
+        "Improvement",
+        "Deterioration",
+        "No Improvement"
+      ],
+      "footnotes": "The table shows the number of subjects (percentage in parentheses) who showed clinical improvement, deterioration (i.e., symptom exacerbation), or no improvement based on SCORAD scores in comparison with baseline scores. Clinical improvement was defined as an over 30% decrease in the SCORAD score from baseline; no improvement was defined as a less than 30% decrease in the SCORAD score; symptom AD exacerbation was defined as no decrease in the SCORAD score from baseline. Statistical analysis used Fisher’s exact test. OR = odds ratio, CI = confidence interval.",
+      "cells": [
+        [
+          "Patients with allergen sensitization",
+          "Patients with allergen sensitization",
+          "Patients with allergen sensitization",
+          "Patients with allergen sensitization"
+        ],
+        [
+          "Probiotic group (n = 48)",
+          "44 (91.7)",
+          "1 (2.1)",
+          "3 (6.2)"
+        ],
+        [
+          "Placebo group (n = 48)",
+          "31 (64.6)",
+          "7 (14.6)",
+          "10 (20.8)"
+        ],
+        [
+          "p-value",
+          "0.003",
+          "0.059",
+          "0.070"
+        ],
+        [
+          "OR (95% CI)",
+          "6.03 (1.85–19.67)",
+          "0.12 (0.02–1.06)",
+          "0.25 (0.07–0.99)"
+        ],
+        [
+          "p-value for OR",
+          "0.001",
+          "0.028",
+          "0.023"
+        ]
+      ]
+    },
+    "recomputed": {
+      "intervals": [
+        {
+          "printed": "OR 12; 95% CI 0.02–1.06",
+          "estimate": 12.0,
+          "lower": 0.02,
+          "upper": 1.06,
+          "contains_one": true,
+          "outside_by": 10.94,
+          "direction": "above"
+        }
+      ],
+      "odds_ratio": 0.12462006079027356,
+      "fisher": 0.05899720164995656,
+      "pearson": 0.02671569844717944,
+      "yates": 0.06483815699206644
+    },
+    "domain": "Supplements",
+    "integrity": {
+      "doi": "10.3390/nu13041169",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/33916192/",
+      "pubmed_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.3390/nu13041169",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.3390%2Fnu13041169",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC6130538",
+    "pmid": "30233159",
+    "doi": "10.2147/cia.s172758",
+    "title": "Efficacy and safety of co-administration of resveratrol with meloxicam in patients with knee osteoarthritis: a pilot interventional study",
+    "journal": "Clinical Interventions in Aging",
+    "year": 2018,
+    "corresponding_authors": [
+      {
+        "name": "Saad Abdulrahman Hussain",
+        "email": "saad.hussain@coalrafidain.edu.iq"
+      }
+    ],
+    "xml_sha256": "5eca6e9809c43886089b1233f0965323274a35d6a1a29db8f827925593ca7b90",
+    "level": 2,
+    "detector": "TABLE_2X2_FLIP",
+    "intervention": "Resveratrol with meloxicam versus placebo with meloxicam",
+    "endpoint": "Baseline sex distribution",
+    "table": 0,
+    "rows": [
+      1,
+      2,
+      3
+    ],
+    "methods": "Categorical data were analyzed with the chi-squared test.",
+    "quotes": [
+      "except for gender (P=0.03)"
+    ],
+    "interpretation": "Male and female counts exhaust the two analyzed arms. Complementary rows describe the same comparison. The Results repeat the male-row p-value. This is a baseline comparison.",
+    "registry": [],
+    "printed": {
+      "label": "Table 1",
+      "caption": "Demographic data and baseline characteristics of the knee OA patients treated with Res coadministered with Mlx (Mlx+Res) or Mlx with placebo (Mlx+placebo)",
+      "headers": [
+        "Variables",
+        "Mlx+Res(n=50)",
+        "Mlx+placebo(n=42)",
+        "P-value"
+      ],
+      "footnotes": "Notes: Values are presented as either n (%) or mean±SD. n, number of patients.Abbreviations: BMI, body mass index; Mlx, meloxicam; OA, osteoarthritis; Res, resveratrol; WOMAC, Western Ontario and McMaster Universities Osteoarthritis Index.",
+      "cells": [
+        [
+          "Gender, n (%)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Male",
+          "13 (26)",
+          "10 (23.8)",
+          "0.03"
+        ],
+        [
+          "Female",
+          "37 (74)",
+          "32 (76.2)",
+          "0.06"
+        ]
+      ]
+    },
+    "recomputed": {
+      "printed_p": "0.03",
+      "counts": [
+        [
+          13,
+          37
+        ],
+        [
+          10,
+          32
+        ]
+      ],
+      "percentages": [
+        26.0,
+        23.80952380952381
+      ],
+      "fisher": 1.0,
+      "pearson": 0.8090225552836302,
+      "yates": 1.0
+    },
+    "domain": "Longevity",
+    "integrity": {
+      "doi": "10.2147/cia.s172758",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/30233159/",
+      "pubmed_types": [
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.2147/cia.s172758",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.2147%2Fcia.s172758",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC7829229",
+    "pmid": "32152930",
+    "doi": "10.1007/s12928-020-00655-5",
+    "title": "Stent edge vascular response and in-stent geometry after aerobic exercise",
+    "journal": "Cardiovascular Intervention and Therapeutics",
+    "year": 2020,
+    "corresponding_authors": [
+      {
+        "name": "Maria Dalen Taraldsen",
+        "email": "mariadt_91@hotmail.com"
+      }
+    ],
+    "xml_sha256": "5dc8568913d8bf3f68d6af65893b564a0972e7d2baa114e50b28a691c1d12c48",
+    "level": 2,
+    "detector": "TABLE_2X2_FLIP",
+    "intervention": "Aerobic interval versus moderate continuous training",
+    "endpoint": "Current smoking at baseline",
+    "table": 0,
+    "rows": [
+      3
+    ],
+    "methods": "Baseline characteristics were compared using the Mann–Whitney U test or the Chi-square test.",
+    "quotes": [
+      "otherwise, there were no significant baseline differences between the groups."
+    ],
+    "interpretation": "The categorical comparison uses patient denominators from the two randomized arms. All three two-sided tests are nonsignificant.",
+    "registry": [
+      {
+        "nct": "NCT01228201",
+        "sha256": "eaadc6bcd2648a227f14d6739dda8d4bdb970b74e973c197e5fb44fc95687fee",
+        "primary": [
+          "Artery plaque composition evaluated by intravascular ultrasound and virtual histology"
+        ]
+      }
+    ],
+    "printed": {
+      "label": "Table 1",
+      "caption": "Baseline characteristics of the study population",
+      "headers": [
+        "",
+        "AIT (n = 14)",
+        "MCT (n = 18)",
+        "P value"
+      ],
+      "footnotes": "Continuous variables are given as medians with 95% confidence intervals in parenthesisaPercutaneous interventionbNA not applicable",
+      "cells": [
+        [
+          "Current smokers, n (%)",
+          "3 (21%)",
+          "3 (17%)",
+          "0.03"
+        ]
+      ]
+    },
+    "recomputed": {
+      "printed_p": "0.03",
+      "counts": [
+        [
+          3,
+          11
+        ],
+        [
+          3,
+          15
+        ]
+      ],
+      "percentages": [
+        21.428571428571427,
+        16.666666666666668
+      ],
+      "fisher": 1.0,
+      "pearson": 0.7320736708014617,
+      "yates": 1.0
+    },
+    "domain": "Exercise",
+    "integrity": {
+      "doi": "10.1007/s12928-020-00655-5",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/32152930/",
+      "pubmed_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.1007/s12928-020-00655-5",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.1007%2Fs12928-020-00655-5",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC12271695",
+    "pmid": "40686548",
+    "doi": "10.1155/prm/7550108",
+    "title": "Pain Neuroscience Education and Resistance Training in Women With Fibromyalgia: A Randomized Control Pilot Study",
+    "journal": "Pain Research & Management",
+    "year": 2025,
+    "corresponding_authors": [
+      {
+        "name": "Manuel Rebollo-Salas",
+        "email": "mrebollo@us.es"
+      }
+    ],
+    "xml_sha256": "8461292b90f5f825fd60e73308d908f0f277f0c63f321d075f98cd49e629a8d2",
+    "level": 2,
+    "detector": "IMPOSSIBLE_COUNTS_PCT_DUP",
+    "intervention": "Pain neuroscience education with resistance training versus aerobic and flexibility exercises",
+    "endpoint": "Smoking status at baseline",
+    "table": 0,
+    "rows": [
+      15,
+      16,
+      17
+    ],
+    "methods": "The initial homogeneity was determined between the experimental and usual care groups of all demographic and clinical variables.",
+    "quotes": [
+      "A total of 31 women (mean age 51.65 ± 8.82 years) were randomly divided into two groups: PNE + RT group (n = 15) and AE + FE group (n = 16)."
+    ],
+    "interpretation": "The No and Yes rows fail both column and row totals. The count-and-percentage cells appear transposed relative to the row and column labels: 13 No / 3 Yes in AE + FE vs 12 No / 3 Yes in PNE + RT is the unique contingency table with these arm margins that matches all four printed arm percentages, and yields Fisher's exact p = 1.0 (consistent with the printed p = 0.999e). In addition, the Total column prints 78.1% and 18.1% instead of 25/31 (80.6%) and 6/31 (19.4%).",
+    "registry": [
+      {
+        "nct": "NCT04855851",
+        "sha256": "bb08e337fd7cfb6f5c23e6ddfb7fe2b6f187b2f05bcf059d552d69349f71e9fc",
+        "primary": [
+          "Change from Self-report Pain Intensity",
+          "Change from Central Sensitization symptoms",
+          "Change from Disability"
+        ]
+      }
+    ],
+    "printed": {
+      "label": "Table 1",
+      "caption": "Clinical and demographic characteristics of patients.",
+      "headers": [
+        "Variable",
+        "Total (n = 31)",
+        "AE + FE (n = 16)",
+        "PNE + RT (n = 15)",
+        "p value"
+      ],
+      "footnotes": "Note: Values are expressed as mean ± SD (standard deviation), median (Q1; Q3), or percentages; AE + FE: aerobic and flexibility exercises; PNE + RT: a combination of pain neuroscience education and resistance training. p > 0.05 indicates that there were no differences between the intervention groups.Abbreviations: BMI = body mass index, CSI = central sensitization inventory, FIQ = fibromyalgia impact questionnaire, MHS = maximum handgrip strength, NSAID = nonsteroidal anti-inflammatory drugs, and VAS = visual analog scale. a t-Student test. b t-Welch test. cMann–Whitney U test. dPearson's exact test. eFisher's exact test.",
+      "cells": [
+        [
+          "Smoker (%)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "No",
+          "25 (78.1%)",
+          "13 (81.3%)",
+          "3 (18.8%)",
+          "p=0.999e"
+        ],
+        [
+          "Yes",
+          "6 (18.1%)",
+          "12 (80.0%)",
+          "3 (20.0%)",
+          "p=0.999e"
+        ]
+      ]
+    },
+    "recomputed": {
+      "header_sizes": [
+        31,
+        16,
+        15
+      ],
+      "observed_column_sums": [
+        31,
+        25,
+        6
+      ],
+      "observed_arm_sums": [
+        16,
+        15
+      ],
+      "printed_row_totals": [
+        25,
+        6
+      ]
+    },
+    "domain": "Exercise",
+    "integrity": {
+      "doi": "10.1155/prm/7550108",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40686548/",
+      "pubmed_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.1155/prm/7550108",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.1155%2Fprm%2F7550108",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC12134193",
+    "pmid": "40229998",
+    "doi": "10.1002/wjs.12587",
+    "title": "Vitamin D Supplementation During Neoadjuvant Chemotherapy for Breast Cancer Improves Pathological Complete Response: A Prospective Randomized Clinical Trial",
+    "journal": "World Journal of Surgery",
+    "year": 2025,
+    "corresponding_authors": [
+      {
+        "name": "Enver Özkurt",
+        "email": "doctorenver@gmail.com"
+      }
+    ],
+    "xml_sha256": "5329343afc17d5848e6e430d4073ba7dc1d62afb1f047f84fc2258e2605f1d3e",
+    "level": 2,
+    "detector": "IMPOSSIBLE_COUNTS_PCT_DUP",
+    "intervention": "Vitamin D during neoadjuvant systemic therapy",
+    "endpoint": "Axillary response among initially node-positive patients",
+    "table": 2,
+    "rows": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "methods": "To assess differences in categorical and continuous variables, Pearson's Chi‐square test, independent samples t‐test, and two‐way ANOVA tests were used.",
+    "quotes": [
+      "only initially clinical node‐positive cases (n = 197) were included in the analysis of axillary pCR",
+      "All p‐values were two‐sided"
+    ],
+    "interpretation": "The subgroup denominators are 94 and 103 in both paired blocks. The study arm has 59 of 103 without axillary response. The printed 52.3% is inconsistent with the count and the complementary 42.7%. Pearson agrees with the printed p. The registry defines the combined breast and axilla endpoint as primary.",
+    "registry": [
+      {
+        "nct": "NCT03986268",
+        "sha256": "457aa6ce54c496f44ebbc16d59a2214fd4edacb523277e47e0fe21ab5f3b20bc",
+        "primary": [
+          "pathological complete response (PCR)"
+        ]
+      }
+    ],
+    "printed": {
+      "label": "TABLE 3",
+      "caption": "Pathologic complete response rates in the control and study groups for breast, axilla, and all cases.",
+      "headers": [
+        "Pathologic complete response",
+        "Control group n = 113 (49.8%)",
+        "Study group n = 114 (50.2%)",
+        "p‐value"
+      ],
+      "footnotes": "Note: Bold values are the statistically significant factors.Abbreviation: pCR, pathologic complete response.",
+      "cells": [
+        [
+          "Axilla pCR (n = 197)",
+          "Axilla pCR (n = 197)",
+          "Axilla pCR (n = 197)",
+          "Axilla pCR (n = 197)"
+        ],
+        [
+          "pCR",
+          "29 (30.9%)",
+          "44 (42.7%)",
+          "0.085"
+        ],
+        [
+          "No‐pCR",
+          "65 (69.1%)",
+          "59 (52.3%)",
+          "0.085"
+        ],
+        [
+          "Breast + axilla pCR (n = 197)",
+          "Breast + axilla pCR (n = 197)",
+          "Breast + axilla pCR (n = 197)",
+          "Breast + axilla pCR (n = 197)"
+        ],
+        [
+          "pCR",
+          "10 (10.6%)",
+          "25 (24.3%)",
+          "0.012"
+        ],
+        [
+          "No‐pCR",
+          "84 (89.4%)",
+          "78 (75.7%)",
+          "0.012"
+        ]
+      ]
+    },
+    "recomputed": {
+      "subgroup_n": [
+        94,
+        103
+      ],
+      "study_no_response_pct": 57.28155339805825,
+      "printed_pct": 52.3,
+      "fisher": 0.10440150044518452,
+      "pearson": 0.08495091751763374,
+      "yates": 0.1152616346852459
+    },
+    "domain": "Supplements",
+    "integrity": {
+      "doi": "10.1002/wjs.12587",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40229998/",
+      "pubmed_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.1002/wjs.12587",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.1002%2Fwjs.12587",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC12100857",
+    "pmid": "40405290",
+    "doi": "10.1186/s13058-025-02048-z",
+    "title": "Docosahexaenoic acid (DHA) supplementation attenuates changes in the concentration, phenotype, and response of immune peripheral blood cells in breast cancer patients undergoing neoadjuvant therapy. Secondary findings from the DHA-WIN trial",
+    "journal": "Breast Cancer Research : BCR",
+    "year": 2025,
+    "corresponding_authors": [
+      {
+        "name": "Catherine J. Field",
+        "email": "cjfield@ualberta.ca"
+      }
+    ],
+    "xml_sha256": "a74bcd59c665e04abf147269c90f80cb8f9920c5e1e42e4a36f1bf9a2500c099",
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "DHA during neoadjuvant therapy",
+    "endpoint": "Secondary associations with pathological complete response",
+    "methods": "Logistic regression analysis was performed for univariate and multivariate analysis to evaluate dichotomous outcomes (pCR) and continuous variables (changes in blood cells concentrations).",
+    "quotes": [
+      "OR = 0.32, 95% CI [0.14, 0.76], P = 0.01"
+    ],
+    "ci_text": [
+      "OR = 0.32, 95% CI [0.14,0.16]",
+      "OR = 0.13, 95% CI [0.32, 0.49]",
+      "OR = 0.11, 95% CI [0.02, 0.066]"
+    ],
+    "interpretation": "The first interval in the abstract differs from the Results interval for change in neutrophil-to-lymphocyte ratio. The other two refer to estrogen receptor status in the univariate and multivariate Results. The regression coefficients cannot be reconstructed from marginal counts.",
+    "registry": [
+      {
+        "nct": "NCT03831178",
+        "sha256": "6a8a21786118087bb12a8a629caf400828442d5aa21f21c4054e8b9138bc7cad",
+        "primary": [
+          "Percent change in Ki67 index from baseline to surgical excision."
+        ]
+      }
+    ],
+    "recomputed": {
+      "intervals": [
+        {
+          "printed": "OR = 0.32, 95% CI [0.14,0.16]",
+          "estimate": 0.32,
+          "lower": 0.14,
+          "upper": 0.16,
+          "contains_one": false,
+          "outside_by": 0.16,
+          "direction": "above"
+        },
+        {
+          "printed": "OR = 0.13, 95% CI [0.32, 0.49]",
+          "estimate": 0.13,
+          "lower": 0.32,
+          "upper": 0.49,
+          "contains_one": false,
+          "outside_by": 0.19,
+          "direction": "below"
+        },
+        {
+          "printed": "OR = 0.11, 95% CI [0.02, 0.066]",
+          "estimate": 0.11,
+          "lower": 0.02,
+          "upper": 0.066,
+          "contains_one": false,
+          "outside_by": 0.044,
+          "direction": "above"
+        }
+      ]
+    },
+    "domain": "Supplements",
+    "integrity": {
+      "doi": "10.1186/s13058-025-02048-z",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40405290/",
+      "pubmed_types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.1186/s13058-025-02048-z",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.1186%2Fs13058-025-02048-z",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC8621620",
+    "pmid": "34835970",
+    "doi": "10.3390/nu13113713",
+    "title": "Prevalence of Zinc Deficiency in Healthy 1–3-Year-Old Children from Three Western European Countries",
+    "journal": "Nutrients",
+    "year": 2021,
+    "corresponding_authors": [
+      {
+        "name": "Mirjam Vreugdenhil",
+        "email": "m.vreugdenhil@hagaziekenhuis.nl"
+      }
+    ],
+    "xml_sha256": "3e82ce99459186478a353c21d4d935cca1415093bf1d6d27823d5f3ad9324806",
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "Baseline zinc status in a fortified milk trial",
+    "endpoint": "Country association with baseline zinc deficiency",
+    "methods": "a binary logistic regression analysis was performed using the variables previously identified with a p-value < 0.1 as covariates",
+    "quotes": [
+      "Blood samples collected during the baseline study visit were used for the current study."
+    ],
+    "ci_text": [
+      "OR = 16.6; 95% CI 92.2–124.2"
+    ],
+    "interpretation": "The estimate for Germany is below its lower limit. This report analyzes baseline samples only.",
+    "registry": [],
+    "recomputed": {
+      "intervals": [
+        {
+          "printed": "OR = 16.6; 95% CI 92.2–124.2",
+          "estimate": 16.6,
+          "lower": 92.2,
+          "upper": 124.2,
+          "contains_one": false,
+          "outside_by": 75.6,
+          "direction": "below"
+        }
+      ]
+    },
+    "domain": "Supplements",
+    "integrity": {
+      "doi": "10.3390/nu13113713",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/34835970/",
+      "pubmed_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.3390/nu13113713",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.3390%2Fnu13113713",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC10393776",
+    "pmid": "37138099",
+    "doi": "10.1038/s41430-023-01288-6",
+    "title": "Effects of mixed oil emulsion on short-term clinical outcomes in premature infants: A prospective, multicenter, randomized controlled trial",
+    "journal": "European Journal of Clinical Nutrition",
+    "year": 2023,
+    "corresponding_authors": [
+      {
+        "name": "Xin-Zhu Lin",
+        "email": "xinzhufj@163.com"
+      },
+      {
+        "name": "Fan Wu",
+        "email": "gdwufan@126.com"
+      },
+      {
+        "name": "Zhan-Kui Li",
+        "email": "13772151229@163.com"
+      },
+      {
+        "name": "Jian Mao",
+        "email": "maojian827@aliyun.com"
+      },
+      {
+        "name": "Xiao-mei Tong",
+        "email": "tongxm2007@126.com"
+      }
+    ],
+    "xml_sha256": "6eb10312be04c34f2a14d30ee9c190de132fbdfbe1c9de390eafd60d4bdc5910",
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "Mixed lipid emulsion containing fish oil versus MCT/LCT",
+    "endpoint": "Metabolic bone disease of prematurity, adjusted estimate",
+    "table": 5,
+    "rows": [
+      11
+    ],
+    "ci_column": 3,
+    "methods": "The clinical outcomes of children were analyzed by univariate analysis, and subsequently, the risk factors related to PNAC were analyzed by unconditional multivariate logistic regression analysis.",
+    "quotes": [
+      "aRR: 0.12, 95% CI: 0.19–0.81, P = 0.029"
+    ],
+    "interpretation": "The table and text both place the adjusted estimate below its interval. This check concerns interval containment only. The model cannot be replicated from the marginal counts.",
+    "registry": [],
+    "printed": {
+      "label": "Table 6",
+      "caption": "Multivariate logistic regression analysis of clinical outcomes in two groups.",
+      "headers": [
+        "",
+        "20% MCT/LCTn = 231",
+        "20% SMOFn = 234",
+        "a*RR (95%CI)",
+        "P-value"
+      ],
+      "footnotes": "*Adjusted for gestational age, birth weight, cesarean section, invasive mechanical ventilation time, starting dose of fat emulsion, breastfeeding, starting enteral nutrition time, duration of parenteral nutrition, age of reaching total enteral nutrition, weight growth velocity, SGA, EUGR, PDA, ROP, NEC, fi, BPD, IVH, PVL, LOS, MBD, EOS, NRDS.",
+      "cells": [
+        [
+          "MBDP [n (%)]",
+          "13 (5.8)",
+          "5 (2.1)",
+          "0.12 (0.19–0.81)",
+          "0.029"
+        ]
+      ]
+    },
+    "recomputed": {
+      "intervals": [
+        {
+          "printed": "0.12 (0.19–0.81)",
+          "estimate": 0.12,
+          "lower": 0.19,
+          "upper": 0.81,
+          "contains_one": false,
+          "outside_by": 0.07,
+          "direction": "below"
+        }
+      ]
+    },
+    "domain": "Supplements",
+    "integrity": {
+      "doi": "10.1038/s41430-023-01288-6",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/37138099/",
+      "pubmed_types": [
+        "Randomized Controlled Trial",
+        "Multicenter Study",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.1038/s41430-023-01288-6",
+      "crossref_updates": {
+        "relation": {
+          "has-preprint": [
+            {
+              "id-type": "doi",
+              "id": "10.21203/rs.3.rs-1926499/v1",
+              "asserted-by": "object"
+            }
+          ]
+        }
+      },
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.1038%2Fs41430-023-01288-6",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  },
+  {
+    "pmcid": "PMC11481440",
+    "pmid": "39415097",
+    "doi": "10.1186/s10194-024-01886-0",
+    "title": "Effect of fasting-induced headache on calcitonin gene related peptide (CGRP) and other clinical biomarkers on the first day of Ramadan: Sub-analysis from a randomized open label clinical trial",
+    "journal": "The Journal of Headache and Pain",
+    "year": 2024,
+    "corresponding_authors": [
+      {
+        "name": "Abdulrahman Alwhaibi",
+        "email": "aalwhaibi@ksu.edu.sa"
+      },
+      {
+        "name": "Sary Alsanea",
+        "email": "salsanea@ksu.edu.sa"
+      }
+    ],
+    "xml_sha256": "15144139a3f4e26ab71b5e247902b6ba4f58869e8fc4fbd70211faeff73f52d9",
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "Ramadan fasting headache subanalysis",
+    "endpoint": "Diastolic pressure and CGRP associations with headache",
+    "table": 2,
+    "rows": [
+      9,
+      33
+    ],
+    "ci_column": 3,
+    "methods": "Univariate logistic regression was used to examine predictors for FIHs on the first day of Ramadan",
+    "quotes": [
+      "OR = 1.32; 95%CI 1.06–1.22"
+    ],
+    "interpretation": "Both estimates exceed their reported upper bounds. The analysis groups participants by headache status and does not estimate a randomized fasting contrast.",
+    "registry": [],
+    "printed": {
+      "label": "Table 3",
+      "caption": "Factors associated with headache episode while fasting on the first day of Ramadan",
+      "headers": [
+        "Variables",
+        "Fasting Headache on Day 1 No (n = 40)",
+        "Fasting Headache on Day 1 Yes (n = 21)",
+        "OR (95%CI)a"
+      ],
+      "footnotes": "For continuous variables, results are presented as mean ± SD for normally distributed data and median [IQR] for non-normally distributed data. For categorial variables, results are presented as number of patients with the proportion (%) of patients having the outcomeOR Odds ratio, 95%CI 95% confidence interval, CGRP Calcitonin gene related peptideaOR with 95%CI are from binary univariate logistic regression analysis",
+      "cells": [
+        [
+          "Diastolic",
+          "74.7 ± 8.7",
+          "76.6 ± 6.7",
+          "1.27 (0.96 – 1.10)"
+        ],
+        [
+          "CGRP, pg/mL",
+          "105.8 [19.6]",
+          "126.1 [17.7]",
+          "1.32 (1.06 – 1.22)"
+        ]
+      ]
+    },
+    "recomputed": {
+      "intervals": [
+        {
+          "printed": "1.27 (0.96 – 1.10)",
+          "estimate": 1.27,
+          "lower": 0.96,
+          "upper": 1.1,
+          "contains_one": true,
+          "outside_by": 0.16999999999999993,
+          "direction": "above"
+        },
+        {
+          "printed": "1.32 (1.06 – 1.22)",
+          "estimate": 1.32,
+          "lower": 1.06,
+          "upper": 1.22,
+          "contains_one": false,
+          "outside_by": 0.10000000000000009,
+          "direction": "above"
+        }
+      ]
+    },
+    "domain": "Supplements",
+    "integrity": {
+      "doi": "10.1186/s10194-024-01886-0",
+      "date_utc": "2026-12-30",
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/39415097/",
+      "pubmed_types": [
+        "Journal Article",
+        "Randomized Controlled Trial"
+      ],
+      "pubmed_links": [],
+      "crossref_url": "https://api.crossref.org/works/10.1186/s10194-024-01886-0",
+      "crossref_updates": {},
+      "notice_flags": [],
+      "retraction_erratum_correction_concern": "none identified in checked metadata",
+      "pubpeer_url": "https://pubpeer.com/search?q=10.1186%2Fs10194-024-01886-0",
+      "pubpeer_comments": null,
+      "pubpeer_status": "challenge required"
+    }
+  }
+]

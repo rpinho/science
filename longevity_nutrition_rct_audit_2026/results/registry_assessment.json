@@ -1,0 +1,10 @@
+{
+  "NCT00135226": "The paper discusses retinal outcomes from other trials. The matched primary p-values refer to vascular events and major bleeding. These endpoints cannot be compared.",
+  "NCT01285401": "The authors describe amending the primary outcome to NEDA-3 at week 48. The current registry lists disease activity-free status at week 48. See disclosed_changes.json.",
+  "NCT02000583": "The uptake ratio measures amyloid burden. The same sentence describes secondary MRI measures.",
+  "NCT02197702": "The authors describe a post hoc primary outcome change after early cessation. The revised 25OHD measure matches the current registry. See disclosed_changes.json.",
+  "NCT02674659": "PCSK9 and PCSK-9 refer to the same measure. The additional measures are explicitly secondary.",
+  "NCT02991807": "The publication distinguishes a primary safety endpoint from a primary efficacy endpoint. The registry gives priority to safety. Four matches concern the same neurocognitive composite. Original protocol history would be needed to establish a change.",
+  "NCT03096314": "The post hoc VITdAL-ICU paper names NCT01130181 for its own study. The flagged identifier concerns a different trial.",
+  "NCT04463069": "The paper describes body weight as the main objective and fitness as secondary. The registry specifies BMI change. The wording alone cannot establish an endpoint change."
+}

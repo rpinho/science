@@ -1,0 +1,112 @@
+[
+  {
+    "nct": "NCT00135226",
+    "pmc": "PMC11865773",
+    "reason": "primary_p_contrast",
+    "line": "Experimental studies have shown that omega-3 FAs, in particular DHA, could have a protective role against the development or progression of AMD via complex antiangiogenic and antioxidant pathways, localised to the retina.44 In support of this, most, but not all, observational studies have found that affected individuals tend to recall a lower consumption of fish or omega-3 FAs.7 9 45 46 However, our results are consistent with three previous randomised trials of omega-3 FAs, which also failed to demonstrate any effects.1113 The Age-Related Eye Disease Study-2 (AREDS2) trial randomised 4203 men and women aged 50–85 with bilateral early disease or late AMD in only one eye, in a 2×2 factorial design between 10 mg lutein plus 2 mg zeaxanthin daily or a matching placebo and, separately, between omega-3 FA capsules (containing 650 mg EPA and 350 mg DHA) daily or a matching placebo.11 The primary outcome was incident wet or dry AMD identified using annual mydriatic fundus photographs.11 During 4.9 years of follow-up, allocation to active omega-3 FAs did not prevent AMD progression: 979 out of 3491 eyes (28.0%) in the active treatment group developed late disease, compared with 961 out of 3400 eyes (28.3%) in the placebo group (HR 0.98; 95% CI 0.89 to 1.08; p=0.74).11 Similar results were reported in the VITamin D and omega-3 triAL (VITAL-AMD) study, which randomised 25 871 men over 50 and women over 55 years of age, in a 2×2 factorial masked design, to 2000 units of cholecalciferol daily or a matching placebo and, separately, to an omega-3 FA supplement (containing 460 mg EPA and 380 mg DHA) daily or a matching placebo.13 The primary outcome of total AMD was a composite of incident AMD or AMD progression based on participant-reported events confirmed by medical record review.13 Over 5.3 years of follow-up, allocation to active omega-3 FAs did not reduce the total number of participants who developed AMD compared with the placebo: 157 (1.2%) versus 167 (1.3%), respectively; HR 0.93; 95% CI 0.73 to 1.17.13 Finally, the Nutritional AMD Treatment-2 (NAT-2) study compared the efficacy of DHA-enriched supplementation for the prevention of wet AMD.12 In total, 263 men and women aged 55–85 years with bilateral drusen or wet AMD in just one eye were randomised to a daily omega-3 FA supplement (containing 270 mg EPA and 840 mg DHA) or matching placebo.12 Participants underwent baseline and annual fluorescein angiography examinations over a 3-year follow-up period.12 There were no beneficial effects of omega-3 FAs on the primary efficacy outcome of time to the first occurrence of wet AMD: 19.5±10.9 months in the active group versus 18.7±10.6 months in the placebo group (HR 0.89; 95% CI 0.55 to 1.42).12 However, only a per-protocol analysis was performed instead of intention-to-treat, which invalidates the underlying randomisation and may be prone to bias.",
+    "posted": "Number of Participants With First Occurrence of Any Serious Vascular Event (SVE)",
+    "p_value": "0.01"
+  },
+  {
+    "nct": "NCT00135226",
+    "pmc": "PMC11865773",
+    "reason": "primary_p_contrast",
+    "line": "Experimental studies have shown that omega-3 FAs, in particular DHA, could have a protective role against the development or progression of AMD via complex antiangiogenic and antioxidant pathways, localised to the retina.44 In support of this, most, but not all, observational studies have found that affected individuals tend to recall a lower consumption of fish or omega-3 FAs.7 9 45 46 However, our results are consistent with three previous randomised trials of omega-3 FAs, which also failed to demonstrate any effects.1113 The Age-Related Eye Disease Study-2 (AREDS2) trial randomised 4203 men and women aged 50–85 with bilateral early disease or late AMD in only one eye, in a 2×2 factorial design between 10 mg lutein plus 2 mg zeaxanthin daily or a matching placebo and, separately, between omega-3 FA capsules (containing 650 mg EPA and 350 mg DHA) daily or a matching placebo.11 The primary outcome was incident wet or dry AMD identified using annual mydriatic fundus photographs.11 During 4.9 years of follow-up, allocation to active omega-3 FAs did not prevent AMD progression: 979 out of 3491 eyes (28.0%) in the active treatment group developed late disease, compared with 961 out of 3400 eyes (28.3%) in the placebo group (HR 0.98; 95% CI 0.89 to 1.08; p=0.74).11 Similar results were reported in the VITamin D and omega-3 triAL (VITAL-AMD) study, which randomised 25 871 men over 50 and women over 55 years of age, in a 2×2 factorial masked design, to 2000 units of cholecalciferol daily or a matching placebo and, separately, to an omega-3 FA supplement (containing 460 mg EPA and 380 mg DHA) daily or a matching placebo.13 The primary outcome of total AMD was a composite of incident AMD or AMD progression based on participant-reported events confirmed by medical record review.13 Over 5.3 years of follow-up, allocation to active omega-3 FAs did not reduce the total number of participants who developed AMD compared with the placebo: 157 (1.2%) versus 167 (1.3%), respectively; HR 0.93; 95% CI 0.73 to 1.17.13 Finally, the Nutritional AMD Treatment-2 (NAT-2) study compared the efficacy of DHA-enriched supplementation for the prevention of wet AMD.12 In total, 263 men and women aged 55–85 years with bilateral drusen or wet AMD in just one eye were randomised to a daily omega-3 FA supplement (containing 270 mg EPA and 840 mg DHA) or matching placebo.12 Participants underwent baseline and annual fluorescein angiography examinations over a 3-year follow-up period.12 There were no beneficial effects of omega-3 FAs on the primary efficacy outcome of time to the first occurrence of wet AMD: 19.5±10.9 months in the active group versus 18.7±10.6 months in the placebo group (HR 0.89; 95% CI 0.55 to 1.42).12 However, only a per-protocol analysis was performed instead of intention-to-treat, which invalidates the underlying randomisation and may be prone to bias.",
+    "posted": "Number of Participants With First Occurrence of Any Major Bleed (Aspirin Comparison Only)",
+    "p_value": "0.003"
+  },
+  {
+    "nct": "NCT01285401",
+    "pmc": "PMC6946471",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "The primary outcome was the proportion of patients with NEDA-3, defined as no relapses, EDSS progression, or combined unique active (CUA) lesions (new gadolinium-enhancing or new/enlarging T2 lesions) at week 48.",
+    "registered": [
+      "Percentage of Subjects With Disease Activity Free Status up to Week 48"
+    ]
+  },
+  {
+    "nct": "NCT02000583",
+    "pmc": "PMC7808620",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "We specified our primary outcome as mean change from baseline to 52 weeks in 18F-AV45 standard uptake value ratio (SUVR) with secondary outcomes of MRI measures of change in whole brain and hippocampal volume and cognitive performance measures.",
+    "registered": [
+      "Amyloid Burden"
+    ]
+  },
+  {
+    "nct": "NCT02197702",
+    "pmc": "PMC6379931",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "Other outcomes specified a priori included the proportion of children with hypercalciuria (Ca:Cr) > 1.25 (1–2 years)or > 1 (2–5 years) nmol/nmol at any point in time; proportion of children with ≥ 1 exacerbation requiring rescue OCS (former primary outcome); number of emergency department (ED) visits; intensity and duration of asthma symptoms and cumulative use of rescue ß2-agonist use, documented on the Asthma Flare-up Diary for Young Children (ADYC) [30]; parental functional status during exacerbations ascertained on the Effect of a child’s asthma flare-up on parents (ECAP) [31]; and URTI duration.",
+    "registered": [
+      "Change From Baseline in Serum 25OHD"
+    ]
+  },
+  {
+    "nct": "NCT02674659",
+    "pmc": "PMC10636968",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "Changes in PCSK9 levels was determined as a primary endpoint, while secondary endpoints included changes in the six-minute walk test (6-MWT) results, aerobic capacity, WHO-5 well-being index, fasting blood glucose, and lipid profile.",
+    "registered": [
+      "PCSK-9 Level"
+    ]
+  },
+  {
+    "nct": "NCT02991807",
+    "pmc": "PMC9558845",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "The primary endpoint was a neurocognitive composite derived from Stanford Binet-5 (SB-5) nonverbal working memory score, SB-5 verbal working memory, Conners’ Continuous Performance Test hit reaction time and Purdue Pegboard Test score.",
+    "registered": [
+      "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability], Dropout",
+      "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability], Adverse Events (AEs) Overview (% of Participants)"
+    ]
+  },
+  {
+    "nct": "NCT02991807",
+    "pmc": "PMC9558845",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "From these instruments, we generated our primary outcome measure, a neurocognitive composite from a weighted average of performance on assessments of working memory (SB-5 nonverbal working memory standard score, SB-5 verbal working memory standard score), processing speed (CPT-3 hit reaction time standard score that is reverse coded and generated from T-score) and fine motor coordination (Purdue Pegboard Test both hands standard score that is generated from T-score).",
+    "registered": [
+      "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability], Dropout",
+      "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability], Adverse Events (AEs) Overview (% of Participants)"
+    ]
+  },
+  {
+    "nct": "NCT02991807",
+    "pmc": "PMC9558845",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "We examined whether the everolimus group showed increased improvement from baseline to Month 6 follow-up, compared with the placebo group, on the basis of the primary efficacy endpoint (neurocognitive composite) as well as secondary efficacy endpoints (each component of the neurocognitive composite and other neurocognitive outcomes).",
+    "registered": [
+      "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability], Dropout",
+      "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability], Adverse Events (AEs) Overview (% of Participants)"
+    ]
+  },
+  {
+    "nct": "NCT02991807",
+    "pmc": "PMC9558845",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "We consistently used the nominal significance level (α = 0.05, two-tailed) without adjusting for multiple testing, because we had one clear primary efficacy endpoint, a change in neurocognitive composite score from baseline to Month 6 and because most effects on secondary efficacy outcomes were insignificant with the nominal significance level.",
+    "registered": [
+      "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability], Dropout",
+      "Incidence of Treatment-Emergent Adverse Events [Safety and Tolerability], Adverse Events (AEs) Overview (% of Participants)"
+    ]
+  },
+  {
+    "nct": "NCT03096314",
+    "pmc": "PMC6549317",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "Although there was no difference in the primary outcome hospital length of stay, a non-statistically significant difference was suggested between groups for mortality.",
+    "registered": [
+      "All-cause, All-location Mortality to Day 90"
+    ]
+  },
+  {
+    "nct": "NCT04463069",
+    "pmc": "PMC9803657",
+    "reason": "publication_primary_matches_posted_secondary",
+    "line": "Given that schools are ideal settings to deliver PA interventions for children and adolescents with ID, we therefore designed and conducted a 9-month school-based adapted PA (APA) intervention, which primarily aimed to reduce the body weight (primary outcomes); secondly aimed to enhance the levels of other HRPF components among adolescents with ID and overweight or obesity.",
+    "registered": [
+      "BMI Change"
+    ]
+  }
+]

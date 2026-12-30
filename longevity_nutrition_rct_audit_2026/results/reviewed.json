@@ -1,0 +1,182 @@
+{
+  "PMC10916465": {
+    "level": 3,
+    "detector": "TABLE_MEAN_SD_FLIP",
+    "intervention": "Probiotic versus placebo for primary dysmenorrhea",
+    "endpoint": "Post-treatment verbal rating scale (VRS) severity, one component of the primary quality-of-life outcome",
+    "table": 1,
+    "rows": [
+      4,
+      5,
+      6
+    ],
+    "methods": "We calculated the mean scores for each life parameter and conducted an independent samples t-test to compare normally distributed data between the probiotic and placebo groups.",
+    "quotes": [
+      "The primary outcome was improvement in quality of life, reflected by the pain, severity, physical health, and mental health scores and frequency of NSAID use on the second day of menstruation before and after treatment.",
+      "severity score, using the VRS (grades 0–3)",
+      "The placebo group showed significantly lower VRS scores than the probiotic group.",
+      "The final analysis included 67 (93%) of the randomized women",
+      "We also used paired t-tests to compare baseline and post-treatment values within groups.",
+      "a two-sided type-1 error of 0.05"
+    ],
+    "interpretation": "The treatment comparison is on the After treatment row. Footnote a specifies an independent t-test, b marks paired changes. While the Results state that the placebo group showed significantly lower VRS scores than the probiotic group, the Abstract states there was no significant difference in quality of life scores between groups. Two-sided testing is supported by the sample-size section. Under an independent t-test (assuming one integer grade 0-3 per participant, sample SD, and nearest-tenth rounding), none of the 42 compatible arm-summary pairs reproduce p = 0.03 (minimum two-sided t-test p = 0.0895; minimum one-sided t-test p = 0.0447). Alternative explanations that cannot be ruled out without raw data include an unstated nonparametric Mann-Whitney test (used in Table 4; 17 of 567 compatible integer distribution pairs yield Mann-Whitney p near 0.03 without continuity correction), a mislabeled test column (the stated independent t-test also does not match the printed post-treatment p-values for Pain, Physical health, or Mental health), or a typographical error in the printed mean/SD. Table 4 also sums to 34 placebo participants (12 + 22) rather than 33, its pooled probiotic VRS change is at most 0.41 versus at least 0.45 implied by Table 2's printed 0.5, and it prints p = 0.03 for VRS change among NSAID users via Mann-Whitney. This check addresses a primary outcome component only and does not establish a treatment effect."
+  },
+  "PMC8066586": {
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "Probiotic mixture versus placebo for atopic dermatitis",
+    "endpoint": "Deterioration after three months in the allergen-sensitized subgroup",
+    "table": 3,
+    "rows": [
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "methods": "The differences between the probiotic and placebo groups in terms of the sex and number of patients with clinical improvement/no improvement or exacerbation were evaluated with the use of Fisher’s exact test.",
+    "quotes": [
+      "The primary outcomes included changes in AD symptom severity assessed with the SCORAD index and changes in the proportion of children with clinical improvement/no improvement or deterioration (symptom exacerbation).",
+      "Allergen sensitization was detected in 48 out of 66 (72.7%) and 48 out of 68 (70.6%)",
+      "OR 12; 95% CI 0.02–1.06; p = 0.028"
+    ],
+    "ci_text": [
+      "OR 12; 95% CI 0.02–1.06"
+    ],
+    "interpretation": "The prose estimate lies above its interval. The table gives 0.12 with the same bounds, consistent with 1/48 versus 7/48. The Fisher row and p-value for OR are separately labeled. The finding concerns a subgroup of a primary outcome."
+  },
+  "PMC6130538": {
+    "level": 2,
+    "detector": "TABLE_2X2_FLIP",
+    "intervention": "Resveratrol with meloxicam versus placebo with meloxicam",
+    "endpoint": "Baseline sex distribution",
+    "table": 0,
+    "rows": [
+      1,
+      2,
+      3
+    ],
+    "methods": "Categorical data were analyzed with the chi-squared test.",
+    "quotes": [
+      "except for gender (P=0.03)"
+    ],
+    "interpretation": "Male and female counts exhaust the two analyzed arms. Complementary rows describe the same comparison. The Results repeat the male-row p-value. This is a baseline comparison."
+  },
+  "PMC7829229": {
+    "level": 2,
+    "detector": "TABLE_2X2_FLIP",
+    "intervention": "Aerobic interval versus moderate continuous training",
+    "endpoint": "Current smoking at baseline",
+    "table": 0,
+    "rows": [
+      3
+    ],
+    "methods": "Baseline characteristics were compared using the Mann–Whitney U test or the Chi-square test.",
+    "quotes": [
+      "otherwise, there were no significant baseline differences between the groups."
+    ],
+    "interpretation": "The categorical comparison uses patient denominators from the two randomized arms. All three two-sided tests are nonsignificant."
+  },
+  "PMC12271695": {
+    "level": 2,
+    "detector": "IMPOSSIBLE_COUNTS_PCT_DUP",
+    "intervention": "Pain neuroscience education with resistance training versus aerobic and flexibility exercises",
+    "endpoint": "Smoking status at baseline",
+    "table": 0,
+    "rows": [
+      15,
+      16,
+      17
+    ],
+    "methods": "The initial homogeneity was determined between the experimental and usual care groups of all demographic and clinical variables.",
+    "quotes": [
+      "A total of 31 women (mean age 51.65 ± 8.82 years) were randomly divided into two groups: PNE + RT group (n = 15) and AE + FE group (n = 16)."
+    ],
+    "interpretation": "The No and Yes rows fail both column and row totals. The count-and-percentage cells appear transposed relative to the row and column labels: 13 No / 3 Yes in AE + FE vs 12 No / 3 Yes in PNE + RT is the unique contingency table with these arm margins that matches all four printed arm percentages, and yields Fisher's exact p = 1.0 (consistent with the printed p = 0.999e). In addition, the Total column prints 78.1% and 18.1% instead of 25/31 (80.6%) and 6/31 (19.4%)."
+  },
+  "PMC12134193": {
+    "level": 2,
+    "detector": "IMPOSSIBLE_COUNTS_PCT_DUP",
+    "intervention": "Vitamin D during neoadjuvant systemic therapy",
+    "endpoint": "Axillary response among initially node-positive patients",
+    "table": 2,
+    "rows": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "methods": "To assess differences in categorical and continuous variables, Pearson's Chi‐square test, independent samples t‐test, and two‐way ANOVA tests were used.",
+    "quotes": [
+      "only initially clinical node‐positive cases (n = 197) were included in the analysis of axillary pCR",
+      "All p‐values were two‐sided"
+    ],
+    "interpretation": "The subgroup denominators are 94 and 103 in both paired blocks. The study arm has 59 of 103 without axillary response. The printed 52.3% is inconsistent with the count and the complementary 42.7%. Pearson agrees with the printed p. The registry defines the combined breast and axilla endpoint as primary."
+  },
+  "PMC12100857": {
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "DHA during neoadjuvant therapy",
+    "endpoint": "Secondary associations with pathological complete response",
+    "methods": "Logistic regression analysis was performed for univariate and multivariate analysis to evaluate dichotomous outcomes (pCR) and continuous variables (changes in blood cells concentrations).",
+    "quotes": [
+      "OR = 0.32, 95% CI [0.14, 0.76], P = 0.01"
+    ],
+    "ci_text": [
+      "OR = 0.32, 95% CI [0.14,0.16]",
+      "OR = 0.13, 95% CI [0.32, 0.49]",
+      "OR = 0.11, 95% CI [0.02, 0.066]"
+    ],
+    "interpretation": "The first interval in the abstract differs from the Results interval for change in neutrophil-to-lymphocyte ratio. The other two refer to estrogen receptor status in the univariate and multivariate Results. The regression coefficients cannot be reconstructed from marginal counts."
+  },
+  "PMC8621620": {
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "Baseline zinc status in a fortified milk trial",
+    "endpoint": "Country association with baseline zinc deficiency",
+    "methods": "a binary logistic regression analysis was performed using the variables previously identified with a p-value < 0.1 as covariates",
+    "quotes": [
+      "Blood samples collected during the baseline study visit were used for the current study."
+    ],
+    "ci_text": [
+      "OR = 16.6; 95% CI 92.2–124.2"
+    ],
+    "interpretation": "The estimate for Germany is below its lower limit. This report analyzes baseline samples only."
+  },
+  "PMC10393776": {
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "Mixed lipid emulsion containing fish oil versus MCT/LCT",
+    "endpoint": "Metabolic bone disease of prematurity, adjusted estimate",
+    "table": 5,
+    "rows": [
+      11
+    ],
+    "ci_column": 3,
+    "methods": "The clinical outcomes of children were analyzed by univariate analysis, and subsequently, the risk factors related to PNAC were analyzed by unconditional multivariate logistic regression analysis.",
+    "quotes": [
+      "aRR: 0.12, 95% CI: 0.19–0.81, P = 0.029"
+    ],
+    "interpretation": "The table and text both place the adjusted estimate below its interval. This check concerns interval containment only. The model cannot be replicated from the marginal counts."
+  },
+  "PMC11481440": {
+    "level": 2,
+    "detector": "CI_OUTSIDE",
+    "intervention": "Ramadan fasting headache subanalysis",
+    "endpoint": "Diastolic pressure and CGRP associations with headache",
+    "table": 2,
+    "rows": [
+      9,
+      33
+    ],
+    "ci_column": 3,
+    "methods": "Univariate logistic regression was used to examine predictors for FIHs on the first day of Ramadan",
+    "quotes": [
+      "OR = 1.32; 95%CI 1.06–1.22"
+    ],
+    "interpretation": "Both estimates exceed their reported upper bounds. The analysis groups participants by headache status and does not estimate a randomized fasting contrast."
+  }
+}
