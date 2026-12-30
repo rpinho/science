@@ -1,0 +1,1243 @@
+[
+  {
+    "nctId": "NCT02520388",
+    "pmcid": "PMC8785267",
+    "pmid": "34085581",
+    "title": "Clinically Meaningful Improvements in Early Morning and Late Afternoon/Evening Functional Impairment in Children with ADHD Treated with Delayed-Release and Extended-Release Methylphenidate.",
+    "doi": "10.1177/10870547211020073",
+    "detector": "registry_vs_positive",
+    "score": 92,
+    "registry_evidence": [
+      {
+        "title": "Attention Deficit Hyperactivity Disorder Rating Scale Based on DSM-IV Criteria (ADHD-RS-IV) Total Score.",
+        "timeFrame": "Last week of 3-week treatment period assessed at Visit 5.",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": "0.05",
+            "statisticalMethod": "Mixed model repeated measures analysis"
+          }
+        ],
+        "groups": {
+          "OG000": "HLD200 (Methylphenidate)",
+          "OG001": "Placebo"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "24.1",
+                    "spread": "1.5"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "31.2",
+                    "spread": "1.6"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "Attention Deficit Hyperactivity Disorder Rating Scale Based on DSM-IV Criteria (ADHD-RS-IV) Total Score."
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "Following 3 weeks of treatment with DR/ER-MPH in children with ADHD, there were statistically significant improvements in ADHD symptoms, early morning and late afternoon/evening functional impairment, and global improvement versus placebo, as demonstrated by the ADHD-RS-IV (least-squares [LS] mean: 24.1 vs. 31.2; p = .002), BSFQ (LS mean: 18.7 vs. 28.4; p < .001), PREMB-R AM (LS mean: 2.1 vs. 3.6; p < .001), PREMB-R PM (LS mean: 9.4 vs. 12.2; p = .002), and CGI-I (LS mean: 2.3 vs. 3.1; p < .001) respectively.",
+        "significant_p": [
+          "p = .002",
+          "p < .001",
+          "p < .001",
+          "p = .002",
+          "p < .001"
+        ],
+        "score": 86
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "abstract",
+        "quote": "More children achieved clinically meaningful improvements with DR/ER-MPH versus placebo (all p < .05).",
+        "significant_p": [
+          "p < .05"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "For BSFQ scores, a higher proportion of children achieved a “much/very much improved” (CGI-I ≤ 2) change from baseline (i.e., reduction of ≥20 points) after 3 weeks of treatment with DR/ER-MPH versus placebo (65.4% vs. 43.3%; p = .012) (Figure 2).",
+        "significant_p": [
+          "p = .012"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "More children also achieved a “very much improved” (CGI-I = 1) change from baseline (i.e., reduction of ≥27 points) in BSFQ scores with DR/ER-MPH treatment versus placebo (51.3% vs. 23.9%; p = .001) (Figure 2).",
+        "significant_p": [
+          "p = .001"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "For the PREMB-R AM, higher proportions of children treated with DR/ER-MPH versus placebo achieved a “much/very much improved” change from baseline (CGI-I ≤ 2, i.e., reduction of ≥3 points: 73.4% vs. 41.3%; p < .001) and a “very much improved” change from baseline (CGI-I = 1, i.e., reduction of ≥5 points: 45.6% vs. 24.0%; p = .008) (Figure 3).",
+        "significant_p": [
+          "p < .001",
+          "p = .008"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": true,
+    "link": [
+      "reference PMID",
+      "abstract NCT",
+      "full-text or abstract NCT"
+    ],
+    "review": "Matching week-three ADHD-RS-IV group means. Check p=.05 in the registry against p=.002 in the paper and confirm the analysis method.",
+    "assessment": "same reported group means"
+  },
+  {
+    "nctId": "NCT03930849",
+    "pmcid": "PMC10746966",
+    "pmid": "38064267",
+    "title": "Secure Messaging Intervention in Patients Starting New Antidepressant to Promote Adherence: Pilot Randomized Controlled Trial.",
+    "doi": "10.2196/51277",
+    "detector": "registry_vs_positive",
+    "score": 69,
+    "registry_evidence": [
+      {
+        "title": "Medication Adherence at Baseline, 6 Weeks and 12 Weeks",
+        "timeFrame": "Baseline, 6 and 12 weeks",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "nonInferiorityType": "OTHER",
+            "pValue": "0.10",
+            "statisticalMethod": "Mixed Models Analysis",
+            "statisticalComment": "P-value is for F-value reported below of group x time term in a mixed methods analysis.",
+            "paramType": "F-value for Type 3 Fixed, df=4",
+            "paramValue": "2.01",
+            "ciNumSides": "TWO_SIDED"
+          }
+        ],
+        "groups": {
+          "OG000": "AIMS Intervention",
+          "OG001": "No Intervention",
+          "OG002": "AIMS Intervention Plus"
+        },
+        "classes": [
+          {
+            "title": "Baseline",
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "3.41",
+                    "spread": "0.46"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1.32",
+                    "spread": "0.45"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "2.55",
+                    "spread": "0.45"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "6-Weeks",
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "2.66",
+                    "spread": "0.48"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1.44",
+                    "spread": "0.45"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "2.16",
+                    "spread": "0.47"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "12-Weeks",
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "2.58",
+                    "spread": "0.48"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "1.56",
+                    "spread": "0.45"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "2.57",
+                    "spread": "0.48"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "Medication Adherence at Baseline, 6 Weeks and 12 Weeks"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "abstract",
+        "quote": "Veteran participants in the SM arms demonstrated improved medication adherence from baseline to 12 weeks on the Medication Adherence Rating Scale compared with those in the AC arm, who had a decline in adherence (SM-Only: ES=0.09; P=.19; SM+Coach: ES=0.85; P=.002).",
+        "significant_p": [
+          "P=.002"
+        ],
+        "score": 63
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": false,
+    "link": [
+      "reference PMID",
+      "abstract NCT"
+    ],
+    "review": "Registry interaction test and abstract comparison involve different contrasts.",
+    "assessment": "different contrast or endpoint"
+  },
+  {
+    "nctId": "NCT03402659",
+    "pmcid": "PMC8157623",
+    "pmid": "34044875",
+    "title": "A phase 2 double-blind placebo-controlled 24-week treatment clinical study of the p38 alpha kinase inhibitor neflamapimod in mild Alzheimer's disease.",
+    "doi": "10.1186/s13195-021-00843-2",
+    "detector": "registry_vs_positive",
+    "score": 63,
+    "registry_evidence": [
+      {
+        "title": "Total and Delayed Recall on the Hopkins Verbal Learning Test - Revised (HVLT-R)",
+        "timeFrame": "Baseline and 24 weeks",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "groupDescription": "Mean change from baseline neflamapimod vs placebo",
+            "nonInferiorityType": "OTHER",
+            "pValue": "0.564",
+            "statisticalMethod": "Mixed Models Analysis",
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-0.06098",
+            "ciPctValue": "95",
+            "ciNumSides": "TWO_SIDED",
+            "ciLowerLimit": "-0.26973",
+            "ciUpperLimit": "0.14777",
+            "dispersionType": "STANDARD_ERROR_OF_MEAN",
+            "dispersionValue": "0.105548"
+          }
+        ],
+        "groups": {
+          "OG000": "Placebo Arm",
+          "OG001": "Neflamapimod Arm"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-0.09679",
+                    "spread": "0.074840"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-0.15776",
+                    "spread": "0.085805"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "Total and Delayed Recall on the Hopkins Verbal Learning Test - Revised (HVLT-R)"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "abstract",
+        "quote": "Significantly reduced CSF levels with neflamapimod treatment, relative to placebo, were evident for T-tau [difference (95% CI): -18.8 (-35.8, -1.8); P=0.031] and p-tau 181 [-2.0 (-3.6, -0.5); P=0.012], with a trend for neurogranin [-21.0 (-43.6, 1.6); P=0.068].",
+        "significant_p": [
+          "P=0.031",
+          "P=0.012"
+        ],
+        "score": 57
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": false,
+    "link": [
+      "reference PMID",
+      "abstract NCT"
+    ],
+    "review": "CSF biomarkers differ from the primary verbal recall measure.",
+    "assessment": "different contrast or endpoint"
+  },
+  {
+    "nctId": "NCT04556656",
+    "pmcid": "PMC12618238",
+    "pmid": "40913168",
+    "title": "Pridopidine in early-stage manifest Huntington's disease: a phase 3 trial.",
+    "doi": "10.1038/s41591-025-03920-3",
+    "detector": "registry_vs_positive",
+    "score": 63,
+    "registry_evidence": [
+      {
+        "title": "Change From Baseline in the Unified Huntington Disease Rating Scale-Total Functional Capacity (UHDRS-TFC) Score (mITT)",
+        "timeFrame": "From baseline to Week 65",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "groupDescription": "In the mixed model for repeated measures (MMRM), change from baseline in TFC score was the dependent variable, and independent variables included treatment arm, baseline TFC, region, neuroleptic use or no use, baseline HD stage (HD1 and HD2), categorical week, and treatment by categorical week interaction, with Kenward-Roger approximation for degrees of freedom. The unstructured covariance matrix was used for repeated measurements at patient level.",
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": "0.1670",
+            "statisticalMethod": "Mixed Models Analysis",
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-0.22",
+            "ciPctValue": "95",
+            "ciNumSides": "TWO_SIDED",
+            "ciLowerLimit": "-0.54",
+            "ciUpperLimit": "0.09",
+            "dispersionType": "STANDARD_ERROR_OF_MEAN",
+            "dispersionValue": "0.162"
+          }
+        ],
+        "groups": {
+          "OG000": "Pridopidine",
+          "OG001": "Placebo"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-1.18",
+                    "spread": "0.119"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-0.95",
+                    "spread": "0.119"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      },
+      {
+        "title": "Change From Baseline to Week 65 in the UHDRS TFC Score (ITT)",
+        "timeFrame": "From baseline to Week 65.",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "groupDescription": "In the mixed model for repeated measures (MMRM), change from baseline in TFC score was the dependent variable, and independent variables included treatment arm, baseline TFC, region, neuroleptic use or no use, baseline HD stage (HD1 and HD2), categorical week, and treatment by categorical week interaction, with Kenward-Roger approximation for degrees of freedom. The unstructured covariance matrix was used for repeated measurements at patient level.",
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": "0.1598",
+            "statisticalMethod": "Mixed Models Analysis",
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-0.23",
+            "ciPctValue": "95",
+            "ciNumSides": "TWO_SIDED",
+            "ciLowerLimit": "-0.55",
+            "ciUpperLimit": "0.09",
+            "dispersionType": "STANDARD_ERROR_OF_MEAN",
+            "dispersionValue": "0.162"
+          }
+        ],
+        "groups": {
+          "OG000": "Pridopidine",
+          "OG001": "Placebo"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-1.17",
+                    "spread": "0.120"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-0.94",
+                    "spread": "0.120"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "Change From Baseline in the Unified Huntington Disease Rating Scale-Total Functional Capacity (UHDRS-TFC) Score (mITT)",
+      "Change From Baseline to Week 65 in the UHDRS TFC Score (ITT)"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "In the mITT population off ADMs, pridopidine showed nominally significant benefits in maintaining cUHDRS scores compared with placebo, with the largest differences (Δ) at week 26 (Δ = 0.46, P = 0.004; placebo n = 112, pridopidine n = 95), week 39 (Δ = 0.45, P = 0.014; placebo n = 107, pridopidine n = 90) and week 52 (Δ = 0.41, P = 0.035; placebo n = 104, pridopidine n = 91) (Fig. 3a).",
+        "significant_p": [
+          "P = 0.004",
+          "P = 0.014",
+          "P = 0.035"
+        ],
+        "score": 57
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "In the PP population, effects were more pronounced at week 78 (P = 0.035) (Extended Data Fig. 3).Fig. 4Responder and threshold analyses of cUHDRS scores in participants off ADMs.a, Post hoc responder analyses in the mITT population show that pridopidine led to higher CDF response rates than placebo at all time points, with significant differences at weeks 26 (AUC = 0.60, P = 0.013; KS test P = 0.0093) and 39 (AUC = 0.61, P = 0.0054; KS test P = 0.024). b, A threshold-based analysis revealed that a ≥5% improvement in cUHDRS was achieved in approximately twice as many participants receiving pridopidine compared with placebo at weeks 26 (P = 0.004) and 39 (P = 0.003).",
+        "significant_p": [
+          "P = 0.035",
+          "P = 0.013",
+          "P = 0.0093",
+          "P = 0.0054",
+          "P = 0.024",
+          "P = 0.004",
+          "P = 0.003"
+        ],
+        "score": 57
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "a, Post hoc responder analyses in the mITT population show that pridopidine led to higher CDF response rates than placebo at all time points, with significant differences at weeks 26 (AUC = 0.60, P = 0.013; KS test P = 0.0093) and 39 (AUC = 0.61, P = 0.0054; KS test P = 0.024). b, A threshold-based analysis revealed that a ≥5% improvement in cUHDRS was achieved in approximately twice as many participants receiving pridopidine compared with placebo at weeks 26 (P = 0.004) and 39 (P = 0.003).",
+        "significant_p": [
+          "P = 0.013",
+          "P = 0.0093",
+          "P = 0.0054",
+          "P = 0.024",
+          "P = 0.004",
+          "P = 0.003"
+        ],
+        "score": 57
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "For SWR, between-group differences favored pridopidine across multiple time points (Fig. 3b-g), with LSMean differences of 3.16 at week 26 (P = 0.018; placebo n = 112, pridopidine n = 95), 2.89 at week 39 (P = 0.058; placebo n = 107, pridopidine n = 91) and 3.05 at week 52 (P = 0.042; placebo n = 104, pridopidine n = 92) (Fig. 3g).",
+        "significant_p": [
+          "P = 0.018",
+          "P = 0.042"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": false,
+    "link": [
+      "reference PMID",
+      "abstract NCT"
+    ],
+    "review": "Positive passage is for the subset off antidopaminergic medications.",
+    "assessment": "different contrast or endpoint"
+  },
+  {
+    "nctId": "NCT05776719",
+    "pmcid": "PMC13280705",
+    "pmid": "42313385",
+    "title": "Group Therapy for Posttraumatic Stress Disorder Symptoms Among Veterans With Military Sexual Trauma: A Randomized Clinical Trial.",
+    "doi": "10.1001/jamanetworkopen.2026.18896",
+    "detector": "registry_vs_positive",
+    "score": 63,
+    "registry_evidence": [
+      {
+        "title": "PTSD Checklist for DSM-5 (PCL-5)",
+        "timeFrame": "PTSD symptoms as measured by the PCL-5 at 8-weeks and 16-weeks",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "groupDescription": "Sample size calculations were based on previous WR studies. The lowest PCL-5 Cohen's d (0.59) was utilized in the power analysis. With a 2-sided, type I error rate of 5% and 80% power, the projected sample size was 134 allowing for a conservative estimate of 30% dropout rate.",
+            "nonInferiorityType": "SUPERIORITY",
+            "nonInferiorityComment": "A linear mixed model (LMM) was used to compare outcomes (PCL-5, PTCI) between WR and H\\&W at 8- and 16-weeks, with an interaction between treatment group and time, sex, and site as fixed effects and subject-specific and cohort-specific random effects.",
+            "pValue": "0.05",
+            "pValueComment": "Standard errors and their associated 95% confidence intervals and p-values were computed using Kenward-Roger degrees of freedom approximation, with 2-sided p \\< .05 considered statistically significant.",
+            "statisticalMethod": "Linear Mixed Model (LMM)",
+            "otherAnalysisDescription": "Likelihood-based estimation of the LMM protects against observations missing at random without any imputation. Time was included as a categorical variable to allow for non-linearity treatment effects over time. Because of randomization, the baseline effect of treatment is dropped from the model. Treatment effects were estimated by testing a linear combination of coefficients corresponding to the contrast of interest. All analyses were performed using tidyverse, lme4, and lmerTest packages in R, version 4.5.0."
+          }
+        ],
+        "groups": {
+          "OG000": "Health & Wellness",
+          "OG001": "Warrior Renew"
+        },
+        "classes": [
+          {
+            "title": "Week 8/ End of Treatment",
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "60"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "59"
+                  }
+                ]
+              }
+            ],
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "42.03",
+                    "spread": "16.67"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "39.98",
+                    "spread": "16.84"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "Week 16/ End of Study",
+            "denoms": [
+              {
+                "units": "Participants",
+                "counts": [
+                  {
+                    "groupId": "OG000",
+                    "value": "48"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "56"
+                  }
+                ]
+              }
+            ],
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "38.31",
+                    "spread": "17.63"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "36.84",
+                    "spread": "16.08"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "PTSD Checklist for DSM-5 (PCL-5)"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "abstract",
+        "quote": "Active control group participants also showed significant score improvements on the PCL-5 and PTCI; however, the MST-focused group demonstrated greater score improvements on the PTCI (-9.61; 95% CI, -18.98 to -0.25; P = .04) and the PTCI self-blame subscale (-3.10; 95% CI, -5.30 to -0.90; P = .006) compared with the active control group.",
+        "significant_p": [
+          "P = .04",
+          "P = .006"
+        ],
+        "score": 57
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": true,
+    "link": [
+      "reference PMID",
+      "abstract NCT",
+      "full-text or abstract NCT"
+    ],
+    "review": "Positive comparison uses PTCI rather than the primary PCL-5.",
+    "assessment": "different contrast or endpoint"
+  },
+  {
+    "nctId": "NCT00017953",
+    "pmcid": "PMC4839171",
+    "pmid": "27208378",
+    "title": "Brain and White Matter Hyperintensity Volumes After 10 Years of Random Assignment to Lifestyle Intervention.",
+    "doi": "10.2337/dc15-2230",
+    "detector": "possible_endpoint_switch",
+    "score": 46,
+    "registry_evidence": [
+      {
+        "title": "First Occurrence of a Severe Cardiovascular Event",
+        "timeFrame": "up to 11 years",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": "0.51",
+            "statisticalMethod": "Regression, Cox",
+            "paramType": "Hazard Ratio (HR)",
+            "paramValue": "0.95",
+            "ciPctValue": "95",
+            "ciNumSides": "TWO_SIDED",
+            "ciLowerLimit": "0.83",
+            "ciUpperLimit": "1.09"
+          }
+        ],
+        "groups": {
+          "OG000": "Lifestyle Intervention",
+          "OG001": "Diabetes Support and Education"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "403"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "418"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "First Occurrence of a Severe Cardiovascular Event"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "possible_endpoint_switch",
+        "score": 46,
+        "section": "Results",
+        "quote": "The prespecified primary outcome was total brain volume.",
+        "closest_posted_secondary": null
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "abstract",
+        "quote": "The mean (SE) white matter hyperintensity volume was 28% lower among lifestyle intervention participants compared with those receiving diabetes support and education: 1.59 (1.11) vs. 2.21 (1.11) cc (P = 0.02).",
+        "significant_p": [
+          "P = 0.02"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "abstract",
+        "quote": "The mean ventricle volume was 9% lower: 28.93 (1.03) vs. 31.72 (1.03) cc (P = 0.04).",
+        "significant_p": [
+          "P = 0.04"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": false,
+    "link": [
+      "reference PMID"
+    ],
+    "review": "MRI ancillary study with its own primary outcome. Compare with its parent trial only as context.",
+    "assessment": "ancillary study"
+  },
+  {
+    "nctId": "NCT03625622",
+    "pmcid": "PMC12501329",
+    "pmid": "40912996",
+    "title": "A phase 2 randomized, placebo-controlled study on the efficacy and safety of AR1001, a phosphodiesterase-5 inhibitor, in patients with mild-to-moderate Alzheimer's disease.",
+    "doi": "10.1016/j.tjpad.2025.100337",
+    "detector": "registry_vs_positive",
+    "score": 45,
+    "registry_evidence": [
+      {
+        "title": "Change From Baseline in Alzheimer's Disease Assessment Scale - Cognitive Subscale 13 (ADAS-Cog 13)",
+        "timeFrame": "Baseline to Week 26",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": ".8074",
+            "statisticalMethod": "ANCOVA"
+          },
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": ".4471",
+            "statisticalMethod": "ANCOVA"
+          }
+        ],
+        "groups": {
+          "OG000": "Placebo",
+          "OG001": "AR1001 - 10 mg",
+          "OG002": "AR1001 - 30 mg"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-1.327",
+                    "spread": "6.799"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-1.667",
+                    "spread": "7.226"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "-0.228",
+                    "spread": "7.938"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      },
+      {
+        "title": "Change From Baseline in Alzheimer's Disease Cooperative Study-Clinical Global Impression of Change (ADCS-CGIC)",
+        "timeFrame": "Baseline to Week 26",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": ".5706",
+            "statisticalMethod": "ANCOVA"
+          },
+          {
+            "groupIds": [
+              "OG000",
+              "OG002"
+            ],
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": ".8758",
+            "statisticalMethod": "ANCOVA"
+          }
+        ],
+        "groups": {
+          "OG000": "Placebo",
+          "OG001": "AR1001 - 10 mg",
+          "OG002": "AR1001 - 30 mg"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "4.29",
+                    "spread": ".126"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "4.19",
+                    "spread": ".12"
+                  },
+                  {
+                    "groupId": "OG002",
+                    "value": "4.32",
+                    "spread": ".121"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "Change From Baseline in Alzheimer's Disease Assessment Scale - Cognitive Subscale 13 (ADAS-Cog 13)",
+      "Change From Baseline in Alzheimer's Disease Cooperative Study-Clinical Global Impression of Change (ADCS-CGIC)"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "Between-group comparisons showed statistically significant improvements (p < .05) in the 30 mg AR1001 group compared with placebo for pTau-181, pTau-217, and GFAP (Table 4).",
+        "significant_p": [
+          "p < .05"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": true,
+    "link": [
+      "reference PMID",
+      "abstract NCT",
+      "full-text or abstract NCT"
+    ],
+    "review": "Significant biomarkers are different from the prespecified cognitive and global measures.",
+    "assessment": "different contrast or endpoint"
+  },
+  {
+    "nctId": "NCT03634033",
+    "pmcid": "PMC9419328",
+    "pmid": "36028873",
+    "title": "Results of a multi-site pragmatic hybrid type 3 cluster randomized trial comparing level of facilitation while implementing an intervention in community-dwelling disabled and older adults in a Medicaid waiver.",
+    "doi": "10.1186/s13012-022-01232-5",
+    "detector": "registry_vs_positive",
+    "score": 45,
+    "registry_evidence": [
+      {
+        "title": "Main Study: Effect of MiCAP With IF Alone Versus MiCAP With IF+EF on Site-level Outcomes of Adoption and Sustainability of CAPABLE",
+        "timeFrame": "9 months",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "groupDescription": "Given 18 sites (9 in each arm) available in Michigan, in the comparison of site-level outcome of adoption and sustainability, the detectable effect size with power of 0.80 in two-sided tests at .05 level of significance was d=1.41.",
+            "nonInferiorityType": "SUPERIORITY",
+            "nonInferiorityComment": "Examination of intensity of facilitation (IF vs IF+EF) on adoption and sustainability using an evidence-based intervention (CAPABLE).",
+            "pValue": "0.22",
+            "pValueComment": "A priori threshold for statistical significance was .05",
+            "statisticalMethod": "t-test, 2 sided",
+            "statisticalComment": "16 degrees of freedom for the t-test comparing two independent groups, n=9 each.",
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "10.89",
+            "ciPctValue": "95",
+            "ciNumSides": "TWO_SIDED",
+            "ciLowerLimit": "-7.27",
+            "ciUpperLimit": "29.05",
+            "dispersionType": "STANDARD_DEVIATION",
+            "dispersionValue": "18.17"
+          }
+        ],
+        "groups": {
+          "OG000": "MiCAP With IF",
+          "OG001": "MiCAP With IF and EF"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "72.22",
+                    "spread": "16.98"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "61.33",
+                    "spread": "19.29"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "Main Study: Effect of MiCAP With IF Alone Versus MiCAP With IF+EF on Site-level Outcomes of Adoption and Sustainability of CAPABLE"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "abstract",
+        "quote": "Beneficiary depression was reduced significantly in the IF + EF arm compared to the IF arm (p = .04, 95% confidence interval for the difference [0.01, 0.24]).",
+        "significant_p": [
+          "p = .04"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": false,
+    "link": [
+      "reference PMID",
+      "abstract NCT"
+    ],
+    "review": "Beneficiary depression is distinct from adoption and sustainability outcomes.",
+    "assessment": "different contrast or endpoint"
+  },
+  {
+    "nctId": "NCT04419168",
+    "pmcid": "PMC13387169",
+    "pmid": "42847392",
+    "title": "Digital cognitive behavioral therapy versus Education for chronic pain in adults with sickle cell disease: 12-month randomized trial results.",
+    "doi": "10.1093/abm/kaag030",
+    "detector": "registry_vs_positive",
+    "score": 45,
+    "registry_evidence": [
+      {
+        "title": "6-month Change in PROMIS Pain Interference",
+        "timeFrame": "Baseline and 6 months",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": ".57",
+            "statisticalMethod": "Mixed Models Analysis",
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": ".54",
+            "ciPctValue": "95",
+            "ciNumSides": "TWO_SIDED",
+            "ciLowerLimit": "-1.30",
+            "ciUpperLimit": "2.37"
+          }
+        ],
+        "groups": {
+          "OG000": "cCBT",
+          "OG001": "m-Education"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-2.13",
+                    "lowerLimit": "-3.42",
+                    "upperLimit": "-0.84"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-2.66",
+                    "lowerLimit": "-3.97",
+                    "upperLimit": "-1.36"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "6-month Change in PROMIS Pain Interference"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "However, a significant between-group difference was observed in emotional QoL, with greater improvement in the CBT group [2.00, 95% CI, 0.12-3.88; P = .04; Cohen’s d = 0.22)].",
+        "significant_p": [
+          "P = .04"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": true,
+    "link": [
+      "reference PMID",
+      "abstract NCT",
+      "full-text or abstract NCT"
+    ],
+    "review": "Emotional quality of life is distinct from pain interference.",
+    "assessment": "different contrast or endpoint"
+  },
+  {
+    "nctId": "NCT03937713",
+    "pmcid": "PMC12647318",
+    "pmid": "40202618",
+    "title": "Cognitive Behavioral Therapy Alone or in Combination with Eszopiclone in Comorbid Insomnia and Obstructive Sleep Apnea in Veterans with Posttraumatic Stress Disorder: A Randomized Trial.",
+    "doi": "10.1007/s11126-025-10143-9",
+    "detector": "registry_vs_positive",
+    "score": 45,
+    "registry_evidence": [
+      {
+        "title": "Change in Pittsburgh Sleep Quality Index (PSQI) (32) at 6 Months Post-randomization",
+        "timeFrame": "repeated measures between baseline and 6 months post randomization",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "groupDescription": "The sample size selected for this preliminary trial was based on the analysis of the PSQI as the primary outcome. Assuming a correlation coefficient of 0.7 between pre-and post-treatment, 21 patients per arm were needed to achieve 80% power at a significance level of 5% in order to detect a clinically significant difference of 3 units in PSQI. To compensate for an anticipated attrition rate of 25%, the recruitment target was set at 52 participants.",
+            "nonInferiorityType": "OTHER",
+            "nonInferiorityComment": "Calculations were approximated by those of a simple two-sample t-test for mean differences in PSQI in response to BBTI",
+            "pValue": "0.05",
+            "statisticalMethod": "Mixed Models Analysis"
+          }
+        ],
+        "groups": {
+          "OG000": "BBTI Plus Eszopiclone",
+          "OG001": "BBTI"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "-5.25",
+                    "lowerLimit": "-6.58",
+                    "upperLimit": "-3.91"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "-5.45",
+                    "lowerLimit": "-6.78",
+                    "upperLimit": "-4.11"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "Change in Pittsburgh Sleep Quality Index (PSQI) (32) at 6 Months Post-randomization"
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "A significant group x time interaction was observed for SOL during the 6-week treatment phase indicating that the BBTI plus ESZ group experienced a greater reduction in SOL compared with patients treated with BBTI-only (difference of 9.98 min, 95% CI [1.14, 19.72]; p = 0.03).",
+        "significant_p": [
+          "p = 0.03"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": true,
+    "link": [
+      "reference PMID",
+      "abstract NCT",
+      "full-text or abstract NCT"
+    ],
+    "review": "Sleep onset latency at six weeks differs from the six-month PSQI.",
+    "assessment": "different contrast or endpoint"
+  },
+  {
+    "nctId": "NCT02520388",
+    "pmcid": "PMC8066344",
+    "pmid": "33797983",
+    "title": "Effect of Delayed-Release and Extended-Release Methylphenidate on Caregiver Strain and Validation of Psychometric Properties of the Caregiver Strain Questionnaire: Results from a Phase 3 Trial in Children with Attention-Deficit/Hyperactivity Disorder.",
+    "doi": "10.1089/cap.2020.0159",
+    "detector": "registry_vs_positive",
+    "score": 45,
+    "registry_evidence": [
+      {
+        "title": "Attention Deficit Hyperactivity Disorder Rating Scale Based on DSM-IV Criteria (ADHD-RS-IV) Total Score.",
+        "timeFrame": "Last week of 3-week treatment period assessed at Visit 5.",
+        "analyses": [
+          {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "nonInferiorityType": "SUPERIORITY",
+            "pValue": "0.05",
+            "statisticalMethod": "Mixed model repeated measures analysis"
+          }
+        ],
+        "groups": {
+          "OG000": "HLD200 (Methylphenidate)",
+          "OG001": "Placebo"
+        },
+        "classes": [
+          {
+            "categories": [
+              {
+                "measurements": [
+                  {
+                    "groupId": "OG000",
+                    "value": "24.1",
+                    "spread": "1.5"
+                  },
+                  {
+                    "groupId": "OG001",
+                    "value": "31.2",
+                    "spread": "1.6"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "control_favored": null
+      }
+    ],
+    "all_posted_primary": [
+      "Attention Deficit Hyperactivity Disorder Rating Scale Based on DSM-IV Criteria (ADHD-RS-IV) Total Score."
+    ],
+    "partial_primary_coverage": false,
+    "paper_evidence": [
+      {
+        "detector": "registry_vs_positive",
+        "section": "abstract",
+        "quote": "Caregivers of children on DR/ER-MPH reported significant reductions in CGSQ scores after 3 weeks of DR/ER-MPH treatment versus placebo (least-squares mean: 41.2 vs. 49.1; p < 0.001).",
+        "significant_p": [
+          "p < 0.001"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "After 3 weeks of treatment, caregivers of children treated with DR/ER-MPH reported significantly lower strain compared with caregivers of children who received placebo, as measured by CGSQ total scores (least-squares means: 41.2 vs. 49.1; p = 0.001; Fig. 1).",
+        "significant_p": [
+          "p = 0.001"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "Mean CGSQ score decreased 12 points (20.6%) from screening to week 3 in the DR/ER-MPH group compared with a 4-point decrease (4.4%) in the placebo group (p < 0.001).",
+        "significant_p": [
+          "p < 0.001"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      },
+      {
+        "detector": "registry_vs_positive",
+        "section": "Results",
+        "quote": "On using this MCT estimate as a responder definition, the proportion of participants with a meaningful change was significantly greater among the DR/ER-MPH treatment group versus placebo (53.2% vs. 29.9% p = 0.003; Table 3), which corresponds to a number needed to treat statistic of 4.3.",
+        "significant_p": [
+          "p = 0.003"
+        ],
+        "score": 39,
+        "qualification": "Positive passage may concern a different or secondary endpoint."
+      }
+    ],
+    "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+    "corpus_member": true,
+    "link": [
+      "reference PMID",
+      "abstract NCT",
+      "full-text or abstract NCT"
+    ],
+    "review": "Caregiver strain is distinct from the registered ADHD rating scale.",
+    "assessment": "different contrast or endpoint"
+  }
+]

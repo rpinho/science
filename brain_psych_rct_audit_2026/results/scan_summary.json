@@ -1,0 +1,106 @@
+{
+  "generated_utc": "2026-12-30T01:37:25.816642+00:00",
+  "interpretation": "Ranked leads for Level-3 review. No inference of misconduct. Score is ordinal review priority, not a probability.",
+  "corpus": {
+    "unique_pmcids": 4250,
+    "unique_dois": 4250,
+    "blocked_doi_matches": 0,
+    "year_basis": "First publication date",
+    "years": {
+      "2017": 43,
+      "2025": 1249,
+      "2026": 1348,
+      "2023": 349,
+      "2021": 168,
+      "2016": 27,
+      "2020": 88,
+      "2022": 253,
+      "2024": 597,
+      "2015": 37,
+      "2018": 38,
+      "2019": 53
+    },
+    "topics": {
+      "adhd": 659,
+      "cognition": 941,
+      "sleep": 910,
+      "anxiety": 879,
+      "depression": 861
+    },
+    "randomized": 2370,
+    "meta_analyses": 1757,
+    "eligibility": "Open access MED records in PMC with journal and trial or meta-analysis publication types. Journal indexing is a peer-review proxy. Retraction and correction filters use available metadata."
+  },
+  "xml": {
+    "papers": 4250,
+    "table_wraps": 12775,
+    "parsed_tables": 12884,
+    "two_arm_tables": 1802,
+    "continuous_comparisons": 3868,
+    "binary_comparisons": 1612,
+    "stouffer_tables": 202,
+    "with_table_wraps": 4095,
+    "by_topic": {
+      "adhd": 659,
+      "cognition": 941,
+      "sleep": 910,
+      "anxiety": 879,
+      "depression": 861
+    },
+    "by_source": {
+      "PMC OA archive": 4091,
+      "Europe PMC": 159
+    },
+    "parse_errors": 0,
+    "unavailable": 0,
+    "flagged_papers": 481,
+    "flags": {
+      "duplicate_column": 256,
+      "duplicate_row": 943,
+      "baseline_stouffer": 12,
+      "continuous_flip": 171,
+      "binary_flip": 10
+    }
+  },
+  "registry": {
+    "completed_randomized_with_results": 3792,
+    "by_topic_including_overlap": {
+      "cognition": 923,
+      "depression": 1271,
+      "sleep": 818,
+      "anxiety": 964,
+      "adhd": 253
+    },
+    "with_posted_primary_p": 1652,
+    "null_or_control_screen": 857,
+    "linked_open_access": 784,
+    "linked_corpus": 278,
+    "corpus_nct_mentions": 274,
+    "flagged_trials": 10,
+    "flags": {
+      "registry_vs_positive": 10,
+      "possible_endpoint_switch": 1
+    }
+  },
+  "ranking": {
+    "count": 30,
+    "detectors": {
+      "duplicate_row": 4,
+      "continuous_flip": 13,
+      "binary_flip": 4,
+      "duplicate_column": 7,
+      "registry_vs_positive": 1,
+      "baseline_stouffer": 1
+    },
+    "unique_flagged_papers": 492,
+    "method": "One entry per paper. Review notes prioritize distinctive repeated outcome values, matching contrasts, stated tests, and large threshold crossings. Ambiguous analysis sets, rounding, correlated scales and alternate contrasts lower priority."
+  },
+  "limitations": [
+    "Recent papers predominate. Topic terms include interventions used for other indications.",
+    "Unadjusted comparisons may differ from modeled, adjusted, paired, clustered or nonparametric analyses. Arm totals may exceed analyzed counts.",
+    "Stouffer uses two-sided Welch p-values with numerical clipping. Equal rounded means and correlated outcomes can inflate the signal. The sensitivity calculation clips inputs to [0.005, 0.995].",
+    "Duplicate runs include shared inputs, repeated subgroups, and XML layout artifacts. No correction for multiple screening comparisons.",
+    "Registry matches include referenced publications outside the corpus. Current posted results cannot establish a prospective change. Positive passages may refer to secondary analyses."
+  ],
+  "verification": "Validated identifiers, source XML, raw registry analyses, numeric run matches and threshold criteria for retained flags."
+}

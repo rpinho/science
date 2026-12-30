@@ -1,0 +1,1940 @@
+[
+  {
+    "pmcid": "PMC12535106",
+    "title": "Efficacy and safety of Shugan Jieyu capsules in combination with zolpidem for insomnia disorder with depressive symptoms: a double-blind randomized controlled trial.",
+    "doi": "10.1186/s12906-025-05142-z",
+    "pmid": "41107798",
+    "priority": 100,
+    "detector": "duplicate_row",
+    "review": "Three rows for total sleep time and sleep latency repeat the same group contrasts and both arm estimates, including confidence intervals, at two visits. Check the original analysis export.",
+    "flag_count": 4,
+    "evidence": {
+      "pmcid": "PMC12535106",
+      "table": "Table 3",
+      "table_id": "Tab3",
+      "caption": "Analysis of least squares means differences in PSG outcomes among the ZS and ZP groups",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_row",
+      "positions": [
+        1,
+        4
+      ],
+      "labels": [
+        "TST, min",
+        "SL, min"
+      ],
+      "start": 3,
+      "matched_cells": [
+        "-3.0",
+        "-10.9,4.76",
+        "0.438",
+        "-0.06",
+        "2.2",
+        "-7.9,12.38",
+        "0.660",
+        "0.04"
+      ],
+      "headers": [
+        "Characteristics",
+        "Characteristics",
+        "Difference from baseline Week 4 MD",
+        "Difference from baseline Week 4 95% CI",
+        "Difference from baseline Week 4 P value",
+        "Difference from baseline Week 4 Cohen’s d",
+        "Difference from baseline Week 8 MD",
+        "Difference from baseline Week 8 95% CI",
+        "Difference from baseline Week 8 P value",
+        "Difference from baseline Week 8 Cohen’s d"
+      ],
+      "cross_labels": [
+        "Difference from baseline Week 4 MD",
+        "Difference from baseline Week 4 95% CI",
+        "Difference from baseline Week 4 P value",
+        "Difference from baseline Week 4 Cohen’s d",
+        "Difference from baseline Week 8 MD",
+        "Difference from baseline Week 8 95% CI",
+        "Difference from baseline Week 8 P value",
+        "Difference from baseline Week 8 Cohen’s d"
+      ],
+      "score": 90
+    },
+    "xml": "raw_sources/pmc_xml/PMC12535106.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12535106/",
+    "rank": 1
+  },
+  {
+    "pmcid": "PMC12459471",
+    "title": "Effect of acupuncture on vascular cognitive impairment (VCI): A randomized controlled trial.",
+    "doi": "10.1097/md.0000000000044257",
+    "pmid": "40988272",
+    "priority": 99.5,
+    "detector": "continuous_flip",
+    "review": "The reported age statistic of 3.876 agrees with the displayed summaries. The printed p=.350 is incompatible with that t statistic at the stated sample sizes. Disease duration also crosses the threshold.",
+    "flag_count": 2,
+    "evidence": {
+      "pmcid": "PMC12459471",
+      "table": "Table 1",
+      "table_id": "T1",
+      "caption": "Clinical characteristics of patients in the intervention group and the control group.",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 2,
+      "label": "Age (yr)",
+      "arm_n": [
+        48,
+        49
+      ],
+      "arms": [
+        "Intervention group (n = 48)",
+        "Control group (n = 49)"
+      ],
+      "cells": [
+        "67.08 ± 4.59",
+        "63.27 ± 5.09"
+      ],
+      "reported_p": ".350",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 0.00019808002396321892,
+        "student": 0.0002002645601573794
+      },
+      "headers": [
+        "Variable",
+        "Intervention group (n = 48)",
+        "Control group (n = 49)",
+        "t/ X-values",
+        "P-value"
+      ],
+      "source_row": [
+        "Age (yr)",
+        "67.08 ± 4.59",
+        "63.27 ± 5.09",
+        "3.876",
+        ".350"
+      ],
+      "caution": [],
+      "footnote": "",
+      "score": 78
+    },
+    "xml": "raw_sources/pmc_xml/PMC12459471.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12459471/",
+    "rank": 2
+  },
+  {
+    "pmcid": "PMC12079065",
+    "title": "Immersive Virtual Reality eHealth Intervention to Reduce Anxiety and Depression in Pregnant Women: Randomized Controlled Trial.",
+    "doi": "10.2196/71708",
+    "pmid": "40306641",
+    "priority": 99,
+    "detector": "binary_flip",
+    "review": "Table 2 specifies chi-square. The standalone prepregnancy diagnosis row has 8/35 versus 12/35, inconsistent with the printed .03 under both simple tests.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC12079065",
+      "table": "Table 2",
+      "table_id": "table2",
+      "caption": "Clinical and obstetric characteristics.",
+      "rct": true,
+      "meta": false,
+      "detector": "binary_flip",
+      "row": 17,
+      "label": "Prepregnancy mental health diagnosis",
+      "arm_n": [
+        35,
+        35
+      ],
+      "arms": [
+        "Control group (n=35), n (%)",
+        "Intervention group (n=35), n (%)"
+      ],
+      "cells": [
+        "8 (23)",
+        "12 (34)"
+      ],
+      "reported_p": ".03",
+      "reported_significant": true,
+      "computed_p": {
+        "fisher": 0.4278645737110478,
+        "pearson": 0.28991845394256677
+      },
+      "headers": [
+        "Category and characteristic",
+        "Category and characteristic",
+        "Total (N=70), n (%)",
+        "Control group (n=35), n (%)",
+        "Intervention group (n=35), n (%)",
+        "P value"
+      ],
+      "source_row": [
+        "",
+        "Prepregnancy mental health diagnosis",
+        "20 (29)",
+        "8 (23)",
+        "12 (34)",
+        ".03"
+      ],
+      "caution": [],
+      "footnote": "aP value results comparing the study groups by chi-square test are considered statistically significant when <.05.bGestational week of all participants at enrollment was 12 to 14 weeks.cIVF: in vitro fertilization.",
+      "score": 65.84
+    },
+    "xml": "raw_sources/pmc_xml/PMC12079065.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12079065/",
+    "rank": 3
+  },
+  {
+    "pmcid": "PMC12754941",
+    "title": "Co-adapting a healthy sleep intervention with adolescents: impact and process evaluation of a Health CASCADE pilot study.",
+    "doi": "10.1186/s12889-025-25412-2",
+    "pmid": "41275198",
+    "priority": 98.5,
+    "detector": "duplicate_row",
+    "review": "Nine cells match for perceived barriers to phone use and screen use in bed. Four repeated estimate and standard error pairs are accompanied by matching p-values.",
+    "flag_count": 3,
+    "evidence": {
+      "pmcid": "PMC12754941",
+      "table": "Table 3",
+      "table_id": "Tab3",
+      "caption": "Main and interaction effects",
+      "rct": false,
+      "meta": false,
+      "detector": "duplicate_row",
+      "positions": [
+        18,
+        23
+      ],
+      "labels": [
+        "Perceived barriers phone",
+        "Screen use in bed"
+      ],
+      "start": 3,
+      "matched_cells": [
+        "0.954",
+        "-0.71(0.70)",
+        "0.314",
+        "0.49(0.75)",
+        "0.517",
+        "0.89(0.71)",
+        "0.209",
+        "-0.45(0.70)",
+        "0.517"
+      ],
+      "headers": [
+        "Reference category: Control school",
+        "Reference category: Control school Time 2 = time effects between pre and post measurements B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Time 3 = time effects between pre and follow-up measurements B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Co-adaptation School B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Standard School B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Interaction effect time2*Co-adaptation school B(SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Interaction effect time3*Co-adaptation school B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Interaction effect time2*Standard school B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Interaction effect time3*Standard school B (SE)",
+        "Reference category: Control school p"
+      ],
+      "cross_labels": [
+        "Reference category: Control school p",
+        "Reference category: Control school Time 3 = time effects between pre and follow-up measurements B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Co-adaptation School B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Standard School B (SE)",
+        "Reference category: Control school p",
+        "Reference category: Control school Interaction effect time2*Co-adaptation school B(SE)",
+        "Reference category: Control school p"
+      ],
+      "score": 95
+    },
+    "xml": "raw_sources/pmc_xml/PMC12754941.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12754941/",
+    "rank": 4
+  },
+  {
+    "pmcid": "PMC13440496",
+    "title": "Cognitive training and promoting a healthy lifestyle in isolated REM sleep behavior disorder: The randomized controlled trial CogTrAiL-RBD.",
+    "doi": "10.1002/alz.71707",
+    "pmid": "42555286",
+    "priority": 98,
+    "detector": "duplicate_column",
+    "review": "Intervention changes and their standard errors repeat across two visits for multiple cognitive domains. Control estimates and effect sizes vary across those visits.",
+    "flag_count": 2,
+    "evidence": {
+      "pmcid": "PMC13440496",
+      "table": "TABLE 2",
+      "table_id": "alz71707-tbl-0002",
+      "caption": "Results of LME models to assess training effects in primary and secondary outcomes.",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_column",
+      "positions": [
+        7,
+        8
+      ],
+      "labels": [
+        "Absolute change score based on EMM (SE) Intervention group (INT) t1-t0",
+        "Absolute change score based on EMM (SE) Intervention group (INT) t2-t0"
+      ],
+      "start": 1,
+      "matched_cells": [
+        "0.342",
+        "(0.05)",
+        "0.165",
+        "(0.059)",
+        "0.182",
+        "(0.066)",
+        "0.077",
+        "(0.043)",
+        "0.117",
+        "(0.05)",
+        "0.173",
+        "(0.027)",
+        "-1.236",
+        "(0.453)",
+        "-0.182",
+        "(0.475)",
+        "-2.653",
+        "(1.239)",
+        "1.674",
+        "(1.607)"
+      ],
+      "headers": [
+        "",
+        "ANOVA of LME models Timepoint",
+        "ANOVA of LME models Group",
+        "ANOVA of LME models Timepoint × Group",
+        "Absolute change score based on EMM (SE) Control group (CON) t1-t0",
+        "Absolute change score based on EMM (SE) Control group (CON) t2-t0",
+        "Absolute change score based on EMM (SE) Intervention group (INT) t1-t0",
+        "Absolute change score based on EMM (SE) Intervention group (INT) t2-t0",
+        "timepoint × group Cohen's d (95% Confidence Interval) t1-t0",
+        "timepoint × group Cohen's d (95% Confidence Interval) t2-t0"
+      ],
+      "cross_labels": [
+        "Executive functions",
+        "Executive functions",
+        "Attention & working memory",
+        "Attention & working memory",
+        "Memory",
+        "Memory",
+        "Visuo-cognition",
+        "Visuo-cognition",
+        "Language",
+        "Language",
+        "Global cognition",
+        "Global cognition",
+        "Multi-SubCoDE SCD-Severity",
+        "Multi-SubCoDE SCD-Severity",
+        "BDI-II total score",
+        "BDI-II total score",
+        "FSMCF total score",
+        "FSMCF total score",
+        "SF-36 total score",
+        "SF-36 total score"
+      ],
+      "score": 95
+    },
+    "xml": "raw_sources/pmc_xml/PMC13440496.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13440496/",
+    "rank": 5
+  },
+  {
+    "pmcid": "PMC12751386",
+    "title": "Effects of case management on motor and environmental risk factors for falls in faller older people with possible mild cognitive impairment: a randomized clinical trial effects of case management in older people.",
+    "doi": "10.1186/s12877-025-06713-y",
+    "pmid": "41299331",
+    "priority": 97.5,
+    "detector": "duplicate_column",
+    "review": "Nine control means and SDs recur at consecutive assessments despite a change in the column N from 23 to 21. Verify the handling of missing observations and any carried-forward values.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC12751386",
+      "table": "Table 2",
+      "table_id": "Tab2",
+      "caption": "Results between groups and motor function assessments of the sample (n = 48)",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_column",
+      "positions": [
+        3,
+        4
+      ],
+      "labels": [
+        "Moment 2 CG ( n = 23)",
+        "Moment 3 CG ( n = 21)"
+      ],
+      "start": 1,
+      "matched_cells": [
+        "6,0±2,2",
+        "2,7±1,3",
+        "2,0±0,6",
+        "20,5±7,0",
+        "1,2±1,1",
+        "3,8±1,9",
+        "22,0±20,3",
+        "9,1±2,9",
+        "34,1±37,5"
+      ],
+      "headers": [
+        "",
+        "Moment 1 CG ( n = 23)",
+        "Moment 2 CG ( n = 23)",
+        "Moment 3 CG ( n = 21)",
+        "Moment 1 IG ( n = 25)",
+        "Moment 2 IG ( n = 25)",
+        "Moment 3 IG ( n = 24)",
+        "p-value Group* Time",
+        "p-value Group",
+        "p-value Time"
+      ],
+      "cross_labels": [
+        "SPPB (0-12)",
+        "Balance (0-4)",
+        "Gait (0-4)",
+        "Getting up from chair (seconds)",
+        "Getting up from chair (0-4)",
+        "Manchester Index (0-38)",
+        "TUG (seconds)",
+        "Dual tasking (number of animals spoken)",
+        "Dual tasking (seconds)"
+      ],
+      "score": 66
+    },
+    "xml": "raw_sources/pmc_xml/PMC12751386.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12751386/",
+    "rank": 6
+  },
+  {
+    "pmcid": "PMC13501822",
+    "title": "Comparative effectiveness of 12-week open- and closed-skill exercises on executive function in children with ADHD and developmental dyslexia: a randomized controlled trial.",
+    "doi": "10.1186/s12887-026-07105-w",
+    "pmid": "42289665",
+    "priority": 97,
+    "detector": "duplicate_column",
+    "review": "Four paired means and SDs repeat across different groups and different visits for two completion times and both error counts.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC13501822",
+      "table": "Table 3",
+      "table_id": "Tab3",
+      "caption": "Descriptive statistics and repeated-measures ANOVA results for primary outcome measures across three groups at pre-intervention and post-intervention",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_column",
+      "positions": [
+        2,
+        7
+      ],
+      "labels": [
+        "Groups TD (CSE) PRE",
+        "Groups ADHD+DD (OSE) POST"
+      ],
+      "start": 18,
+      "matched_cells": [
+        "64.00±13.34",
+        "0.21±0.43",
+        "124.21±40.30",
+        "6.93±3.29"
+      ],
+      "headers": [
+        "Variables",
+        "Groups TD (CSE) PRE",
+        "Groups TD (CSE) POST",
+        "Groups ADHD+DD (CSE) PRE",
+        "Groups ADHD+DD (CSE) POST",
+        "Groups ADHD+DD (OSE) PRE",
+        "Groups ADHD+DD (OSE) POST",
+        "ANOVA Time F",
+        "ANOVA Time p",
+        "ANOVA Time ηₚ²",
+        "ANOVA Group F",
+        "ANOVA Group p",
+        "ANOVA Group ηₚ²",
+        "ANOVA Group × Time F",
+        "ANOVA Group × Time p",
+        "ANOVA Group × Time ηₚ²",
+        "Group × Time FDR-corrected†"
+      ],
+      "cross_labels": [
+        "Digit connection time (s)",
+        "Part A error count",
+        "Digit-alphabet linking time (s)",
+        "Part B error count"
+      ],
+      "score": 64
+    },
+    "xml": "raw_sources/pmc_xml/PMC13501822.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501822/",
+    "rank": 7
+  },
+  {
+    "pmcid": "PMC11448378",
+    "title": "Inflammatory proteins associated with Alzheimer's disease reduced by a GLP1 receptor agonist: a post hoc analysis of the EXSCEL randomized placebo controlled trial.",
+    "doi": "10.1186/s13195-024-01573-x",
+    "pmid": "39358806",
+    "priority": 96,
+    "detector": "duplicate_column",
+    "review": "Nine Cohen’s d values agree to three decimals across prior cardiovascular event strata of different sizes. Check whether the same overall effect was intentionally displayed twice.",
+    "flag_count": 2,
+    "evidence": {
+      "pmcid": "PMC11448378",
+      "table": "Table 2",
+      "table_id": "Tab2",
+      "caption": "Baseline to 1-year changes in proteins and protein clusters, overall, for participants aged ≤ 65 or > 65 years, and for those with or without prior cardiovascular event history",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_column",
+      "positions": [
+        13,
+        16
+      ],
+      "labels": [
+        "Prior CV event ( n = 2821) Cohen’s d",
+        "No prior CV event ( n = 1152) Cohen’s d"
+      ],
+      "start": 1,
+      "matched_cells": [
+        "-0.029",
+        "-0.024",
+        "0.047",
+        "-0.025",
+        "0.027",
+        "0.055",
+        "0.035",
+        "0.009",
+        "0.015"
+      ],
+      "headers": [
+        "Target",
+        "Overall ( n = 3973) Mean difference",
+        "Overall ( n = 3973) FDR-adjusted P value",
+        "Overall ( n = 3973) Cohen’s d",
+        "Age > 65 ( n = 1454) Mean difference",
+        "Age > 65 ( n = 1454) FDR-adjusted P value",
+        "Age > 65 ( n = 1454) Cohen’s d",
+        "Age ≤ 65 ( n = 2519) Mean difference",
+        "Age ≤ 65 ( n = 2519) FDR-adjusted P value",
+        "Age ≤ 65 ( n = 2519) Cohen’s d",
+        "Prior CV event ( n = 2821) Mean difference",
+        "Prior CV event ( n = 2821) FDR-adjusted P value",
+        "Prior CV event ( n = 2821) Cohen’s d",
+        "No prior CV event ( n = 1152) Mean difference",
+        "No prior CV event ( n = 1152) FDR-adjusted P value",
+        "No prior CV event ( n = 1152) Cohen’s d"
+      ],
+      "cross_labels": [
+        "FCN2",
+        "PAI-1",
+        "sVCAM-1",
+        "FCN2",
+        "CRP",
+        "M2 score",
+        "M3 score",
+        "M4 score",
+        "M8 score"
+      ],
+      "score": 80
+    },
+    "xml": "raw_sources/pmc_xml/PMC11448378.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11448378/",
+    "rank": 8
+  },
+  {
+    "pmcid": "PMC8785267",
+    "title": "Clinically Meaningful Improvements in Early Morning and Late Afternoon/Evening Functional Impairment in Children with ADHD Treated with Delayed-Release and Extended-Release Methylphenidate.",
+    "doi": "10.1177/10870547211020073",
+    "pmid": "34085581",
+    "priority": 95,
+    "detector": "registry_vs_positive",
+    "review": "The registry and paper report the same week-three ADHD-RS-IV means, 24.1 and 31.2. Posted p=0.05 versus paper p=.002. Check if the registry field contains an alpha threshold or a different model. This paper discusses the underlying efficacy trial.",
+    "flag_count": 1,
+    "evidence": {
+      "nctId": "NCT02520388",
+      "pmcid": "PMC8785267",
+      "pmid": "34085581",
+      "title": "Clinically Meaningful Improvements in Early Morning and Late Afternoon/Evening Functional Impairment in Children with ADHD Treated with Delayed-Release and Extended-Release Methylphenidate.",
+      "doi": "10.1177/10870547211020073",
+      "detector": "registry_vs_positive",
+      "score": 92,
+      "registry_evidence": [
+        {
+          "title": "Attention Deficit Hyperactivity Disorder Rating Scale Based on DSM-IV Criteria (ADHD-RS-IV) Total Score.",
+          "timeFrame": "Last week of 3-week treatment period assessed at Visit 5.",
+          "analyses": [
+            {
+              "groupIds": [
+                "OG000",
+                "OG001"
+              ],
+              "nonInferiorityType": "SUPERIORITY",
+              "pValue": "0.05",
+              "statisticalMethod": "Mixed model repeated measures analysis"
+            }
+          ],
+          "groups": {
+            "OG000": "HLD200 (Methylphenidate)",
+            "OG001": "Placebo"
+          },
+          "classes": [
+            {
+              "categories": [
+                {
+                  "measurements": [
+                    {
+                      "groupId": "OG000",
+                      "value": "24.1",
+                      "spread": "1.5"
+                    },
+                    {
+                      "groupId": "OG001",
+                      "value": "31.2",
+                      "spread": "1.6"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "control_favored": null
+        }
+      ],
+      "all_posted_primary": [
+        "Attention Deficit Hyperactivity Disorder Rating Scale Based on DSM-IV Criteria (ADHD-RS-IV) Total Score."
+      ],
+      "partial_primary_coverage": false,
+      "paper_evidence": [
+        {
+          "detector": "registry_vs_positive",
+          "section": "Results",
+          "quote": "Following 3 weeks of treatment with DR/ER-MPH in children with ADHD, there were statistically significant improvements in ADHD symptoms, early morning and late afternoon/evening functional impairment, and global improvement versus placebo, as demonstrated by the ADHD-RS-IV (least-squares [LS] mean: 24.1 vs. 31.2; p = .002), BSFQ (LS mean: 18.7 vs. 28.4; p < .001), PREMB-R AM (LS mean: 2.1 vs. 3.6; p < .001), PREMB-R PM (LS mean: 9.4 vs. 12.2; p = .002), and CGI-I (LS mean: 2.3 vs. 3.1; p < .001) respectively.",
+          "significant_p": [
+            "p = .002",
+            "p < .001",
+            "p < .001",
+            "p = .002",
+            "p < .001"
+          ],
+          "score": 86
+        },
+        {
+          "detector": "registry_vs_positive",
+          "section": "abstract",
+          "quote": "More children achieved clinically meaningful improvements with DR/ER-MPH versus placebo (all p < .05).",
+          "significant_p": [
+            "p < .05"
+          ],
+          "score": 39,
+          "qualification": "Positive passage may concern a different or secondary endpoint."
+        },
+        {
+          "detector": "registry_vs_positive",
+          "section": "Results",
+          "quote": "For BSFQ scores, a higher proportion of children achieved a “much/very much improved” (CGI-I ≤ 2) change from baseline (i.e., reduction of ≥20 points) after 3 weeks of treatment with DR/ER-MPH versus placebo (65.4% vs. 43.3%; p = .012) (Figure 2).",
+          "significant_p": [
+            "p = .012"
+          ],
+          "score": 39,
+          "qualification": "Positive passage may concern a different or secondary endpoint."
+        },
+        {
+          "detector": "registry_vs_positive",
+          "section": "Results",
+          "quote": "More children also achieved a “very much improved” (CGI-I = 1) change from baseline (i.e., reduction of ≥27 points) in BSFQ scores with DR/ER-MPH treatment versus placebo (51.3% vs. 23.9%; p = .001) (Figure 2).",
+          "significant_p": [
+            "p = .001"
+          ],
+          "score": 39,
+          "qualification": "Positive passage may concern a different or secondary endpoint."
+        },
+        {
+          "detector": "registry_vs_positive",
+          "section": "Results",
+          "quote": "For the PREMB-R AM, higher proportions of children treated with DR/ER-MPH versus placebo achieved a “much/very much improved” change from baseline (CGI-I ≤ 2, i.e., reduction of ≥3 points: 73.4% vs. 41.3%; p < .001) and a “very much improved” change from baseline (CGI-I = 1, i.e., reduction of ≥5 points: 45.6% vs. 24.0%; p = .008) (Figure 3).",
+          "significant_p": [
+            "p < .001",
+            "p = .008"
+          ],
+          "score": 39,
+          "qualification": "Positive passage may concern a different or secondary endpoint."
+        }
+      ],
+      "warning": "Check analysis population, time, arm, secondary outcomes and registration history before interpreting.",
+      "corpus_member": true,
+      "link": [
+        "reference PMID",
+        "abstract NCT",
+        "full-text or abstract NCT"
+      ],
+      "review": "Matching week-three ADHD-RS-IV group means. Check p=.05 in the registry against p=.002 in the paper and confirm the analysis method.",
+      "assessment": "same reported group means"
+    },
+    "xml": "raw_sources/pmc_xml/PMC8785267.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8785267/",
+    "registry_url": "https://clinicaltrials.gov/study/NCT02520388",
+    "registry_json": "raw_sources/ctgov/NCT02520388.json",
+    "rank": 9
+  },
+  {
+    "pmcid": "PMC11229192",
+    "title": "Effect of combined physical-cognitive training on the functional and cognitive capacity of older people with mild cognitive impairment: a randomized controlled trial.",
+    "doi": "10.1186/s12916-024-03469-x",
+    "pmid": "38972988",
+    "priority": 94,
+    "detector": "continuous_flip",
+    "review": "The methods specify Student’s t for baseline continuous measures. Check the executive function row, including whether all randomized participants completed this assessment.",
+    "flag_count": 2,
+    "evidence": {
+      "pmcid": "PMC11229192",
+      "table": "Table 1",
+      "table_id": "Tab1",
+      "caption": "Baseline characteristics of study participants",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 30,
+      "label": "Executive Functions part B",
+      "arm_n": [
+        48,
+        47
+      ],
+      "arms": [
+        "EG ( n = 48)",
+        "CG ( n = 47)"
+      ],
+      "cells": [
+        "229.29 ± 56.39",
+        "161.64 ± 79.65"
+      ],
+      "reported_p": "0.061",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 7.849356547270509e-06,
+        "student": 6.3900756136432245e-06
+      },
+      "headers": [
+        "",
+        "",
+        "Total ( n = 95)",
+        "EG ( n = 48)",
+        "CG ( n = 47)",
+        "P -value"
+      ],
+      "source_row": [
+        "Executive Functions part B",
+        "",
+        "195.82 ± 76.49",
+        "229.29 ± 56.39",
+        "161.64 ± 79.65",
+        "0.061"
+      ],
+      "caution": [],
+      "footnote": "Data are expressed as mean and standard deviation and frequency and percentage for continuous or categorical variables respectively EG Experimental group, CG Control group, MMSE Mini Mental State Examination, BMI Body mass index, MoCA Montreal Cognitive Assessment",
+      "score": 78
+    },
+    "xml": "raw_sources/pmc_xml/PMC11229192.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11229192/",
+    "rank": 10
+  },
+  {
+    "pmcid": "PMC12708835",
+    "title": "Acute effects of MDMA, MDA, lysine-MDMA, and lysine-MDA in a randomized, double-blind, placebo-controlled, crossover trial in healthy participants.",
+    "doi": "10.1038/s41386-025-02248-3",
+    "pmid": "40999236",
+    "priority": 93,
+    "detector": "duplicate_column",
+    "review": "Six physiological measures share values between the partial eta-squared and placebo versus Lys-MDMA columns. The table note describes pairwise effect sizes separately.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC12708835",
+      "table": "Table 1",
+      "table_id": "Tab1",
+      "caption": "Mean values and statistics for the acute subjective effects of MDA, MDMA, Lys-MDA, Lys-MDMA, and placebo.",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_column",
+      "positions": [
+        9,
+        11
+      ],
+      "labels": [
+        "η p",
+        "Pla - Lys-MDMA"
+      ],
+      "start": 13,
+      "matched_cells": [
+        "0.14",
+        "0.32",
+        "0.26",
+        "0.43",
+        "0.43",
+        "0.03"
+      ],
+      "headers": [
+        "",
+        "",
+        "Placebo mean ± SEM",
+        "Lys-MDMA mean ± SEM",
+        "Lys-MDA mean ± SEM",
+        "MDA mean ± SEM",
+        "MDMA mean ± SEM",
+        "F 4, 88",
+        "η p",
+        "p-value",
+        "Pla - Lys-MDMA",
+        "Pla - MDA",
+        "Pla - MDMA",
+        "Lys-MDA -MDA",
+        "MDA - MDMA"
+      ],
+      "cross_labels": [
+        "Systolic blood pressure (mmHg)",
+        "Diastolic blood pressure (mmHg)",
+        "Mean arterial pressure (mmHg)",
+        "Heart rate (beats/min)",
+        "Rate pressure product (mmHg x bpm)",
+        "Body temperature (°C)"
+      ],
+      "score": 82
+    },
+    "xml": "raw_sources/pmc_xml/PMC12708835.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12708835/",
+    "rank": 11
+  },
+  {
+    "pmcid": "PMC9632783",
+    "title": "Effect of Multimodal Intervention (computer based cognitive training, diet and exercise) in comparison to health awareness among older adults with Subjective Cognitive Impairment (MISCI-Trial)-A Pilot Randomized Control Trial.",
+    "doi": "10.1371/journal.pone.0276986",
+    "pmid": "36327345",
+    "priority": 92.5,
+    "detector": "duplicate_row",
+    "review": "The overall and six pairwise p-values for immediate recall and working memory repeat exactly, including five values not reported as bounds.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC9632783",
+      "table": "Table 2",
+      "table_id": "pone.0276986.t002",
+      "caption": "Intervention effects across groups.",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_row",
+      "positions": [
+        3,
+        6
+      ],
+      "labels": [
+        "Immediate Recall",
+        "Working Memory"
+      ],
+      "start": 2,
+      "matched_cells": [
+        "0.017",
+        "0.145",
+        ">0.999",
+        "0.664",
+        "0.032",
+        ">0.999",
+        "0.192"
+      ],
+      "headers": [
+        "Variables",
+        "p-value Overall p-value",
+        "p-value A Vs B",
+        "p-value A Vs C",
+        "p-value A Vs D",
+        "p-value B Vs C",
+        "p-value B Vs D",
+        "p-value C Vs D"
+      ],
+      "cross_labels": [
+        "p-value Overall p-value",
+        "p-value A Vs B",
+        "p-value A Vs C",
+        "p-value A Vs D",
+        "p-value B Vs C",
+        "p-value B Vs D",
+        "p-value C Vs D"
+      ],
+      "score": 92
+    },
+    "xml": "raw_sources/pmc_xml/PMC9632783.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9632783/",
+    "rank": 12
+  },
+  {
+    "pmcid": "PMC12400826",
+    "title": "Impact of acute caffeine intake on local tolerance to cold before and after total sleep deprivation.",
+    "doi": "10.1113/ep092356",
+    "pmid": "40150834",
+    "priority": 92,
+    "detector": "duplicate_column",
+    "review": "A p-value column repeats adjacent F statistics, including values above one. Check the typeset table for misalignment. Another table repeats a different block.",
+    "flag_count": 3,
+    "evidence": {
+      "pmcid": "PMC12400826",
+      "table": "TABLE 2",
+      "table_id": "eph13800-tbl-0002",
+      "caption": "Statistical results of the mixed model during rewarming after cold-water immersion for finger skin temperature.",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_column",
+      "positions": [
+        5,
+        6
+      ],
+      "labels": [
+        "Finger 2 p-value",
+        "Finger 4 F"
+      ],
+      "start": 10,
+      "matched_cells": [
+        "0.34",
+        "0.14",
+        "0.19",
+        "1.28",
+        "1.50"
+      ],
+      "headers": [
+        "Parameter",
+        "Effects",
+        "d.f.",
+        "Finger 2 F",
+        "Finger 2 p-value",
+        "Finger 4 F",
+        "Finger 4 p-value"
+      ],
+      "cross_labels": [
+        "Maximum",
+        "Maximum",
+        "Maximum",
+        "Maximum",
+        "Maximum"
+      ],
+      "score": 74
+    },
+    "xml": "raw_sources/pmc_xml/PMC12400826.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400826/",
+    "rank": 13
+  },
+  {
+    "pmcid": "PMC11069131",
+    "title": "Early sleep intervention for improving infant sleep quality: a randomized controlled trial, preliminary result.",
+    "doi": "10.1186/s12887-024-04771-6",
+    "pmid": "38704536",
+    "priority": 91.5,
+    "detector": "binary_flip",
+    "review": "The cutoff of at most two awakenings gives .066 by Pearson and .080 by Fisher, compared with .006 printed. Check whether this column reports adjusted models.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC11069131",
+      "table": "Table 3",
+      "table_id": "Tab3",
+      "caption": "Outcomes of infant nighttime sleep quality assessed at 6-month age",
+      "rct": true,
+      "meta": false,
+      "detector": "binary_flip",
+      "row": 5,
+      "label": "Night awakening ≤ 2 times",
+      "arm_n": [
+        148,
+        158
+      ],
+      "arms": [
+        "Early Sleep Intervention group ( N = 148)",
+        "Usual care group ( N = 158)"
+      ],
+      "cells": [
+        "120 (81.1)",
+        "114 (72.2)"
+      ],
+      "reported_p": "0.006",
+      "reported_significant": true,
+      "computed_p": {
+        "fisher": 0.07952289205842625,
+        "pearson": 0.06574347986246039
+      },
+      "headers": [
+        "Outcomes",
+        "Early Sleep Intervention group ( N = 148)",
+        "Usual care group ( N = 158)",
+        "P value"
+      ],
+      "source_row": [
+        "Night awakening ≤ 2 times",
+        "120 (81.1)",
+        "114 (72.2)",
+        "0.006"
+      ],
+      "caution": [],
+      "footnote": "Data statistics are reported as Mean (SD) or n (%)",
+      "score": 73.44
+    },
+    "xml": "raw_sources/pmc_xml/PMC11069131.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11069131/",
+    "rank": 14
+  },
+  {
+    "pmcid": "PMC12606985",
+    "title": "Effectiveness of an exergame-based training program on physical and cognitive function in older adults with cognitive impairment: a randomized controlled trial in rural China.",
+    "doi": "10.1186/s12877-025-06341-6",
+    "pmid": "41219720",
+    "priority": 91,
+    "detector": "continuous_flip",
+    "review": "Table 1 explicitly names independent-samples t tests. Check whether years of smart device use was measured in fewer participants than the arm totals.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC12606985",
+      "table": "Table 1",
+      "table_id": "Tab1",
+      "caption": "Participant demographic and baseline characteristics",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 13,
+      "label": "Smart device use (years), mean (SD)",
+      "arm_n": [
+        113,
+        113
+      ],
+      "arms": [
+        "Intervention Group ( n = 113)",
+        "Control Group ( n = 113)"
+      ],
+      "cells": [
+        "5.96(1.544)",
+        "5.47(1.881)"
+      ],
+      "reported_p": "0.283",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 0.0334432850362978,
+        "student": 0.03340207543175991
+      },
+      "headers": [
+        "Characteristics (units)",
+        "Intervention Group ( n = 113)",
+        "Control Group ( n = 113)",
+        "P-value (t-test/chi-square)"
+      ],
+      "source_row": [
+        "Smart device use (years), mean (SD)",
+        "5.96(1.544)",
+        "5.47(1.881)",
+        "0.283"
+      ],
+      "caution": [],
+      "footnote": "Abbreviations: SD Standard DeviationP-values were derived from independent-samples t-test for continuous variables and chi-square test for categorical variables",
+      "score": 60.2
+    },
+    "xml": "raw_sources/pmc_xml/PMC12606985.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12606985/",
+    "rank": 15
+  },
+  {
+    "pmcid": "PMC12859885",
+    "title": "Esketamine as an opioid-sparing adjuvant for epidural labour analgesia: a randomised, double-blind trial evaluating postpartum depression.",
+    "doi": "10.1186/s12871-025-03590-1",
+    "pmid": "41462089",
+    "priority": 90.5,
+    "detector": "continuous_flip",
+    "review": "The esketamine labor analgesia table explicitly labels baseline pain as mean ± SD. A difference of 0.7 with the displayed small SDs is difficult to reconcile with p=.089. Check the dispersion label.",
+    "flag_count": 5,
+    "evidence": {
+      "pmcid": "PMC12859885",
+      "table": "Table 3",
+      "table_id": "Tab3",
+      "caption": "Secondary outcomes",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 11,
+      "label": "T0 (baseline)",
+      "arm_n": [
+        98,
+        99
+      ],
+      "arms": [
+        "Sufentanil ( n = 98)",
+        "Esketamine ( n = 99)"
+      ],
+      "cells": [
+        "7.8 ± 0.4",
+        "7.1 ± 0.3"
+      ],
+      "reported_p": "0.089",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 2.906778097497569e-30,
+        "student": 5.452742704606e-31
+      },
+      "headers": [
+        "",
+        "Sufentanil ( n = 98)",
+        "Esketamine ( n = 99)",
+        "P-value"
+      ],
+      "source_row": [
+        "T0 (baseline)",
+        "7.8 ± 0.4",
+        "7.1 ± 0.3",
+        "0.089"
+      ],
+      "caution": [],
+      "footnote": "Values are mean ± SD or n (%). Satisfaction score: 0-10 numerical rating scalea Pruritus: maternal report of itching requiring any interventionb Hypotension: SBP < 90 mmHg or < 80 % of baseline",
+      "score": 85
+    },
+    "xml": "raw_sources/pmc_xml/PMC12859885.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12859885/",
+    "rank": 16
+  },
+  {
+    "pmcid": "PMC13317300",
+    "title": "The effect of stress ball use on stress, sleep quality, and comfort in individuals receiving hemodialysis: a randomized controlled trial.",
+    "doi": "10.1186/s12906-026-05429-9",
+    "pmid": "42249385",
+    "priority": 90,
+    "detector": "continuous_flip",
+    "review": "The physical ease post-test row gives a test statistic of 0.652 and p=.517. Check these against the displayed means and SDs and the independent-test footnote.",
+    "flag_count": 5,
+    "evidence": {
+      "pmcid": "PMC13317300",
+      "table": "Table 4",
+      "table_id": "Tab4",
+      "caption": "Comparison of HDSC II total and subscale score averages of experimental and control groups (n = 57)",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 6,
+      "label": "Physical ease (post - test)",
+      "arm_n": [
+        28,
+        29
+      ],
+      "arms": [
+        "Experimental Group ( n = 28) Mean ± SD",
+        "Control Group ( n = 29) Mean ± SD"
+      ],
+      "cells": [
+        "18.18 ± 1.89",
+        "16.76 ± 2.86"
+      ],
+      "reported_p": "0.517",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 0.031200378667216474,
+        "student": 0.0317886492745359
+      },
+      "headers": [
+        "HDSC II",
+        "Experimental Group ( n = 28) Mean ± SD",
+        "Control Group ( n = 29) Mean ± SD",
+        "Test value",
+        "p",
+        "Cohen’s d"
+      ],
+      "source_row": [
+        "Physical ease (post - test)",
+        "18.18 ± 1.89",
+        "16.76 ± 2.86",
+        "0.652",
+        "0.517",
+        "-0.17"
+      ],
+      "caution": [],
+      "footnote": "Abbreviations: HDCS II Hemodialysis Comfort Scale Versiyon IIa Independent sample t test, b Dependent sample t testBold values indicate statistically significant results p < 0.05",
+      "score": 70.32
+    },
+    "xml": "raw_sources/pmc_xml/PMC13317300.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13317300/",
+    "rank": 17
+  },
+  {
+    "pmcid": "PMC6063252",
+    "title": "Effects of creative expression therapy for older adults with mild cognitive impairment at risk of Alzheimer's disease: a randomized controlled clinical trial.",
+    "doi": "10.2147/cia.s161861",
+    "pmid": "30087557",
+    "priority": 89.5,
+    "detector": "continuous_flip",
+    "review": "The MSQ row names SD and the table specifies an independent t-test. Check whether the displayed dispersions are standard errors.",
+    "flag_count": 2,
+    "evidence": {
+      "pmcid": "PMC6063252",
+      "table": "Table 1",
+      "table_id": "t1-cia-13-1313",
+      "caption": "Baseline demographic and neuropsychological evaluations of participants",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 18,
+      "label": "MSQ score, mean (SD)",
+      "arm_n": [
+        48,
+        45
+      ],
+      "arms": [
+        "CrExp group (n=48)",
+        "CG (n=45)"
+      ],
+      "cells": [
+        "48.13 (0.84)",
+        "47.26 (0.69)"
+      ],
+      "reported_p": "0.633",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 4.015155542456552e-07,
+        "student": 4.509236157681065e-07
+      },
+      "headers": [
+        "Characteristics",
+        "CrExp group (n=48)",
+        "CG (n=45)",
+        "P-value"
+      ],
+      "source_row": [
+        "MSQ score, mean (SD)",
+        "48.13 (0.84)",
+        "47.26 (0.69)",
+        "0.633"
+      ],
+      "caution": [],
+      "footnote": "Notes:aIndependent sample t-test.bFisher’s exact test.cChi-square test.Abbreviations: CG, control group; CrExp, creative expression; CVADL, Chinese Version of Activities of Daily Living; CVAVLT, Chinese Version of the Auditory Verbal Learning Test; CVCVFT, Chinese Version of the Category Verbal Fluency Test; DST, Digital Span Test; MoCA, Montreal Cognitive Assessment; MSQ, Memory Satisfaction Questionnaire; NCSE, Neurobehavioral Cognitive Status Examination; TMT-A, Trail Making Test A; TMT-B, Trail Making Test B.",
+      "score": 78
+    },
+    "xml": "raw_sources/pmc_xml/PMC6063252.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6063252/",
+    "rank": 18
+  },
+  {
+    "pmcid": "PMC12033272",
+    "title": "The efficiency of azelastine hydrochloride and fluticasone propionate nasal spray to improve PAP adherence in patients with obstructive sleep apnea.",
+    "doi": "10.1038/s41598-025-99548-x",
+    "pmid": "40287492",
+    "priority": 89,
+    "detector": "continuous_flip",
+    "review": "Total day usage differs by one day with narrow displayed SDs. Confirm the units and test used for this secondary CPAP outcome.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC12033272",
+      "table": "Table 4",
+      "table_id": "Tab4",
+      "caption": "Secondary outcome in CPAP device usage.",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 3,
+      "label": "Total day usage",
+      "arm_n": [
+        54,
+        53
+      ],
+      "arms": [
+        "Intervention ( N = 54)",
+        "Placebo ( N = 53)"
+      ],
+      "cells": [
+        "29.90 ± 1.05",
+        "30.90 ± 0.70"
+      ],
+      "reported_p": "0.43",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 8.916330931571888e-08,
+        "student": 7.552539975294487e-08
+      },
+      "headers": [
+        "Variables",
+        "Intervention ( N = 54)",
+        "Placebo ( N = 53)",
+        "P value"
+      ],
+      "source_row": [
+        "Total day usage",
+        "29.90 ± 1.05",
+        "30.90 ± 0.70",
+        "0.43"
+      ],
+      "caution": [
+        "median"
+      ],
+      "footnote": "Data shown as mean ± SD or median (interquartile range).Leakage = 95th percentile leakage, L/min = liter per minute, %day usage =, the percentage number of days the CPAP device was used, averagedailyusage (Hr) = the number of hours per day the device was used (hour/day).",
+      "score": 70
+    },
+    "xml": "raw_sources/pmc_xml/PMC12033272.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12033272/",
+    "rank": 19
+  },
+  {
+    "pmcid": "PMC13311215",
+    "title": "Effects of Positive Event Recording on Rehabilitation Outcomes in Elderly Patients with Coronary Heart Disease and Anxiety.",
+    "doi": "10.2147/cia.s590893",
+    "pmid": "42376182",
+    "priority": 88.5,
+    "detector": "continuous_flip",
+    "review": "The baseline total cholesterol row displays t=-1.42. Both t tests from the group sizes and SDs imply a considerably larger absolute statistic.",
+    "flag_count": 10,
+    "evidence": {
+      "pmcid": "PMC13311215",
+      "table": "Table 5",
+      "table_id": "t0005",
+      "caption": "Comparison of Anxiety, Psychological Capital, Treatment Adherence, and Clinical Indices Between Intervention and Control Groups Across Time Points (\\documentclass[12pt]{minimal} \\usepackage{wasysym} \\usepackage[substack]{amsmath} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage[mathscr]{eucal} \\usepackage{mathrsfs} \\DeclareFontFamily{T1}{linotext}{} \\DeclareFontShape{T1}{",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 31,
+      "label": "TC | Baseline",
+      "arm_n": [
+        120,
+        120
+      ],
+      "arms": [
+        "Intervention (n=120)",
+        "Control (n=120)"
+      ],
+      "cells": [
+        "4.2±0.8",
+        "4.6±0.7"
+      ],
+      "reported_p": "0.159",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 5.217268384992453e-05,
+        "student": 5.1889464284627485e-05
+      },
+      "headers": [
+        "Item",
+        "Item",
+        "Intervention (n=120)",
+        "Control (n=120)",
+        "t",
+        "p"
+      ],
+      "source_row": [
+        "TC",
+        "Baseline",
+        "4.2±0.8",
+        "4.6±0.7",
+        "-1.42",
+        "0.159"
+      ],
+      "caution": [],
+      "footnote": "Note: *p<0.05; **p<0.01.Abbreviations: SBP, Systolic Blood Pressure; DBP, Diastolic Blood Pressure; TC, Total Cholesterol; TG, Triglycerides; HDL-C, High-Density Lipoprotein Cholesterol; LDL-C, Low-Density Lipoprotein Cholesterol; LVEF, Left Ventricular Ejection Fraction.",
+      "score": 85
+    },
+    "xml": "raw_sources/pmc_xml/PMC13311215.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13311215/",
+    "rank": 20
+  },
+  {
+    "pmcid": "PMC12538000",
+    "title": "Effects of Dexmedetomidine Nasal Sprays on Postoperative Sleep Quality in Patients Who Underwent Laparoscopic Gynaecological Surgery: A Single-Centre, Double-Blind, Randomized Controlled Study.",
+    "doi": "10.2147/dddt.s545452",
+    "pmid": "41127370",
+    "priority": 87.5,
+    "detector": "continuous_flip",
+    "review": "The table states mean ± SD and independent t-test. Age, weight and BMI have unusually small dispersions. Verify whether standard errors were labeled as SDs.",
+    "flag_count": 4,
+    "evidence": {
+      "pmcid": "PMC12538000",
+      "table": "Table 1",
+      "table_id": "t0001",
+      "caption": "Clinical Characteristic of Patients in Control Group and Dex Group",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 1,
+      "label": "Age (y)",
+      "arm_n": [
+        72,
+        72
+      ],
+      "arms": [
+        "Control Group (n=72)",
+        "Dex Group (n=72)"
+      ],
+      "cells": [
+        "33.4±0.7",
+        "33.8±0.8"
+      ],
+      "reported_p": "0.711",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 0.0017408552729407567,
+        "student": 0.0017347569617932716
+      },
+      "headers": [
+        "",
+        "Control Group (n=72)",
+        "Dex Group (n=72)",
+        "P"
+      ],
+      "source_row": [
+        "Age (y)",
+        "33.4±0.7",
+        "33.8±0.8",
+        "0.711"
+      ],
+      "caution": [],
+      "footnote": "Notes: Variables were presented as mean ± SD or number of patients (n). P < 0.05 indicates statistically significant difference. The independent sample t-test was used to compare age, body weight, PAQI and BMI, and the χ2 test was used to compare ASA class and surgical complexity.Abbreviations: ASA, American Society of Anesthesiology; BMI, body mass index; PSQI, Pittsburgh Sleep Quality Index.",
+      "score": 85
+    },
+    "xml": "raw_sources/pmc_xml/PMC12538000.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12538000/",
+    "rank": 21
+  },
+  {
+    "pmcid": "PMC12878536",
+    "title": "Effect of Crisis Counselling on the Anxiety of Women With an Unplanned Pregnancy.",
+    "doi": "10.1155/jp/6682179",
+    "pmid": "41658972",
+    "priority": 87,
+    "detector": "continuous_flip",
+    "review": "The trait anxiety postintervention comparison crosses .05 under both t tests. Check the choice of test and whether the analysis used imputed data.",
+    "flag_count": 2,
+    "evidence": {
+      "pmcid": "PMC12878536",
+      "table": "Table 6",
+      "table_id": "tbl-0006",
+      "caption": "Anxiety score of state and trait of the studied samples (with the intention-to-treat approach).",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 8,
+      "label": "Postintervention",
+      "arm_n": [
+        25,
+        27
+      ],
+      "arms": [
+        "Intervention ( n = 25)",
+        "Control ( n = 27)"
+      ],
+      "cells": [
+        "44.48 (5.463)",
+        "46.86 (5.09)"
+      ],
+      "reported_p": "0.032",
+      "reported_significant": true,
+      "computed_p": {
+        "welch": 0.11125580001996478,
+        "student": 0.1101540155536448
+      },
+      "headers": [
+        "Variable",
+        "Intervention ( n = 25)",
+        "Control ( n = 27)",
+        "p"
+      ],
+      "source_row": [
+        "Postintervention",
+        "44.48 (5.463)",
+        "46.86 (5.09)",
+        "0.032"
+      ],
+      "caution": [
+        "Wilcoxon"
+      ],
+      "footnote": "∗ Mean (standard deviation), t-test. ∗∗Wilcoxon signed test.",
+      "score": 52.91
+    },
+    "xml": "raw_sources/pmc_xml/PMC12878536.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12878536/",
+    "rank": 22
+  },
+  {
+    "pmcid": "PMC12708182",
+    "title": "Dexmedetomidine versus ketamine for preemptive caudal analgesia in single-level lumbar laminectomy: A randomized controlled trial.",
+    "doi": "10.1097/md.0000000000045740",
+    "pmid": "41398768",
+    "priority": 86,
+    "detector": "continuous_flip",
+    "review": "The BMI summaries differ substantially relative to the stated SDs. This ketamine trial concerns anesthesia, so relevance to psychiatric treatment is indirect.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC12708182",
+      "table": "Table 1",
+      "table_id": "T1",
+      "caption": "Cases characteristics, and time of anesthesia of the groups under investigation.",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 4,
+      "label": "BMI (kg/m)",
+      "arm_n": [
+        30,
+        30
+      ],
+      "arms": [
+        "Dexmedetomidine (n = 30)",
+        "Ketamine (n = 30)"
+      ],
+      "cells": [
+        "32.2 ± 1.30",
+        "35.26 ± 3.31"
+      ],
+      "reported_p": ".53",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 3.2829977942803506e-05,
+        "student": 1.571265006957995e-05
+      },
+      "headers": [
+        "",
+        "",
+        "",
+        "Dexmedetomidine (n = 30)",
+        "Ketamine (n = 30)",
+        "P value"
+      ],
+      "source_row": [
+        "BMI (kg/m)",
+        "",
+        "",
+        "32.2 ± 1.30",
+        "35.26 ± 3.31",
+        ".53"
+      ],
+      "caution": [],
+      "footnote": "ASA = American Society of Anesthesiologists, BMI = body mass index.",
+      "score": 78
+    },
+    "xml": "raw_sources/pmc_xml/PMC12708182.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12708182/",
+    "rank": 23
+  },
+  {
+    "pmcid": "PMC13065569",
+    "title": "Melatonin effects on the left ventricular function in neonates with persistent pulmonary hypertension.",
+    "doi": "10.1007/s00431-026-06864-z",
+    "pmid": "41954764",
+    "priority": 85,
+    "detector": "duplicate_column",
+    "review": "Five laboratory mean and SD pairs are identical across the two arms. This is a neonatal melatonin study outside insomnia treatment.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC13065569",
+      "table": "Table 2",
+      "table_id": "Tab2",
+      "caption": "Clinical and laboratory metrics on admission",
+      "rct": true,
+      "meta": false,
+      "detector": "duplicate_column",
+      "positions": [
+        2,
+        3
+      ],
+      "labels": [
+        "Melatonin group ( n = 40)",
+        "Control group ( n = 40)"
+      ],
+      "start": 18,
+      "matched_cells": [
+        "31.70±6.43",
+        "30.63±6.24",
+        "3.14±0.19",
+        "139.3±6.63",
+        "4.46±0.94"
+      ],
+      "headers": [
+        "",
+        "Melatonin group ( n = 40)",
+        "Control group ( n = 40)",
+        "P"
+      ],
+      "cross_labels": [
+        "Alanine aminotransferase (ALT) (U/L)",
+        "Aspartate aminotransferase (AST) (U/L)",
+        "Albumin (g/dL)",
+        "Serum sodium (mEq/L)",
+        "Serum potassium (mEq/L)"
+      ],
+      "score": 74
+    },
+    "xml": "raw_sources/pmc_xml/PMC13065569.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13065569/",
+    "rank": 24
+  },
+  {
+    "pmcid": "PMC11566913",
+    "title": "The altered hypothalamic network functional connectivity in chronic insomnia disorder and regulation effect of acupuncture: a randomized controlled neuroimaging study.",
+    "doi": "10.1186/s12906-024-04703-y",
+    "pmid": "39543627",
+    "priority": 84.5,
+    "detector": "continuous_flip",
+    "review": "The SDS and PSQI baseline rows print the same test statistic and p-value. The SDS summaries suggest a much larger difference. Check the meaning of parentheses and the chosen test.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC11566913",
+      "table": "Table 2",
+      "table_id": "Tab2",
+      "caption": "Demographic and clinical traits of CID patients receiving RA or SA treatment in the longitudinal experiment",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 8,
+      "label": "SDS_baseline",
+      "arm_n": [
+        18,
+        19
+      ],
+      "arms": [
+        "RA ( n = 18)",
+        "SA ( n = 19)"
+      ],
+      "cells": [
+        "45.00(10.5)",
+        "28.35(8.00)"
+      ],
+      "reported_p": "0.32",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 6.270035201554024e-06,
+        "student": 4.1792775649172624e-06
+      },
+      "headers": [
+        "Characteristic",
+        "RA ( n = 18)",
+        "SA ( n = 19)",
+        "F/T/X2",
+        "P value"
+      ],
+      "source_row": [
+        "SDS_baseline",
+        "45.00(10.5)",
+        "28.35(8.00)",
+        "1.01",
+        "0.32"
+      ],
+      "caution": [],
+      "footnote": "Abbreviations: CID, chronic insomnia disorder; F, female; GSRS, Gastrointestinal Symptom Rating Scale; M, male; PSQI, Pittsburgh Sleep Quality Index; RA: real acupuncture; SA: sham acupuncture; SAS, Self-Rating Anxiety Scale; SDS, Self-Rating Depression Scale",
+      "score": 78
+    },
+    "xml": "raw_sources/pmc_xml/PMC11566913.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11566913/",
+    "rank": 25
+  },
+  {
+    "pmcid": "PMC12255002",
+    "title": "Esketamine prevents carboprost-induced adverse reactions during cesarean section under combined spinal-epidural anesthesia: a double-blind, randomized trial.",
+    "doi": "10.1186/s12871-025-03173-0",
+    "pmid": "40652217",
+    "priority": 83.5,
+    "detector": "binary_flip",
+    "review": "Flushed face after carboprost in this esketamine study has 13/41 versus 3/40 with printed p=.06. Check for a decimal-place error or multiple-comparison adjustment.",
+    "flag_count": 2,
+    "evidence": {
+      "pmcid": "PMC12255002",
+      "table": "Table 2",
+      "table_id": "Tab2",
+      "caption": "Incidence of carboprost-related adverse reactions",
+      "rct": true,
+      "meta": false,
+      "detector": "binary_flip",
+      "row": 4,
+      "label": "Flushed face, n (%)",
+      "arm_n": [
+        41,
+        40
+      ],
+      "arms": [
+        "Group C ( n =41)",
+        "Group E ( n =40)"
+      ],
+      "cells": [
+        "13 (31.7%)",
+        "3 (7.5%)"
+      ],
+      "reported_p": "0.06",
+      "reported_significant": false,
+      "computed_p": {
+        "fisher": 0.010514645929075719,
+        "pearson": 0.006221683156355587
+      },
+      "headers": [
+        "",
+        "Group C ( n =41)",
+        "Group E ( n =40)",
+        "P value"
+      ],
+      "source_row": [
+        "Flushed face, n (%)",
+        "13 (31.7%)",
+        "3 (7.5%)",
+        "0.06"
+      ],
+      "caution": [],
+      "footnote": "",
+      "score": 65.32
+    },
+    "xml": "raw_sources/pmc_xml/PMC12255002.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12255002/",
+    "rank": 26
+  },
+  {
+    "pmcid": "PMC12016248",
+    "title": "Hippocampal connectivity changes after traumatic memory reactivation with propranolol for posttraumatic stress disorder: a randomized fMRI study.",
+    "doi": "10.1080/20008066.2025.2466886",
+    "pmid": "40261001",
+    "priority": 82.5,
+    "detector": "continuous_flip",
+    "review": "The table names independent t tests and SDs, but the pretreatment PCL-S comparison differs materially. Several entries could be standard errors.",
+    "flag_count": 4,
+    "evidence": {
+      "pmcid": "PMC12016248",
+      "table": "Table 1.",
+      "table_id": "T0001",
+      "caption": "Demographic and clinical characteristics.",
+      "rct": true,
+      "meta": false,
+      "detector": "continuous_flip",
+      "row": 6,
+      "label": "Pretreatment: PCL-S score Mean (SD)",
+      "arm_n": [
+        16,
+        14
+      ],
+      "arms": [
+        "Memory reactivation + Propranolol ( n = 16)",
+        "Memory reactivation + Placebo ( n = 14)"
+      ],
+      "cells": [
+        "66.0 (2.8)",
+        "62.3 (2.4)"
+      ],
+      "reported_p": ".332",
+      "reported_significant": false,
+      "computed_p": {
+        "welch": 0.0005535959935463541,
+        "student": 0.0006171899080169146
+      },
+      "headers": [
+        "",
+        "Total ( n = 30)",
+        "Memory reactivation + Propranolol ( n = 16)",
+        "Memory reactivation + Placebo ( n = 14)",
+        "p-value"
+      ],
+      "source_row": [
+        "Pretreatment: PCL-S score Mean (SD)",
+        "64.3 (1.98)",
+        "66.0 (2.8)",
+        "62.3 (2.4)",
+        ".332"
+      ],
+      "caution": [],
+      "footnote": "Note. The data include the no. of events (%) or mean (SD). aGroup comparison calculated by the chi-squared test or the independent t-test. PCL: Posttraumatic Stress Disorder Checklist Scale. BDI: Beck’s Depression Inventory.M = mean; SD = standard deviation; n = number.",
+      "score": 78
+    },
+    "xml": "raw_sources/pmc_xml/PMC12016248.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12016248/",
+    "rank": 27
+  },
+  {
+    "pmcid": "PMC13724946",
+    "title": "Global Postural Reeducation in Mild Alzheimer's Disease: A Secondary Analysis of an RCT.",
+    "doi": "10.1177/15333175261489372",
+    "pmid": "42758469",
+    "priority": 81,
+    "detector": "baseline_stouffer",
+    "review": "Baseline imbalance is real in the displayed subset. Fourteen control participants were lost after randomization and none in the intervention arm. The per-protocol comparison cannot establish a randomization defect.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC13724946",
+      "table": "Table 1.",
+      "table_id": "table1-15333175261489372",
+      "caption": "Baseline Demographic and Clinical Characteristics of Participants",
+      "rct": true,
+      "meta": false,
+      "detector": "baseline_stouffer",
+      "arms": [
+        "GPR (n = 36)",
+        "Control (n = 22)"
+      ],
+      "arm_n": [
+        36,
+        22
+      ],
+      "z": -6.287377210362687,
+      "p": 3.2287420103244314e-10,
+      "direction": "imbalanced",
+      "variables": {
+        "Age (years), mean ± SD": {
+          "row": 1,
+          "cells": [
+            "76.42 ± 5.21",
+            "79.95 ± 4.21"
+          ],
+          "p": 0.006678707744068577
+        },
+        "GDS baseline, mean ± SD": {
+          "row": 9,
+          "cells": [
+            "6.06 ± 1.88",
+            "7.77 ± 3.01"
+          ],
+          "p": 0.022846699903013388
+        },
+        "NPI baseline, mean ± SD": {
+          "row": 10,
+          "cells": [
+            "15.78 ± 2.32",
+            "17.36 ± 4.77"
+          ],
+          "p": 0.15789392806154026
+        },
+        "MMSE baseline, mean ± SD": {
+          "row": 11,
+          "cells": [
+            "23.47 ± 1.46",
+            "20.64 ± 2.63"
+          ],
+          "p": 7.068751799078209e-05
+        },
+        "Barthel Index baseline, mean ± SD": {
+          "row": 12,
+          "cells": [
+            "93.61 ± 8.07",
+            "70.45 ± 22.83"
+          ],
+          "p": 0.00011631292409319837
+        },
+        "POMA baseline, mean ± SD": {
+          "row": 13,
+          "cells": [
+            "11.03 ± 1.36",
+            "8.73 ± 3.54"
+          ],
+          "p": 0.0073642046810248754
+        }
+      },
+      "winsorized_p": 9.595794776682377e-08,
+      "score": 75.49
+    },
+    "xml": "raw_sources/pmc_xml/PMC13724946.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13724946/",
+    "rank": 28
+  },
+  {
+    "pmcid": "PMC12263138",
+    "title": "A Meta-Analysis of the Relationship between Stroke and Alzheimer's Disease: Therapeutic and Prognostic Implications.",
+    "doi": "10.1159/000546395",
+    "pmid": "40472826",
+    "priority": 78,
+    "detector": "duplicate_row",
+    "review": "Six matching fields for sex and age strata include effect and interval values. Confirm whether the same contributing study supports both strata.",
+    "flag_count": 4,
+    "evidence": {
+      "pmcid": "PMC12263138",
+      "table": "Table 5.",
+      "table_id": "T5",
+      "caption": "Effects of sex, age, and region in different types of stroke (IS, HS, and MI)",
+      "rct": false,
+      "meta": true,
+      "detector": "duplicate_row",
+      "positions": [
+        24,
+        25
+      ],
+      "labels": [
+        "Sex",
+        "Age"
+      ],
+      "start": 3,
+      "matched_cells": [
+        "1",
+        "0.84",
+        "0.28",
+        "0.08",
+        "0.288",
+        "1.387"
+      ],
+      "headers": [
+        "Moderator",
+        "Statics for each study variable",
+        "Statics for each study k",
+        "Statics for each study LogOR",
+        "Statics for each study Se",
+        "Statics for each study Ve",
+        "Statics for each study LLIC",
+        "Statics for each study ULIC",
+        "Statics for each study Z",
+        "Statics for each study p value",
+        "Statics for each study Qb"
+      ],
+      "cross_labels": [
+        "Statics for each study k",
+        "Statics for each study LogOR",
+        "Statics for each study Se",
+        "Statics for each study Ve",
+        "Statics for each study LLIC",
+        "Statics for each study ULIC"
+      ],
+      "score": 72
+    },
+    "xml": "raw_sources/pmc_xml/PMC12263138.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12263138/",
+    "rank": 29
+  },
+  {
+    "pmcid": "PMC13499622",
+    "title": "Targeting Side Effects Associated with Androgen Deprivation Therapy Using Melatonin: A Randomized Trial on Hot Flashes and Sexual Health in Prostate Cancer Patients.",
+    "doi": "10.31557/apjcp.2026.27.2.453",
+    "pmid": "41660902",
+    "priority": 76,
+    "detector": "binary_flip",
+    "review": "Both tests cross .05 for daytime drowsiness. Sparse events make the result sensitive to the chosen exact test and continuity correction.",
+    "flag_count": 1,
+    "evidence": {
+      "pmcid": "PMC13499622",
+      "table": "Table 4",
+      "table_id": "T4",
+      "caption": "Adverse Drug Reactions in Enrolled Patients based on Common Terminology Criteria for Adverse Events (CTCAE) Version 5.0. During the study, grades 4 and 5 reactions were not reported.",
+      "rct": true,
+      "meta": false,
+      "detector": "binary_flip",
+      "row": 9,
+      "label": "Daytime drowsiness",
+      "arm_n": [
+        19,
+        22
+      ],
+      "arms": [
+        "Intervention group (N = 19) N(%)",
+        "Placebo group (N = 22) N(%)"
+      ],
+      "cells": [
+        "4 (21%)",
+        "0"
+      ],
+      "reported_p": "0.08",
+      "reported_significant": false,
+      "computed_p": {
+        "fisher": 0.038273921200750474,
+        "pearson": 0.023484720704395615
+      },
+      "headers": [
+        "Adverse drug reactions",
+        "Intervention group (N = 19) N(%)",
+        "Placebo group (N = 22) N(%)",
+        "P-value"
+      ],
+      "source_row": [
+        "Daytime drowsiness",
+        "4 (21%)",
+        "0",
+        "0.08"
+      ],
+      "caution": [],
+      "footnote": "",
+      "score": 60.52
+    },
+    "xml": "raw_sources/pmc_xml/PMC13499622.xml",
+    "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13499622/",
+    "rank": 30
+  }
+]

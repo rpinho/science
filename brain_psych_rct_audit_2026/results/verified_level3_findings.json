@@ -1,0 +1,607 @@
+[
+  {
+    "rank": 1,
+    "pmcid": "PMC11069131",
+    "doi": "10.1186/s12887-024-04771-6",
+    "pmid": "38704536",
+    "journal": "BMC Pediatrics",
+    "title": "Early sleep intervention for improving infant sleep quality: a randomized controlled trial, preliminary result",
+    "year": 2024,
+    "first_author": "Sinthong",
+    "domain": "Sleep (Infant RCT)",
+    "error_class": "Unadjusted 2x2 significance threshold discrepancy in outcome table",
+    "corresponding_author": "Dussadee Ngernlangtawee",
+    "corresponding_email": "dussadee.n@nmu.ac.th",
+    "email_source": "PMC XML",
+    "raw_table": "Table 3 (Tab3)",
+    "arm_n": [
+      148,
+      158
+    ],
+    "raw_row": [
+      "Night awakening \u2264 2 times",
+      "120 (81.1)",
+      "114 (72.2)",
+      "0.006"
+    ],
+    "reported_p": 0.006,
+    "recomputed": {
+      "table_2x2": [
+        [
+          120,
+          28
+        ],
+        [
+          114,
+          44
+        ]
+      ],
+      "pearson_chi2": 3.3862,
+      "pearson_p": 0.06574347986246039,
+      "yates_chi2": 2.9081,
+      "yates_p": 0.08813313533775276,
+      "fisher_p": 0.07952289205842625,
+      "odds_ratio": 1.6541
+    },
+    "summary": "Night awakening <= 2 times (120/148 vs 114/158) is printed as P = 0.006 in Table 3, whereas recomputed unadjusted tests give Pearson chi2 = 3.3862 (p = 0.0657), Yates chi2 = 2.9081 (p = 0.0881), and Fisher exact p = 0.0795."
+  },
+  {
+    "rank": 2,
+    "pmcid": "PMC12255002",
+    "doi": "10.1186/s12871-025-03173-0",
+    "pmid": "40652217",
+    "journal": "BMC Anesthesiology",
+    "title": "Esketamine prevents carboprost-induced adverse reactions during cesarean section under combined spinal-epidural anesthesia: a double-blind, randomized trial",
+    "year": 2025,
+    "first_author": "Zhou",
+    "domain": "Esketamine (Double-Blind RCT)",
+    "error_class": "Secondary adverse-reaction 2x2 table discrepancy conflicting with abstract",
+    "corresponding_author": "Guangfen Zhang; Yue Tian",
+    "corresponding_email": "wfzhgf87@126.com; tianyue_sj@163.com",
+    "email_source": "PMC XML",
+    "raw_table": "Table 2 (Tab2)",
+    "arm_n": [
+      41,
+      40
+    ],
+    "raw_row": [
+      "Flushed face, n (%)",
+      "13 (31.7%)",
+      "3 (7.5%)",
+      "0.06"
+    ],
+    "reported_p": 0.06,
+    "recomputed": {
+      "table_2x2": [
+        [
+          13,
+          28
+        ],
+        [
+          3,
+          37
+        ]
+      ],
+      "pearson_chi2": 7.4849,
+      "pearson_p": 0.006221683156355587,
+      "yates_chi2": 6.0357,
+      "yates_p": 0.014019472841252337,
+      "fisher_p": 0.010514645929075719,
+      "odds_ratio": 5.7262
+    },
+    "summary": "Flushed face (13/41 vs 3/40) is printed as P = 0.06 in Table 2, whereas recomputed tests give Pearson chi2 = 7.4849 (p = 0.0062), Yates chi2 = 6.0357 (p = 0.0140), and Fisher exact p = 0.0105."
+  },
+  {
+    "rank": 3,
+    "pmcid": "PMC13311215",
+    "doi": "10.2147/CIA.S590893",
+    "pmid": "42376182",
+    "journal": "Clinical Interventions in Aging",
+    "title": "Effects of Positive Event Recording on Rehabilitation Outcomes in Elderly Patients with Coronary Heart Disease and Anxiety",
+    "year": 2026,
+    "first_author": "Yuan",
+    "domain": "Anxiety & CHD (RCT completer analysis, N=240 of 309 randomized)",
+    "error_class": "Incompatible ANOVA F/P pairings (under assumed df) and 8 rounding-robust summary-stat crossings",
+    "corresponding_author": "Qing Wu; Yuan Xue",
+    "corresponding_email": "qwu@suda.edu.cn; xueyuan80@126.com",
+    "email_source": "PMC XML",
+    "raw_table": "Table 5 (t0005)",
+    "arm_n": [
+      120,
+      120
+    ],
+    "recomputed": {
+      "SBP_3_months_after_post-discharge": {
+        "raw_row": [
+          "",
+          "3 months after post-discharge",
+          "134.8\u00b113.1",
+          "138.8\u00b111.2",
+          "\u22121.96",
+          "0.052"
+        ],
+        "reported_t": -1.96,
+        "reported_p": 0.052,
+        "worst_case_rounding_p": 0.014281312807067091,
+        "student_t": -2.5424,
+        "student_df": 238,
+        "student_p": 0.011645910968322978,
+        "welch_t": -2.5424,
+        "welch_df": 232.39,
+        "welch_p": 0.011661424473380906
+      },
+      "SBP_6_months_after_post-discharge": {
+        "raw_row": [
+          "",
+          "6 months after post-discharge",
+          "131.4\u00b117.1",
+          "138.9\u00b119.0",
+          "\u22121.85",
+          "0.069"
+        ],
+        "reported_t": -1.85,
+        "reported_p": 0.069,
+        "worst_case_rounding_p": 0.0017698529768635407,
+        "student_t": -3.2141,
+        "student_df": 238,
+        "student_p": 0.0014896612090924228,
+        "welch_t": -3.2141,
+        "welch_df": 235.41,
+        "welch_p": 0.0014917325410977913
+      },
+      "SBP_Group_main_effects": {
+        "raw_cell": "F=23.435, P=0.165",
+        "reported_F": 23.435,
+        "reported_p": 0.165,
+        "assumed_df": [
+          1,
+          238
+        ],
+        "exact_p_assumed_df": 2.32572026183184e-06,
+        "exact_p_lower_bound_df1_238": 2.32572026183184e-06
+      },
+      "SBP_Time_main_effects": {
+        "raw_cell": "F=119.458, P=0.307",
+        "reported_F": 119.458,
+        "reported_p": 0.307,
+        "assumed_df": [
+          2,
+          476
+        ],
+        "exact_p_assumed_df": 9.07320556207646e-43,
+        "exact_p_lower_bound_df1_238": 8.443969862379179e-23
+      },
+      "SBP_Interaction_effects": {
+        "raw_cell": "F=65.328, P=0.081",
+        "reported_F": 65.328,
+        "reported_p": 0.081,
+        "assumed_df": [
+          2,
+          476
+        ],
+        "exact_p_assumed_df": 8.514132443451888e-26,
+        "exact_p_lower_bound_df1_238": 3.201185523092004e-14
+      },
+      "TC_Baseline": {
+        "raw_row": [
+          "TC",
+          "Baseline",
+          "4.2\u00b10.8",
+          "4.6\u00b10.7",
+          "\u22121.42",
+          "0.159"
+        ],
+        "reported_t": -1.42,
+        "reported_p": 0.159,
+        "worst_case_rounding_p": 0.00409786898209332,
+        "student_t": -4.122,
+        "student_df": 238,
+        "student_p": 5.1889464284627485e-05,
+        "welch_t": -4.122,
+        "welch_df": 233.88,
+        "welch_p": 5.217268384992453e-05
+      },
+      "TC_3_months_after_post-discharge": {
+        "raw_row": [
+          "",
+          "3 months after post-discharge",
+          "3.9\u00b10.8",
+          "4.2\u00b10.6",
+          "\u22122.06",
+          "0.062"
+        ],
+        "reported_t": -2.06,
+        "reported_p": 0.062,
+        "worst_case_rounding_p": 0.041785435911761086,
+        "student_t": -3.2863,
+        "student_df": 238,
+        "student_p": 0.0011681566262460347,
+        "welch_t": -3.2863,
+        "welch_df": 220.7,
+        "welch_p": 0.0011807048729493039
+      },
+      "HDL_3_months_after_post-discharge": {
+        "raw_row": [
+          "",
+          "3 months after post-discharge",
+          "1.4\u00b10.4",
+          "1.1\u00b10.3",
+          "\u22121.92",
+          "0.058"
+        ],
+        "reported_t": -1.92,
+        "reported_p": 0.058,
+        "worst_case_rounding_p": 0.00015821190952822615,
+        "student_t": 6.5727,
+        "student_df": 238,
+        "student_p": 3.092708273764934e-10,
+        "welch_t": 6.5727,
+        "welch_df": 220.7,
+        "welch_p": 3.5142508460678385e-10
+      },
+      "LDL_Baseline": {
+        "raw_row": [
+          "LDL",
+          "Baseline",
+          "2.6\u00b10.6",
+          "3.1\u00b10.6",
+          "\u22121.66",
+          "0.103"
+        ],
+        "reported_t": -1.66,
+        "reported_p": 0.103,
+        "worst_case_rounding_p": 3.261022436060706e-06,
+        "student_t": -6.455,
+        "student_df": 238,
+        "student_p": 6.015162828079101e-10,
+        "welch_t": -6.455,
+        "welch_df": 238.0,
+        "welch_p": 6.015162828079101e-10
+      },
+      "LDL_3_months_after_post-discharge": {
+        "raw_row": [
+          "",
+          "3 months after post-discharge",
+          "2.3\u00b10.6",
+          "2.7\u00b11.0",
+          "\u22121.69",
+          "0.096"
+        ],
+        "reported_t": -1.69,
+        "reported_p": 0.096,
+        "worst_case_rounding_p": 0.008423611569773183,
+        "student_t": -3.7573,
+        "student_df": 238,
+        "student_p": 0.000216042640400721,
+        "welch_t": -3.7573,
+        "welch_df": 194.85,
+        "welch_p": 0.0002267988905059426
+      },
+      "LVEF_Baseline": {
+        "raw_row": [
+          "LVEF",
+          "Baseline",
+          "61.7\u00b17.1",
+          "59.4\u00b14.3",
+          "1.60",
+          "0.117"
+        ],
+        "reported_t": 1.6,
+        "reported_p": 0.117,
+        "worst_case_rounding_p": 0.00442396759070529,
+        "student_t": 3.0354,
+        "student_df": 238,
+        "student_p": 0.0026695618760804816,
+        "welch_t": 3.0354,
+        "welch_df": 195.94,
+        "welch_p": 0.002728836786525148
+      }
+    },
+    "summary": "In Table 5 (n=120 vs n=120 completers), three SBP ANOVA F/P pairings are incompatible under assumed df and lower-bound df=(1, 238): Group F=23.435 (printed P=0.165 vs p=2.33e-06), Time F=119.458 (printed P=0.307 vs p=9.07e-43, lower-bound p=8.44e-23), Interaction F=65.328 (printed P=0.081 vs p=8.51e-26, lower-bound p=3.20e-14); 8 rounding-robust summary-stat t-test rows also cross p=0.05."
+  },
+  {
+    "rank": 4,
+    "pmcid": "PMC12459471",
+    "doi": "10.1097/MD.0000000000044257",
+    "pmid": "40988272",
+    "journal": "Medicine",
+    "title": "Effect of acupuncture on vascular cognitive impairment (VCI): A randomized controlled trial",
+    "year": 2025,
+    "first_author": "Bai",
+    "domain": "Vascular Cognitive Impairment (RCT, N=97)",
+    "error_class": "Printed t-statistics incompatible with reported non-significant P-values across Table 1 and Table 2",
+    "corresponding_author": "Hong-Liang Cheng",
+    "corresponding_email": "chenghl19750817@163.com",
+    "email_source": "PMC XML",
+    "raw_table": "Table 1 (T1) & Table 2 (T2)",
+    "arm_n": [
+      48,
+      49
+    ],
+    "recomputed": {
+      "Age": {
+        "raw_row": [
+          "Age (yr)",
+          "67.08 \u00b1 4.59",
+          "63.27 \u00b1 5.09",
+          "3.876",
+          ".350"
+        ],
+        "reported_t": 3.876,
+        "reported_p": 0.35,
+        "p_from_printed_t_df95": 0.00019535936384877412,
+        "student_t": 3.869,
+        "student_df": 95,
+        "student_p": 0.0002002645601573794,
+        "welch_t": 3.8732,
+        "welch_df": 94.36,
+        "welch_p": 0.00019808002396321892
+      },
+      "Course_of_disease": {
+        "raw_row": [
+          "Course of disease (mo)",
+          "6.31 \u00b1 3.40",
+          "4.65 \u00b1 2.53",
+          "2.730",
+          ".143"
+        ],
+        "reported_t": 2.73,
+        "reported_p": 0.143,
+        "p_from_printed_t_df95": 0.007548530075815178,
+        "student_t": 2.7318,
+        "student_df": 95,
+        "student_p": 0.007510390504246331,
+        "welch_t": 2.7236,
+        "welch_df": 86.81,
+        "welch_p": 0.0078052493614703365
+      },
+      "Baseline_MMSE_Table2": {
+        "raw_cells": {
+          "intervention": "20.29 \u00b1 2.43",
+          "control": "21.90 \u00b1 2.09",
+          "t": "-3.488",
+          "p": ".226"
+        },
+        "reported_t": -3.488,
+        "reported_p": 0.226,
+        "p_from_printed_t_df95": 0.0007390639740673465,
+        "student_t": -3.5008,
+        "student_df": 95,
+        "student_p": 0.0007083530479112563,
+        "welch_t": -3.4953,
+        "welch_df": 92.33,
+        "welch_p": 0.0007294479689342249
+      }
+    },
+    "summary": "In Tables 1 and 2 (n=48 vs n=49, df=95), printed t-statistics match displayed means/SDs closely but are paired with incompatible non-significant P-values: Baseline MMSE (Table 2: t=-3.488, printed P=0.226 vs exact p=0.000739), Age (Table 1: t=3.876, printed P=0.35 vs exact p=0.000195), and Course of disease (Table 1: t=2.73, printed P=0.143 vs exact p=0.00755)."
+  },
+  {
+    "rank": 5,
+    "pmcid": "PMC13440496",
+    "doi": "10.1002/alz.71707",
+    "pmid": "42555286",
+    "journal": "Alzheimer's & Dementia",
+    "title": "Cognitive training and promoting a healthy lifestyle in isolated REM sleep behavior disorder: The randomized controlled trial CogTrAiL\u2010RBD",
+    "year": 2026,
+    "first_author": "Ophey",
+    "domain": "iRBD Cognitive Training (RCT, N=82)",
+    "error_class": "Identical 6-month and 6-week intervention column across 12 of 13 outcomes (24 identical cells)",
+    "corresponding_author": "Anja Ophey; Elke Kalbe",
+    "corresponding_email": "anja.ophey@uk-koeln.de; elke.kalbe@uk-koeln.de",
+    "email_source": "PMC XML",
+    "raw_table": "Table 2 (alz71707-tbl-0002)",
+    "recomputed": {
+      "total_outcomes": 13,
+      "duplicated_outcomes": 12,
+      "duplicated_cells": 24,
+      "non_duplicated_outcome": "MDS\u2010UPDRS\u2010III total score",
+      "prose_t2_primary_est": "0.294",
+      "prose_t2_primary_se": "0.051",
+      "table_t2_primary_est": "0.342",
+      "table_t2_primary_se": "(0.05)",
+      "duplicated_rows": [
+        {
+          "outcome": "Executive functions",
+          "INT_t1_t0_est": "0.342",
+          "INT_t2_t0_est": "0.342",
+          "INT_t1_t0_se": "(0.05)",
+          "INT_t2_t0_se": "(0.05)",
+          "d_t1_t0": "0.500",
+          "d_t2_t0": "0.397"
+        },
+        {
+          "outcome": "Attention & working memory",
+          "INT_t1_t0_est": "0.165",
+          "INT_t2_t0_est": "0.165",
+          "INT_t1_t0_se": "(0.059)",
+          "INT_t2_t0_se": "(0.059)",
+          "d_t1_t0": "0.225",
+          "d_t2_t0": "0.157"
+        },
+        {
+          "outcome": "Memory",
+          "INT_t1_t0_est": "0.182",
+          "INT_t2_t0_est": "0.182",
+          "INT_t1_t0_se": "(0.066)",
+          "INT_t2_t0_se": "(0.066)",
+          "d_t1_t0": "0.103",
+          "d_t2_t0": "\u22120.033"
+        },
+        {
+          "outcome": "Visuo\u2010cognition",
+          "INT_t1_t0_est": "0.077",
+          "INT_t2_t0_est": "0.077",
+          "INT_t1_t0_se": "(0.043)",
+          "INT_t2_t0_se": "(0.043)",
+          "d_t1_t0": "0.096",
+          "d_t2_t0": "0.183"
+        },
+        {
+          "outcome": "Language",
+          "INT_t1_t0_est": "0.117",
+          "INT_t2_t0_est": "0.117",
+          "INT_t1_t0_se": "(0.05)",
+          "INT_t2_t0_se": "(0.05)",
+          "d_t1_t0": "0.083",
+          "d_t2_t0": "0.173"
+        },
+        {
+          "outcome": "Global cognition",
+          "INT_t1_t0_est": "0.173",
+          "INT_t2_t0_est": "0.173",
+          "INT_t1_t0_se": "(0.027)",
+          "INT_t2_t0_se": "(0.027)",
+          "d_t1_t0": "0.285",
+          "d_t2_t0": "0.224"
+        },
+        {
+          "outcome": "Multi\u2010SubCoDE SCD\u2010Severity",
+          "INT_t1_t0_est": "\u22121.236",
+          "INT_t2_t0_est": "\u22121.236",
+          "INT_t1_t0_se": "(0.453)",
+          "INT_t2_t0_se": "(0.453)",
+          "d_t1_t0": "0.011",
+          "d_t2_t0": "\u22120.096"
+        },
+        {
+          "outcome": "BDI\u2010II total score",
+          "INT_t1_t0_est": "\u22120.182",
+          "INT_t2_t0_est": "\u22120.182",
+          "INT_t1_t0_se": "(0.475)",
+          "INT_t2_t0_se": "(0.475)",
+          "d_t1_t0": "0.187",
+          "d_t2_t0": "0.168"
+        },
+        {
+          "outcome": "FSMCF total score",
+          "INT_t1_t0_est": "\u22122.653",
+          "INT_t2_t0_est": "\u22122.653",
+          "INT_t1_t0_se": "(1.239)",
+          "INT_t2_t0_se": "(1.239)",
+          "d_t1_t0": "0.000",
+          "d_t2_t0": "\u22120.038"
+        },
+        {
+          "outcome": "SF\u201036 total score",
+          "INT_t1_t0_est": "1.674",
+          "INT_t2_t0_est": "1.674",
+          "INT_t1_t0_se": "(1.607)",
+          "INT_t2_t0_se": "(1.607)",
+          "d_t1_t0": "0.118",
+          "d_t2_t0": "\u22120.074"
+        },
+        {
+          "outcome": "Purdue Pegboard both hands",
+          "INT_t1_t0_est": "0.068",
+          "INT_t2_t0_est": "0.068",
+          "INT_t1_t0_se": "(0.115)",
+          "INT_t2_t0_se": "(0.115)",
+          "d_t1_t0": "0.189",
+          "d_t2_t0": "0.080"
+        },
+        {
+          "outcome": "Purdue Pegboard assembly",
+          "INT_t1_t0_est": "0.21",
+          "INT_t2_t0_est": "0.21",
+          "INT_t1_t0_se": "(0.127)",
+          "INT_t2_t0_se": "(0.127)",
+          "d_t1_t0": "0.390",
+          "d_t2_t0": "0.413"
+        }
+      ]
+    },
+    "summary": "In Table 2, 12 of 13 outcomes (24 numeric cells: EMMs and SEs; only MDS\u2010UPDRS\u2010III total score differs) have identical Intervention t2-t0 and t1-t0 values. Results prose reports six-month primary executive-functions change 0.294 (SE 0.051), contradicting Table 2's printed 0.342 (0.05)."
+  },
+  {
+    "rank": 6,
+    "pmcid": "PMC12535106",
+    "doi": "10.1186/s12906-025-05142-z",
+    "pmid": "41107798",
+    "journal": "BMC Complementary Medicine and Therapies",
+    "title": "Efficacy and safety of Shugan Jieyu capsules in combination with zolpidem for insomnia disorder with depressive symptoms: a double-blind randomized controlled trial",
+    "year": 2025,
+    "first_author": "Xin",
+    "domain": "Insomnia with Depressive Symptoms (Double-Blind RCT, N=59)",
+    "error_class": "Identical 24-cell PSG outcome blocks (TST and SL) contradicting full-sample narrative",
+    "corresponding_author": "Bin Zhang",
+    "corresponding_email": "zhang73bin@hotmail.com",
+    "email_source": "Southern Medical University directory (absent from PMC XML)",
+    "raw_table": "Table 3 (Tab3)",
+    "recomputed": {
+      "exact_duplicated_cells": 24,
+      "TST_rows": [
+        [
+          "TST, min",
+          "ZS vs. ZP",
+          "\u22123.0",
+          "\u221210.9, 4.76",
+          "0.438",
+          "\u22120.06",
+          "2.2",
+          "\u22127.9, 12.38",
+          "0.660",
+          "0.04"
+        ],
+        [
+          "ZS",
+          "\u221212.1",
+          "\u221217.5, \u22126.6",
+          "< 0.001",
+          "0.45",
+          "\u22129.6",
+          "\u221216.7, \u22122.5",
+          "0.009",
+          "0.34"
+        ],
+        [
+          "ZP",
+          "\u22129.0",
+          "\u221214.6, \u22123.5",
+          "0.002",
+          "0.11",
+          "\u221211.9",
+          "\u221219.1, \u22124.6",
+          "0.002",
+          "0.14"
+        ]
+      ],
+      "SL_rows": [
+        [
+          "SL, min",
+          "ZS vs. ZP",
+          "\u22123.0",
+          "\u221210.9, 4.76",
+          "0.438",
+          "\u22120.06",
+          "2.2",
+          "\u22127.9, 12.38",
+          "0.660",
+          "0.04"
+        ],
+        [
+          "ZS",
+          "\u221212.1",
+          "\u221217.5, \u22126.6",
+          "< 0.001",
+          "0.45",
+          "\u22129.6",
+          "\u221216.7, \u22122.5",
+          "0.009",
+          "0.34"
+        ],
+        [
+          "ZP",
+          "\u22129.0",
+          "\u221214.6, \u22123.5",
+          "0.002",
+          "0.11",
+          "\u221211.9",
+          "\u221219.1, \u22124.6",
+          "0.002",
+          "0.14"
+        ]
+      ]
+    },
+    "summary": "In Table 3 (secondary objective PSG outcomes), all 3 rows (24 numeric cells across Week 4 and Week 8) of Total Sleep Time (TST, min) are verbatim identical to Sleep Latency (SL, min)."
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "checked_utc": "2026-12-30T02:14:03.061706+00:00",
+  "source": "Crossref REST API (/works/{doi}); PubPeer not queried by this script",
+  "records": [
+    {
+      "pmcid": "PMC11069131",
+      "doi": "10.1186/s12887-024-04771-6",
+      "pmid": "38704536",
+      "status": "ok",
+      "updated_by": [],
+      "update_to": []
+    },
+    {
+      "pmcid": "PMC12255002",
+      "doi": "10.1186/s12871-025-03173-0",
+      "pmid": "40652217",
+      "status": "ok",
+      "updated_by": [],
+      "update_to": []
+    },
+    {
+      "pmcid": "PMC13311215",
+      "doi": "10.2147/CIA.S590893",
+      "pmid": "42376182",
+      "status": "ok",
+      "updated_by": [],
+      "update_to": []
+    },
+    {
+      "pmcid": "PMC12459471",
+      "doi": "10.1097/MD.0000000000044257",
+      "pmid": "40988272",
+      "status": "ok",
+      "updated_by": [],
+      "update_to": []
+    },
+    {
+      "pmcid": "PMC13440496",
+      "doi": "10.1002/alz.71707",
+      "pmid": "42555286",
+      "status": "ok",
+      "updated_by": [],
+      "update_to": []
+    },
+    {
+      "pmcid": "PMC12535106",
+      "doi": "10.1186/s12906-025-05142-z",
+      "pmid": "41107798",
+      "status": "ok",
+      "updated_by": [],
+      "update_to": []
+    }
+  ]
+}
