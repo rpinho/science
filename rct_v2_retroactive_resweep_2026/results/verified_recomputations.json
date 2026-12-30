@@ -1,0 +1,259 @@
+{
+  "level3_candidates": [
+    {
+      "pmcid": "PMC11924782",
+      "doi": "10.1186/s12887-024-05355-0",
+      "pmid": "40108542",
+      "journal": "BMC Pediatrics",
+      "year": 2025,
+      "detector": "TABLE_ANOVA_FLIP",
+      "v1_flags": 0,
+      "recomputations": {
+        "Weight Before": {
+          "printed_p": 0.159,
+          "f_stat": 1.7653,
+          "df": [
+            2,
+            95
+          ],
+          "anova_p": 0.176708
+        },
+        "Weight After (PRIMARY)": {
+          "printed_p": 0.006,
+          "f_stat": 0.7424,
+          "df": [
+            2,
+            95
+          ],
+          "anova_p": 0.478714
+        },
+        "Head Circ After": {
+          "printed_p": 0.076,
+          "f_stat": 2.7,
+          "df": [
+            2,
+            95
+          ],
+          "anova_p": 0.072363
+        },
+        "Chest Circ After": {
+          "printed_p": 0.313,
+          "f_stat": 1.1589,
+          "df": [
+            2,
+            95
+          ],
+          "anova_p": 0.318223
+        },
+        "Height After": {
+          "printed_p": 0.366,
+          "f_stat": 1.0178,
+          "df": [
+            2,
+            95
+          ],
+          "anova_p": 0.365297
+        }
+      }
+    },
+    {
+      "pmcid": "PMC7840267",
+      "doi": "10.1155/2021/8862282",
+      "pmid": "33542928",
+      "journal": "BioMed Research International",
+      "year": 2021,
+      "detector": "TABLE_ANOVA_FLIP",
+      "v1_flags": 0,
+      "recomputations": {
+        "Time to conception (N=154)": {
+          "printed_F": 39.876,
+          "printed_p": "<0.0001",
+          "f_stat": 1.5494,
+          "df": [
+            8,
+            145
+          ],
+          "anova_p": 0.145201
+        },
+        "Time to conception (pregnant n=76 sensitivity)": {
+          "f_stat": 0.8802,
+          "df": [
+            8,
+            73
+          ],
+          "anova_p": 0.537351
+        },
+        "Pregnancy rate (9-arm chi2)": {
+          "printed_chi2": 8.405,
+          "printed_p": 0.015,
+          "recomp_chi2": 7.848,
+          "df": 8,
+          "recomp_p": 0.448454
+        }
+      }
+    },
+    {
+      "pmcid": "PMC10163645",
+      "doi": "10.1016/j.heliyon.2023.e15741",
+      "pmid": "37159704",
+      "journal": "Heliyon",
+      "year": 2023,
+      "detector": "TABLE_MEAN_SD_FLIP",
+      "v1_flags": 0,
+      "recomputations": {
+        "Lac (mmol/L)": {
+          "printed_p": 0.189,
+          "student_t": -20.7874,
+          "student_p": 2.0325339552740132e-30,
+          "welch_p": 6.809235649923142e-25
+        },
+        "PaO2 (kPa)": {
+          "printed_p": 0.681,
+          "student_t": -3.3075,
+          "student_p": 0.001537,
+          "welch_p": 0.00151
+        },
+        "PaCO2 (kPa)": {
+          "printed_p": 0.347,
+          "student_t": 6.0057,
+          "student_p": 9.467860521594664e-08,
+          "welch_p": 1.9687492276814194e-07
+        }
+      }
+    }
+  ],
+  "level2_verified": [
+    {
+      "pmcid": "PMC9301980",
+      "doi": "10.1097/wnf.0000000000000507",
+      "journal": "Clinical Neuropharmacology",
+      "year": 2022,
+      "detector": "TABLE_ANOVA_FLIP",
+      "v1_flags": 0,
+      "location": "Table 2 UPDRS-III (4 arms)",
+      "printed": "F=5.84, p=0.039",
+      "recomputed": {
+        "f_stat": 0.8414993666151971,
+        "df1": 3,
+        "df2": 114,
+        "anova_p": 0.47387524085363253
+      }
+    },
+    {
+      "pmcid": "PMC12855477",
+      "doi": "10.3389/fmed.2025.1695970",
+      "journal": "Frontiers in Medicine",
+      "year": 2026,
+      "detector": "TABLE_ANOVA_FLIP",
+      "v1_flags": 0,
+      "location": "Table 5 GI- VT (mL/kg) (3 arms)",
+      "printed": "p<0.001",
+      "recomputed": {
+        "f_stat": 0.22468809235917425,
+        "df1": 2,
+        "df2": 149,
+        "anova_p": 0.7990354643180111
+      }
+    },
+    {
+      "pmcid": "PMC12391534",
+      "doi": "10.7759/cureus.91147",
+      "journal": "Cureus",
+      "year": 2025,
+      "detector": "TABLE_ANOVA_FLIP",
+      "v1_flags": 0,
+      "location": "Table 10 Patient satisfaction Mean\u00b1SD (3 arms)",
+      "printed": "p=0.415",
+      "recomputed": {
+        "f_stat": 23.489382838693658,
+        "df1": 2,
+        "df2": 117,
+        "anova_p": 2.6533683903671234e-09
+      }
+    },
+    {
+      "pmcid": "PMC11193267",
+      "doi": "10.1186/s12871-024-02596-5",
+      "journal": "BMC Anesthesiology",
+      "year": 2024,
+      "detector": "TABLE_ANOVA_FLIP",
+      "v1_flags": 0,
+      "location": "Table 2 Pneumoperitoneum (3 arms)",
+      "printed": "p=0.871",
+      "recomputed": {
+        "f_stat": 10.54,
+        "df1": 2,
+        "df2": 48,
+        "anova_p": 0.00016044781364526884
+      }
+    },
+    {
+      "pmcid": "PMC13447328",
+      "doi": "10.1007/s10151-026-03362-0",
+      "journal": "Techniques in Coloproctology",
+      "year": 2026,
+      "detector": "TABLE_MEAN_SD_FLIP",
+      "v1_flags": 0,
+      "location": "Table 2 SMIS mean\u00b1SD (2 arms)",
+      "printed": "p=0.86",
+      "recomputed": {
+        "student": 7.554743263344239e-07,
+        "welch": 6.95542518923088e-07,
+        "student_t": -5.972852037530563,
+        "welch_t": -6.098367211363063,
+        "student_df": 36,
+        "welch_df": 33.317901604232866
+      }
+    },
+    {
+      "pmcid": "PMC10154604",
+      "doi": "10.3389/fendo.2023.1148832",
+      "journal": "Frontiers in Endocrinology",
+      "year": 2023,
+      "detector": "TABLE_MEAN_SD_FLIP",
+      "v1_flags": 0,
+      "location": "Table 6 OSAS Vascularity 6m (2 arms)",
+      "printed": "p=0.923",
+      "recomputed": {
+        "student": 0.0005270129257730054,
+        "welch": 0.0005377505389280987,
+        "student_t": 3.5891507371850646,
+        "welch_t": 3.6056603439311483,
+        "student_df": 95,
+        "welch_df": 80.6570108683555
+      }
+    },
+    {
+      "pmcid": "PMC12217417",
+      "doi": "10.1002/nur.22472",
+      "journal": "Research in Nursing & Health",
+      "year": 2025,
+      "detector": "TABLE_MEAN_SD_FLIP",
+      "v1_flags": 0,
+      "location": "Table 3 NIPS Before/after change (2 arms)",
+      "printed": "z=-0.811, p=0.724",
+      "recomputed": {
+        "student": 1.4628958369074713e-23,
+        "welch": 1.1321394115433343e-21,
+        "student_t": -14.334830025102354,
+        "welch_t": -14.334830025102354,
+        "student_df": 78,
+        "welch_df": 64.13846534396023
+      }
+    },
+    {
+      "pmcid": "PMC13602066",
+      "doi": "10.1093/bjsopen/zrag043",
+      "journal": "BJS Open",
+      "year": 2026,
+      "detector": "IMPOSSIBLE_COUNTS_PCT_DUP:pct_gt_100",
+      "v1_flags": 0,
+      "location": "Table 1 Baseline Stage I,II",
+      "printed": "70 (851%) of n=82",
+      "recomputed": {
+        "exact_pct": 85.37,
+        "printed_pct": 851.0
+      }
+    }
+  ]
+}

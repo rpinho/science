@@ -1,0 +1,90 @@
+{
+  "study_id": "rct-v2-retroactive-resweep-2026",
+  "title": "Retroactive v2 Clinical-Trial Scanner Resweep Across 68,206 Archived Open-Access Articles",
+  "scanner_calibration": {
+    "v1_precision_pct": 100.0,
+    "v1_recall_pct": 60.0,
+    "v2_precision_pct": 97.9,
+    "v2_recall_pct": 92.0,
+    "v2_new_detectors": [
+      "TABLE_ANOVA_FLIP (>=3 arm one-way ANOVA F-test p-value flip)",
+      "IMPOSSIBLE_COUNTS_PCT_DUP:pct_gt_100 (>100% percentage guard removal)",
+      "DUPLICATED_COLUMN (duplicated numeric outcome columns)",
+      "TABLE_MEAN_SD_FLIP (+/- relaxation when SD label omitted from header/caption)"
+    ]
+  },
+  "corpus_counts": {
+    "input_files_scanned": 58880,
+    "unique_articles_rescanned": 68206,
+    "duplicate_articles_skipped": 818,
+    "v1_flagged_papers": 10963,
+    "v2_flagged_papers": 13129,
+    "v2_delta_papers": 2885,
+    "v1_clean_v2_caught_papers": 2166,
+    "excluded_previously_reported": 33,
+    "delta_flags_by_detector": {
+      "TABLE_ANOVA_FLIP": 9651,
+      "DUPLICATED_COLUMN": 2256,
+      "TABLE_MEAN_SD_FLIP": 1189,
+      "PCT_GT_100": 447
+    }
+  },
+  "adjudication": {
+    "unanimous_level3_reversals": 0,
+    "split_level3_to_level2_reconciled": 2,
+    "verified_new_level2_papers": 11,
+    "retracted_or_corrected_excluded_during_triage": 2,
+    "author_emails_sent": 0,
+    "dual_refereed_candidates": [
+      {
+        "pmcid": "PMC11924782",
+        "doi": "10.1186/s12887-024-05355-0",
+        "journal": "BMC Pediatrics",
+        "year": 2025,
+        "detector": "TABLE_ANOVA_FLIP",
+        "v1_flags": 0,
+        "printed": "Table 2 Weight After P = 0.006 (ANOVA)",
+        "recomputed": "F(2,95) = 0.742, p = 0.479 (but Fig 2 Control mean ~2859 g vs Table 2 3054.9 g gives p = 0.033)",
+        "opus_verdict": "DOWNGRADE TO LEVEL-2",
+        "astra_verdict": "LEVEL-3 ACCEPT",
+        "reconciled_level": "Level-2 (Split; Figure-2-vs-Table-2 196 g contradiction leaves headline unresolved)"
+      },
+      {
+        "pmcid": "PMC7840267",
+        "doi": "10.1155/2021/8862282",
+        "journal": "BioMed Research International",
+        "year": 2021,
+        "detector": "TABLE_ANOVA_FLIP",
+        "v1_flags": 0,
+        "printed": "Table 3 Stage-2 Time to conception F = 39.876, P < 0.0001; Pregnancy chi2 = 8.405, P = 0.015 (Total 76/154)",
+        "recomputed": "ANOVA F(8,145) = 1.549, p = 0.145 (conceivers F(8,73) = 0.880, p = 0.537); chi2(8) = 7.848, p = 0.448 (arm sum 82/154)",
+        "opus_verdict": "DOWNGRADE TO LEVEL-2",
+        "astra_verdict": "LEVEL-3 ACCEPT",
+        "reconciled_level": "Level-2 (Split; Stage-2 abstract switching claim fails, Stage-1 pregnancy benefit survives)"
+      },
+      {
+        "pmcid": "PMC10163645",
+        "doi": "10.1016/j.heliyon.2023.e15741",
+        "journal": "Heliyon",
+        "year": 2023,
+        "detector": "TABLE_MEAN_SD_FLIP",
+        "v1_flags": 0,
+        "printed": "Table 3 Lac 1.31+/-0.06 vs 1.86+/-0.14, P = 0.189 (n=33,34)",
+        "recomputed": "Welch p = 6.81e-25 under SD; p = 0.00077 even under SE; primary OR extubation (31/33 vs 0/34) survives",
+        "opus_verdict": "DOWNGRADE TO LEVEL-2",
+        "astra_verdict": "DOWNGRADE TO LEVEL-2",
+        "reconciled_level": "Level-2 (Unanimous; SE-immune secondary physiological discrepancy)"
+      }
+    ],
+    "additional_verified_level2_papers": [
+      {"pmcid": "PMC9301980", "doi": "10.1097/wnf.0000000000000507", "journal": "Clinical Neuropharmacology", "year": 2022, "detector": "TABLE_ANOVA_FLIP", "detail": "Table 2 UPDRS-III 4-arm ANOVA: printed F=5.84, P=0.039 vs recomputed F(3,114)=0.842, p=0.474"},
+      {"pmcid": "PMC12855477", "doi": "10.3389/fmed.2025.1695970", "journal": "Frontiers in Medicine", "year": 2026, "detector": "TABLE_ANOVA_FLIP", "detail": "Table 5 GI- VT 3-arm ANOVA: printed P<0.001 vs recomputed F(2,149)=0.225, p=0.799"},
+      {"pmcid": "PMC12391534", "doi": "10.7759/cureus.91147", "journal": "Cureus", "year": 2025, "detector": "TABLE_ANOVA_FLIP", "detail": "Table 10 Patient satisfaction 3-arm Mean+/-SD: printed P=0.415 vs recomputed F(2,117)=23.49, p=2.65e-09"},
+      {"pmcid": "PMC11193267", "doi": "10.1186/s12871-024-02596-5", "journal": "BMC Anesthesiology", "year": 2024, "detector": "TABLE_ANOVA_FLIP", "detail": "Table 2 Pneumoperitoneum 3-arm ANOVA: printed P=0.871 vs recomputed F(2,48)=10.54, p=0.00016"},
+      {"pmcid": "PMC13447328", "doi": "10.1007/s10151-026-03362-0", "journal": "Techniques in Coloproctology", "year": 2026, "detector": "TABLE_MEAN_SD_FLIP", "detail": "Table 2 SMIS mean+/-SD: printed P=0.86 vs recomputed t=-5.97, p=7.55e-07"},
+      {"pmcid": "PMC10154604", "doi": "10.3389/fendo.2023.1148832", "journal": "Frontiers in Endocrinology", "year": 2023, "detector": "TABLE_MEAN_SD_FLIP", "detail": "Table 6 OSAS Vascularity 6m: printed P=0.923 vs recomputed t=3.59, p=0.00053"},
+      {"pmcid": "PMC12217417", "doi": "10.1002/nur.22472", "journal": "Research in Nursing & Health", "year": 2025, "detector": "TABLE_MEAN_SD_FLIP", "detail": "Table 3 NIPS Before/after pain change: printed z=-0.811, p=0.724 vs recomputed t=-14.33, p=1.46e-23"},
+      {"pmcid": "PMC13602066", "doi": "10.1093/bjsopen/zrag043", "journal": "BJS Open", "year": 2026, "detector": "PCT_GT_100", "detail": "Table 1 Baseline Stage I,II: printed 70 (851%) out of n=82 (exact 85.4%)"}
+    ]
+  }
+}
