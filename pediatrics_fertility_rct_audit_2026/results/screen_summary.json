@@ -1,0 +1,23 @@
+{
+  "status": {
+    "scanned": 5351
+  },
+  "hits": {
+    "COUNT_PERCENTAGE_MISMATCH": 745,
+    "CI_OUTSIDE": 84,
+    "TABLE_MEAN_SD_T_FLIP": 70,
+    "TABLE_2X2_FLIP": 75,
+    "COUNT_EXCEEDS_DENOMINATOR": 123,
+    "MEAN_TEST_REVIEW": 1
+  },
+  "mean_reference_checks": {
+    "no_statistic": 55,
+    "not_comparable": 6,
+    "neither": 5,
+    "z": 2,
+    "t": 2,
+    "z_and_t": 1
+  },
+  "articles": 303,
+  "linked": 1385
+}

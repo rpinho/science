@@ -1,0 +1,12 @@
+{
+  "pairs": 600,
+  "status": {
+    "no_posted_results": 511,
+    "primary_results": 88,
+    "unavailable": 1
+  },
+  "with_p": 35,
+  "with_text": 79,
+  "with_matched_p": 12,
+  "flagged": 6
+}

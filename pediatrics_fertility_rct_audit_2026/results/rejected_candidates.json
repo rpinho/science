@@ -1,0 +1,8 @@
+{
+  "PMC12217873": {
+    "table": "Table 2",
+    "outcome": "Respiratory rate fluctuation interval, bpm, Mean ± SD",
+    "decision": "REJECT",
+    "reason": "Respiratory fluctuation was secondary. A mislabeled Mann-Whitney Z = -2.123 gives two-sided p = 0.0338, consistent with the printed 0.034. All 14 negative statistics in Tables 1, 2 and 4 fit a normal reference. The actual test is uncertain."
+  }
+}

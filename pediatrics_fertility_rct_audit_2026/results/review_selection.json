@@ -1,0 +1,140 @@
+{
+  "PMC10710382": {
+    "methods": "Statistical analysis",
+    "note": "The three headline rows share one 2x2 pattern (2/32 vs 6/32). Table 3 specifies chi-square. Table 4 repeats p = 0.0485 with OR 0.289 (0.054 to 1.557) and adjusted OR 0.289 (0.053 to 1.568). Both intervals include 1. Pneumonitis remains significant.",
+    "rows": [
+      [
+        3,
+        "Table 3",
+        "Mortality",
+        "two deaths"
+      ],
+      [
+        3,
+        "Table 3",
+        "Total leaks",
+        "Anastomotic leaks"
+      ],
+      [
+        3,
+        "Table 3",
+        "Anastomotic stricture",
+        "stenosis"
+      ]
+    ]
+  },
+  "PMC11069207": {
+    "methods": "Statistical methods",
+    "note": "Exclusive breastfeeding during hospitalization is defined per mother. Table 2 gives 226 > 130 and 210 > 128. Doubled, exchanged denominators reproduce the test (226/256 vs 210/260). With the printed denominators the lowest compatible Pearson p is 0.105918, or 0.095553 (rounds to 0.096) if exchanged. Repeated observations would require a dependence model. No clinical reversal is established.",
+    "rows": [
+      [
+        3,
+        "Table 2",
+        "Exclusive breastfeeding rate during hospitalization (%)",
+        "higher Exclusive breastfeeding rate"
+      ]
+    ]
+  },
+  "PMC12667153": {
+    "methods": "Methods",
+    "note": "Table 5 specifies independent tests. Hb and RBC changes are abstract headlines. Their significance changes on the printed summaries even allowing rounding. Sharp-arm RBC change SD exceeds the sum of preoperative and postoperative SDs. Blunt-arm primary HCT change SD exceeds its range bound. Primary HCT change and postoperative Hb and RBC remain significant on printed summaries. Table 4 PT and INR are secondary. The overall clinical conclusion is unresolved.",
+    "rows": [
+      [
+        3,
+        "Table 5",
+        "RBCs",
+        "red blood cell count"
+      ],
+      [
+        3,
+        "Table 5",
+        "Hb",
+        "Hemoglobin"
+      ],
+      [
+        2,
+        "Table 4",
+        "PT (sec)",
+        ""
+      ],
+      [
+        2,
+        "Table 4",
+        "INR",
+        ""
+      ]
+    ]
+  },
+  "PMC9631462": {
+    "methods": "Statistical analysis",
+    "note": "Clinical pregnancy after embryo transfer, hyaluronic acid versus routine care. Results repeat the abstract CI error. Table I gives 1.197 to 1.773 for nine trials. Both intervals exclude 1 in the same direction.",
+    "ci": [
+      2,
+      "abstract",
+      "hyaluronic acid versus routine care",
+      "Clinical pregnancy after embryo transfer"
+    ]
+  },
+  "PMC11183281": {
+    "methods": "Statistical analysis",
+    "note": "Overweight versus normal BMI and gestational diabetes. Table 3 repeats 2.18 to 2.40 for OR 2.92. Results print 218 as the lower bound. A transposition is possible. The abstract interval excludes 1 in the same direction as the estimate.",
+    "ci": [
+      2,
+      "abstract",
+      "higher risks of GDM",
+      "Gestational diabetes and maternal overweight"
+    ]
+  },
+  "PMC13032453": {
+    "methods": "Statistical analysis and data synthesis",
+    "note": "Maternal or partner employment and postpartum depression. The abstract and employment results repeat the inconsistent pair. Both limits and the estimate are below 1. The intended magnitude is uncertain.",
+    "ci": [
+      2,
+      "abstract",
+      "employment",
+      "Employment and postpartum depression"
+    ]
+  },
+  "PMC13663280": {
+    "methods": "Statistical analysis",
+    "note": "Table 5 Grade II antibiotic-treated abscess is secondary. Both effect intervals include 1. Using 60 per arm instead of 59 gives the same significance decision. The combined abscess comparison in the abstract remains significant.",
+    "rows": [
+      [
+        2,
+        "Table 5",
+        "Grade II (antibiotics)",
+        ""
+      ]
+    ]
+  },
+  "PMC11849827": {
+    "methods": "Data analysis",
+    "note": "Secondary labor augmentation. Table 2 gives 7 and 34 with headers of 61 per arm. The control percentage 57.6% suggests 59. Reversed reference groups or a missing decimal are plausible. The adjusted per-protocol regression cannot be recovered.",
+    "ci": [
+      2,
+      "body",
+      "oxytocin for augmentation",
+      "Oxytocin augmentation"
+    ]
+  },
+  "PMC12487245": {
+    "methods": "Statistical analysis",
+    "note": "Secondary miscarriage subgroup aged 35 to 39. Table 4 gives [1.078, 20.736]. The preceding clinical pregnancy row ends at 3.117. Fisher p = 0.036 exceeds the Bonferroni threshold 0.013. Table 3 prints 38 live births alongside 39.0%. Tables 4 and 5 each sum to 39. Either count leaves the primary comparison nonsignificant.",
+    "ci": [
+      2,
+      "body",
+      "miscarriage rate",
+      "Early miscarriage in the middle age subgroup"
+    ]
+  },
+  "PMC12440452": {
+    "methods": "2.5. Statistical analysis",
+    "note": "Secondary direct guidewire versus anatomical positioning comparison for neonatal bloodstream infection. A transposition of 0.18 to 0.81 would explain the lower limit. Either interval includes 1, consistent with p = 0.11. The abstract reports network ranking separately.",
+    "ci": [
+      2,
+      "body",
+      "neonatal CRBSIs",
+      "Catheter-related bloodstream infection"
+    ]
+  }
+}

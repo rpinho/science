@@ -1,0 +1,1450 @@
+{
+  "papers": [
+    {
+      "pmcid": "PMC10710382",
+      "doi": "10.1007/s13304-023-01684-4",
+      "pmid": "37945968",
+      "journal": "Updates Surg",
+      "year": 2023,
+      "title": "Azygos vein preservation revisited: impact on early outcomes after repair of esophageal atresia/tracheoesophageal fistula in newborns.",
+      "pubtype": "research-article; randomized controlled trial; journal article",
+      "group": "neonatal",
+      "xml_sha256": "0fd42a2f6ed9be00f296239763ec1297f69e7fc1633fa10937f07abb429cee57",
+      "correspondence": [
+        {
+          "name": "Mohamed Abdelmaboud",
+          "email": "mohamedabdelmaboud2020@gmail.com",
+          "source": "/article/front/article-meta/contrib-group/contrib[2]/address/email"
+        }
+      ],
+      "review": "The three headline rows share one 2x2 pattern (2/32 vs 6/32). Table 3 specifies chi-square. Table 4 repeats p = 0.0485 with OR 0.289 (0.054 to 1.557) and adjusted OR 0.289 (0.053 to 1.568). Both intervals include 1. Pneumonitis remains significant.",
+      "methods_heading": "Statistical analysis",
+      "methods": "Statistical Package for Social Science (SPSS, version 23) was used to analyze the data. Parametric data are presented as mean and standard deviation. Numbers and percentages were used to represent qualitative characteristics. The Kolmogorov-Smirnov and Shapiro-Wilk tests were used to assess the normality of the data distribution. Using qualitative data, the Chi-squared test was used to compare the groups. The comparison between two groups with quantitative data and parametric distributions was done using an independent t test.",
+      "integrity": {
+        "doi": "10.1007/s13304-023-01684-4",
+        "pmid": "37945968",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:34:52.126341+00:00",
+        "pubmed_types": [
+          "Randomized Controlled Trial",
+          "Journal Article"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "level": 3,
+          "outcome": "Mortality",
+          "abstract_anchor": "two deaths",
+          "kind": "TABLE_2X2_FLIP",
+          "table": "Table 3",
+          "caption": "Postoperative complications",
+          "header": [
+            [
+              "",
+              "Group A(n = 32)",
+              "Group B(n = 32)",
+              "Test value*",
+              "p value"
+            ]
+          ],
+          "row": [
+            "Mortality",
+            "2 (6.25%)",
+            "6 (18.8%)",
+            "2.143",
+            "0.0485"
+          ],
+          "footnote": "*Χ2 test for percentagesp value > 0.05 is insignificant; p value < 0.05 is significant; p value < 0.01 is highly significant",
+          "arm_sizes": [
+            32,
+            32
+          ],
+          "printed": [
+            "2 (6.25%)",
+            "6 (18.8%)"
+          ],
+          "reported_p": "0.0485",
+          "reported_test": "2.143",
+          "counts": [
+            2,
+            6
+          ],
+          "percentages": [
+            6.25,
+            18.75
+          ],
+          "statistics": {
+            "pearson": 2.2857142857142856
+          },
+          "p": {
+            "fisher": 0.25651862359427324,
+            "pearson": 0.13057001811573685,
+            "yates": 0.25683925795785334
+          }
+        },
+        {
+          "level": 3,
+          "outcome": "Total leaks",
+          "abstract_anchor": "Anastomotic leaks",
+          "kind": "TABLE_2X2_FLIP",
+          "table": "Table 3",
+          "caption": "Postoperative complications",
+          "header": [
+            [
+              "",
+              "Group A(n = 32)",
+              "Group B(n = 32)",
+              "Test value*",
+              "p value"
+            ]
+          ],
+          "row": [
+            "Total leaks",
+            "2 (6.3%)",
+            "6 (18.8%)",
+            "2.143",
+            "0.0485"
+          ],
+          "footnote": "*Χ2 test for percentagesp value > 0.05 is insignificant; p value < 0.05 is significant; p value < 0.01 is highly significant",
+          "arm_sizes": [
+            32,
+            32
+          ],
+          "printed": [
+            "2 (6.3%)",
+            "6 (18.8%)"
+          ],
+          "reported_p": "0.0485",
+          "reported_test": "2.143",
+          "counts": [
+            2,
+            6
+          ],
+          "percentages": [
+            6.25,
+            18.75
+          ],
+          "statistics": {
+            "pearson": 2.2857142857142856
+          },
+          "p": {
+            "fisher": 0.25651862359427324,
+            "pearson": 0.13057001811573685,
+            "yates": 0.25683925795785334
+          }
+        },
+        {
+          "level": 3,
+          "outcome": "Anastomotic stricture",
+          "abstract_anchor": "stenosis",
+          "kind": "TABLE_2X2_FLIP",
+          "table": "Table 3",
+          "caption": "Postoperative complications",
+          "header": [
+            [
+              "",
+              "Group A(n = 32)",
+              "Group B(n = 32)",
+              "Test value*",
+              "p value"
+            ]
+          ],
+          "row": [
+            "Anastomotic stricture",
+            "2 (6.3%)",
+            "6 (18.8%)",
+            "2.143",
+            "0.0485"
+          ],
+          "footnote": "*Χ2 test for percentagesp value > 0.05 is insignificant; p value < 0.05 is significant; p value < 0.01 is highly significant",
+          "arm_sizes": [
+            32,
+            32
+          ],
+          "printed": [
+            "2 (6.3%)",
+            "6 (18.8%)"
+          ],
+          "reported_p": "0.0485",
+          "reported_test": "2.143",
+          "counts": [
+            2,
+            6
+          ],
+          "percentages": [
+            6.25,
+            18.75
+          ],
+          "statistics": {
+            "pearson": 2.2857142857142856
+          },
+          "p": {
+            "fisher": 0.25651862359427324,
+            "pearson": 0.13057001811573685,
+            "yates": 0.25683925795785334
+          }
+        }
+      ],
+      "crosschecks": {
+        "shared_table": [
+          [
+            2,
+            30
+          ],
+          [
+            6,
+            26
+          ]
+        ],
+        "table4": [
+          [
+            "Leakage",
+            "0.0485",
+            "0.289 (0.054-1.557)",
+            "0.0485",
+            "0.289 (0.053-1.568)"
+          ],
+          [
+            "Stricture",
+            "0.0485",
+            "0.289 (0.054-1.557)",
+            "0.0485",
+            "0.289 (0.053-1.568)"
+          ],
+          [
+            "Mortality",
+            "0.0485",
+            "0.289 (0.054-1.557)",
+            "0.0485",
+            "0.289 (0.053-1.568)"
+          ]
+        ],
+        "printed_chi2_p": 0.14322157301189736,
+        "min_p_rounding": 0.14317491321621778,
+        "one_sided": {
+          "fisher": 0.12825931179713662,
+          "pearson": 0.06528500905786842
+        },
+        "pneumonitis": {
+          "fisher": 0.002514409181299678,
+          "pearson": 0.0012114973654306265,
+          "yates": 0.003012305450745484
+        },
+        "halved_count_matches": {
+          "Male": {
+            "counts": [
+              10,
+              9
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 0.12955465587044535,
+            "p": 0.7188942344707581
+          },
+          "Cardiac": {
+            "counts": [
+              4,
+              5
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 0.1545893719806763,
+            "p": 0.6941876114228425
+          },
+          "Gastrointestinal": {
+            "counts": [
+              1,
+              0
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 1.032258064516129,
+            "p": 0.30962890273063004
+          },
+          "Vertebral": {
+            "counts": [
+              1,
+              0
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 1.032258064516129,
+            "p": 0.30962890273063004
+          },
+          "Genitourinary": {
+            "counts": [
+              2,
+              1
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 0.36781609195402293,
+            "p": 0.5441970982678068
+          },
+          "Total": {
+            "counts": [
+              8,
+              6
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 0.5079365079365079,
+            "p": 0.4760334929424296
+          },
+          "Pneumonitis": {
+            "counts": [
+              2,
+              8
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 5.236363636363636,
+            "p": 0.022119462108462003
+          },
+          "Minor": {
+            "counts": [
+              1,
+              2
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 0.36781609195402293,
+            "p": 0.5441970982678068
+          },
+          "Major": {
+            "counts": [
+              0,
+              1
+            ],
+            "arm_sizes": [
+              16,
+              16
+            ],
+            "chi2": 1.032258064516129,
+            "p": 0.30962890273063004
+          }
+        },
+        "halved_headline": {
+          "counts": [
+            1,
+            3
+          ],
+          "arm_sizes": [
+            16,
+            16
+          ],
+          "chi2": 1.1428571428571428,
+          "p": 0.28504940740260964
+        }
+      }
+    },
+    {
+      "pmcid": "PMC11069207",
+      "doi": "10.1186/s13006-024-00635-y",
+      "pmid": "38702713",
+      "journal": "Int Breastfeed J",
+      "year": 2024,
+      "title": "Implementation of early essential neonatal care for newborns delivered by cesarean section in Jiaxing: a single-center prospective randomized controlled trial.",
+      "pubtype": "research support, non-u.s. gov't; research-article; randomized controlled trial; journal article",
+      "group": "obstetrics",
+      "xml_sha256": "1b0b7c0b5ce584f439b5b756a7ba24ab2c9b9a09324a1f898022016cd89e88e3",
+      "correspondence": [
+        {
+          "name": "Shuiqin Gu",
+          "email": "476472957@qq.com",
+          "source": "/article/front/article-meta/contrib-group/contrib[4]/address/email"
+        }
+      ],
+      "review": "Exclusive breastfeeding during hospitalization is defined per mother. Table 2 gives 226 > 130 and 210 > 128. Doubled, exchanged denominators reproduce the test (226/256 vs 210/260). With the printed denominators the lowest compatible Pearson p is 0.105918, or 0.095553 (rounds to 0.096) if exchanged. Repeated observations would require a dependence model. No clinical reversal is established.",
+      "methods_heading": "Statistical methods",
+      "methods": "SPSS 25.0 software was used for the statistical analysis of the collected data. Measurement data were analyzed using x ± s, and t-test or Fisher test was used to compare two independent samples between groups. The count data were presented as frequency and rate, and χ2 test was used for comparison between groups.",
+      "integrity": {
+        "doi": "10.1186/s13006-024-00635-y",
+        "pmid": "38702713",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:36:34.479284+00:00",
+        "pubmed_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "level": 3,
+          "outcome": "Exclusive breastfeeding rate during hospitalization (%)",
+          "abstract_anchor": "higher Exclusive breastfeeding rate",
+          "kind": "COUNT_EXCEEDS_DENOMINATOR",
+          "table": "Table 2",
+          "caption": "Comparison of breastfeeding-related indicators between the two groups (\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\overline{x}$$\\end{document}x¯ ±s)",
+          "header": [
+            [
+              "Item",
+              "EENC Group (n = 130)",
+              "Conventional Group (n = 128)",
+              "t",
+              "P"
+            ]
+          ],
+          "row": [
+            "Exclusive breastfeeding rate during hospitalization (%)",
+            "226(88)",
+            "210(81)",
+            "5.556",
+            "0.018"
+          ],
+          "footnote": "",
+          "arm_sizes": [
+            130,
+            128
+          ],
+          "printed": [
+            "226(88)",
+            "210(81)"
+          ],
+          "reported_p": "0.018",
+          "reported_test": "5.556",
+          "counts": [
+            226,
+            210
+          ],
+          "percentages": [
+            173.84615384615384,
+            164.0625
+          ],
+          "count_minus_n": [
+            96,
+            82
+          ]
+        }
+      ],
+      "crosschecks": {
+        "doubled_swapped": {
+          "counts": [
+            226,
+            210
+          ],
+          "arm_sizes": [
+            256,
+            260
+          ],
+          "chi2": 5.556482114502472,
+          "p": 0.01841237719396026
+        },
+        "common_total": {
+          "counts": [
+            226,
+            210
+          ],
+          "arm_sizes": [
+            258,
+            258
+          ],
+          "chi2": 3.7871559633027525,
+          "p": 0.051647334002815466
+        },
+        "maternal": [
+          {
+            "counts": [
+              114,
+              104
+            ],
+            "arm_sizes": [
+              130,
+              128
+            ],
+            "chi2": 2.0433345095271696,
+            "p": 0.15287421207277174,
+            "fisher": 0.1712243816299836
+          },
+          {
+            "counts": [
+              115,
+              104
+            ],
+            "arm_sizes": [
+              130,
+              128
+            ],
+            "chi2": 2.6140877036556702,
+            "p": 0.10591842358975101,
+            "fisher": 0.11965038938919985
+          }
+        ],
+        "maternal_swapped": [
+          {
+            "counts": [
+              112,
+              105
+            ],
+            "arm_sizes": [
+              128,
+              130
+            ],
+            "chi2": 2.186043696665254,
+            "p": 0.13926663038821283,
+            "fisher": 0.17321111355268606
+          },
+          {
+            "counts": [
+              113,
+              105
+            ],
+            "arm_sizes": [
+              128,
+              130
+            ],
+            "chi2": 2.778241057251236,
+            "p": 0.09555305747073552,
+            "fisher": 0.12136002449110424
+          }
+        ],
+        "min_p_printed_order": 0.10591842358975101,
+        "min_p_either_order": 0.09555305747073552
+      }
+    },
+    {
+      "pmcid": "PMC12667153",
+      "doi": "10.1186/s12884-025-08466-3",
+      "pmid": "41291539",
+      "journal": "BMC Pregnancy Childbirth",
+      "year": 2025,
+      "title": "Blunt versus sharp expansion of uterine incision during lower segment cesarean section.",
+      "pubtype": "comparative study; research-article; randomized controlled trial; journal article",
+      "group": "obstetrics",
+      "xml_sha256": "f631227d51a8894338c98fd12708a67746396305a25aeae9ffd5ea380fe217f4",
+      "correspondence": [
+        {
+          "name": "Ahmed Eraky Atta",
+          "email": "Ahmed.Eraky@med.asu.edu.eg",
+          "source": "/article/front/article-meta/contrib-group/contrib[3]/address/email"
+        }
+      ],
+      "review": "Table 5 specifies independent tests. Hb and RBC changes are abstract headlines. Their significance changes on the printed summaries even allowing rounding. Sharp-arm RBC change SD exceeds the sum of preoperative and postoperative SDs. Blunt-arm primary HCT change SD exceeds its range bound. Primary HCT change and postoperative Hb and RBC remain significant on printed summaries. Table 4 PT and INR are secondary. The overall clinical conclusion is unresolved.",
+      "methods_heading": "Methods",
+      "methods": "This six-month prospective comparative study took place at Ain Shams University Maternity Hospital. Before starting, the research protocol received approval from the Faculty of Medicine’s Scientific Research Ethics Committee at Ain Shams University, ensuring adherence to international ethical guidelines such as the Declaration of Helsinki and institutional review board standards. The study was approved by Code number FWA 000017585. The research enrolled pregnant women between the ages of 18 and 35 who had a BMI ranging from 18 to 34.9 kg/m². Eligible participants had a normal placental insertion, a normal coagulation profile, and normal blood pressure at the time of surgery. Gestational age was limited to 36-40 weeks, and patients included were either primigravida, those with one prior cesarean section (P1CS), or those with two prior cesarean sections (P2CS). Women with a history of abdominal or pelvic surgeries other than cesarean section were excluded, as these could contribute to uterine trauma and increased maternal blood loss. Additionally, patients with multiple pregnancies, fetal macrosomia exceeding 4000 g, anemia with hemoglobin levels below 8.5 g/dL, sepsis, or coagulopathy were also excluded to ensure homogeneity of the study population and to eliminate confounding factors affecting intraoperative blood loss. Before inclusion in the research, participants received full explanations about the objectives, methodology, risks, and expected benefits of the research. Eligible participants were provided with a patient information sheet outlining the purpose of the research, the nature of the surgical techniques being compared, and the methods of data collection. The information was explained in clear and simple language to ensure full comprehension, and patients were given the opportunity to ask questions and seek clarifications before providing consent. Involvement in the research was optional, and participants were assured they could leave the research at any point without consequences to their care. Written consent was collected from all subjects before participation, adhering to the ethical protocols of Ain Shams University’s Faculty of Medicine Research Ethics Committee. The consent form included a statement affirming the confidentiality of patient data and ensuring that all information collected would be used solely for research purposes. To protect patient privacy, all information were anonymized and securely stored, accessible only to authorized research personnel. Strict confidentiality measures were applied to all collected patient data throughout the study to protect participants’ privacy. Each patient was assigned a unique identification code, and no personally identifiable information was included in the research database. Medical records, laboratory results, and surgical details were stored in a secure, password-protected system accessible only to authorized research personnel. Individuals were randomly allocated to one of two groups. Group A (blunt expansion using fingers) and Group B (sharp expansion using scissors). The primary outcome was the change in hematocrit (HCT) levels preoperatively and postoperatively to assess intra-operative blood loss. Secondary outcomes included the incidence of uterine artery injury, the need for intra-operative blood transfusion, and the duration of the cesarean section procedure. Standardized pre-surgical and surgical protocols were applied to both groups, ensuring uniformity in operative techniques, anesthesia, and postoperative care. Based on data from Sadaf et al. (2021), which found a smaller hematocrit decline in the blunt expansion group (3.21 ± 1.3) versus the sharp expansion group (4.21 ± 2.17), we calculated the sample size in PASS 15 with 80% power and a 5% alpha error. Using these values and adjusting for a 10% dropout rate, a minimum of 60 patients per group (total 120 patients) will be required [10]. Patients in this research were randomly divided into the blunt or sharp expansion group via a computer-based randomization method (www.Randomizer.org) (Fig. 1). Allocation concealment was strictly maintained to minimize bias. Before surgery, all participants underwent a thorough preoperative assessment, including demographic, clinical, and laboratory evaluations, which were recorded in standardized case report forms (CRF). Baseline hematocrit (HCT) levels were measured to assess preoperative blood status. Spinal anesthesia was administered using 12 mg of bupivacaine combined with 25 mcg of fentanyl, and prophylactic antibiotics were given before the procedure.Fig. 1A Blunt versus B sharp expansion of uterine incision [11] For all participants, a low transverse skin incision (Pfannenstiel incision) was made, followed by a combination of sharp and blunt dissection to access the abdominal cavity. After separating the rectus muscles along the midline, a scalpel was used to create a transverse incision approximately 2 cm in length in the lower uterine segment. The method of uterine incision expansion varied depending on the assigned group: in Group A, expansion was performed bluntly using fingers, while in Group B, it was performed sharply using scissors. After delivery of the fetus and the placenta, a slow intravenous administration of 5 IU oxytocin was given to promote uterine contraction. The uterus was then closed in two layers using polyglactin sutures (Vicryl 0), and the abdominal muscles and rectus sheath were approximated with Vicryl 1 sutures. In cases where the subcutaneous tissue depth was greater than 2 cm, interrupted 2 - 0 Vicryl sutures were applied, and the skin was approximated using a subcuticular 3 - 0 Vicryl stitch. Postoperative follow-up included an evaluation of intraoperative hemorrhage by measuring changes in hematocrit (HCT) levels before and after the cesarean section. Hematocrit levels were recorded preoperatively and postoperatively to determine the extent of blood loss associated with the two different techniques of uterine incision expansion-blunt expansion using fingers versus sharp expansion using scissors. A significant drop in hematocrit levels was used as an objective indicator of intraoperative bleeding, allowing for a direct comparison between the two methods. The secondary outcomes included several key surgical and clinical parameters. One of the secondary measures was the incidence of uterine artery injury in each group, as this could influence maternal blood loss and surgical complexity. Additionally, the study evaluated the need for intraoperative blood transfusion, which served as an indicator of excessive hemorrhage requiring medical intervention. Another important secondary outcome was the duration of the cesarean section procedure, measured in minutes from the first incision to the completion of suturing. These secondary outcomes provided a broader assessment of the safety, efficiency, and potential complications associated with each method of uterine incision expansion. Data was collected using case report forms (CRF) and entered into Microsoft Excel 2013 for processing. Data were analyzed using SPSS 25. A p-value < 0.05 was considered significant.",
+      "integrity": {
+        "doi": "10.1186/s12884-025-08466-3",
+        "pmid": "41291539",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:36:40.077811+00:00",
+        "pubmed_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Comparative Study"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "level": 3,
+          "outcome": "RBCs",
+          "abstract_anchor": "red blood cell count",
+          "kind": "TABLE_MEAN_SD_T_FLIP",
+          "table": "Table 5",
+          "caption": "Mean difference between preoperative and postoperative hematological parameters for blunt and sharp methods",
+          "header": [
+            [
+              "Mean Difference",
+              "Mean Difference",
+              "Blunt by fingers(n = 60)",
+              "Sharp by scissors(n = 60)",
+              "Testvalue",
+              "P-value"
+            ]
+          ],
+          "row": [
+            "RBCs",
+            "Mean ± SD",
+            "-0.2 ± 0.51",
+            "-0.3 ± 0.87",
+            "2.817",
+            "0.006**"
+          ],
+          "footnote": "Using: t-Independent Sample t test for Mean ± SDp-value > 0.05 is insignificant*p-value < 0.05 is significant; **p-value < 0.01 is highly significant",
+          "arm_sizes": [
+            60,
+            60
+          ],
+          "printed": [
+            "-0.2 ± 0.51",
+            "-0.3 ± 0.87"
+          ],
+          "reported_p": "0.006**",
+          "reported_test": "2.817",
+          "statistics": {
+            "student": 0.7680953726425684,
+            "welch": 0.7680953726425684
+          },
+          "p": {
+            "student": 0.44396492748876437,
+            "welch": 0.44433028836885086
+          },
+          "rounding": {
+            "bound": "minimum_p",
+            "difference": 0.19999999999999998,
+            "sds": [
+              0.505,
+              0.865
+            ],
+            "abs_t": 1.5466820189940116,
+            "p": {
+              "student": 0.12461775363371663,
+              "welch": 0.12526370920376514
+            }
+          }
+        },
+        {
+          "level": 3,
+          "outcome": "Hb",
+          "abstract_anchor": "Hemoglobin",
+          "kind": "TABLE_MEAN_SD_T_FLIP",
+          "table": "Table 5",
+          "caption": "Mean difference between preoperative and postoperative hematological parameters for blunt and sharp methods",
+          "header": [
+            [
+              "Mean Difference",
+              "Mean Difference",
+              "Blunt by fingers(n = 60)",
+              "Sharp by scissors(n = 60)",
+              "Testvalue",
+              "P-value"
+            ]
+          ],
+          "row": [
+            "Hb",
+            "Mean ± SD",
+            "-0.6 ± 1.65",
+            "-1.0 ± 1.25",
+            "4.615",
+            "< 0.001**"
+          ],
+          "footnote": "Using: t-Independent Sample t test for Mean ± SDp-value > 0.05 is insignificant*p-value < 0.05 is significant; **p-value < 0.01 is highly significant",
+          "arm_sizes": [
+            60,
+            60
+          ],
+          "printed": [
+            "-0.6 ± 1.65",
+            "-1.0 ± 1.25"
+          ],
+          "reported_p": "< 0.001**",
+          "reported_test": "4.615",
+          "statistics": {
+            "student": 1.4967876922148742,
+            "welch": 1.4967876922148742
+          },
+          "p": {
+            "student": 0.1371185512225435,
+            "welch": 0.13731386178388058
+          },
+          "rounding": {
+            "bound": "minimum_p",
+            "difference": 0.5,
+            "sds": [
+              1.645,
+              1.245
+            ],
+            "abs_t": 1.8773371261477825,
+            "p": {
+              "student": 0.06294111386940962,
+              "welch": 0.06312360696824965
+            }
+          }
+        },
+        {
+          "level": 2,
+          "outcome": "PT (sec)",
+          "abstract_anchor": "",
+          "kind": "TABLE_MEAN_SD_T_FLIP",
+          "table": "Table 4",
+          "caption": "Postoperative hematological and biochemical outcomes between blunt and sharp methods",
+          "header": [
+            [
+              "",
+              "",
+              "Blunt by fingers(n = 60)",
+              "Sharp by scissors(n = 60)",
+              "Test value",
+              "P-value"
+            ]
+          ],
+          "row": [
+            "PT (sec)",
+            "Mean ± SD",
+            "13.4 ± 1.0",
+            "13.9 ± 0.83",
+            "0.380",
+            "0.704"
+          ],
+          "footnote": "Using: t-Independent Sample t test for Mean ± SDp-value > 0.05 is insignificant*p-value < 0.05 is significant**p-value < 0.01 is highly significant",
+          "arm_sizes": [
+            60,
+            60
+          ],
+          "printed": [
+            "13.4 ± 1.0",
+            "13.9 ± 0.83"
+          ],
+          "reported_p": "0.704",
+          "reported_test": "0.380",
+          "statistics": {
+            "student": -2.9801880001624714,
+            "welch": -2.980188000162472
+          },
+          "p": {
+            "student": 0.003498837328715746,
+            "welch": 0.003520904725385528
+          },
+          "rounding": {
+            "bound": "maximum_p",
+            "difference": 0.4,
+            "sds": [
+              1.05,
+              0.835
+            ],
+            "abs_t": 2.3095775095572715,
+            "p": {
+              "student": 0.022650381591288488,
+              "welch": 0.022739661208645998
+            }
+          }
+        },
+        {
+          "level": 2,
+          "outcome": "INR",
+          "abstract_anchor": "",
+          "kind": "TABLE_MEAN_SD_T_FLIP",
+          "table": "Table 4",
+          "caption": "Postoperative hematological and biochemical outcomes between blunt and sharp methods",
+          "header": [
+            [
+              "",
+              "",
+              "Blunt by fingers(n = 60)",
+              "Sharp by scissors(n = 60)",
+              "Test value",
+              "P-value"
+            ]
+          ],
+          "row": [
+            "INR",
+            "Mean ± SD",
+            "1.05 ± 0.05",
+            "1.08 ± 0.04",
+            "0.153",
+            "0.879"
+          ],
+          "footnote": "Using: t-Independent Sample t test for Mean ± SDp-value > 0.05 is insignificant*p-value < 0.05 is significant**p-value < 0.01 is highly significant",
+          "arm_sizes": [
+            60,
+            60
+          ],
+          "printed": [
+            "1.05 ± 0.05",
+            "1.08 ± 0.04"
+          ],
+          "reported_p": "0.879",
+          "reported_test": "0.153",
+          "statistics": {
+            "student": -3.6291502734548065,
+            "welch": -3.6291502734548065
+          },
+          "p": {
+            "student": 0.0004216199036929153,
+            "welch": 0.0004291359476436349
+          },
+          "rounding": {
+            "bound": "maximum_p",
+            "difference": 0.020000000000000025,
+            "sds": [
+              0.055,
+              0.045
+            ],
+            "abs_t": 2.1800172585382818,
+            "p": {
+              "student": 0.031241727857150667,
+              "welch": 0.031320227592091805
+            }
+          }
+        }
+      ],
+      "crosschecks": {
+        "pt_looser_sd_rounding": {
+          "student": 0.025553651184227946,
+          "welch": 0.02561020925329717
+        },
+        "illustrative_rbc_at_sd_cap": {
+          "student": 0.008893867087280544,
+          "welch": 0.009179352921187024
+        },
+        "primary_hct_change": {
+          "row": [
+            "HCT",
+            "Mean ± SD",
+            "-0.9 ± 1.51",
+            "-2.2 ± 2.77",
+            "3.030",
+            "0.003**"
+          ],
+          "p": {
+            "student": 0.0018120256923014556,
+            "welch": 0.0019396974438858816
+          },
+          "rounding": {
+            "bound": "maximum_p",
+            "difference": 1.2000000000000002,
+            "sds": [
+              1.515,
+              2.775
+            ],
+            "abs_t": 2.9399978041899604,
+            "p": {
+              "student": 0.003950111569405415,
+              "welch": 0.004157312461307663
+            }
+          }
+        },
+        "postoperative_hb": {
+          "row": [
+            "Hb (g/dL)",
+            "Mean ± SD",
+            "10.3 ± 1.11",
+            "9.9 ± 0.90",
+            "4.036",
+            "< 0.001**"
+          ],
+          "p": {
+            "student": 0.03215175516736521,
+            "welch": 0.032238203644163
+          },
+          "rounding": {
+            "bound": "maximum_p",
+            "difference": 0.3000000000000004,
+            "sds": [
+              1.115,
+              0.905
+            ],
+            "abs_t": 1.6181777442622631,
+            "p": {
+              "student": 0.10829427913007934,
+              "welch": 0.1084071264316376
+            }
+          }
+        },
+        "postoperative_rbc": {
+          "row": [
+            "RBCs (10^6/uL)",
+            "Mean ± SD",
+            "3.9 ± 0.33",
+            "3.7 ± 0.11",
+            "2.216",
+            "0.029*"
+          ],
+          "p": {
+            "student": 1.9299347574624e-05,
+            "welch": 3.0295857601735467e-05
+          },
+          "rounding": {
+            "bound": "maximum_p",
+            "difference": 0.09999999999999973,
+            "sds": [
+              0.335,
+              0.115
+            ],
+            "abs_t": 2.1869572434902556,
+            "p": {
+              "student": 0.03071827992464448,
+              "welch": 0.03196277465386157
+            }
+          }
+        },
+        "sharp_rbc_sd": {
+          "pre": "4.0 ± 0.17",
+          "post": "3.7 ± 0.11",
+          "maximum": 0.29000000000000004,
+          "minimum_reported": 0.865
+        },
+        "blunt_hct_sd": {
+          "printed_range": "-1.7-1.0",
+          "maximum_width": 2.8,
+          "maximum": 1.4118145554509098,
+          "minimum_reported": 1.5050000000000001
+        },
+        "illustrative_blunt_within_arm_t": {
+          "Hb": 2.816715160878122,
+          "HCT": 4.616801339849901,
+          "RBCs": 3.037633997025425
+        }
+      }
+    },
+    {
+      "pmcid": "PMC9631462",
+      "doi": "10.1093/humupd/dmac009",
+      "pmid": "35325124",
+      "journal": "Hum Reprod Update",
+      "year": 2022,
+      "title": "Interventions to optimize embryo transfer in women undergoing assisted conception: a comprehensive systematic review and meta-analyses.",
+      "pubtype": "meta-analysis; systematic review; review-article; journal article; research support, n.i.h., extramural",
+      "group": "fertility",
+      "xml_sha256": "20f6c65abdcbfd6e819a6debc495c074cfff728b9af1c0f6f03f6269df248154",
+      "correspondence": [],
+      "review": "Clinical pregnancy after embryo transfer, hyaluronic acid versus routine care. Results repeat the abstract CI error. Table I gives 1.197 to 1.773 for nine trials. Both intervals exclude 1 in the same direction.",
+      "methods_heading": "Statistical analysis",
+      "methods": "We reported on dichotomous outcomes using summary risk ratio (RR) with 95% CI and continuous outcomes using weighted mean difference. We pooled data using a random-effect meta-analysis and applied a restricted maximum likelihood model (Lin et al., 2013). Study heterogeneity among included trials was assessed using the I2 statistics. We also assessed the publication bias and small study effect using a funnel plot for each pairwise comparison and performed Egger’s test to assess its statistical significance (Sterne and Harbord, 2004). We planned a sensitivity meta-regression and subgroup analyses to investigate potential effect modifiers where relevant (Harbord and Higgins, 2009). All statistical analyses were conducted in Stata V13 (StataCorp, TX, USA) and Open Meta-analyst software (Brown University; Providence, RI, USA).",
+      "integrity": {
+        "doi": "10.1093/humupd/dmac009",
+        "pmid": "35325124",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:34:28.114541+00:00",
+        "pubmed_types": [
+          "Journal Article",
+          "Meta-Analysis",
+          "Systematic Review",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "minimum_gap_after_rounding": "0.1950",
+          "level": 2,
+          "kind": "CI_OUTSIDE",
+          "outcome": "Clinical pregnancy after embryo transfer",
+          "source": "/article/front/article-meta/abstract/sec[4]/p",
+          "printed": "RR 1.457, 95% CI 1.197-1.261",
+          "estimate": "1.457",
+          "interval": [
+            "1.197",
+            "1.261"
+          ],
+          "side": "above",
+          "distance": "0.196",
+          "opposite_sides_of_one": false
+        }
+      ],
+      "crosschecks": {
+        "table": "Table I",
+        "row": [
+          "(9 RCTs)",
+          "not serious",
+          "not serious",
+          "not serious",
+          "not serious",
+          "HIGH",
+          "286/1305 (21.9%)",
+          "387/1148 (33.7%)",
+          "(1.197 to 1.773)"
+        ]
+      }
+    },
+    {
+      "pmcid": "PMC11183281",
+      "doi": "10.3389/fendo.2024.1280692",
+      "pmid": "38894748",
+      "journal": "Front Endocrinol (Lausanne)",
+      "year": 2024,
+      "title": "Influence of maternal body mass index on pregnancy complications and outcomes: a systematic review and meta-analysis.",
+      "pubtype": "meta-analysis; systematic review; systematic-review; journal article",
+      "group": "obstetrics",
+      "xml_sha256": "467314673a5c58cbae086a57771cf83ee9e8847e8cafe277a97d2c094bb15fbb",
+      "correspondence": [],
+      "review": "Overweight versus normal BMI and gestational diabetes. Table 3 repeats 2.18 to 2.40 for OR 2.92. Results print 218 as the lower bound. A transposition is possible. The abstract interval excludes 1 in the same direction as the estimate.",
+      "methods_heading": "Statistical analysis",
+      "methods": "BMI, also known as the Quetelet index, is defined as (weight in kilograms)/(height in meters)2 (20). It has become a universally accepted measure of the degree of overweight or obesity. The World Health Organization (WHO) and the National Institute of Health (NIH) have defined three cutoff points (18.5 kg/m2, 25.0 kg/m2, 30.0 kg/m2), which classify individuals into four groups: underweight, normal weight, overweight and obesity (21). For this meta-analysis, BMI levels were categorized into these four groups, with normal weight serving as the reference group. The risk of pregnancy complications for individuals in other BMI categories was assessed using odds ratios (OR) with 95% confidence intervals (CIs). Heterogeneity among studies was assessed using standard chi-square tests and I2 values, with tests carried out in Stata. A random-effects model (REM) was employed in the presence of heterogeneity (I2 >50%), while the fixed-effect model (FEM) was utilized otherwise. Sensitivity analysis was conducted to examine potential sources of heterogeneity. Additionally, meta-regression was conducted to identify the sources of the heterogeneity. The funnel plot and Egger’s regression asymmetry test were used to assess the potential publication bias. Data analysis was conducted using Stata version 11.0 (Stata Corporation, College Station, TX, USA) software. All p-values were two-tailed, and p-value < 0.05 was considered statistically significant.",
+      "integrity": {
+        "doi": "10.3389/fendo.2024.1280692",
+        "pmid": "38894748",
+        "crossref_updates": {},
+        "relations": {
+          "has-part": [
+            {
+              "id-type": "doi",
+              "id": "https://doi.org/10.3389/fendo.2024.1280692.s001",
+              "asserted-by": "subject"
+            }
+          ]
+        },
+        "checked": "2026-12-30T02:34:46.431905+00:00",
+        "pubmed_types": [
+          "Systematic Review",
+          "Meta-Analysis",
+          "Journal Article"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "minimum_gap_after_rounding": "0.510",
+          "level": 2,
+          "kind": "CI_OUTSIDE",
+          "outcome": "Gestational diabetes and maternal overweight",
+          "source": "/article/front/article-meta/abstract/sec[3]/p",
+          "printed": "OR, 2.92, 95%CI, 2.18-2.40",
+          "estimate": "2.92",
+          "interval": [
+            "2.18",
+            "2.40"
+          ],
+          "side": "above",
+          "distance": "0.52",
+          "opposite_sides_of_one": false
+        }
+      ],
+      "crosschecks": {
+        "table": "Table 3",
+        "row": [
+          "GDM",
+          "55.5",
+          "REM",
+          "0.63(0.54-0.73)",
+          "30.6",
+          "FEM",
+          "2.92(2.18-2.40)",
+          "56.2",
+          "REM",
+          "3.46(3.05-3.94)"
+        ]
+      }
+    },
+    {
+      "pmcid": "PMC13032453",
+      "doi": "10.1186/s12884-026-08799-7",
+      "pmid": "41731372",
+      "journal": "BMC Pregnancy Childbirth",
+      "year": 2026,
+      "title": "The association of psycho-economic factors with postpartum depression without significant medical complications for the mother and infant: a systematic review and meta-analysis.",
+      "pubtype": "meta-analysis; research-article; systematic review; journal article",
+      "group": "neonatal",
+      "xml_sha256": "9708fe3b421689a32c2471d09dc9196c97376c077eb673106c57d84703dc2e45",
+      "correspondence": [],
+      "review": "Maternal or partner employment and postpartum depression. The abstract and employment results repeat the inconsistent pair. Both limits and the estimate are below 1. The intended magnitude is uncertain.",
+      "methods_heading": "Statistical analysis and data synthesis",
+      "methods": "Psycho-economic factors related to PPD were systematically investigated, and then their effect on the risk of PPD was analyzed using meta-analysis. The heterogeneity of the meta-analysis was checked with I2. Comprehensive Meta-Analysis Software (CMA) 3.1 software was used for data analysis. The relationship between psycho-economic factors affecting PPD was evaluated through meta-analysis. Systematic synthesis was first done according to the data obtained from the checklist. The results, organized based on the main findings, were compared and presented separately for each subgroup. Effect estimates (mean difference) and their standard deviations from each study were combined with a fixed-effects or random-effects model. A p-value of less than 0.05 was considered significant.",
+      "integrity": {
+        "doi": "10.1186/s12884-026-08799-7",
+        "pmid": "41731372",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:36:48.999240+00:00",
+        "pubmed_types": [
+          "Journal Article",
+          "Systematic Review",
+          "Meta-Analysis"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "minimum_gap_after_rounding": "0.065",
+          "level": 2,
+          "kind": "CI_OUTSIDE",
+          "outcome": "Employment and postpartum depression",
+          "source": "/article/front/article-meta/abstract/sec[3]/p",
+          "printed": "OR = 0.5, 95% CI: 0.066-0.38",
+          "estimate": "0.5",
+          "interval": [
+            "0.066",
+            "0.38"
+          ],
+          "side": "above",
+          "distance": "0.12",
+          "opposite_sides_of_one": false
+        }
+      ],
+      "crosschecks": {
+        "results_repeat": "OR = 0.5, 95% CI: 0.066-0.38"
+      }
+    },
+    {
+      "pmcid": "PMC13663280",
+      "doi": "10.1186/s12887-026-07329-w",
+      "pmid": "42464224",
+      "journal": "BMC Pediatr",
+      "year": 2026,
+      "title": "Clinical randomized comparative study of Laifu Chengqi Decoction enema for treating postoperative peritonitis in children with complicated appendicitis.",
+      "pubtype": "research-article; randomized controlled trial; journal article",
+      "group": "pediatrics",
+      "xml_sha256": "07c68527c39a3498e281823371e927a34e49fe7eaa7c0c210c4f7e510b5e32f0",
+      "correspondence": [],
+      "review": "Table 5 Grade II antibiotic-treated abscess is secondary. Both effect intervals include 1. Using 60 per arm instead of 59 gives the same significance decision. The combined abscess comparison in the abstract remains significant.",
+      "methods_heading": "Statistical analysis",
+      "methods": "SPSS software (version 25.0; IBM Corp., Armonk, NY, USA) was used for statistical analyses. Normality of data distribution was assessed using the Shapiro-Wilk test, and homogeneity of variance was evaluated using Levene’s test. Continuous variables with normal distribution (e.g., time-to-event outcomes, laboratory values, LOS) are expressed as mean ± standard deviation and were compared between groups using the independent samples Student’s t-test. Non-normally distributed data are expressed as median (interquartile range) and were analyzed using the Mann-Whitney U test. Categorical data (e.g., sex and complication rates) are expressed as frequencies and percentages and were compared using the χ2 test or Fisher’s exact test when the expected frequencies were < 5. For the primary gastrointestinal function endpoints, statistical significance was defined as a two-sided α level of p < 0.05. Bonferroni correction was applied, where appropriate, to adjust for multiple comparisons. All analyses were conducted using an intention-to-treat approach with the complete dataset (n = 118). A prespecified hierarchical statistical testing strategy was applied for secondary outcomes to avoid type I error: secondary outcomes were tested in the order of clinical importance (1) inflammatory marker reduction (CRP at POD3); (2) 6-month complication rates; (3) antibiotic use duration; (4) LOS; (5) other gastrointestinal recovery measures. Bonferroni correction (α = 0.05/3 = 0.0167) was applied only to the original three gastrointestinal recovery primary endpoints in the initial analysis, and no correction was required after redefining a single primary outcome. Note: The analyses of relative reductions (Δ) in CRP and WBC (ΔCRP = postoperative CRP level - preoperative CRP level; ΔWBC = postoperative WBC count - preoperative WBC count) were conducted as exploratory post-hoc analyses in response to reviewer suggestions. These analyses are hypothesis-generating and were not pre-specified in the initial study protocol. These relative reduction values were calculated based on prospectively collected preoperative and postoperative (POD3, POD7) inflammatory marker data, which were obtained through standardized laboratory testing and recorded in the electronic case report form (eCRF) without modification. The statistical methods for comparing ΔCRP and ΔWBC between groups were consistent with those used for the absolute values of inflammatory markers (independent samples Student’s t-test for normally distributed data). All ΔCRP and ΔWBC results are exploratory in nature and solely serve to generate hypotheses for future validation studies, rather than providing definitive clinical evidence.",
+      "integrity": {
+        "doi": "10.1186/s12887-026-07329-w",
+        "pmid": "42464224",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:36:43.104011+00:00",
+        "pubmed_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "level": 2,
+          "outcome": "Grade II (antibiotics)",
+          "abstract_anchor": "",
+          "kind": "TABLE_2X2_FLIP",
+          "table": "Table 5",
+          "caption": "Postoperative complications and antibiotic use duration",
+          "header": [
+            [
+              "Parameter",
+              "LF-CQDGroup(n = 59)",
+              "Control Group (n = 59)",
+              "Statistic/Value",
+              "p-value",
+              "RR (95% CI)",
+              "OR (95% CI)"
+            ]
+          ],
+          "row": [
+            "Grade II (antibiotics)",
+            "5 (8.5%)",
+            "9 (15.3%)",
+            "χ2 = 4.71",
+            "0.031",
+            "0.556(0.218-1.415)",
+            "0.519(0.172-1.566)"
+          ],
+          "footnote": "LF-CQD Laifu Chengqi Decoction, Clavien-Dindo Classification (Version 5.0) was applied for all complication grading: Grade II = conservative management/antibiotic therapy alone; Grade IIIa = image-guided percutaneous drainage for intra-abdominal abscess. The χ² test was used for categorical outcomes with expected frequencies ≥ 5, and Fisher’s exact test was applied when expected frequencies < 5. RR relative risk, OR odds ratio, CI confidence interval. The substantial risk reductions observed for intra-abdominal abscess and adhesive intestinal obstruction may be overestimated due to single-center design and small sample volume; multi-center replication is required to confirm consistent clinical benefit",
+          "arm_sizes": [
+            59,
+            59
+          ],
+          "printed": [
+            "5 (8.5%)",
+            "9 (15.3%)"
+          ],
+          "reported_p": "0.031",
+          "reported_test": "χ2 = 4.71",
+          "counts": [
+            5,
+            9
+          ],
+          "percentages": [
+            8.474576271186441,
+            15.254237288135593
+          ],
+          "statistics": {
+            "pearson": 1.2967032967032965
+          },
+          "p": {
+            "fisher": 0.39394164911031637,
+            "pearson": 0.2548162835653641,
+            "yates": 0.3930791667953135
+          }
+        }
+      ],
+      "crosschecks": {
+        "combined": {
+          "counts": [
+            5,
+            15
+          ],
+          "arm_sizes": [
+            59,
+            59
+          ],
+          "chi2": 6.020408163265306,
+          "p": 0.01414137581893497
+        },
+        "grade_ii_randomized": {
+          "counts": [
+            5,
+            9
+          ],
+          "arm_sizes": [
+            60,
+            60
+          ],
+          "chi2": 1.2938005390835579,
+          "p": 0.25534873929212587
+        }
+      }
+    },
+    {
+      "pmcid": "PMC11849827",
+      "doi": "10.1371/journal.pone.0319131",
+      "pmid": "39992977",
+      "journal": "PLoS One",
+      "year": 2025,
+      "title": "The effect of labour hopscotch framework on maternal and neonatal outcomes in pregnant women: A randomized controlled trial.",
+      "pubtype": "research support, non-u.s. gov't; research-article; randomized controlled trial; journal article",
+      "group": "obstetrics",
+      "xml_sha256": "ec72b069407e22c45a43a195ed65b4264c611cc6fa00aeb06a956e169e762944",
+      "correspondence": [],
+      "review": "Secondary labor augmentation. Table 2 gives 7 and 34 with headers of 61 per arm. The control percentage 57.6% suggests 59. Reversed reference groups or a missing decimal are plausible. The adjusted per-protocol regression cannot be recovered.",
+      "methods_heading": "Data analysis",
+      "methods": "The analysis of data utilized SPSS version 22 software [26]. Categorical variables were summarized as counts and percentages, and continuous variables were summarized using means, standard deviation and ranges. Effect size (Cohen’s d), calculated as the difference in means divided by the pooled standard deviation with 95% confidence intervals, was used to assess the magnitude of differences between the intervention and control groups. The analysis was done per protocol. Unconditional logistic regression was performed to control potential confounders of binary outcomes.",
+      "integrity": {
+        "doi": "10.1371/journal.pone.0319131",
+        "pmid": "39992977",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:34:59.785398+00:00",
+        "pubmed_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, Non-U.S. Gov't"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "minimum_gap_after_rounding": "9.25",
+          "level": 2,
+          "kind": "CI_OUTSIDE",
+          "outcome": "Oxytocin augmentation",
+          "source": "/article/body/sec[3]/sec[2]/p[3]",
+          "printed": "OR = 10, 95% CI: 0.1-0.2",
+          "estimate": "10",
+          "interval": [
+            "0.1",
+            "0.2"
+          ],
+          "side": "above",
+          "distance": "9.8",
+          "opposite_sides_of_one": true
+        }
+      ],
+      "crosschecks": {
+        "header": [
+          "Characteristics",
+          "Intervention group(n = 61)",
+          "Control group(n = 61)"
+        ],
+        "row": [
+          "Augmentation of labor",
+          "7 (11.5)",
+          "34 (57.6)"
+        ],
+        "crude_or_headers": 0.10294117647058823,
+        "crude_or_implied_percentage": 0.09531590413943355
+      }
+    },
+    {
+      "pmcid": "PMC12487245",
+      "doi": "10.1186/s12978-025-02138-3",
+      "pmid": "41029675",
+      "journal": "Reprod Health",
+      "year": 2025,
+      "title": "Intrauterine infusion of oil-based medium in women with recurrent implantation failure before frozen embryo transfer: a randomized clinical trial.",
+      "pubtype": "research-article; multicenter study; randomized controlled trial; journal article",
+      "group": "fertility",
+      "xml_sha256": "745e51006c9a6fb2b69845248f10d7d61f6132e953e9b04f71e78886508e7bbc",
+      "correspondence": [],
+      "review": "Secondary miscarriage subgroup aged 35 to 39. Table 4 gives [1.078, 20.736]. The preceding clinical pregnancy row ends at 3.117. Fisher p = 0.036 exceeds the Bonferroni threshold 0.013. Table 3 prints 38 live births alongside 39.0%. Tables 4 and 5 each sum to 39. Either count leaves the primary comparison nonsignificant.",
+      "methods_heading": "Statistical analysis",
+      "methods": "Statistical analysis was performed via the intention-to-treat (ITT) principle, which included all randomized patients enrolled in this study. Subsequently, a per-protocol analysis was performed. The sample size was determined via power analysis, and the sample size was 11.0. At the Center of Reproductive Medicine of the First Affiliated Hospital of Guangxi Medical University, the average LBR in women with RIF in 2018 was 28% per FET, and we assumed an 18% increase after intrauterine infusion with the oil-based medium. The minimum number of each arm was 97 at 80% power, the alpha error was 0.05, and the dropout rate was 10%. Statistical analyses were conducted via the Statistical Package for the Social Sciences 22.0. The Shapiro-Wilk test was used to determine the distribution type of the variables. Continuous variables with a normal distribution are presented as the mean ± standard deviations and a t-test was used. Nonnormally distributed variables are presented as the ideal median (interquartile range IQR 25, 75), and the Mann‒Whitney U test was used. The chi-square test was performed for categorical variables. rate ratio (RR) and 95% confidence intervals were measured for pregnancy outcomes. P < 0.05 was considered statistically significant. To control for type I error inflation due to multiple comparisons, primary outcome analysis was maintained at α = 0.05; the Bonferroni corrections were used to test the remaining outcomes at α = 0.05/4 = 0.013. Adjusted P-values are reported alongside raw values.",
+      "integrity": {
+        "doi": "10.1186/s12978-025-02138-3",
+        "pmid": "41029675",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:34:56.435035+00:00",
+        "pubmed_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "minimum_gap_after_rounding": "1.6090",
+          "level": 2,
+          "kind": "CI_OUTSIDE",
+          "outcome": "Early miscarriage in the middle age subgroup",
+          "source": "/article/body/sec[2]/sec[3]/p[1]",
+          "printed": "RR 4.727, 95% CI 1.078-3.117",
+          "estimate": "4.727",
+          "interval": [
+            "1.078",
+            "3.117"
+          ],
+          "side": "above",
+          "distance": "1.610",
+          "opposite_sides_of_one": false,
+          "comparison_table": "Table 4",
+          "subgroup": "Aged 35-39 years, n (%)",
+          "table_row": [
+            "Early miscarriage, n (%)",
+            "8(24.2)",
+            "2(5.13)",
+            "4.727(1.078-20.736)",
+            "0.036*"
+          ]
+        }
+      ],
+      "crosschecks": {
+        "rr": 4.7272727272727275,
+        "interval": [
+          1.0777052335498287,
+          20.735825290935914
+        ],
+        "fisher": 0.03639192101880282,
+        "preceding_row": [
+          "Clinical pregnancy, n (%",
+          "18(54.5)",
+          "12(30.7)",
+          "1.773(1.008-3.117)",
+          "0.041*"
+        ],
+        "live_birth": [
+          "Live birth, n (%)",
+          "38(39.0)",
+          "29(27.1)",
+          "1.439 (0.969-2.138)",
+          "0.069",
+          "No"
+        ],
+        "subgroup_totals": [
+          39,
+          39
+        ],
+        "live_birth_tests": [
+          {
+            "counts": [
+              38,
+              29
+            ],
+            "arm_sizes": [
+              100,
+              107
+            ],
+            "chi2": 2.8040182133391807,
+            "p": 0.0940283894853164
+          },
+          {
+            "counts": [
+              39,
+              29
+            ],
+            "arm_sizes": [
+              100,
+              107
+            ],
+            "chi2": 3.3168028820484032,
+            "p": 0.06857506536441801
+          }
+        ]
+      }
+    },
+    {
+      "pmcid": "PMC12440452",
+      "doi": "10.1097/md.0000000000044486",
+      "pmid": "40958211",
+      "journal": "Medicine (Baltimore)",
+      "year": 2025,
+      "title": "The effect of two intracavitary electrocardiogram guidance on the positioning and complications of peripherally inserted central catheters in newborns: A network meta-analysis.",
+      "pubtype": "research-article; network meta-analysis; journal article",
+      "group": "neonatal",
+      "xml_sha256": "e890cda96a9d85ca2f5284bdb86bb4b169df14e0aae285f770fe5b4f35d7a58e",
+      "correspondence": [],
+      "review": "Secondary direct guidewire versus anatomical positioning comparison for neonatal bloodstream infection. A transposition of 0.18 to 0.81 would explain the lower limit. Either interval includes 1, consistent with p = 0.11. The abstract reports network ranking separately.",
+      "methods_heading": "2.5. Statistical analysis",
+      "methods": "Review Manager 5.3 software for direct comparison meta-analysis. Heterogeneity among included studies was analyzed by I2 test. I2 > 50% and P ≤ .1 indicated significant clinical heterogeneity, so a random effects model was selected for meta-analysis; On the contrary, a fixed effects model was used for meta-analysis. Relative risk (RR) and 95% confidence interval (CI) were used as statistical data. Sensitivity analysis was performed to detect the stability of meta-analysis results of primary outcome indicators by one-by-one exclusion method. We performed a frequency network meta-analysis by using Stata 14.0 software to analyze indirect comparisons between different interventions. In this study, there wass no closed loop, so the consistency model was adopted. The surface under the cumulative ranking (SUCRA) of various interventions was calculated, and the ranking map was drawn to obtain the probability of interventions with the best outcome indicators. The size of SUCRA was expressed as a percentage. The larger the SUCRA, the more effective the intervention or the lower the incidence of adverse reactions. Draw a comparison-adjusted funnel plot to determine whether there is publication bias.",
+      "integrity": {
+        "doi": "10.1097/md.0000000000044486",
+        "pmid": "40958211",
+        "crossref_updates": {},
+        "relations": {},
+        "checked": "2026-12-30T02:34:31.653070+00:00",
+        "pubmed_types": [
+          "Journal Article",
+          "Network Meta-Analysis"
+        ],
+        "pubmed_links": [],
+        "pubmed_notices": [],
+        "pubpeer": [],
+        "clear": true
+      },
+      "findings": [
+        {
+          "minimum_gap_after_rounding": "0.340",
+          "level": 2,
+          "kind": "CI_OUTSIDE",
+          "outcome": "Catheter-related bloodstream infection",
+          "source": "/article/body/sec[3]/sec[3]/sec[4]/p[1]",
+          "printed": "RR = 0.46, 95% CI (0.81, 1.19",
+          "estimate": "0.46",
+          "interval": [
+            "0.81",
+            "1.19"
+          ],
+          "side": "below",
+          "distance": "0.35",
+          "opposite_sides_of_one": false
+        }
+      ],
+      "crosschecks": {
+        "log_symmetric_lower": 0.17781512605042019
+      }
+    }
+  ],
+  "highest_level": {
+    "3": 3,
+    "2": 7
+  },
+  "papers_per_level": {
+    "3": 3,
+    "2": 8
+  },
+  "counts": {
+    "3": 6,
+    "2": 9
+  }
+}

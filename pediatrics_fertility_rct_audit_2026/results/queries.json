@@ -1,0 +1,65 @@
+[
+  {
+    "group": "ADHD",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:ADHD OR TITLE:\"attention deficit hyperactivity\" OR TITLE:\"attention-deficit/hyperactivity\" OR TITLE:\"attention-deficit hyperactivity\")",
+    "total": 369,
+    "page": 369,
+    "cursor": "*"
+  },
+  {
+    "group": "autism",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:autism OR TITLE:autistic)",
+    "total": 519,
+    "page": 519,
+    "cursor": "*"
+  },
+  {
+    "group": "fertility",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:fertility OR TITLE:infertility OR TITLE:IVF OR TITLE:ICSI OR TITLE:\"in vitro fertilization\" OR TITLE:\"in vitro fertilisation\" OR TITLE:\"assisted reproduction\" OR TITLE:\"assisted reproductive\" OR TITLE:PCOS OR TITLE:\"polycystic ovary\" OR TITLE:\"embryo transfer\" OR TITLE:\"ovarian stimulation\")",
+    "total": 944,
+    "page": 944,
+    "cursor": "*"
+  },
+  {
+    "group": "obstetrics",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:pregnancy OR TITLE:pregnant OR TITLE:obstetric OR TITLE:obstetrical OR TITLE:antenatal OR TITLE:prenatal OR TITLE:\"gestational diabetes\" OR TITLE:preeclampsia OR TITLE:pre-eclampsia OR TITLE:\"preterm birth\" OR TITLE:labor OR TITLE:labour OR TITLE:cesarean OR TITLE:caesarean OR TITLE:parturients)",
+    "total": 3719,
+    "page": 1000,
+    "cursor": "*"
+  },
+  {
+    "group": "obstetrics",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:pregnancy OR TITLE:pregnant OR TITLE:obstetric OR TITLE:obstetrical OR TITLE:antenatal OR TITLE:prenatal OR TITLE:\"gestational diabetes\" OR TITLE:preeclampsia OR TITLE:pre-eclampsia OR TITLE:\"preterm birth\" OR TITLE:labor OR TITLE:labour OR TITLE:cesarean OR TITLE:caesarean OR TITLE:parturients)",
+    "total": 3719,
+    "page": 1000,
+    "cursor": "AoIIQB3zGig1MDk2ODkxOA=="
+  },
+  {
+    "group": "neonatal",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:neonatal OR TITLE:neonates OR TITLE:newborn OR TITLE:newborns OR TITLE:infants OR TITLE:infant OR TITLE:preterm)",
+    "total": 2574,
+    "page": 1000,
+    "cursor": "*"
+  },
+  {
+    "group": "neonatal",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:neonatal OR TITLE:neonates OR TITLE:newborn OR TITLE:newborns OR TITLE:infants OR TITLE:infant OR TITLE:preterm)",
+    "total": 2574,
+    "page": 1000,
+    "cursor": "AoIIP/khHCg1MDYzMTc4Ng=="
+  },
+  {
+    "group": "pediatrics",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:pediatric OR TITLE:paediatric OR TITLE:children OR TITLE:child OR TITLE:adolescents OR TITLE:schoolchildren)",
+    "total": 7522,
+    "page": 1000,
+    "cursor": "*"
+  },
+  {
+    "group": "pediatrics",
+    "query": "OPEN_ACCESS:y AND HAS_FT:Y AND PUB_YEAR:[2018 TO 2026] AND SRC:MED AND (PUB_TYPE:\"randomized controlled trial\" OR PUB_TYPE:\"meta-analysis\") AND (TITLE:pediatric OR TITLE:paediatric OR TITLE:children OR TITLE:child OR TITLE:adolescents OR TITLE:schoolchildren)",
+    "total": 7522,
+    "page": 1000,
+    "cursor": "AoIIQDmbeSg1NDI1NzI5NA=="
+  }
+]

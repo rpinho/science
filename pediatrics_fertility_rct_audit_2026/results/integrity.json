@@ -1,0 +1,260 @@
+{
+  "PMC9631462": {
+    "doi": "10.1093/humupd/dmac009",
+    "pmid": "35325124",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:34:28.114541+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review",
+      "Research Support, N.I.H., Extramural"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC12440452": {
+    "doi": "10.1097/md.0000000000044486",
+    "pmid": "40958211",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:34:31.653070+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Network Meta-Analysis"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC11069207": {
+    "doi": "10.1186/s13006-024-00635-y",
+    "pmid": "38702713",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:36:34.479284+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC12142948": {
+    "doi": "10.1186/s40001-025-02713-1",
+    "pmid": "40481612",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:34:35.229011+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [
+      {
+        "id": "10.1186/s40001-025-02713-1",
+        "title": "Effects of training prior to music therapy-assisted childbirth on labor pain and delivery outcomes in parturients",
+        "journals": [
+          {
+            "title": "European Journal of Medical Research",
+            "publisher": "Springer Science and Business Media LLC"
+          }
+        ],
+        "total_comments": 1,
+        "total_peeriodical_comments": 0,
+        "peeriodical_links": [],
+        "last_commented_at": "2026-12-24 00:00:00",
+        "users": "Melanoseris bracteata",
+        "url": "https://pubpeer.com/publications/1CDD16B925C52D9CF71B767964DDC0",
+        "updates": []
+      }
+    ],
+    "clear": true
+  },
+  "PMC12465955": {
+    "doi": "10.1186/s12940-025-01216-0",
+    "pmid": "41013492",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:34:38.507408+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC11541644": {
+    "doi": "10.1001/jamanetworkopen.2024.43648",
+    "pmid": "39504019",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:34:42.379585+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "pubmed_links": [
+      [
+        "ErratumIn",
+        "40198075",
+        "JAMA Netw Open. 2025 Apr 1;8(4):e2510141. doi: 10.1001/jamanetworkopen.2025.10141."
+      ]
+    ],
+    "pubmed_notices": [
+      [
+        "ErratumIn",
+        "40198075",
+        "JAMA Netw Open. 2025 Apr 1;8(4):e2510141. doi: 10.1001/jamanetworkopen.2025.10141."
+      ]
+    ],
+    "pubpeer": [],
+    "clear": false
+  },
+  "PMC11183281": {
+    "doi": "10.3389/fendo.2024.1280692",
+    "pmid": "38894748",
+    "crossref_updates": {},
+    "relations": {
+      "has-part": [
+        {
+          "id-type": "doi",
+          "id": "https://doi.org/10.3389/fendo.2024.1280692.s001",
+          "asserted-by": "subject"
+        }
+      ]
+    },
+    "checked": "2026-12-30T02:34:46.431905+00:00",
+    "pubmed_types": [
+      "Systematic Review",
+      "Meta-Analysis",
+      "Journal Article"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC10710382": {
+    "doi": "10.1007/s13304-023-01684-4",
+    "pmid": "37945968",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:34:52.126341+00:00",
+    "pubmed_types": [
+      "Randomized Controlled Trial",
+      "Journal Article"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC12487245": {
+    "doi": "10.1186/s12978-025-02138-3",
+    "pmid": "41029675",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:34:56.435035+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Multicenter Study"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC11849827": {
+    "doi": "10.1371/journal.pone.0319131",
+    "pmid": "39992977",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:34:59.785398+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Research Support, Non-U.S. Gov't"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC12217873": {
+    "doi": "10.1038/s41598-025-05809-0",
+    "pmid": "40596001",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:35:08.651174+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC12667153": {
+    "doi": "10.1186/s12884-025-08466-3",
+    "pmid": "41291539",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:36:40.077811+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Comparative Study"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC13663280": {
+    "doi": "10.1186/s12887-026-07329-w",
+    "pmid": "42464224",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:36:43.104011+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  },
+  "PMC13032453": {
+    "doi": "10.1186/s12884-026-08799-7",
+    "pmid": "41731372",
+    "crossref_updates": {},
+    "relations": {},
+    "checked": "2026-12-30T02:36:48.999240+00:00",
+    "pubmed_types": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+    ],
+    "pubmed_links": [],
+    "pubmed_notices": [],
+    "pubpeer": [],
+    "clear": true
+  }
+}

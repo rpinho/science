@@ -1,0 +1,95 @@
+{
+  "corpus": 5351,
+  "unique_dois": 5351,
+  "doi_overlap": 0,
+  "xml_alternate_ids": [
+    {
+      "pmcid": "PMC13440684",
+      "field": "doi",
+      "xml_values": [
+        "10.1590/2317-1782/e20250265en",
+        "10.1590/2317-1782/e20250265pt"
+      ],
+      "matched": "10.1590/2317-1782/e20250265pt"
+    }
+  ],
+  "body_scans": 5351,
+  "tables": 14949,
+  "group_counts": {
+    "obstetrics": 1540,
+    "pediatrics": 1381,
+    "neonatal": 817,
+    "ADHD": 346,
+    "fertility": 803,
+    "autism": 464
+  },
+  "years": {
+    "2023": 396,
+    "2026": 2006,
+    "2025": 1565,
+    "2020": 131,
+    "2022": 248,
+    "2024": 695,
+    "2019": 85,
+    "2018": 74,
+    "2021": 151
+  },
+  "unique_ncts": 1648,
+  "saved_flagged_xml": 308,
+  "registry_pairs": 600,
+  "registry_status": {
+    "no_posted_results": 511,
+    "primary_results": 88,
+    "unavailable": 1
+  },
+  "mean_hits_checked": 71,
+  "mean_reference_checks": {
+    "no_statistic": 55,
+    "not_comparable": 6,
+    "neither": 5,
+    "z": 2,
+    "t": 2,
+    "z_and_t": 1
+  },
+  "rejected_candidate": {
+    "pmcid": "PMC12217873",
+    "reference": {
+      "status": "z",
+      "statistic": -2.123,
+      "z_p": 0.03375385185761094,
+      "student_p": 0.03584341357578531,
+      "df": 118
+    },
+    "matches_with_rounding": {
+      "z": 14,
+      "t": 3
+    },
+    "synthetic_example": {
+      "u": 1416.0,
+      "z": -2.1231975014251034,
+      "p": 0.03373730526327328
+    }
+  },
+  "verified_papers": 10,
+  "highest_level": {
+    "3": 3,
+    "2": 7
+  },
+  "papers_per_level": {
+    "3": 3,
+    "2": 8
+  },
+  "integrity": {
+    "checked_utc": "2026-12-30",
+    "papers": 10,
+    "retractions": 0,
+    "errata": 0,
+    "pubpeer_comments": 0
+  },
+  "findings": {
+    "3": 6,
+    "2": 9
+  },
+  "deterministic": true,
+  "sha256": "eb4a7524672697484ba6cef11ac4155ec8d1e5653a5715da5175ad7567aafd15"
+}
