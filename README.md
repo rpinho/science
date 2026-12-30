@@ -4,6 +4,22 @@
 
 Open-science meta-research hub housing the Conclusion-Impact Pyramid, clinical-trial and journal source-data forensics, replication audits, and empirical platform audits with blind cross-model referee reports.
 
+## Clinical-Trial & Open-Science Audit Index (Dec 2026)
+
+**Audit Engine:** [Open-Science Audit Factory (`rpinho/rstack`)](https://github.com/rpinho/rstack/blob/main/docs/open-science-audit-factory.md) (deterministic PMC JATS XML screening, synthetic mutation calibration, dual cross-lab blind refereeing, 2-day Level-3 author right-of-reply, Zenodo DOI archiving, and community registry workers).
+
+| Study / Module | Scope | Key Output | Zenodo DOI |
+|---|---|---|---|
+| [`rct_audit_calibration_2026`](rct_audit_calibration_2026/README.md) | `N = 100` synthetic XML mutation injection-recovery (`50` mutated + `50` untouched controls) and `N = 50` blind unflagged archive audit | Unified `v1` (`60.0%` recall, `100.0%` precision) vs `v2` (`92.0%` recall, `97.9%` precision); `0/50` (`0.0%`) Level-3 FOP across both labs; 6-case Python verification pack | [`10.5281/zenodo.25792394`](https://doi.org/10.5281/zenodo.25792394) |
+| [`rct_v2_retroactive_resweep_2026`](rct_v2_retroactive_resweep_2026/README.md) | Retroactive `v2` deterministic scanner resweep across `68,206` unique archived PMC Open Access articles from 15 prior corpora | `2,885` `v2`-delta flagged articles (`2,166` previously `v1`-clean); `0` unanimous new Level-3 reversals and `11` verified new Level-2 discrepancies | [`10.5281/zenodo.25793266`](https://doi.org/10.5281/zenodo.25793266) |
+| [`disease_audit_cancer_2026`](disease_audit_cancer_2026/REPORT.md) | `3,903` full-text 2024-2026 PMC OA oncology articles across 16 journals | `12` verified error papers (`0` false positives, `0` PubPeer/Crossref prior notices; Level 3 = `0`, Level 2 = `1`, Level 1 = `11`) | [`10.5281/zenodo.25773994`](https://doi.org/10.5281/zenodo.25773994) |
+| [`disease_audit_metabolic_2026`](disease_audit_metabolic_2026/README.md) | `3,463` full-text 2024-2026 PMC OA diabetes, obesity, and GLP-1 articles | `21` verified errors across `20` unique DOIs (`16` primary, `5` secondary; `21/21` unanimous cross-lab ACCEPT) | [`10.5281/zenodo.25773922`](https://doi.org/10.5281/zenodo.25773922) |
+| [`disease_audit_brain_2026`](disease_audit_brain_2026/README.md) | `3,362` full-text 2024-2026 PMC OA Alzheimer's, dementia, Parkinson's, depression, and anxiety articles | `13` verified 2026 error papers (`0` Crossref corrections/retractions; `12/13` with `0` PubPeer comments) | [`10.5281/zenodo.25773998`](https://doi.org/10.5281/zenodo.25773998) |
+| [`disease_audit_cardio_2026`](disease_audit_cardio_2026/README.md) | `3,246` full-text 2024-2026 PMC OA cardiovascular and stroke articles (`196,373` paragraphs, `9,520` tables) | `19` unconditional error papers (`0.585%`, `20` instances; `0` PubPeer/Crossref prior notices) | [`10.5281/zenodo.25774036`](https://doi.org/10.5281/zenodo.25774036) |
+| [`x_algorithm_empirical_audit_2026`](x_algorithm_empirical_audit_2026/README.md) | Open-source ranking code audit + within-author fixed-effects study of `14,838` timeline posts (`6,484` mature roots, `140` creators), including [`wave5_viral_folklore/`](x_algorithm_empirical_audit_2026/wave5_viral_folklore/) | Quantifies signal vs noise across self-reply threads, native video, `<3h` spacing dip, paired visual replies (`1.59x`), and viral creator folklore | [`10.5281/zenodo.25761595`](https://doi.org/10.5281/zenodo.25761595) |
+
+*Note: Additional domain-specific clinical-trial cohorts are archived only after independent dual-lab refereeing and any applicable 2-day author right-of-reply window.*
+
 ## The Conclusion-Impact Pyramid
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
