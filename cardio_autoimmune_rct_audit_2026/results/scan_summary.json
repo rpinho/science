@@ -1,0 +1,101 @@
+{
+  "completed_utc": "2026-12-30T01:33:14.800595+00:00",
+  "corpus": 4500,
+  "types": {
+    "RCT": 3596,
+    "meta-analysis": 904
+  },
+  "domains": {
+    "Heart Disease": 900,
+    "Stroke": 900,
+    "Hypertension": 900,
+    "Autoimmune": 900,
+    "Chronic Pain": 900
+  },
+  "xml_fetched": 4498,
+  "xml_scanned": 4496,
+  "xml_saved": 64,
+  "xml_sources": {
+    "Europe PMC": 161,
+    "PMC Open Access AWS": 4335
+  },
+  "scanned_domains": {
+    "Heart Disease": 899,
+    "Stroke": 898,
+    "Hypertension": 900,
+    "Autoimmune": 900,
+    "Chronic Pain": 899
+  },
+  "scanned_types": {
+    "RCT": 3593,
+    "meta-analysis": 903
+  },
+  "coverage": {
+    "table_wraps": 13878,
+    "tables": 13511,
+    "baseline_tables": 5654,
+    "outcome_tables": 4110,
+    "E_rows": 19741,
+    "C_tables": 74,
+    "C_nominal_extreme": 33,
+    "A_rows": 907,
+    "B_rows": 156,
+    "excluded_nonparametric": 1,
+    "excluded_modeled": 6
+  },
+  "papers_with_tables": 4188,
+  "papers_tested": {
+    "A_rows": 141,
+    "B_rows": 28,
+    "C_tables": 73,
+    "E_rows": 1414
+  },
+  "ctgov": {
+    "ncts_found": 2295,
+    "attempted": 750,
+    "checked": 750,
+    "has_results": 268,
+    "primary_p_available": 156,
+    "any_primary_p_above_005": 55,
+    "saved": 55,
+    "positive_abstract_and_null_links": 26
+  },
+  "findings_by_level": {
+    "1": 43,
+    "2": 95,
+    "3": 10
+  },
+  "papers_by_highest_level": {
+    "1": 22,
+    "2": 61,
+    "3": 3
+  },
+  "findings_by_check": {
+    "A": 55,
+    "B": 1,
+    "C": 1,
+    "D": 0,
+    "E": 91
+  },
+  "level3_papers": 3,
+  "level3_rows": 10,
+  "xml_errors": {
+    "PMC9384676": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9384676/fullTextXML",
+    "PMC9527229": "500 Server Error:  for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9527229/fullTextXML"
+  },
+  "identifier_or_parse_errors": {
+    "PMC11166036": "ID mismatch {'pmcid': 'PMC11166036', 'pmcid-ver': 'PMC11166036.1', 'pmcaid': '11166036', 'pmcaiid': '11166036', 'pmid': '38836824', 'doi': '10.1590/2317-1782/20242023153en', 'publisher-id': 'codasAO20230153_PT', 'other': '00312'}",
+    "PMC9391827": "ID mismatch {'pmcid': 'PMC9391827', 'pmcid-ver': 'PMC9391827.1', 'pmcaid': '9391827', 'pmcaiid': '9391827', 'pmid': '30454846', 'doi': '10.1016/j.bjane.2018.08.002', 'pii': 'S0104-0014(18)30114-3'}"
+  },
+  "table_errors": {},
+  "registry_errors": {},
+  "limitations": [
+    "Europe PMC MED journal article type is a proxy for peer review. RCT indexing can include secondary reports.",
+    "Screening leads only. Level 3 signals row significance reversal, not a confirmed conclusion reversal or misconduct.",
+    "Level 2 includes counts, repeated patterns, baseline or registry anomalies that may have benign explanations.",
+    "Level 1 is a small percentage inconsistency. No findings inferred from inaccessible or unparseable tables.",
+    "Tests require compatible JATS rows. Baseline combination assumes independence and a simple randomization scheme.",
+    "Registry outcomes are current, not historical. P above .05 may refer to another contrast or alpha. Text matching is heuristic.",
+    "Impact score uses article citations and within-corpus journal mean log citations. Abstract p matching is numerical only."
+  ]
+}

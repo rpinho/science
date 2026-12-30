@@ -1,0 +1,23 @@
+[
+  {
+    "pmcid": "PMC10996115",
+    "doi": "10.1186/s13019-024-02699-7",
+    "europe_pmc_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10996115/fullTextXML",
+    "bytes": 115405,
+    "sha256": "1c26952e465e54e326e8c3ce4fdb2d16a1561f333f92c41fd63891ff1e151340"
+  },
+  {
+    "pmcid": "PMC12870050",
+    "doi": "10.1186/s12871-025-03588-9",
+    "europe_pmc_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12870050/fullTextXML",
+    "bytes": 142307,
+    "sha256": "81b38b6abc29bd9c3f0e7bdfe36f7eccdb75a3efb8697da25bf4d015517cf6b6"
+  },
+  {
+    "pmcid": "PMC11520686",
+    "doi": "10.1186/s12893-024-02604-y",
+    "europe_pmc_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11520686/fullTextXML",
+    "bytes": 85445,
+    "sha256": "db97c8fcf15b83fac5ee1c5132ed9059b5d4ffb3baecdc6a069e5800bb427e4a"
+  }
+]

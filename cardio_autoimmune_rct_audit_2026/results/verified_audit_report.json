@@ -1,0 +1,400 @@
+{
+  "audit_id": "cardio-autoimmune-rct-audit-2026",
+  "corpus_indexed": 4500,
+  "xml_scanned": 4496,
+  "outcome_tables_broad_pass2": 2364,
+  "ctgov_checked": 750,
+  "level_counts": {
+    "level3_confirmed_papers": 1,
+    "level2_deep_verified_papers": 2,
+    "level3_screening_candidates_pass2": 14,
+    "level2_screening_papers_pass1": 61,
+    "level1_screening_papers_pass1": 22
+  },
+  "dual_referee_status": "DUAL ACCEPT (Claude Opus 5.6 + GPT-6.3 Astra) after applying all required revisions",
+  "confirmed_level3": [
+    {
+      "pmcid": "PMC10996115",
+      "doi": "10.1186/s13019-024-02699-7",
+      "pmid": "38580976",
+      "title": "Efficacy and safety of intracoronary pro-urokinase combined with low-pressure balloon pre-dilatation during percutaneous coronary intervention in patients with anterior ST-segment elevation myocardial infarction",
+      "journal": "Journal of Cardiothoracic Surgery",
+      "corresponding_authors": [
+        {
+          "name": "Shicheng Yu",
+          "email": "shichengyu2023@sina.com"
+        }
+      ],
+      "year": 2024,
+      "domain": "Heart Disease (Acute Anterior STEMI PCI RCT)",
+      "randomized_analyzed": "90 / 89 -> 90 / 89 (total n = 179)",
+      "level": 3,
+      "dual_referee_verdict": "LEVEL-3 ACCEPT (Claude Opus 5.6 + GPT-6.3 Astra)",
+      "pubpeer_comments": 0,
+      "crossref_updates": null,
+      "summary": "Primary-outcome statistical support fails across all four components of the defined primary reperfusion composite (TMPG 3, STR >= 70% at 30 min, STR >= 70% at 90 min, and TIMI 3): every component is printed with P < 0.05 (0.013 to 0.047) yet recomputes as non-significant (Pearson P = 0.152 to 0.278; Fisher P = 0.168 to 0.332). The joint primary composite (26.2% vs 14.8%) has no reported P-value and neither percentage is mathematically achievable from n = 90 or n = 89. Twelve-month MACE (printed P = 0.036 vs Pearson P = 0.132) and heart failure (printed P = 0.039 vs Pearson P = 0.158) also fail. Disclosures: the full 3x2 distribution for 90-min STR is significant (Pearson P = 0.031324, driven by fewer STR < 30% patients), and continuous LVEF/CTFC differences recompute as significant.",
+      "str90_3x2_omnibus_pearson_p": 0.031324,
+      "recomputed_endpoints": [
+        {
+          "endpoint": "TMPG 3 after PCI (Primary Component, Abstract)",
+          "table": "Table 4",
+          "reported_p": "0.013",
+          "counts": "70/90 (77.78%) vs 61/89 (68.54%)",
+          "pearson_chi2": 1.94613,
+          "pearson_p": 0.163005,
+          "yates_p": 0.220081,
+          "fisher_p": 0.180045,
+          "rr": 1.1348,
+          "rr_95ci": [
+            0.9489,
+            1.3571
+          ],
+          "risk_diff_pct": 9.24,
+          "risk_diff_95ci_pct": [
+            -3.68,
+            22.16
+          ]
+        },
+        {
+          "endpoint": "STR >= 70% at 30 min (Primary Component, Abstract)",
+          "table": "Table 4",
+          "reported_p": "0.047",
+          "counts": "31/90 (34.44%) vs 24/89 (26.97%)",
+          "pearson_chi2": 1.17568,
+          "pearson_p": 0.278237,
+          "yates_p": 0.356383,
+          "fisher_p": 0.331663,
+          "rr": 1.2773,
+          "rr_95ci": [
+            0.8184,
+            1.9935
+          ],
+          "risk_diff_pct": 7.48,
+          "risk_diff_95ci_pct": [
+            -5.99,
+            20.95
+          ]
+        },
+        {
+          "endpoint": "STR >= 70% at 90 min (Primary Component, Abstract)",
+          "table": "Table 4",
+          "reported_p": "0.044",
+          "counts": "36/90 (40.00%) vs 28/89 (31.46%)",
+          "pearson_chi2": 1.42054,
+          "pearson_p": 0.233314,
+          "yates_p": 0.300243,
+          "fisher_p": 0.275681,
+          "rr": 1.2714,
+          "rr_95ci": [
+            0.8543,
+            1.8921
+          ],
+          "risk_diff_pct": 8.54,
+          "risk_diff_95ci_pct": [
+            -5.44,
+            22.52
+          ]
+        },
+        {
+          "endpoint": "TIMI 3 after PTCA (Primary Component)",
+          "table": "Table 4",
+          "reported_p": "0.017",
+          "counts": "72/90 (80.00%) vs 63/89 (70.79%)",
+          "pearson_chi2": 2.04902,
+          "pearson_p": 0.152304,
+          "yates_p": 0.208448,
+          "fisher_p": 0.168098,
+          "rr": 1.1302,
+          "rr_95ci": [
+            0.9546,
+            1.3379
+          ],
+          "risk_diff_pct": 9.21,
+          "risk_diff_95ci_pct": [
+            -3.34,
+            21.77
+          ]
+        },
+        {
+          "endpoint": "12-month MACE / Combined clinical outcome (Table 6)",
+          "table": "Table 6",
+          "reported_p": "0.036",
+          "counts": "23/90 (25.56%) vs 32/89 (35.96%)",
+          "pearson_chi2": 2.27366,
+          "pearson_p": 0.131589,
+          "yates_p": 0.178349,
+          "fisher_p": 0.147,
+          "rr": 0.7108,
+          "rr_95ci": [
+            0.4538,
+            1.1131
+          ],
+          "risk_diff_pct": -10.4,
+          "risk_diff_95ci_pct": [
+            -23.84,
+            3.04
+          ]
+        },
+        {
+          "endpoint": "12-month Heart failure (Table 6)",
+          "table": "Table 6",
+          "reported_p": "0.039",
+          "counts": "19/90 (21.11%) vs 27/89 (30.34%)",
+          "pearson_chi2": 1.9948,
+          "pearson_p": 0.15784,
+          "yates_p": 0.214487,
+          "fisher_p": 0.17426,
+          "rr": 0.6959,
+          "rr_95ci": [
+            0.4185,
+            1.1572
+          ],
+          "risk_diff_pct": -9.23,
+          "risk_diff_95ci_pct": [
+            -21.97,
+            3.51
+          ]
+        },
+        {
+          "endpoint": "TIMI 0 (no flow) after PTCA",
+          "table": "Table 4",
+          "reported_p": "0.031",
+          "counts": "3/90 (3.33%) vs 6/89 (6.74%)",
+          "pearson_chi2": 1.08857,
+          "pearson_p": 0.296789,
+          "yates_p": 0.483119,
+          "fisher_p": 0.329687,
+          "rr": 0.4944,
+          "rr_95ci": [
+            0.1276,
+            1.9161
+          ],
+          "risk_diff_pct": -3.41,
+          "risk_diff_95ci_pct": [
+            -9.8,
+            2.99
+          ]
+        },
+        {
+          "endpoint": "Reperfusion syndrome (Total)",
+          "table": "Table 4",
+          "reported_p": "0.022",
+          "counts": "34/90 (37.78%) vs 43/89 (48.31%)",
+          "pearson_chi2": 2.02682,
+          "pearson_p": 0.154544,
+          "yates_p": 0.203127,
+          "fisher_p": 0.175653,
+          "rr": 0.7819,
+          "rr_95ci": [
+            0.5558,
+            1.1
+          ],
+          "risk_diff_pct": -10.54,
+          "risk_diff_95ci_pct": [
+            -24.96,
+            3.89
+          ]
+        },
+        {
+          "endpoint": "Premature ventricular contraction",
+          "table": "Table 4",
+          "reported_p": "0.031",
+          "counts": "16/90 (17.78%) vs 24/89 (26.97%)",
+          "pearson_chi2": 2.17722,
+          "pearson_p": 0.140068,
+          "yates_p": 0.194938,
+          "fisher_p": 0.154589,
+          "rr": 0.6593,
+          "rr_95ci": [
+            0.3763,
+            1.1549
+          ],
+          "risk_diff_pct": -9.19,
+          "risk_diff_95ci_pct": [
+            -21.33,
+            2.95
+          ]
+        },
+        {
+          "endpoint": "TMPG 1 after PCI",
+          "table": "Table 4",
+          "reported_p": "0.027",
+          "counts": "6/90 (6.67%) vs 13/89 (14.61%)",
+          "pearson_chi2": 2.97345,
+          "pearson_p": 0.084641,
+          "yates_p": 0.138417,
+          "fisher_p": 0.094952,
+          "rr": 0.4564,
+          "rr_95ci": [
+            0.1815,
+            1.1475
+          ],
+          "risk_diff_pct": -7.94,
+          "risk_diff_95ci_pct": [
+            -16.91,
+            1.03
+          ]
+        }
+      ]
+    }
+  ],
+  "verified_level2": [
+    {
+      "pmcid": "PMC12870050",
+      "doi": "10.1186/s12871-025-03588-9",
+      "pmid": "41491434",
+      "title": "Individualized intraoperative blood pressure control with norepinephrine reduces kidney injury biomarkers but not creatinine-defined acute kidney injury in older patients with hypertension undergoing major abdominal surgery: a single-center randomized controlled trial",
+      "journal": "BMC Anesthesiology",
+      "corresponding_authors": [],
+      "year": 2026,
+      "domain": "Hypertension (Intraoperative Blood Pressure Control RCT)",
+      "randomized_analyzed": "82 / 84 -> 74 / 70 (analyzed n = 144)",
+      "level": 2,
+      "dual_referee_verdict": "LEVEL-2 VERIFIED (Claude Opus 5.6 + GPT-6.3 Astra)",
+      "pubpeer_comments": 0,
+      "crossref_updates": null,
+      "summary": "The primary outcome (creatinine-defined AKI: 10/74 vs 10/70, printed RR 0.95, P = 0.893) reproduces cleanly as null. However, secondary table outcomes contain severe arithmetic errors: UCS < 3.5 (57/148 vs 40/140 pooled measurements) prints unadjusted RR 0.45 (0.34-0.56), P < 0.01 vs crude RR 1.3480 (0.9674-1.8782), Pearson P = 0.074376 (independence check; pairing raises P) and contradicts the text's own individualized-arm medians (2.3 and 3.3, requiring >= 74 values < 3.5). Pneumonia (7/74 vs 12/70) prints RR 0.33 (0.15-0.87), P < 0.01 vs crude RR 0.5518 (0.2305-1.3211), Pearson P = 0.173306; Table 3 phentolamine (13/74 vs 7/70) prints P < 0.01 vs Pearson P = 0.189375. Reclassified to Level 2 because the primary AKI conclusion holds and the abstract's continuous UCS claim (Fig. 3) cannot be adjudicated without patient-level data.",
+      "recomputed_endpoints": [
+        {
+          "endpoint": "Primary outcome: AKI (Reproduces)",
+          "table": "Table 4",
+          "reported_p": "0.893",
+          "reported_rr": "0.95 (0.42 to 2.13)",
+          "counts": "10/74 (13.51%) vs 10/70 (14.29%)",
+          "pearson_chi2": 0.01793,
+          "pearson_p": 0.893465,
+          "yates_p": 1.0,
+          "fisher_p": 1.0,
+          "rr": 0.9459,
+          "rr_95ci": [
+            0.4194,
+            2.1335
+          ],
+          "risk_diff_pct": -0.77,
+          "risk_diff_95ci_pct": [
+            -12.08,
+            10.54
+          ]
+        },
+        {
+          "endpoint": "Secondary table row: UCS < 3.5 (pooled measurements, 2/pt)",
+          "table": "Table 4",
+          "reported_p": "< 0.01",
+          "reported_rr": "0.45 (0.34 to 0.56)",
+          "counts": "57/148 (38.51%) vs 40/140 (28.57%)",
+          "pearson_chi2": 3.1837,
+          "pearson_p": 0.074376,
+          "yates_p": 0.097002,
+          "fisher_p": 0.081655,
+          "rr": 1.348,
+          "rr_95ci": [
+            0.9674,
+            1.8782
+          ],
+          "risk_diff_pct": 9.94,
+          "risk_diff_95ci_pct": [
+            -0.9,
+            20.78
+          ]
+        },
+        {
+          "endpoint": "Secondary outcome: Pneumonia",
+          "table": "Table 4",
+          "reported_p": "< 0.01",
+          "reported_rr": "0.33 (0.15 to 0.87)",
+          "counts": "7/74 (9.46%) vs 12/70 (17.14%)",
+          "pearson_chi2": 1.85411,
+          "pearson_p": 0.173306,
+          "yates_p": 0.26471,
+          "fisher_p": 0.220375,
+          "rr": 0.5518,
+          "rr_95ci": [
+            0.2305,
+            1.3211
+          ],
+          "risk_diff_pct": -7.68,
+          "risk_diff_95ci_pct": [
+            -18.75,
+            3.38
+          ]
+        },
+        {
+          "endpoint": "Intraoperative phentolamine use",
+          "table": "Table 3",
+          "reported_p": "< 0.01",
+          "counts": "13/74 (17.57%) vs 7/70 (10.00%)",
+          "pearson_chi2": 1.72248,
+          "pearson_p": 0.189375,
+          "yates_p": 0.284002,
+          "fisher_p": 0.23187,
+          "rr": 1.7568,
+          "rr_95ci": [
+            0.7443,
+            4.1465
+          ],
+          "risk_diff_pct": 7.57,
+          "risk_diff_95ci_pct": [
+            -3.59,
+            18.73
+          ]
+        }
+      ]
+    },
+    {
+      "pmcid": "PMC11520686",
+      "doi": "10.1186/s12893-024-02604-y",
+      "pmid": "39472848",
+      "title": "Effect of multimodal opioid-sparing anesthesia on intestinal function and prognosis of elderly patients with hypertension after colorectal cancer surgery",
+      "journal": "BMC Surgery",
+      "corresponding_authors": [
+        {
+          "name": "Gui-ping Xu",
+          "email": "18690132338@163.com"
+        }
+      ],
+      "year": 2024,
+      "domain": "Hypertension (Elderly Colorectal Cancer Surgery Anesthesia RCT)",
+      "randomized_analyzed": "40 / 40 -> 36 / 36 (analyzed n = 72)",
+      "level": 2,
+      "dual_referee_verdict": "LEVEL-2 VERIFIED (Claude Opus 5.6 + GPT-6.3 Astra)",
+      "pubpeer_comments": 0,
+      "crossref_updates": null,
+      "summary": "Table 4 CRP test statistics fail recomputation: preoperative CRP (28.58 +/- 13.85 vs 60.62 +/- 16.76, n = 36 per arm) prints t = -0.633, P = 0.529 yet recomputes to t = -8.8418, Student P = 5.1578e-13 (Welch P = 6.8370e-13); postoperative CRP (30.56 +/- 12.57 vs 77.25 +/- 24.51) prints t = -3.361 vs recomputed t = -10.1701, Student P = 1.9724e-15. Preoperative WBC prints P = -3.377 while postoperative WBC prints t = 0.169, consistent with a diagonal t/P cell swap. Reclassified to Level 2 because postoperative CRP remains significant and the principal intestinal-recovery conclusions reproduce.",
+      "recomputed_endpoints": [
+        {
+          "endpoint": "Preoperative CRP (mg/L)",
+          "table": "Table 4",
+          "reported_t": "-0.633",
+          "reported_p": "0.529",
+          "summary": "28.58 +/- 13.85 (n=36) vs 60.62 +/- 16.76 (n=36)",
+          "student_t": -8.8418,
+          "student_p": 5.1578e-13,
+          "welch_t": -8.8418,
+          "welch_p": 6.837e-13
+        },
+        {
+          "endpoint": "Postoperative CRP (mg/L)",
+          "table": "Table 4",
+          "reported_t": "-3.361",
+          "reported_p": "< 0.001",
+          "summary": "30.56 +/- 12.57 (n=36) vs 77.25 +/- 24.51 (n=36)",
+          "student_t": -10.1701,
+          "student_p": 1.9724e-15,
+          "welch_t": -10.1701,
+          "welch_p": 5.512e-14
+        },
+        {
+          "endpoint": "Preoperative WBC (likely t/P cell swap)",
+          "table": "Table 4",
+          "reported_t": "1.388",
+          "reported_p": "-3.377",
+          "summary": "7.26 +/- 1.59 (n=36) vs 6.76 +/- 1.48 (n=36)",
+          "student_t": 1.3811,
+          "student_p": 0.17165,
+          "welch_t": 1.3811,
+          "welch_p": 0.17167
+        }
+      ]
+    }
+  ]
+}

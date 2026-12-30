@@ -1,0 +1,35 @@
+{
+  "eligible": 2364,
+  "scanned": 2364,
+  "errors": {},
+  "xml_threads": 20,
+  "timeout_seconds": 30,
+  "changed_sha256": {
+    "PMC6440148": "29935ef54a0818a27758af7e7183cb7b4a924e4b5cbed86e4fd2a51bb72c7a5d",
+    "PMC11245845": "59da281c5df2d559964365e55a76ab4a4009bed7e02c28571bf766d84409f27d"
+  },
+  "sources": {
+    "S3": 2245,
+    "Europe PMC": 119
+  },
+  "source_fallbacks": [],
+  "cached": 119,
+  "coverage": {
+    "tables_screened": 4872,
+    "A_rows": 2556,
+    "B_rows": 338
+  },
+  "papers_tested": {
+    "A_rows": 282,
+    "B_rows": 41
+  },
+  "level3_rows": {
+    "A": 17,
+    "B": 10
+  },
+  "level3_papers": 14,
+  "verified": 14,
+  "scan_seconds": 17.982571875007125,
+  "total_seconds": 41.86013691598782,
+  "completed_utc": "2026-12-30T02:08:56.805770+00:00"
+}
