@@ -15,7 +15,7 @@ BASE = Path(__file__).resolve().parent.parent
 FIG_DIR = BASE / "figures"
 FIG_DIR.mkdir(parents=True, exist_ok=True)
 RAW_PNG = FIG_DIR / "_card_raw.png"
-OUT_PNG = FIG_DIR / "glp1_metabolic_smoking_guns_card_v1.png"
+OUT_PNG = FIG_DIR / "glp1_metabolic_rct_audit_card_v1.png"
 
 BG = "#FBF8F1"
 CARD_BG = "#FFFFFF"

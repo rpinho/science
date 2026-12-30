@@ -8,7 +8,7 @@ raw_sources/xml/ and ClinicalTrials.gov v2 JSON in raw_sources/ctgov/ (zero hard
 table numbers or literal corpus totals).
 
 3-Level Severity Taxonomy:
-  - Level 3 (Smoking Gun): An Abstract-level clinical efficacy or safety conclusion
+  - Level 3 (Verified Conclusion-Reversing Discrepancy): An Abstract-level clinical efficacy or safety conclusion
     loses statistical significance or is irreproducible from the paper's own printed
     primary table data under standard tests, with no adequate explanation in the source,
     and confirmed unanimously by both independent cross-lab referees (Opus 5.6 + GPT-6.3 Astra).
@@ -405,17 +405,17 @@ def main():
             "ctgov_all_null_primary_trials": codex_ct["stats"]["by_state"]["all_null"],
         },
         "classification_counts": {
-            "level_3_smoking_guns_unanimous_dual_accept": len(level_3_list),
+            "level_3_discrepancies_unanimous_dual_accept": len(level_3_list),
             "level_2_major_discrepancies_itemized": len(level_2_list),
         },
-        "level_3_smoking_guns": level_3_list,
+        "level_3_discrepancies": level_3_list,
         "major_level_2_findings": level_2_list,
     }
 
-    out_path = RESULTS_DIR / "verified_smoking_guns.json"
+    out_path = RESULTS_DIR / "verified_discrepancies.json"
     out_path.write_text(json.dumps(out, indent=2), encoding="utf-8")
     print("XML-PARSED OFFLINE VERIFICATION PASSED!")
-    print(f"  Unanimous Dual-ACCEPT Level-3 Smoking Guns: {len(level_3_list)}")
+    print(f"  Unanimous Dual-ACCEPT Level-3 Discrepancies: {len(level_3_list)}")
     print(f"  Itemized Major Level-2 Findings: {len(level_2_list)}")
     print(f"  Unique XML-flagged papers (computed): {unique_flagged_dois}")
     print(f"  CT.gov linked PMC retrieved: {linked_retrieved} / {codex_ct['stats']['unique_pmcids']}")

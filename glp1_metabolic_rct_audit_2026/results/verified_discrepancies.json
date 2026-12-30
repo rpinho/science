@@ -16,10 +16,10 @@
     "ctgov_all_null_primary_trials": 310
   },
   "classification_counts": {
-    "level_3_smoking_guns_unanimous_dual_accept": 2,
+    "level_3_discrepancies_unanimous_dual_accept": 2,
     "level_2_major_discrepancies_itemized": 3
   },
-  "level_3_smoking_guns": [
+  "level_3_discrepancies": [
     {
       "id": "SG1_SGLT2_CUREUS_2021",
       "level": 3,

@@ -4,7 +4,7 @@
 
 We audited **4,450 open-access peer-reviewed clinical trials and meta-analyses** (NCBI PMC full-text JATS XML) plus **2,681 completed ClinicalTrials.gov v2 randomized trials with posted results** (1,982 retrieved linked PMC articles out of 1,984 identified; 2 XML downloads unavailable) across GLP-1 receptor agonists (semaglutide, tirzepatide, liraglutide, dulaglutide, exenatide), SGLT2 inhibitors (empagliflozin, dapagliflozin, canagliflozin), metformin, intermittent fasting, diet, and obesity/metabolic studies.
 
-All primary-table statistics for the five highlighted studies in `results/verified_smoking_guns.json` are parsed directly from local PMC JATS XML tables and ClinicalTrials.gov v2 JSON records by `code/05_verify_smoking_guns.py` (additional sensitivity checks such as NLR ANCOVA reconstruction and Table 2 granularity checks are documented in the independent referee reports). Both cross-lab adversarial referees (**Claude Opus 5.6** and **Codex GPT-6.3 Astra**; full reports in `results/referee_claude_opus.md`, `results/referee_codex_astra.md`, and Round-2 sign-offs) independently audited the raw sources offline. None of the highlighted articles are retracted or corrected on Crossref as of December 2026.
+All primary-table statistics for the five highlighted studies in `results/verified_discrepancies.json` are parsed directly from local PMC JATS XML tables and ClinicalTrials.gov v2 JSON records by `code/05_verify_discrepancies.py` (additional sensitivity checks such as NLR ANCOVA reconstruction and Table 2 granularity checks are documented in the independent referee reports). Both cross-lab adversarial referees (**Claude Opus 5.6** and **Codex GPT-6.3 Astra**; full reports in `results/referee_claude_opus.md`, `results/referee_codex_astra.md`, and Round-2 sign-offs) independently audited the raw sources offline. None of the highlighted articles are retracted or corrected on Crossref as of December 2026.
 
 ## Summary Counts (Strict 3-Level Taxonomy)
 
@@ -14,17 +14,17 @@ All primary-table statistics for the five highlighted studies in `results/verifi
 | Completed ClinicalTrials.gov v2 metabolic RCTs with posted results audited | **2,681** |
 | Linked PMC articles retrieved & audited against ClinicalTrials.gov v2 (of 1,984 identified) | **1,982** |
 | Automated XML table anomalies flagged (unique DOIs) | 239 (94 papers) |
-| **Verified Level-3 Smoking Guns (unanimous dual-referee ACCEPT)** | **2** |
+| **Verified Level-3 Discrepancies (unanimous dual-referee ACCEPT)** | **2** |
 | **Itemized Major Level-2 Discrepancies (including 2 split-referee findings)** | **3** |
 
 ### Level Definitions
-- **Level 3 (Smoking Gun):** An Abstract-level clinical efficacy or safety claim loses statistical significance or is irreproducible from the paper's own printed primary table data under standard tests, with no adequate explanation in the source, confirmed unanimously by both cross-lab referees.
+- **Level 3 (Verified Conclusion-Reversing Discrepancy):** An Abstract-level clinical efficacy or safety claim loses statistical significance or is irreproducible from the paper's own printed primary table data under standard tests, with no adequate explanation in the source, confirmed unanimously by both cross-lab referees.
 - **Level 2 (Major Statistical or Reporting Discrepancy):** A material sample-size/denominator discrepancy, a secondary-endpoint significance flip not in the Abstract, or selective Abstract omission of a registered null primary contrast that is printed in the paper body.
 - **Level 1 (Screening Signal):** An automated table or registry flag explained by rounding, covariate adjustment, or contextual secondary-publication framing.
 
 ---
 
-## Verified Level-3 Smoking Guns (Unanimous Cross-Lab Dual-ACCEPT)
+## Verified Level-3 Discrepancies (Unanimous Cross-Lab Dual-ACCEPT)
 
 ### 1. SGLT2 Inhibitor Head-to-Head RCT (`10.7759/cureus.14268` | `PMC8090899` | *Cureus*, 2021)
 - **Trial:** Randomized controlled trial of empagliflozin (n = 155) vs dapagliflozin (n = 150) as add-on therapy in Type 2 Diabetes.
@@ -64,12 +64,12 @@ All primary-table statistics for the five highlighted studies in `results/verifi
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install scipy numpy lxml matplotlib pillow requests
-.venv/bin/python code/05_verify_smoking_guns.py
+.venv/bin/python code/05_verify_discrepancies.py
 ```
 
 - `code/02_ncbi_batch_scan.py`: Harvests and scans 4,450 open-access PMC JATS XML articles.
 - `code/codex_ctgov_hunt.py`: Audits 2,681 completed ClinicalTrials.gov v2 RCTs with posted results.
-- `code/05_verify_smoking_guns.py`: Offline, zero-hardcoded XML/JSON verifier writing `results/verified_smoking_guns.json`.
+- `code/05_verify_discrepancies.py`: Offline, zero-hardcoded XML/JSON verifier writing `results/verified_discrepancies.json`.
 - `results/referee_claude_opus.md` and `results/referee_codex_astra.md`: Full independent cross-lab referee reports.
 
 ## AI Assistance & License
