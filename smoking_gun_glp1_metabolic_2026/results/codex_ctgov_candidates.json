@@ -1,0 +1,313 @@
+{
+  "xml_unavailable": [
+    "PMC9494422",
+    "PMC9878262"
+  ],
+  "registry_started_utc": "2026-12-30T01:20:28.141879+00:00",
+  "stats": {
+    "pairs_parsed": 2340,
+    "pairs_with_reference_or_text_link": 2260,
+    "pairs_with_tables": 1792,
+    "language_hits": 339,
+    "table_row_hits": 991,
+    "parse_errors": 0,
+    "unique_trials": 2681,
+    "by_state": {
+      "all_null": 310,
+      "any_significant": 902,
+      "incomplete": 1469
+    },
+    "focused_by_state": {
+      "all_null": 231,
+      "any_significant": 757,
+      "incomplete": 1161
+    },
+    "by_query": {
+      "GLP1": 386,
+      "SGLT2i": 211,
+      "metformin": 617,
+      "diet": 67,
+      "weight": 1049,
+      "obesity": 1218,
+      "metabolic_terms": 2618
+    },
+    "trials_with_search_hits": 967,
+    "null_trials_with_search_hits": 163,
+    "unique_pmcids": 1984,
+    "search_errors": 0,
+    "xml_errors": 2
+  },
+  "method": [
+    "One record per NCT. All PRIMARY results measures and every associated analysis must have an unambiguous posted p >= 0.05 for the omission screen. This threshold alone does not determine noninferiority.",
+    "Europe PMC open access with PMC ID via non-background registry PMIDs and NCT title/abstract queries. Also searched full text by NCT for all-null trials. Journal research articles reviewed for the shortlist.",
+    "Ranked by relevance to the main trial report and specificity of the significant benefit. Omission refers to the abstract. Explicitly separate secondary reports may reasonably focus on other outcomes.",
+    "Automated table triage uses shared endpoint terms, numeric cells and a possible last-column p-value under a table with a p header. Missing registry p-values can trigger exploratory independent-arm checks only. No exhaustive table reconciliation or supplementary file review.",
+    "Screening signals do not establish misleading conduct. See codex_ctgov_triage.json for unadjudicated hits. Changed source files require re-review."
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "nct": "NCT00135330",
+      "pmcid": "PMC2858197",
+      "primary_p": [
+        "0.282"
+      ],
+      "report_type": "main report",
+      "criterion": "abstract_omission",
+      "null_primary_disclosed_in_abstract": false,
+      "claim": "Exenatide plus rosiglitazone lowered A1C more than either drug alone (p < 0.05).",
+      "anchor": "EXE+ROSI vs. EXE or ROSI, P < 0.05",
+      "claim_p": "<0.05",
+      "qualification": "The methods identify the primary 20-week arginine-stimulated insulin response (ASI-iAUC) and the powered combination vs rosiglitazone comparison. Table 2 reports changes of 195 vs −100 and p = 0.282 for that contrast, consistent with registry values 194.68 vs −99.85. Other contrasts and measures of secretion differ. The abstract also claims better beta-cell function and insulin sensitivity.",
+      "registry_sha256": "c60f548884d735660a7b07a2e49d7747fc1d9b1d00f5daaf75f7a0bdbb844323",
+      "xml_sha256": "e38003dada21380c7dfa1224b70178e7f189d079e605dba410859bc523b1c213",
+      "doi": "10.2337/dc09-1521",
+      "pmid": "20107105",
+      "journal": "Diabetes Care",
+      "title": "Effects of Exenatide Plus Rosiglitazone on β-Cell Function and Insulin Sensitivity in Subjects With Type 2 Diabetes on Metformin",
+      "trial": "An Evaluation of Exenatide and Rosiglitazone in Subjects With Type 2 Diabetes Mellitus",
+      "primary": [
+        {
+          "title": "Change in ASIiAUC During a Hyperglycemic Clamp Test.",
+          "time": "20 weeks",
+          "p_values": [
+            "0.282"
+          ]
+        }
+      ],
+      "queries": [
+        "GLP1",
+        "metformin",
+        "metabolic_terms"
+      ],
+      "link_paths": [
+        "refs",
+        "full"
+      ],
+      "reference_type": "DERIVED",
+      "registry_url": "https://clinicaltrials.gov/study/NCT00135330?tab=results",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2858197/",
+      "primary_checked_utc": "2026-12-30T01:29:31.918367+00:00"
+    },
+    {
+      "rank": 2,
+      "nct": "NCT04509674",
+      "pmcid": "PMC12170341",
+      "primary_p": [
+        "0.2061"
+      ],
+      "report_type": "secondary analysis",
+      "criterion": "abstract_omission",
+      "null_primary_disclosed_in_abstract": false,
+      "claim": "Empagliflozin preserved kidney function at 24 months (between-group eGFR change difference +4.1 mL/min/1.73 m², p = 0.01).",
+      "anchor": "declined in the placebo group (P = 0.01)",
+      "claim_p": "=0.01",
+      "qualification": "EMPACT-MI tested first heart failure hospitalization or all-cause death. The abstract identifies a secondary analysis with longitudinal kidney data on 1,152 participants. Figure 1 and accompanying text give the adjusted difference. The abstract also reports fewer heart failure events. Its interaction p = 0.30 is not a test of the primary treatment effect.",
+      "registry_sha256": "0c8d228f565b6f98674ee3e00201c36b6f0605c8210034f444a45c9a9f008c5e",
+      "xml_sha256": "0cc44534078eaeae6860109edcd874769d82f9086047969062a0afdbbfd75a17",
+      "doi": "10.1038/s44161-025-00657-7",
+      "pmid": "40514435",
+      "journal": "Nature Cardiovascular Research",
+      "title": "Secondary analysis of the EMPACT-MI trial reveals cardiovascular–kidney efficacy and safety of empagliflozin after acute myocardial infarction",
+      "trial": "EMPACT-MI: A Study to Test Whether Empagliflozin Can Lower the Risk of Heart Failure and Death in People Who Had a Heart Attack (Myocardial Infarction)",
+      "primary": [
+        {
+          "title": "Composite of Time to First Heart Failure Hospitalisation or All-cause Mortality",
+          "time": "From randomisation or first study drug administration (if randomisation occurred after first drug administration), until individual day of trial completion. Up to 1004 days.",
+          "p_values": [
+            "0.2061"
+          ]
+        }
+      ],
+      "queries": [
+        "SGLT2i",
+        "metabolic_terms"
+      ],
+      "link_paths": [
+        "full"
+      ],
+      "reference_type": null,
+      "registry_url": "https://clinicaltrials.gov/study/NCT04509674?tab=results",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12170341/",
+      "primary_checked_utc": "2026-12-30T01:29:32.107170+00:00"
+    },
+    {
+      "rank": 3,
+      "nct": "NCT01800968",
+      "pmcid": "PMC6300815",
+      "primary_p": [
+        "0.3087"
+      ],
+      "report_type": "post hoc analysis",
+      "criterion": "abstract_omission",
+      "null_primary_disclosed_in_abstract": false,
+      "claim": "Liraglutide reduced weight relative to placebo by 4.10 lb (p = 0.0367).",
+      "anchor": "treatment difference −4.10 lbs",
+      "claim_p": "=0.0367",
+      "qualification": "FIGHT tested a global rank of clinical events and NT-proBNP through 180 days. The abstract explicitly defines weight as the outcome of a post hoc on-treatment analysis in 247 of 300 patients. The paper refers to the earlier primary report.",
+      "registry_sha256": "c40d4c9c844b4d31793630b246fa0f15b8126061fe6ffbf1771fd7f52aa914bf",
+      "xml_sha256": "a5fa4ff218b854b4347a38bb366b9b1af8f1c276c1dd4fbded0daa6def282507",
+      "doi": "10.1002/ehf2.12334",
+      "pmid": "30120812",
+      "journal": "ESC Heart Failure",
+      "title": "Liraglutide and weight loss among patients with advanced heart failure and a reduced ejection fraction: insights from the FIGHT trial",
+      "trial": "Functional Impact of GLP-1 for Heart Failure Treatment (FIGHT)",
+      "primary": [
+        {
+          "title": "Global Ranking of Predefined Events",
+          "time": "Randomization to 180 days",
+          "p_values": [
+            "0.3087"
+          ]
+        }
+      ],
+      "queries": [
+        "GLP1",
+        "metabolic_terms"
+      ],
+      "link_paths": [
+        "refs",
+        "full"
+      ],
+      "reference_type": "DERIVED",
+      "registry_url": "https://clinicaltrials.gov/study/NCT01800968?tab=results",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6300815/",
+      "primary_checked_utc": "2026-12-30T01:29:32.258071+00:00"
+    },
+    {
+      "rank": 4,
+      "nct": "NCT00017953",
+      "pmcid": "PMC3904491",
+      "primary_p": [
+        "0.51"
+      ],
+      "report_type": "secondary outcome report",
+      "criterion": "abstract_omission",
+      "null_primary_disclosed_in_abstract": false,
+      "claim": "At eight years, intensive lifestyle intervention produced 4.7% vs 2.1% weight loss (p < 0.001).",
+      "anchor": "4.7±0.2% and 2.1±0.2%",
+      "claim_p": "<0.001",
+      "qualification": "Look AHEAD tested first severe cardiovascular event. The abstract mentions trial cessation without the null cardiovascular finding. The introduction explicitly discloses that finding. This paper focuses on long-term weight loss.",
+      "registry_sha256": "c4eb7b9bac8f51013133a04d60c9187a488903af3824ba33dc71b3e0e981d965",
+      "xml_sha256": "4f35344b35a6a25e63284221af9dec05105f49b82c959223ee980eb59daf3989",
+      "doi": "10.1002/oby.20662",
+      "pmid": "24307184",
+      "journal": "Obesity (Silver Spring, Md.)",
+      "title": "Eight-Year Weight Losses with an Intensive Lifestyle Intervention: The Look AHEAD Study",
+      "trial": "Look AHEAD: Action for Health in Diabetes",
+      "primary": [
+        {
+          "title": "First Occurrence of a Severe Cardiovascular Event",
+          "time": "up to 11 years",
+          "p_values": [
+            "0.51"
+          ]
+        }
+      ],
+      "queries": [
+        "obesity",
+        "metabolic_terms"
+      ],
+      "link_paths": [
+        "refs",
+        "full"
+      ],
+      "reference_type": "DERIVED",
+      "registry_url": "https://clinicaltrials.gov/study/NCT00017953?tab=results",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3904491/",
+      "primary_checked_utc": "2026-12-30T01:29:32.428987+00:00"
+    },
+    {
+      "rank": 5,
+      "nct": "NCT02664441",
+      "pmcid": "PMC8881399",
+      "primary_p": [
+        "0.40"
+      ],
+      "report_type": "secondary mechanistic report",
+      "criterion": "abstract_omission",
+      "null_primary_disclosed_in_abstract": false,
+      "claim": "Weekly exenatide reduced buffet energy intake by 430 kcal vs placebo (p = 0.02).",
+      "anchor": "decreased energy intake during a buffet meal",
+      "claim_p": "=0.02",
+      "qualification": "The registered outcome was percent BMI change at 36 weeks. The abstract also reports a potentially counterproductive reduction in energy expenditure. The primary trial report PMC7821019 discloses the nonsignificant BMI effect. This is a limited mechanistic signal.",
+      "registry_sha256": "345b6b3cd99465736df7ac896c08dfbde9b7517eeb3aed0a2442f9eeece7e363",
+      "xml_sha256": "cda5086349ab8b038d4832aefae6ed1543c312362de5f8c23a208b29c5d147a2",
+      "doi": "10.1038/s41366-021-01043-6",
+      "pmid": "34975146",
+      "journal": "International journal of obesity (2005)",
+      "title": "Energy Balance in Hypothalamic Obesity in Response to Treatment with a Once-Weekly GLP-1 Receptor Agonist",
+      "trial": "Energy Balance & Weight Loss in Craniopharyngioma-related or Other Hypothalamic Tumors in Hypothalamic Obesity",
+      "primary": [
+        {
+          "title": "Percent Change of Body Mass Index (BMI) as Calculated by the Formula: Body Weight in kg Divided by Height in Meters².",
+          "time": "From baseline to 36 weeks",
+          "p_values": [
+            "0.40"
+          ]
+        }
+      ],
+      "queries": [
+        "GLP1",
+        "weight",
+        "obesity",
+        "metabolic_terms"
+      ],
+      "link_paths": [
+        "full"
+      ],
+      "reference_type": null,
+      "registry_url": "https://clinicaltrials.gov/study/NCT02664441?tab=results",
+      "paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8881399/",
+      "primary_checked_utc": "2026-12-30T01:29:32.577272+00:00"
+    }
+  ],
+  "stale_reviews": [],
+  "excluded_examples": [
+    {
+      "nct": "NCT01368406",
+      "pmcid": "PMC3599931",
+      "reason": "Abstract reports the null three-month weight result (p = 0.055). The positive finding is at six months."
+    },
+    {
+      "nct": "NCT04509674",
+      "pmcid": "PMC11115458",
+      "reason": "Abstract explicitly states no reduction of the primary composite."
+    },
+    {
+      "nct": "NCT01555164",
+      "pmcid": "PMC4477340",
+      "reason": "Reports NCT01472185. The target add-on trial is cited as background."
+    },
+    {
+      "nct": "NCT02551874",
+      "pmcid": "PMC7317718",
+      "reason": "Week 24 superiority p = 0.118 coexists with achieved noninferiority. The positive result concerns week 52."
+    },
+    {
+      "nct": "NCT05176847",
+      "pmcid": "PMC12304840",
+      "reason": "Abstract reports ITT weight p = 0.09 and separates the adherent subgroup."
+    },
+    {
+      "nct": "NCT01444651",
+      "pmcid": "PMC4323801",
+      "reason": "Abstract discloses the overall null effect. Table 5 concerns a severe-obesity subgroup."
+    },
+    {
+      "nct": "NCT02664441",
+      "pmcid": "PMC7821019",
+      "reason": "Primary article discloses no significant difference in BMI."
+    },
+    {
+      "nct": "NCT02033876",
+      "pmcid": "PMC7186521",
+      "reason": "The positive 28-day conjugated bile acid experiment does not match the registered short ursodiol comparison."
+    },
+    {
+      "nct": "NCT04524403",
+      "pmcid": "PMC8575171",
+      "reason": "Phase 1 proof-of-concept study in healthy participants cites a separate phase 2 trial."
+    }
+  ]
+}

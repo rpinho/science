@@ -1,0 +1,473 @@
+{
+  "audit_title": "GLP-1, Obesity, Diabetes & Metabolic Clinical Trials Forensic Audit (2026)",
+  "taxonomy": {
+    "level_3": "Abstract-level clinical efficacy or safety conclusion loses statistical significance or is irreproducible from the paper's own printed primary table data, confirmed unanimously by BOTH independent cross-lab referees (Opus 5.6 + GPT-6.3 Astra).",
+    "level_2": "Material denominator/sample-size mismatch, secondary-endpoint significance flip not in Abstract, or selective Abstract omission of a registered null primary contrast transparently printed in the paper body.",
+    "level_1": "Automated table or registry screening signal explained by rounding, covariate adjustment, or secondary-analysis context."
+  },
+  "corpus_counts": {
+    "pmc_xml_articles_scanned": 4450,
+    "ctgov_completed_rcts_with_results_audited": 2681,
+    "ctgov_linked_pmc_articles_identified": 1984,
+    "ctgov_linked_pmc_articles_retrieved": 1982,
+    "ctgov_linked_pmc_xml_errors": 2,
+    "total_flagged_xml_table_anomalies": 239,
+    "unique_flagged_xml_papers": 94,
+    "ctgov_all_null_primary_trials": 310
+  },
+  "classification_counts": {
+    "level_3_smoking_guns_unanimous_dual_accept": 2,
+    "level_2_major_discrepancies_itemized": 3
+  },
+  "level_3_smoking_guns": [
+    {
+      "id": "SG1_SGLT2_CUREUS_2021",
+      "level": 3,
+      "dual_referee_consensus": "UNANIMOUS_ACCEPT_LEVEL_3 (Opus 5.6 + GPT-6.3 Astra)",
+      "category": "2x2 Binary Safety Outcome Loss of Statistical Significance",
+      "doi": "10.7759/cureus.14268",
+      "pmcid": "PMC8090899",
+      "journal": "Cureus",
+      "year": 2021,
+      "title": "Comparison of Efficacy and Safety Profile of Sodium-Glucose Cotransporter-2 Inhibitors as Add-On Therapy in Patients With Type 2 Diabetes",
+      "source_file": "raw_sources/xml/PMC8090899.xml",
+      "source_sha256": "af55ada234f61e748bc06efcb573f5c3b96d9ac91c7efe81b5c741115056f182",
+      "parsed_arm_n": {
+        "empagliflozin": 155,
+        "dapagliflozin": 150
+      },
+      "abstract_contains_claims": true,
+      "endpoints": [
+        {
+          "endpoint": "Urinary tract infection",
+          "empagliflozin": "7/155 (4.5%)",
+          "dapagliflozin": "14/150 (9.3%)",
+          "reported_p": 0.002,
+          "recomputed_fisher_p": 0.115516,
+          "recomputed_pearson_chi2_p": 0.0967,
+          "recomputed_yates_chi2_p": 0.151317,
+          "dapagliflozin_vs_empagliflozin": {
+            "or": 2.176,
+            "or_ci95": [
+              0.853,
+              5.553
+            ],
+            "rr": 2.067,
+            "rr_ci95": [
+              0.858,
+              4.978
+            ]
+          }
+        },
+        {
+          "endpoint": "Genital infection",
+          "empagliflozin": "6/155 (3.8%)",
+          "dapagliflozin": "11/150 (7.3%)",
+          "reported_p": 0.001,
+          "recomputed_fisher_p": 0.218255,
+          "recomputed_pearson_chi2_p": 0.187607,
+          "recomputed_yates_chi2_p": 0.285491,
+          "dapagliflozin_vs_empagliflozin": {
+            "or": 1.965,
+            "or_ci95": [
+              0.708,
+              5.457
+            ],
+            "rr": 1.894,
+            "rr_ci95": [
+              0.719,
+              4.993
+            ]
+          }
+        }
+      ],
+      "caveats": "Secondary safety endpoints; observed direction still favors empagliflozin (OR ~ 2.0-2.2 with wide 95% CIs crossing 1.0). Not statistically significant does not prove equivalence."
+    },
+    {
+      "id": "SG3_FASTING_SCIREP_2025",
+      "level": 3,
+      "dual_referee_consensus": "UNANIMOUS_ACCEPT_LEVEL_3 (Opus 5.6 + GPT-6.3 Astra, restricted to NLR)",
+      "category": "Irreproducible Headline ANCOVA P-Value & Internal Table 3 vs Table 4 Contradiction (NLR)",
+      "doi": "10.1038/s41598-025-86734-0",
+      "pmcid": "PMC11742681",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "title": "The effects of intermittent fasting on antioxidant and inflammatory markers and liver enzymes in postmenopausal, overweight and obese women with rheumatoid arthritis: a randomized controlled trial",
+      "source_file": "raw_sources/xml/PMC11742681.xml",
+      "source_sha256": "9c920c8441c5554021899748b118944be07cdbd9fda489215e7cc2248f564e92",
+      "parsed_arm_n": {
+        "intervention": 22,
+        "control": 22
+      },
+      "table4_footnote": "*Obtained from ANCOVA test adjusted for baseline values (values are mean \u00b1 SE).",
+      "abstract_contains_nlr_claim": true,
+      "nlr": {
+        "table3_before_after_int": "1.73 \u00b1 0.5 -> 1.62 \u00b1 0.54",
+        "table3_before_after_ctrl": "1.95 \u00b1 0.84 -> 1.96 \u00b1 0.91",
+        "table3_rm_anova_time_x_group_p": 0.51,
+        "table4_adjusted_int": "-0.11 \u00b1 0.21",
+        "table4_adjusted_ctrl": "0.008 \u00b1 0.83",
+        "table4_reported_p": 0.018,
+        "recomputed_p_if_se_per_footnote": 0.89154,
+        "recomputed_p_if_sd_student": 0.5215,
+        "recomputed_p_if_sd_welch": 0.5242
+      },
+      "caveats": "MDA and catalase are excluded from Level 3 because ANCOVA baseline adjustment on Table 3 values can reach p < 0.001 for MDA (where \u00b10.09 is likely a typo for 0.009) and the Abstract cites Table 3's repeated-measures p-values for MDA (p=0.02) and catalase (p=0.004)."
+    }
+  ],
+  "major_level_2_findings": [
+    {
+      "id": "L2_TIRZEPATIDE_DOM_2026",
+      "level": 2,
+      "dual_referee_consensus": "SPLIT_REFEREE (Opus 5.6: ACCEPT_LEVEL_3 rewritten as n=17/16 sample-size discrepancy; GPT-6.3 Astra: DOWNGRADE_LEVEL_2)",
+      "category": "Systematic Sample-Size / Denominator Reporting Discrepancy (n=17 vs Stated n=30)",
+      "doi": "10.1111/dom.70966",
+      "pmcid": "PMC13341338",
+      "journal": "Diabetes, Obesity and Metabolism",
+      "year": 2026,
+      "title": "Short\u2010Term Combined Treatment With Tirzepatide and Metformin for Overweight/Obese Chinese Women With Polycystic Ovary Syndrome: A Prospective, Open\u2010Label, Randomised Controlled Trial",
+      "source_file": "raw_sources/xml/PMC13341338.xml",
+      "source_sha256": "d3978a4f8353065decc045c48e7c3f0d17092909acbcd8cda6d2dc76c29d3584",
+      "parsed_arm_n": {
+        "met": 30,
+        "com": 30
+      },
+      "total_mean_sd_rows_in_table1": 26,
+      "rows_fitting_n17_only_rounding_interval": 23,
+      "rows_fitting_both_n17_and_n30_rounding_interval": 2,
+      "rows_fitting_neither_rounding_interval": 1,
+      "nominal_baseline_flips_at_n30": 7,
+      "rows": [
+        {
+          "variable": "Age (years)",
+          "met": "28 \u00b1 4",
+          "com": "29 \u00b1 3",
+          "reported_p": 0.683,
+          "p_n30_student": 0.27785,
+          "p_n17_student": 0.416,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": true,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "Weight (kg)",
+          "met": "70.3 \u00b1 6.7",
+          "com": "75.9 \u00b1 9.2",
+          "reported_p": 0.053,
+          "p_n30_student": 0.00919,
+          "p_n17_student": 0.051,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": true
+        },
+        {
+          "variable": "BMI (kg/m2)",
+          "met": "28.07 \u00b1 1.67",
+          "com": "29.79 \u00b1 3.22",
+          "reported_p": 0.061,
+          "p_n30_student": 0.01189,
+          "p_n17_student": 0.059,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": true
+        },
+        {
+          "variable": "WC (cm)",
+          "met": "86.30 \u00b1 7.51",
+          "com": "90.44 \u00b1 7.81",
+          "reported_p": 0.125,
+          "p_n30_student": 0.04075,
+          "p_n17_student": 0.125,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": true
+        },
+        {
+          "variable": "WHR",
+          "met": "0.90 \u00b1 0.05",
+          "com": "0.89 \u00b1 0.06",
+          "reported_p": 0.551,
+          "p_n30_student": 0.48593,
+          "p_n17_student": 0.601,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": true,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "SBP (mmHg)",
+          "met": "124.29 \u00b1 6.01",
+          "com": "126.47 \u00b1 9.55",
+          "reported_p": 0.432,
+          "p_n30_student": 0.29436,
+          "p_n17_student": 0.432,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "DBP (mmHg)",
+          "met": "80.76 \u00b1 3.78",
+          "com": "82.06 \u00b1 5.17",
+          "reported_p": 0.411,
+          "p_n30_student": 0.27082,
+          "p_n17_student": 0.409,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "TG (mmol/L)",
+          "met": "2.10 \u00b1 0.77",
+          "com": "2.17 \u00b1 0.99",
+          "reported_p": 0.827,
+          "p_n30_student": 0.76093,
+          "p_n17_student": 0.819,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "TC (mmol/L)",
+          "met": "4.98 \u00b1 0.74",
+          "com": "5.54 \u00b1 0.91",
+          "reported_p": 0.061,
+          "p_n30_student": 0.01135,
+          "p_n17_student": 0.058,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": true
+        },
+        {
+          "variable": "HDL\u2010C (mmol/L)",
+          "met": "1.30 \u00b1 0.31",
+          "com": "1.41 \u00b1 0.19",
+          "reported_p": 0.227,
+          "p_n30_student": 0.10291,
+          "p_n17_student": 0.221,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "LDL\u2010C (mmol/L)",
+          "met": "2.73 \u00b1 0.80",
+          "com": "3.19 \u00b1 0.63",
+          "reported_p": 0.067,
+          "p_n30_student": 0.0163,
+          "p_n17_student": 0.072,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": true
+        },
+        {
+          "variable": "OGTT\u20102h (mmol/L)",
+          "met": "8.40 \u00b1 1.68",
+          "com": "8.73 \u00b1 1.83",
+          "reported_p": 0.588,
+          "p_n30_student": 0.46979,
+          "p_n17_student": 0.588,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "OGIRT\u20102h (mU/L)",
+          "met": "182.22 \u00b1 103.48",
+          "com": "213.34 \u00b1 96.08",
+          "reported_p": 0.37,
+          "p_n30_student": 0.23229,
+          "p_n17_student": 0.37,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "DHEA\u2010S (\u03bcg/dL)",
+          "met": "306.06 \u00b1 100.64",
+          "com": "273.94 \u00b1 81.23",
+          "reported_p": 0.313,
+          "p_n30_student": 0.179,
+          "p_n17_student": 0.314,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "E2 (pg/mL)",
+          "met": "43.95 \u00b1 11.88",
+          "com": "41.88 \u00b1 12.22",
+          "reported_p": 0.62,
+          "p_n30_student": 0.50853,
+          "p_n17_student": 0.62,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "TEST (ng/dL)",
+          "met": "68.82 \u00b1 15.67",
+          "com": "60.91 \u00b1 19.54",
+          "reported_p": 0.202,
+          "p_n30_student": 0.089,
+          "p_n17_student": 0.202,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "LH (mIU/mL)",
+          "met": "13.67 \u00b1 7.35",
+          "com": "12.09 \u00b1 6.63",
+          "reported_p": 0.513,
+          "p_n30_student": 0.38557,
+          "p_n17_student": 0.515,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "FSH (mIU/mL)",
+          "met": "6.37 \u00b1 1.39",
+          "com": "6.06 \u00b1 1.66",
+          "reported_p": 0.562,
+          "p_n30_student": 0.4361,
+          "p_n17_student": 0.559,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "LH/FSH",
+          "met": "2.08 \u00b1 0.91",
+          "com": "2.09 \u00b1 1.23",
+          "reported_p": 0.783,
+          "p_n30_student": 0.97157,
+          "p_n17_student": 0.979,
+          "fits_n17_rounding_interval": false,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "FAI (%)",
+          "met": "8.09 \u00b1 4.39",
+          "com": "6.45 \u00b1 3.27",
+          "reported_p": 0.226,
+          "p_n30_student": 0.10622,
+          "p_n17_student": 0.226,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "hs\u2010CRP (mg/L)",
+          "met": "3.37 \u00b1 1.05",
+          "com": "4.06 \u00b1 1.17",
+          "reported_p": 0.081,
+          "p_n30_student": 0.01943,
+          "p_n17_student": 0.08,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": true
+        },
+        {
+          "variable": "AMH (ng/mL)",
+          "met": "6.33 \u00b1 2.87",
+          "com": "7.84 \u00b1 3.09",
+          "reported_p": 0.151,
+          "p_n30_student": 0.05467,
+          "p_n17_student": 0.15,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "ADP (mg/L)",
+          "met": "10.12 \u00b1 4.24",
+          "com": "9.77 \u00b1 4.02",
+          "reported_p": 0.81,
+          "p_n30_student": 0.74402,
+          "p_n17_student": 0.806,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "VAT (cm2)",
+          "met": "137.06 \u00b1 36.50",
+          "com": "162.65 \u00b1 42.80",
+          "reported_p": 0.07,
+          "p_n30_student": 0.01559,
+          "p_n17_student": 0.07,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": true
+        },
+        {
+          "variable": "Total fat mass (g)",
+          "met": "27178.71 \u00b1 3930.66",
+          "com": "31036.94 \u00b1 4265.49",
+          "reported_p": 0.01,
+          "p_n30_student": 0.00058,
+          "p_n17_student": 0.01,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        },
+        {
+          "variable": "Total lean mass (g)",
+          "met": "42597.76 \u00b1 4815.60",
+          "com": "44733.65 \u00b1 6062.69",
+          "reported_p": 0.264,
+          "p_n30_student": 0.13622,
+          "p_n17_student": 0.264,
+          "fits_n17_rounding_interval": true,
+          "fits_n30_rounding_interval": false,
+          "flipped_ns_to_sig_at_n30": false
+        }
+      ],
+      "caveats": "Per dual-referee review, Carlisle-Stouffer randomization-failure and intentional-masking claims are excluded. The primary weight-loss efficacy result (-10.4 vs -1.7 kg) remains highly significant even at n=16/arm; this is an unexplained sample-size/denominator reporting discrepancy requiring author clarification."
+    },
+    {
+      "id": "L2_EXENATIDE_CTGOV_DC_2010",
+      "level": 2,
+      "dual_referee_consensus": "SPLIT_REFEREE (GPT-6.3 Astra: ACCEPT_LEVEL_3; Opus 5.6: DOWNGRADE_LEVEL_2)",
+      "category": "Selective Abstract Omission of Powered Primary Endpoint Contrast (p = 0.282)",
+      "doi": "10.2337/dc09-1521",
+      "pmcid": "PMC2858197",
+      "nct": "NCT00135330",
+      "journal": "Diabetes Care",
+      "year": 2010,
+      "title": "Effects of Exenatide Plus Rosiglitazone on \u03b2-Cell Function and Insulin Sensitivity in Subjects With Type 2 Diabetes on Metformin",
+      "source_files": [
+        "raw_sources/xml/PMC2858197.xml",
+        "raw_sources/ctgov/NCT00135330.json"
+      ],
+      "source_sha256": {
+        "xml": "e38003dada21380c7dfa1224b70178e7f189d079e605dba410859bc523b1c213",
+        "ctgov": "c60f548884d735660a7b07a2e49d7747fc1d9b1d00f5daaf75f7a0bdbb844323"
+      },
+      "registered_primary_outcome": "Change in ASIiAUC During a Hyperglycemic Clamp Test.",
+      "ctgov_primary_p": "0.282",
+      "caveats": "Methods explicitly name ASI-iAUC as the primary endpoint and Table 2 prints p = 0.282 for combination vs rosiglitazone. Other ASI-iAUC contrasts favoring exenatide alone were significant (p = 0.039 and 0.004). Omission is restricted to the Abstract."
+    },
+    {
+      "id": "L2_DAPA_EKIR_2026",
+      "level": 2,
+      "category": "Secondary-Endpoint 2x2 Loss of Statistical Significance (Not in Abstract)",
+      "doi": "10.1016/j.ekir.2026.106559",
+      "pmcid": "PMC13200013",
+      "journal": "Kidney International Reports",
+      "year": 2026,
+      "title": "Randomized Controlled Trial of Dapagliflozin for Post-Transplant Diabetes Mellitus in Renal Transplant Recipients",
+      "source_file": "raw_sources/xml/PMC13200013.xml",
+      "source_sha256": "34155b29a79a432764c73a542dcbc0a333a6a68c5abc7760b18091c98aa3a412",
+      "endpoint": "Increased dosage, n (%)",
+      "control": "16/37 (43.2%)",
+      "dapagliflozin": "7/31 (22.6%)",
+      "reported_p": 0.026,
+      "recomputed_fisher_p": 0.121713,
+      "recomputed_pearson_chi2_p": 0.07286,
+      "recomputed_yates_chi2_p": 0.124445
+    }
+  ]
+}

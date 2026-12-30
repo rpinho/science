@@ -1,0 +1,14 @@
+{
+  "total_queried_ids": 4450,
+  "articles_scanned": 4450,
+  "total_findings": 239,
+  "by_type": {
+    "binary_2x2_flip": 9,
+    "continuous_t_flip": 183,
+    "carlisle_stouffer_t1": 47
+  },
+  "unique_flagged_pmcids": 1,
+  "articles_with_nct": 1746,
+  "unique_ncts": 2174,
+  "elapsed_sec": 167.3
+}
