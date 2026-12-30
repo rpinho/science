@@ -1,0 +1,454 @@
+{
+  "PMC10334586": {
+    "doi": "10.1186/s12871-023-02190-1",
+    "pmid": "37434138",
+    "checked_utc": "2026-12-30T02:36:48.256902+00:00",
+    "crossref": {
+      "title": [
+        "Comparison of continuous pericapsular nerve group (PENG) block versus continuous fascia iliaca compartment block on pain management and quadriceps muscle strength after total hip arthroplasty: a prospective, randomized controlled study"
+      ],
+      "relations": {},
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Randomized Controlled Trial",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Randomized Controlled Trial",
+        "Journal Article",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  },
+  "PMC10386671": {
+    "doi": "10.1186/s12891-023-06735-w",
+    "pmid": "37516871",
+    "checked_utc": "2026-12-30T02:36:56.959668+00:00",
+    "crossref": {
+      "title": [
+        "Therapy-based expert system on function and postural stability after anterior cruciate ligament reconstruction: a pilot study"
+      ],
+      "relations": {},
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Randomized Controlled Trial",
+        "Journal Article"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  },
+  "PMC11490515": {
+    "doi": "10.1007/s00264-024-06289-z",
+    "pmid": "39243289",
+    "checked_utc": "2026-12-30T02:34:42.153196+00:00",
+    "crossref": {
+      "title": [
+        "Long-term follow-up of bone density changes in total hip arthroplasty: comparative analysis from a randomized controlled trial of a porous titanium construct shell vs. a porous coated shell"
+      ],
+      "relations": {},
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study",
+        "Research Support, Non-U.S. Gov't"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  },
+  "PMC12182778": {
+    "doi": "10.1016/j.bjane.2025.844643",
+    "pmid": "40414494",
+    "checked_utc": "2026-12-30T02:35:19.392453+00:00",
+    "crossref": {
+      "title": [
+        "Comparison of pericapsular nerve group block and anterior quadratus lumborum block for hip fracture surgery: a randomized clinical trial"
+      ],
+      "relations": {},
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  },
+  "PMC12287057": {
+    "doi": "10.3389/fpain.2025.1612572",
+    "pmid": "40709052",
+    "checked_utc": "2026-12-30T02:35:07.786360+00:00",
+    "crossref": {
+      "title": [
+        "Preventing opioid prescribing for low back pain using multimodal mechanical stimulation vs. TENS: a randomized-controlled trial"
+      ],
+      "relations": {},
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Journal Article"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Journal Article"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  },
+  "PMC12653538": {
+    "doi": "10.3390/jcm14228098",
+    "pmid": "41303134",
+    "checked_utc": "2026-12-30T02:35:49.473607+00:00",
+    "crossref": {
+      "title": [
+        "Efficacy of NSAID Transdermal Patch for Postoperative Management in Total Knee Arthroplasty"
+      ],
+      "relations": {},
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Journal Article"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Journal Article"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  },
+  "PMC12921040": {
+    "doi": "10.1038/s41598-026-36056-6",
+    "pmid": "41634213",
+    "checked_utc": "2026-12-30T02:35:30.021769+00:00",
+    "crossref": {
+      "title": [
+        "Comparison of epidural space contrast flow and clinical outcomes in parasagittal versus transforaminal epidural steroid injection"
+      ],
+      "relations": {
+        "has-preprint": [
+          {
+            "id-type": "doi",
+            "id": "10.21203/rs.3.rs-5555106/v1",
+            "asserted-by": "object"
+          }
+        ]
+      },
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  },
+  "PMC13746650": {
+    "doi": "10.1186/s12877-026-08081-7",
+    "pmid": "43004260",
+    "checked_utc": "2026-12-30T02:35:45.066215+00:00",
+    "crossref": {
+      "title": [
+        "Effects of opioid-free intraoperative anesthesia versus opioid-based anesthesia on postoperative immune function in elderly patients undergoing total knee arthroplasty: a single-center, prospective, randomized controlled trial"
+      ],
+      "relations": {},
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Journal Article",
+        "Randomized Controlled Trial",
+        "Comparative Study"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  },
+  "PMC8247421": {
+    "doi": "10.1111/aos.14588",
+    "pmid": "33377611",
+    "checked_utc": "2026-12-30T02:36:02.709032+00:00",
+    "crossref": {
+      "title": [
+        "Two different treatment regimens of ranibizumab 0.5 mg for neovascular age‐related macular degeneration with or without polypoidal choroidal vasculopathy in Chinese patients: results from the Phase IV, randomized, DRAGON study"
+      ],
+      "relations": {},
+      "updates": [],
+      "updated_by": [],
+      "subtype": null
+    },
+    "updates": {
+      "total": 0,
+      "records": []
+    },
+    "pubmed": {
+      "types": [
+        "Clinical Trial, Phase IV",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "links": [],
+      "signals": []
+    },
+    "summary": {
+      "types": [
+        "Clinical Trial, Phase IV",
+        "Journal Article",
+        "Multicenter Study",
+        "Randomized Controlled Trial"
+      ],
+      "references": [],
+      "signals": []
+    },
+    "pubpeer_api": {
+      "error": "<HTTPError 404: 'Not Found'>"
+    },
+    "pubpeer_search": {
+      "status": "challenge",
+      "total": null
+    },
+    "notice_checks_clear": true,
+    "pubpeer_resolved": false,
+    "indexed_notice_counts": {
+      "retractions": 0,
+      "expressions_of_concern": 0,
+      "errata_or_corrections": 0
+    }
+  }
+}

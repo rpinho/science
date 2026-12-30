@@ -1,0 +1,79 @@
+{
+  "total_pmcids_queried": 10355,
+  "search_by_domain": {
+    "eye_search": 1315,
+    "ortho_search": 6943,
+    "derm_search": 1254,
+    "eye_additional": 1218,
+    "derm_additional": 1263
+  },
+  "total_xmls_parsed": 10355,
+  "screening": {
+    "eligible": 4314,
+    "design_or_notice": 2392,
+    "focus": 271,
+    "metadata_or_type": 1685,
+    "topic": 1078,
+    "comparison": 48,
+    "secondary_or_design": 40,
+    "notice_link": 130,
+    "results": 104,
+    "unclear_randomization": 58,
+    "pubmed_type": 30,
+    "excluded_doi": 2,
+    "insufficient": 43,
+    "human_uncertain": 16,
+    "nonreport": 144
+  },
+  "excluded_already_audited_dois": 2,
+  "domain_breakdown": {
+    "eye": 812,
+    "derm": 577,
+    "ortho": 2925
+  },
+  "corpus": 4314,
+  "nct_linked_papers": 1656,
+  "unique_nct": 1706,
+  "raw_detector_flags": {
+    "TABLE_MEAN_SD_FLIP": 79,
+    "TABLE_2X2_FLIP": 31,
+    "CI_OUTSIDE": 15
+  },
+  "missing_xml": [],
+  "unique_dois_excluded": 2,
+  "raw_flagged_papers": 63,
+  "eligible_over_cap": 0,
+  "pubmed_rct_type": 2214,
+  "pubmed_checked": 4804,
+  "detector_D": {
+    "NCT_EXTRACT": 1656,
+    "papers_with_abstract_identifier": 765
+  },
+  "domain_details": {
+    "eye": {
+      "nct_linked": 316,
+      "pubmed_rct": 417
+    },
+    "derm": {
+      "nct_linked": 245,
+      "pubmed_rct": 310
+    },
+    "ortho": {
+      "nct_linked": 1095,
+      "pubmed_rct": 1487
+    }
+  },
+  "exclusion_list_sha256": "e2d4984521e15f9aeb12223f72a0b0dcfa4f9fb183ef7fca220fbb1088552d56",
+  "registry": {
+    "queried": 1200,
+    "retrieved": 1199,
+    "with_posted_primary": 312,
+    "posted_primary_measures": 581,
+    "links": 1345,
+    "links_with_primary": 397,
+    "with_p_both": 27,
+    "opposite_threshold_leads": 2,
+    "two_or_more_values_in_abstract": 117,
+    "all_cached_records_including_preliminary": 1522
+  }
+}

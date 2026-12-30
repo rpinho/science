@@ -1,0 +1,947 @@
+{
+  "verified_scope": "Published arithmetic and reporting only. PubPeer unresolved.",
+  "papers": [
+    {
+      "pmcid": "PMC10386671",
+      "doi": "10.1186/s12891-023-06735-w",
+      "pmid": "37516871",
+      "years": [
+        2023,
+        2023
+      ],
+      "title": "Therapy-based expert system on function and postural stability after anterior cruciate ligament reconstruction: a pilot study",
+      "journal": "BMC Musculoskeletal Disorders",
+      "article_type": "research-article",
+      "level": 3,
+      "sha256": "d3ac9026ce0fadf3ebd186f810b9b3997c6a313c26f853c79469abba02093a55",
+      "integrity": {
+        "pubmed_crossref": "No indexed notice identified",
+        "pubpeer": {
+          "status": "challenge",
+          "total": null
+        }
+      },
+      "observations": [
+        {
+          "table_index": 1,
+          "label": "Table 2",
+          "caption": "Changes in variables within and between the Wii and CL groups pre- and post-intervention",
+          "foot": "a Significant difference between groups (independent sample t-test) post-interventionb Non-significant difference in the baseline between groups (independent sample t-test) (P > 0.05)c Significant difference within-group (paired t-test)d Non-significant difference within-group (paired t-test) (P > 0.05)e Non-significant difference between groups (independent sample t-test) post-intervention",
+          "headers": [
+            "",
+            "Wii Group (n = 10)Mean ± SD",
+            "CL Group (n = 10)Mean ± SD",
+            "P-value"
+          ],
+          "row_index": 26,
+          "row": [
+            "Post-intervention",
+            "134.95 ± 12.54",
+            "132.62 ± 19.43",
+            "0.005a"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            10,
+            10
+          ],
+          "p_column": 3,
+          "p_printed": "0.005a",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            134.95,
+            132.62
+          ],
+          "sd": [
+            12.54,
+            19.43
+          ],
+          "statistics": {
+            "t": 0.3186176013137476,
+            "student_df": 18,
+            "student": 0.7536838950143189,
+            "welch_t": 0.3186176013137476,
+            "welch_df": 15.38908935664156,
+            "welch": 0.7542999069877511
+          },
+          "rounding": {
+            "rounding_unit": 0.01,
+            "lower_p": 0.7525927437762687
+          },
+          "endpoint": "MSEBT Anterior Reach Index (%)",
+          "separate_progression_row": [
+            "MSEBT Anterior Reach Index",
+            "8.19 ± 4.04",
+            "1.44 ± 0.81",
+            "< 0.001*"
+          ]
+        },
+        {
+          "table_index": 1,
+          "label": "Table 2",
+          "caption": "Changes in variables within and between the Wii and CL groups pre- and post-intervention",
+          "foot": "a Significant difference between groups (independent sample t-test) post-interventionb Non-significant difference in the baseline between groups (independent sample t-test) (P > 0.05)c Significant difference within-group (paired t-test)d Non-significant difference within-group (paired t-test) (P > 0.05)e Non-significant difference between groups (independent sample t-test) post-intervention",
+          "headers": [
+            "",
+            "Wii Group (n = 10)Mean ± SD",
+            "CL Group (n = 10)Mean ± SD",
+            "P-value"
+          ],
+          "row_index": 30,
+          "row": [
+            "Post-intervention",
+            "134.89 ± 20.12",
+            "132.57 ± 20.51",
+            "0.012a"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            10,
+            10
+          ],
+          "p_column": 3,
+          "p_printed": "0.012a",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            134.89,
+            132.57
+          ],
+          "sd": [
+            20.12,
+            20.51
+          ],
+          "statistics": {
+            "t": 0.2553501715459563,
+            "student_df": 18,
+            "student": 0.8013476168061423,
+            "welch_t": 0.2553501715459563,
+            "welch_df": 17.993369778458568,
+            "welch": 0.8013486747509098
+          },
+          "rounding": {
+            "rounding_unit": 0.01,
+            "lower_p": 0.8004629206088518
+          },
+          "endpoint": "MSEBT Posteromedial Reach Index (%)",
+          "separate_progression_row": [
+            "MSEBT posteromedial Reach Index",
+            "8.09 ± 3.83",
+            "2.26 ± 0.77",
+            "< 0.001*"
+          ]
+        },
+        {
+          "table_index": 1,
+          "label": "Table 2",
+          "caption": "Changes in variables within and between the Wii and CL groups pre- and post-intervention",
+          "foot": "a Significant difference between groups (independent sample t-test) post-interventionb Non-significant difference in the baseline between groups (independent sample t-test) (P > 0.05)c Significant difference within-group (paired t-test)d Non-significant difference within-group (paired t-test) (P > 0.05)e Non-significant difference between groups (independent sample t-test) post-intervention",
+          "headers": [
+            "",
+            "Wii Group (n = 10)Mean ± SD",
+            "CL Group (n = 10)Mean ± SD",
+            "P-value"
+          ],
+          "row_index": 38,
+          "row": [
+            "Post-intervention",
+            "88.14 ± 9.64",
+            "88.13 ± 9.27",
+            "0. 017a"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            10,
+            10
+          ],
+          "p_column": 3,
+          "p_printed": "0. 017a",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            88.14,
+            88.13
+          ],
+          "sd": [
+            9.64,
+            9.27
+          ],
+          "statistics": {
+            "t": 0.0023645056257985526,
+            "student_df": 18,
+            "student": 0.9981394077416046,
+            "welch_t": 0.0023645056257985526,
+            "welch_df": 17.972498500852755,
+            "welch": 0.9981394472233177
+          },
+          "rounding": {
+            "rounding_unit": 0.01,
+            "lower_p": 0.9962768583581274
+          },
+          "endpoint": "SLHD symmetry index (%)",
+          "separate_progression_row": [
+            "SLHD symmetry index",
+            "9.04 ± 2.86",
+            "2.91 ± 0.69",
+            "< 0.001*"
+          ]
+        },
+        {
+          "table_index": 1,
+          "label": "Table 2",
+          "caption": "Changes in variables within and between the Wii and CL groups pre- and post-intervention",
+          "foot": "a Significant difference between groups (independent sample t-test) post-interventionb Non-significant difference in the baseline between groups (independent sample t-test) (P > 0.05)c Significant difference within-group (paired t-test)d Non-significant difference within-group (paired t-test) (P > 0.05)e Non-significant difference between groups (independent sample t-test) post-intervention",
+          "headers": [
+            "",
+            "Wii Group (n = 10)Mean ± SD",
+            "CL Group (n = 10)Mean ± SD",
+            "P-value"
+          ],
+          "row_index": 42,
+          "row": [
+            "Post-intervention",
+            "127.05 ± 22.48",
+            "134.68 ± 24.75",
+            "0.024a"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            10,
+            10
+          ],
+          "p_column": 3,
+          "p_printed": "0.024a",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            127.05,
+            134.68
+          ],
+          "sd": [
+            22.48,
+            24.75
+          ],
+          "statistics": {
+            "t": -0.7216399273591638,
+            "student_df": 18,
+            "student": 0.47978585725979556,
+            "welch_t": -0.7216399273591638,
+            "welch_df": 17.83595311347949,
+            "welch": 0.47987013198327205
+          },
+          "rounding": {
+            "rounding_unit": 0.01,
+            "lower_p": 0.47912691064114343
+          },
+          "endpoint": "SLHT symmetry index (%)",
+          "separate_progression_row": [
+            "SLHT symmetry index",
+            "14.62 ± 4.37",
+            "3.13 ± 0.19",
+            "0.013*"
+          ]
+        }
+      ],
+      "corresponding_author": {
+        "name": "Arezoo Abasi",
+        "affiliation": "Department of Medical Informatics, Faculty of Medical Sciences, Tarbiat Modares University, Tehran, Iran",
+        "email": "arezoo_abasi@modares.ac.ir"
+      },
+      "table": "Table 2",
+      "caption": "Changes in variables within and between the Wii and CL groups pre- and post-intervention",
+      "headers": [
+        "",
+        "Wii Group (n = 10)Mean ± SD",
+        "CL Group (n = 10)Mean ± SD",
+        "P-value"
+      ],
+      "footnote": "a Significant difference between groups (independent sample t-test) post-interventionb Non-significant difference in the baseline between groups (independent sample t-test) (P > 0.05)c Significant difference within-group (paired t-test)d Non-significant difference within-group (paired t-test) (P > 0.05)e Non-significant difference between groups (independent sample t-test) post-intervention",
+      "xml_table_id": "Tab2",
+      "scope": "Table 2 post-treatment contrasts only. Table 3 separately reports progression. Other measures and within-arm results are distinct."
+    },
+    {
+      "pmcid": "PMC11490515",
+      "doi": "10.1007/s00264-024-06289-z",
+      "pmid": "39243289",
+      "years": [
+        2024,
+        2024
+      ],
+      "title": "Long-term follow-up of bone density changes in total hip arthroplasty: comparative analysis from a randomized controlled trial of a porous titanium construct shell vs. a porous coated shell",
+      "journal": "International Orthopaedics",
+      "article_type": "research-article",
+      "level": 3,
+      "sha256": "59c4c957e0a399eceee0b442f832973614b0f315333c4f792c14f971bbf80bd3",
+      "integrity": {
+        "pubmed_crossref": "No indexed notice identified",
+        "pubpeer": {
+          "status": "challenge",
+          "total": null
+        }
+      },
+      "observations": [
+        {
+          "table_index": 1,
+          "label": "Table 2",
+          "caption": "Primary endpoint, bone remodeling measured by dual energy X-ray absorptiometry, expressed as change in periacetabular bone mineral density (%)",
+          "foot": "",
+          "headers": [
+            "Outcome",
+            "Standard porous coated titanium shell (n = 20)",
+            "3D porous titanium acetabular implant (n = 18)",
+            "Difference in % (95% CI)",
+            "p-value"
+          ],
+          "row_index": 6,
+          "row": [
+            "6 years",
+            "-11.3 ± 6.1",
+            "11.2 ± 6.3",
+            "-0.1 (-2.9 to 3.2)",
+            "0.615"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            20,
+            18
+          ],
+          "p_column": 4,
+          "p_printed": "0.615",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            -11.3,
+            11.2
+          ],
+          "sd": [
+            6.1,
+            6.3
+          ],
+          "statistics": {
+            "t": -11.178491440537602,
+            "student_df": 36,
+            "student": 2.9180832632264977e-13,
+            "welch_t": -11.159006624809383,
+            "welch_df": 35.30301069496076,
+            "welch": 3.975630664891426e-13
+          },
+          "rounding": {
+            "rounding_unit": 0.1,
+            "upper_p": 3.658812673269014e-09
+          },
+          "endpoint": "Change in BMD Zone 2",
+          "second_minus_first": 22.5,
+          "printed_difference": -0.1,
+          "if_second_mean_negative": {
+            "t": -0.04968218418016783,
+            "student_df": 36,
+            "student": 0.9606502837856057,
+            "welch_t": -0.049595584999153515,
+            "welch_df": 35.30301069496076,
+            "welch": 0.9607242069608316
+          }
+        },
+        {
+          "table_index": 1,
+          "label": "Table 2",
+          "caption": "Primary endpoint, bone remodeling measured by dual energy X-ray absorptiometry, expressed as change in periacetabular bone mineral density (%)",
+          "foot": "",
+          "headers": [
+            "Outcome",
+            "Standard porous coated titanium shell (n = 20)",
+            "3D porous titanium acetabular implant (n = 18)",
+            "Difference in % (95% CI)",
+            "p-value"
+          ],
+          "row_index": 15,
+          "row": [
+            "10 years",
+            "-4.1 ± 7.3",
+            "9.9 ± 7.3",
+            "-5.8 (-13.5 to 1.9)",
+            "0.187"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            20,
+            18
+          ],
+          "p_column": 4,
+          "p_printed": "0.187",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            -4.1,
+            9.9
+          ],
+          "sd": [
+            7.3,
+            7.3
+          ],
+          "statistics": {
+            "t": -5.902889148983079,
+            "student_df": 36,
+            "student": 9.36930986018944e-07,
+            "welch_t": -5.902889148983079,
+            "welch_df": 35.582239853524555,
+            "welch": 9.769004270400141e-07
+          },
+          "rounding": {
+            "rounding_unit": 0.1,
+            "upper_p": 2.0453265356141156e-05
+          },
+          "endpoint": "Change in BMD Zone 4",
+          "second_minus_first": 14.0,
+          "printed_difference": -5.8,
+          "if_second_mean_negative": {
+            "t": 2.4454826474358473,
+            "student_df": 36,
+            "student": 0.019486841642369246,
+            "welch_t": 2.4454826474358473,
+            "welch_df": 35.582239853524555,
+            "welch": 0.0195487473340515
+          }
+        }
+      ],
+      "nct": "NCT01319227",
+      "posted_primary_count": 0,
+      "corresponding_author": {
+        "name": "Michael Axenhus",
+        "affiliation": "Division of Orthopaedics, Department of Clinical Sciences at Danderyd Hospital, Karolinska Institutet, Entrévägen 2, 182 88, Danderyd, Stockholm, Sweden",
+        "email": "michael.axenhus@ki.se"
+      },
+      "table": "Table 2",
+      "caption": "Primary endpoint, bone remodeling measured by dual energy X-ray absorptiometry, expressed as change in periacetabular bone mineral density (%)",
+      "headers": [
+        "Outcome",
+        "Standard porous coated titanium shell (n = 20)",
+        "3D porous titanium acetabular implant (n = 18)",
+        "Difference in % (95% CI)",
+        "p-value"
+      ],
+      "footnote": "",
+      "xml_table_id": "Tab2",
+      "scope": "Zone-level arithmetic is inconsistent as printed. P reconstructions assume SD. Possible omitted minus signs and unclear dispersion prevent inference about underlying significance. Combined ten-year result favors the porous construct."
+    },
+    {
+      "pmcid": "PMC10334586",
+      "doi": "10.1186/s12871-023-02190-1",
+      "pmid": "37434138",
+      "years": [
+        2023,
+        2023
+      ],
+      "title": "Comparison of continuous pericapsular nerve group (PENG) block versus continuous fascia iliaca compartment block on pain management and quadriceps muscle strength after total hip arthroplasty: a prospective, randomized controlled study",
+      "journal": "BMC Anesthesiology",
+      "article_type": "research-article",
+      "level": 2,
+      "sha256": "9c5da0b9fd5675aef4870228394ccb50c1e46d36f6a2528230bc29388119b260",
+      "integrity": {
+        "pubmed_crossref": "No indexed notice identified",
+        "pubpeer": {
+          "status": "challenge",
+          "total": null
+        }
+      },
+      "observations": [
+        {
+          "table_index": 3,
+          "label": "Table 4",
+          "caption": "Comparison of motor ability between the two groups after surgery",
+          "foot": "Data are presented as mean ± SD. a Denotes statistical significance compared to the quadriceps muscle strength of the healthy side within the group. b Denotes statistical significance between the groups. PENG group, continuous pericapsular nerve group block; FICB group, continuous fascia iliac compartment block",
+          "headers": [
+            "",
+            "PENG group, n = 29",
+            "FICB group, n = 28",
+            "P value"
+          ],
+          "row_index": 3,
+          "row": [
+            "Affected side 48 h postoperatively",
+            "8.7 ± 0.8b",
+            "8.5 ± 0.5 a",
+            "< 0.001"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            29,
+            28
+          ],
+          "p_column": 3,
+          "p_printed": "< 0.001",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            8.7,
+            8.5
+          ],
+          "sd": [
+            0.8,
+            0.5
+          ],
+          "statistics": {
+            "t": 1.1271127236886294,
+            "student_df": 55,
+            "student": 0.26458825891518806,
+            "welch_t": 1.1359687976599722,
+            "welch_df": 47.223443149620906,
+            "welch": 0.2617019066949897
+          },
+          "rounding": {
+            "rounding_unit": 0.1,
+            "lower_p": 0.0714016791245203
+          }
+        }
+      ],
+      "table": "Table 4",
+      "caption": "Comparison of motor ability between the two groups after surgery",
+      "headers": [
+        "",
+        "PENG group, n = 29",
+        "FICB group, n = 28",
+        "P value"
+      ],
+      "footnote": "Data are presented as mean ± SD. a Denotes statistical significance compared to the quadriceps muscle strength of the healthy side within the group. b Denotes statistical significance between the groups. PENG group, continuous pericapsular nerve group block; FICB group, continuous fascia iliac compartment block",
+      "xml_table_id": "Tab4",
+      "scope": "Secondary quadriceps strength at 48 h. Independent-arm result only. Repeated-measures ANOVA also mentioned. Pain was primary."
+    },
+    {
+      "pmcid": "PMC12921040",
+      "doi": "10.1038/s41598-026-36056-6",
+      "pmid": "41634213",
+      "years": [
+        2026,
+        2026
+      ],
+      "title": "Comparison of epidural space contrast flow and clinical outcomes in parasagittal versus transforaminal epidural steroid injection",
+      "journal": "Scientific Reports",
+      "article_type": "research-article",
+      "level": 2,
+      "sha256": "a6e286b2e7bbc4caa355e773f0a94aad225c08226ebe6500e5e9acaebbb7cb0d",
+      "integrity": {
+        "pubmed_crossref": "No indexed notice identified",
+        "pubpeer": {
+          "status": "challenge",
+          "total": null
+        }
+      },
+      "observations": [
+        {
+          "table_index": 2,
+          "label": "Table 3",
+          "caption": "Comparison of pain relief, satisfaction with treatment, quality of life, and global perceived effect (GPE) between PIL and TF epidural steroid injections.",
+          "foot": "Values are presented as mean ± standard deviation (SD). Pain relief was calculated as the percentage reduction in each patient’s numeric rating scale pain score from baseline at each follow-up. Satisfaction was reported using a 0–10 numerical scale. Quality of life was recorded according to the Modified Oswestry Low Back Pain Questionnaire (MOLBPQ). GPE was assessed with a 7-point Likert scale. Abbreviations: GPE: global perceived effect, PIL: parasagittal interlaminar, TF: transforaminal.",
+          "headers": [
+            "Variable",
+            "PIL Group (n = 39)",
+            "TF Group (n = 40)",
+            "P-value"
+          ],
+          "row_index": 7,
+          "row": [
+            "2 weeks",
+            "47.00 ± 0.22",
+            "44.00 ± 0.21",
+            "0.533"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            39,
+            40
+          ],
+          "p_column": 3,
+          "p_printed": "0.533",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            47.0,
+            44.0
+          ],
+          "sd": [
+            0.22,
+            0.21
+          ],
+          "statistics": {
+            "t": 62.0076504338136,
+            "student_df": 77,
+            "student": 1.7440130406173683e-67,
+            "welch_t": 61.970699729267515,
+            "welch_df": 76.6017592266148,
+            "welch": 3.291781481393726e-67
+          },
+          "rounding": {
+            "rounding_unit": 0.01,
+            "upper_p": 2.358926654963177e-39
+          },
+          "if_sd_in_fractions": {
+            "t": 0.6200765043381361,
+            "student_df": 77,
+            "student": 0.5370382268925321,
+            "welch_t": 0.6197069972926752,
+            "welch_df": 76.60175922661482,
+            "welch": 0.53728972841477
+          }
+        },
+        {
+          "table_index": 2,
+          "label": "Table 3",
+          "caption": "Comparison of pain relief, satisfaction with treatment, quality of life, and global perceived effect (GPE) between PIL and TF epidural steroid injections.",
+          "foot": "Values are presented as mean ± standard deviation (SD). Pain relief was calculated as the percentage reduction in each patient’s numeric rating scale pain score from baseline at each follow-up. Satisfaction was reported using a 0–10 numerical scale. Quality of life was recorded according to the Modified Oswestry Low Back Pain Questionnaire (MOLBPQ). GPE was assessed with a 7-point Likert scale. Abbreviations: GPE: global perceived effect, PIL: parasagittal interlaminar, TF: transforaminal.",
+          "headers": [
+            "Variable",
+            "PIL Group (n = 39)",
+            "TF Group (n = 40)",
+            "P-value"
+          ],
+          "row_index": 8,
+          "row": [
+            "6 months",
+            "44.00 ± 0.24",
+            "38.00 ± 0.20",
+            "0.265"
+          ],
+          "arm_columns": [
+            1,
+            2
+          ],
+          "n": [
+            39,
+            40
+          ],
+          "p_column": 3,
+          "p_printed": "0.265",
+          "detector": "TABLE_MEAN_SD_FLIP",
+          "means": [
+            44.0,
+            38.0
+          ],
+          "sd": [
+            0.24,
+            0.2
+          ],
+          "statistics": {
+            "t": 120.83680420357744,
+            "student_df": 77,
+            "student": 1.4825463446156036e-89,
+            "welch_t": 120.55771020836133,
+            "welch_df": 73.87854392719638,
+            "welch": 1.419041851490798e-86
+          },
+          "rounding": {
+            "rounding_unit": 0.01,
+            "upper_p": 2.5861398322417616e-50
+          },
+          "if_sd_in_fractions": {
+            "t": 1.2083680420357747,
+            "student_df": 77,
+            "student": 0.23060367095330322,
+            "welch_t": 1.2055771020836132,
+            "welch_df": 73.87854392719635,
+            "welch": 0.2318277141160049
+          }
+        }
+      ],
+      "table": "Table 3",
+      "caption": "Comparison of pain relief, satisfaction with treatment, quality of life, and global perceived effect (GPE) between PIL and TF epidural steroid injections.",
+      "headers": [
+        "Variable",
+        "PIL Group (n = 39)",
+        "TF Group (n = 40)",
+        "P-value"
+      ],
+      "footnote": "Values are presented as mean ± standard deviation (SD). Pain relief was calculated as the percentage reduction in each patient’s numeric rating scale pain score from baseline at each follow-up. Satisfaction was reported using a 0–10 numerical scale. Quality of life was recorded according to the Modified Oswestry Low Back Pain Questionnaire (MOLBPQ). GPE was assessed with a 7-point Likert scale. Abbreviations: GPE: global perceived effect, PIL: parasagittal interlaminar, TF: transforaminal.",
+      "xml_table_id": "Tab3",
+      "scope": "Quality of life only. A fraction versus percentage scale mismatch could account for the discrepancy."
+    },
+    {
+      "pmcid": "PMC13746650",
+      "doi": "10.1186/s12877-026-08081-7",
+      "pmid": "43004260",
+      "years": [
+        2026,
+        2026
+      ],
+      "title": "Effects of opioid-free intraoperative anesthesia versus opioid-based anesthesia on postoperative immune function in elderly patients undergoing total knee arthroplasty: a single-center, prospective, randomized controlled trial",
+      "journal": "BMC Geriatrics",
+      "article_type": "research-article",
+      "level": 2,
+      "sha256": "f22e4b354c2684bf3e1f54a8b26f050a1be184f1382ceb572ca4ee9a033c2ad5",
+      "integrity": {
+        "pubmed_crossref": "No indexed notice identified",
+        "pubpeer": {
+          "status": "challenge",
+          "total": null
+        }
+      },
+      "observations": [
+        {
+          "row": [
+            "NK (POD3), %",
+            "26.25 ± 9.12",
+            "23.81 ± 9.85",
+            "-2.44 (-7.28, 2.41)",
+            "0.031"
+          ],
+          "change_row": [
+            "ΔNK",
+            "-10.12 ± 5.39",
+            "-5.51 ± 4.89",
+            "-4.61 (-6.14, -3.09)",
+            "< 0.001"
+          ],
+          "unadjusted_change": {
+            "t": -3.4695275814968403,
+            "student_df": 58,
+            "student": 0.0009902065749536808,
+            "welch_t": -3.469527581496841,
+            "welch_df": 57.45884917152885,
+            "welch": 0.0009955131504728032
+          }
+        }
+      ],
+      "table": "Table 4",
+      "caption": "ANCOVA for NK Cell Proportion on POD3",
+      "headers": [
+        "Variables",
+        "OBA (n = 30)",
+        "OFA (n = 30)",
+        "aMD (95%CI)",
+        "P"
+      ],
+      "footnote": "Data based on the intention-to-treat (ITT) set (n = 30 per group)Abbreviation: aMD Adjusted Mean Difference, 95%CI 95% Confidence Interval, OFA Intraoperative opioid-free anesthesia, OBA Opioid-based anesthesia",
+      "xml_table_id": "Tab4",
+      "scope": "Exploratory ANCOVA CI includes zero despite p below .05 under matching two-sided inference. No ANCOVA reconstruction. The primary change contrast is separate."
+    },
+    {
+      "pmcid": "PMC12182778",
+      "doi": "10.1016/j.bjane.2025.844643",
+      "pmid": "40414494",
+      "years": [
+        2025,
+        2025
+      ],
+      "title": "Comparison of pericapsular nerve group block and anterior quadratus lumborum block for hip fracture surgery: a randomized clinical trial",
+      "journal": "Brazilian Journal of Anesthesiology",
+      "article_type": "research-article",
+      "level": 2,
+      "sha256": "7961f74ae3bfd077918ab928edd23af888c6f388068573cc19b76ef0332b5f92",
+      "integrity": {
+        "pubmed_crossref": "No indexed notice identified",
+        "pubpeer": {
+          "status": "challenge",
+          "total": null
+        }
+      },
+      "observations": [
+        {
+          "detector": "CI_OUTSIDE",
+          "section": "body",
+          "paragraph": 37,
+          "quote": "Odds Ratio = 0.06, 95% CI 0.3 to 1.1",
+          "context": "whereas no weakness was observed in the PENG + LFCN group within 24 hours (Odds Ratio = 0.06, 95% CI 0.3 to 1.1; p = 0.026). No quadriceps weakness was observed at any other time points ",
+          "estimate": 0.06,
+          "low": 0.3,
+          "high": 1.1,
+          "row": [
+            "Quadriceps Weakness",
+            "6th Hours",
+            "6",
+            "15",
+            "0",
+            "0.0",
+            "0.026a"
+          ],
+          "statistics": {
+            "fisher": 0.025546605293440734,
+            "pearson": 0.010869760428324712,
+            "yates": 0.03380568929316748
+          }
+        }
+      ],
+      "nct": "NCT05654519",
+      "posted_primary_count": 0,
+      "table": "Table 2",
+      "caption": "Additional outcomes of interest.",
+      "headers": [
+        "Postoperative",
+        "",
+        "AQLB (n = 40) n",
+        "AQLB (n = 40) %",
+        "PENG (n = 40) n",
+        "PENG (n = 40) %",
+        "p-value"
+      ],
+      "footnote": "AQLB, Anterior Quadratus Lumborum Block; PENG, Pericapsular Nerve Group + Lateral Femoral Cutaneous Nerve Block.",
+      "xml_table_id": "tbl0002",
+      "scope": "Secondary six-hour weakness OR outside interval. The count-based Fisher p agrees."
+    },
+    {
+      "pmcid": "PMC12287057",
+      "doi": "10.3389/fpain.2025.1612572",
+      "pmid": "40709052",
+      "years": [
+        2025,
+        2025
+      ],
+      "title": "Preventing opioid prescribing for low back pain using multimodal mechanical stimulation vs. TENS: a randomized-controlled trial",
+      "journal": "Frontiers in Pain Research",
+      "article_type": "research-article",
+      "level": 2,
+      "sha256": "10bf05bf7c0dafa4ab385df96e046507ef21519c1a57e9cc218daee5a456f283",
+      "integrity": {
+        "pubmed_crossref": "No indexed notice identified",
+        "pubpeer": {
+          "status": "challenge",
+          "total": null
+        }
+      },
+      "observations": [
+        {
+          "detector": "CI_OUTSIDE",
+          "section": "abstract",
+          "paragraph": 0,
+          "quote": "RR 0.11 (95% CI 0.28–0.44",
+          "context": "ported days [M-Stim 2/47 (4.2%)] compared with TENS [n = 36, 38/102 (37%), RR 0.11 (95% CI 0.28–0.44), p = 0.0018]. M-Stim significantly reduced MME in opioid users [-44.6% (3",
+          "estimate": 0.11,
+          "low": 0.28,
+          "high": 0.44,
+          "row": [
+            "Days with opioid use",
+            "2 (4.7%)",
+            "39 (38.2%)",
+            "RR = 0.11, 95% CI (0.028–0.44), p = 0.0018, NNT 2.9 c"
+          ],
+          "primary": [
+            "New prescription [No. (%)]",
+            "0 (0%)",
+            "3 (8.6%)",
+            "p = 0.086"
+          ],
+          "primary_statistics": {
+            "fisher": 0.08603238866396762,
+            "pearson": 0.050248628533557424,
+            "yates": 0.17195910094605663
+          },
+          "diary_rr": 0.11422172452407614
+        }
+      ],
+      "nct": "NCT04491175",
+      "posted_primary_count": 0,
+      "table": "Table 2",
+      "caption": "Opioid prescribing and MME among subjects with diary entries by use and pain status.",
+      "headers": [
+        "Panel A. Opioid prescribing and MME use among enrolled opioid-naïve subjects (n = 78)",
+        "Panel A. Opioid prescribing and MME use among enrolled opioid-naïve subjects (n = 78)",
+        "Panel A. Opioid prescribing and MME use among enrolled opioid-naïve subjects (n = 78)",
+        "Panel A. Opioid prescribing and MME use among enrolled opioid-naïve subjects (n = 78)"
+      ],
+      "footnote": "Statistically significant results in bold. a For the change in use over the duration of daily diary collection, one outlier in the TENS group increased MME in the second half of reporting but was retained in the statistical calculations. b Achieved primary outcome milestone. c Statistically significant.",
+      "xml_table_id": "T2",
+      "panel_headers": [
+        "Metric",
+        "M-Stim (n = 43)",
+        "TENS (n = 35)",
+        "p-value"
+      ],
+      "scope": "Secondary diary-entry RR and counts. Table 2 uses a different lower bound and numerator. Repeated days cannot be treated as independent people."
+    },
+    {
+      "pmcid": "PMC8247421",
+      "doi": "10.1111/aos.14588",
+      "pmid": "33377611",
+      "years": [
+        2020,
+        2021
+      ],
+      "title": "Two different treatment regimens of ranibizumab 0.5 mg for neovascular age‐related macular degeneration with or without polypoidal choroidal vasculopathy in Chinese patients: results from the Phase IV, randomized, DRAGON study",
+      "journal": "Acta Ophthalmologica",
+      "article_type": "research-article",
+      "level": 2,
+      "sha256": "e3c63c7e762b5406d12640f1f7bf8ab50a251b5458e6de9b98d98b08d331d36f",
+      "integrity": {
+        "pubmed_crossref": "No indexed notice identified",
+        "pubpeer": {
+          "status": "challenge",
+          "total": null
+        }
+      },
+      "observations": [
+        {
+          "detector": "CI_OUTSIDE",
+          "section": "abstract",
+          "paragraph": 0,
+          "quote": "mean difference: 1.6; 95% CI: -2.95, -0.20",
+          "context": "3 to M4 through M12 was 3.3 letters with monthly and 1.7 letters with PRN (mean difference: 1.6; 95% CI: -2.95, -0.20, primary end‐point). Mean change in BCVA from baseline (monthly/PRN, 53.8/",
+          "estimate": 1.6,
+          "low": -2.95,
+          "high": -0.2,
+          "arm_means": [
+            "Average BCVA change from Month 3 to Month 4 through Month 12",
+            "Mean (SD)",
+            "3.3 (5.61)",
+            "1.7 (6.87)"
+          ],
+          "comparison": [
+            [
+              "Comparison of PRN versus monthly",
+              "Difference in LS means*",
+              "–",
+              "-1.6"
+            ],
+            [
+              "Comparison of PRN versus monthly",
+              "95% CI for difference*",
+              "–",
+              "(-2.95, -0.20)"
+            ]
+          ],
+          "registry_analysis": {
+            "groupIds": [
+              "OG000",
+              "OG001"
+            ],
+            "groupDescription": "Descriptive, no hypothesis",
+            "nonInferiorityType": "SUPERIORITY_OR_OTHER_LEGACY",
+            "statisticalMethod": "ANOVA",
+            "paramType": "Mean Difference (Final Values)",
+            "paramValue": "-1.6",
+            "ciPctValue": "95",
+            "ciNumSides": "TWO_SIDED",
+            "ciLowerLimit": "-2.95",
+            "ciUpperLimit": "-0.2"
+          }
+        }
+      ],
+      "nct": "NCT01775124",
+      "posted_primary_count": 1,
+      "table": "Table 2",
+      "caption": "Mean average BCVA change (ETDRS letters) from Month 3 to Month 4 through Month 12 in the treatment regimens (FAS).",
+      "headers": [
+        "Parameter",
+        "",
+        "Ranibizumab 0.5 mg monthly N = 167",
+        "Ranibizumab 0.5 mg PRN N = 166"
+      ],
+      "footnote": "Two‐sided 95% CIs are based on t‐distribution for individual means and differences in meansThe FAS included all randomized patients to whom study treatment was assigned. anova = analysis of variance, BCVA = best‐corrected visual acuity, CI = confidence interval, ETDRS = Early Treatment Diabetic Retinopathy Study, FAS = full analysis set, LS = least square, N = total number of patients, n = number of patients with a value for both Month 3 and average of Month 4 to Month 12, PRN = pro re nata, SD = standard deviation, SE = standard error.*Differences in LS means and their two‐sided 95% CIs were estimated from the anova model with factors treatment, baseline BCVA (<51 letters, 51–73 letters, and >73 letters).",
+      "xml_table_id": "aos14588-tbl-0002",
+      "scope": "Abstract reports a positive difference with the negative interval. Table 2 and registry agree on the signed estimate."
+    }
+  ]
+}
