@@ -1,0 +1,286 @@
+{
+  "study": "rct_audit_calibration_2026",
+  "archive_census": {
+    "note": "Descriptive census of the retained on-disk PMC JATS XML archive across respiratory_sepsis_rct_audit_2026 (1,884) and pediatrics_fertility_rct_audit_2026 (325), 6 shared = 2,203 unique XMLs (combined full source manifests = 9,490 distinct PMCIDs; retention depended on earlier screening flags and registry links; archive includes 59 pediatrics meta-analyses and 2 protocols in the Test 2 sample).",
+    "n_archive_unique": 2203,
+    "n_v1_flagged": 770,
+    "n_v1_unflagged": 1433,
+    "cross_tabulation": {
+      "v1_flagged_listed_l3": 3,
+      "v1_flagged_listed_l2": 18,
+      "v1_flagged_unlisted": 749,
+      "v1_unflagged_listed_l3": 2,
+      "v1_unflagged_listed_l2": 3,
+      "v1_unflagged_unlisted": 1428
+    },
+    "archive_listed_l2_l3": {
+      "k": 26,
+      "n": 2203,
+      "rate": 0.011802,
+      "rate_pct": 1.2,
+      "exact_95ci": [
+        0.007724,
+        0.017245
+      ],
+      "exact_95ci_pct": [
+        0.8,
+        1.7
+      ]
+    },
+    "archive_listed_l3": {
+      "k": 5,
+      "n": 2203,
+      "rate": 0.00227,
+      "rate_pct": 0.2,
+      "exact_95ci": [
+        0.000737,
+        0.005289
+      ],
+      "exact_95ci_pct": [
+        0.1,
+        0.5
+      ]
+    }
+  },
+  "test1_injection_recovery": {
+    "note": "Conditional synthetic mutation diagnostic on 100 v1-unflagged archive XMLs (50 mutated across 5 classes + 50 untouched controls, seed=20261230), scored by strict matching-detector new-flag recovery. Both v1 and v2 are conditional development diagnostics.",
+    "n_total": 100,
+    "n_mutated": 50,
+    "n_controls": 50,
+    "v1_calibration_scanner": {
+      "tp": 30,
+      "fp": 0,
+      "fn": 20,
+      "tn": 50,
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "by_class": {
+        "flipped_2x2_p": {
+          "n": 10,
+          "tp": 10,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "ci_outside_estimate": {
+          "n": 10,
+          "tp": 10,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "duplicated_table_column": {
+          "n": 10,
+          "tp": 0,
+          "fn": 10,
+          "recall": 0.0
+        },
+        "impossible_pct_or_kn": {
+          "n": 10,
+          "tp": 5,
+          "fn": 5,
+          "recall": 0.5,
+          "by_subtype": {
+            "non_integer_kn": {
+              "n": 5,
+              "tp": 5
+            },
+            "pct_gt_100": {
+              "n": 5,
+              "tp": 0
+            }
+          }
+        },
+        "flipped_ttest_anova_p": {
+          "n": 10,
+          "tp": 5,
+          "fn": 5,
+          "recall": 0.5,
+          "by_subtype": {
+            "anova_3arm": {
+              "n": 5,
+              "tp": 0
+            },
+            "ttest_2arm": {
+              "n": 5,
+              "tp": 5
+            }
+          }
+        }
+      },
+      "recall_95ci": [
+        0.451794,
+        0.735922
+      ],
+      "recall_95ci_pct": [
+        45.2,
+        73.6
+      ]
+    },
+    "v2_remediated_dev_check": {
+      "tp": 46,
+      "fp": 1,
+      "fn": 4,
+      "tn": 49,
+      "precision": 0.9787,
+      "recall": 0.92,
+      "f1": 0.9485,
+      "by_class": {
+        "flipped_2x2_p": {
+          "n": 10,
+          "tp": 10,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "ci_outside_estimate": {
+          "n": 10,
+          "tp": 10,
+          "fn": 0,
+          "recall": 1.0
+        },
+        "duplicated_table_column": {
+          "n": 10,
+          "tp": 6,
+          "fn": 4,
+          "recall": 0.6
+        },
+        "impossible_pct_or_kn": {
+          "n": 10,
+          "tp": 10,
+          "fn": 0,
+          "recall": 1.0,
+          "by_subtype": {
+            "non_integer_kn": {
+              "n": 5,
+              "tp": 5
+            },
+            "pct_gt_100": {
+              "n": 5,
+              "tp": 5
+            }
+          }
+        },
+        "flipped_ttest_anova_p": {
+          "n": 10,
+          "tp": 10,
+          "fn": 0,
+          "recall": 1.0,
+          "by_subtype": {
+            "anova_3arm": {
+              "n": 5,
+              "tp": 5
+            },
+            "ttest_2arm": {
+              "n": 5,
+              "tp": 5
+            }
+          }
+        }
+      },
+      "recall_95ci": [
+        0.807657,
+        0.977772
+      ],
+      "recall_95ci_pct": [
+        80.8,
+        97.8
+      ]
+    }
+  },
+  "test2_blind_unflagged_fop": {
+    "seed": 20261230,
+    "note": "Seeded, lead-informed audit of N=50 v1-unflagged archive originals (48/50 overlap Test 1 source pool, audited unmutated; 162 dossier tables / 163 XML tables, 2,864 rows). Counts derived directly from results/test2_reconciliation_ledger.json. Measures False Omission Proportion (FOP = P(error | v1-unflagged)); no population-wide prevalence extrapolation is claimed.",
+    "n_sampled": 50,
+    "n_non_protocol": 48,
+    "xml_tables_audited": 163,
+    "xml_rows_audited": 2864,
+    "level3_conclusion_reversals": {
+      "k": 0,
+      "n": 50,
+      "rate": 0.0,
+      "rate_pct": 0.0,
+      "exact_95ci": [
+        0.0,
+        0.071122
+      ],
+      "exact_95ci_pct": [
+        0.0,
+        7.1
+      ]
+    },
+    "level2_unanimous_table_flip": {
+      "k": 1,
+      "n": 50,
+      "rate": 0.02,
+      "rate_pct": 2.0,
+      "exact_95ci": [
+        0.000506,
+        0.10647
+      ],
+      "exact_95ci_pct": [
+        0.1,
+        10.6
+      ]
+    },
+    "level2_opus_raw_register": {
+      "k": 9,
+      "n": 50,
+      "rate": 0.18,
+      "rate_pct": 18.0,
+      "exact_95ci": [
+        0.085762,
+        0.314369
+      ],
+      "exact_95ci_pct": [
+        8.6,
+        31.4
+      ]
+    },
+    "opus_reconciliation": {
+      "verified_shared_table_flip": 1,
+      "real_discrepancy_disputed_severity": 1,
+      "regex_false_positives": 7
+    },
+    "level2_astra_sensitivity_excl_4_secondary": {
+      "k": 7,
+      "n": 50,
+      "rate": 0.14,
+      "rate_pct": 14.0,
+      "exact_95ci": [
+        0.058192,
+        0.267396
+      ],
+      "exact_95ci_pct": [
+        5.8,
+        26.7
+      ]
+    },
+    "level2_astra_full_material": {
+      "k": 11,
+      "n": 50,
+      "rate": 0.22,
+      "rate_pct": 22.0,
+      "exact_95ci": [
+        0.115266,
+        0.359612
+      ],
+      "exact_95ci_pct": [
+        11.5,
+        36.0
+      ]
+    },
+    "level2_astra_full_non_protocol": {
+      "k": 11,
+      "n": 48,
+      "rate": 0.229167,
+      "rate_pct": 22.9,
+      "exact_95ci": [
+        0.12033,
+        0.37312
+      ],
+      "exact_95ci_pct": [
+        12.0,
+        37.3
+      ]
+    }
+  }
+}

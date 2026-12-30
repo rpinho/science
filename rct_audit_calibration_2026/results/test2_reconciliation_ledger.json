@@ -1,0 +1,183 @@
+{
+  "study": "rct_audit_calibration_2026_test2_reconciliation",
+  "seed": 20261230,
+  "n_sampled": 50,
+  "n_non_protocol": 48,
+  "protocols_in_sample": ["PMC7326344", "PMC10953165"],
+  "reviewer_raw_counts": {
+    "opus": {"L0": 30, "L1": 11, "L2": 9, "L3": 0},
+    "astra": {"L0": 20, "L1": 19, "L2": 11, "L3": 0}
+  },
+  "reconciled_l2_candidates": [
+    {
+      "pmcid": "PMC10553160",
+      "opus_grade": "L2",
+      "astra_grade": "L2",
+      "same_finding": true,
+      "unanimous_table_flip": true,
+      "astra_sensitivity_retained": true,
+      "opus_disposition": "verified_material_table_flip",
+      "note": "Table 1 row 15 complication cognition: 13.15 +/- 2.35 vs 16.08 +/- 2.82 (n=65,65), t=-6.435, pooled p=2.25e-09, Welch p=2.44e-09 vs printed P=.304. Caught by historical pediatrics screen_hits.jsonl:506; missed by unified v1 due to missing SD label in header/caption/footnote."
+    },
+    {
+      "pmcid": "PMC8071399",
+      "opus_grade": "L2",
+      "astra_grade": "L1",
+      "same_finding": true,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "real_discrepancy_disputed_severity",
+      "note": "Table 1 baseline mMRC grade 2 prints '0.9 (0.6, 0.1)' with reversed interval limits. Real reporting discrepancy; graded L2 by Opus and L1 (baseline nonmaterial) by Astra."
+    },
+    {
+      "pmcid": "PMC6231690",
+      "opus_grade": "L2",
+      "astra_grade": "L1",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "opus_regex_false_positive",
+      "note": "Opus regex parsed European decimal-comma percentages '2 (3,8)' as confidence intervals."
+    },
+    {
+      "pmcid": "PMC6821007",
+      "opus_grade": "L2",
+      "astra_grade": "L0",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "opus_regex_false_positive",
+      "note": "Opus regex parsed FEV1 mean (SD) in mL as count (percentage)."
+    },
+    {
+      "pmcid": "PMC13091607",
+      "opus_grade": "L2",
+      "astra_grade": "L1",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "opus_regex_false_positive",
+      "note": "Opus regex parsed birthweight mean (SD) in grams as count (percentage); Opus itself dismissed the finding in prose at line 654."
+    },
+    {
+      "pmcid": "PMC7974321",
+      "opus_grade": "L2",
+      "astra_grade": "L0",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "opus_regex_false_positive",
+      "note": "Opus regex parsed birthweight median (IQR) as count (percentage)."
+    },
+    {
+      "pmcid": "PMC11917019",
+      "opus_grade": "L2",
+      "astra_grade": "L0",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "opus_regex_false_positive",
+      "note": "Opus regex parsed negative sedation change score '-1 (-2, 0)' as a negative count."
+    },
+    {
+      "pmcid": "PMC5857106",
+      "opus_grade": "L2",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "opus_regex_false_positive_astra_separate_l2",
+      "note": "Opus flagged total column n=78 against subgroup n=39; Astra independently verified a separate tenfold discrepancy in a malaria recurrence CI limit (excluded in Astra 7/50 sensitivity)."
+    },
+    {
+      "pmcid": "PMC8371509",
+      "opus_grade": "L2",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": true,
+      "opus_disposition": "opus_regex_false_positive_astra_separate_l2",
+      "note": "Opus flagged patient-day denominator (19x7) against patient n=19; Astra independently verified separate feeding-time direction and symptom p-value contradictions."
+    },
+    {
+      "pmcid": "PMC12093656",
+      "opus_grade": "L0",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": true,
+      "opus_disposition": "not_flagged_by_opus",
+      "note": "Astra verified impossible 52-week AECOPD mean 0.72 +/- 0.80 from mutually exclusive bins (minimum possible mean 167/228 = 0.7325, min SD 0.8201)."
+    },
+    {
+      "pmcid": "PMC12020190",
+      "opus_grade": "L0",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "not_flagged_by_opus",
+      "note": "Astra verified invalid p = 3.52 (>1.0) in Table 3 CPP control row at T0 (excluded in Astra 7/50 sensitivity as single timepoint)."
+    },
+    {
+      "pmcid": "PMC11319030",
+      "opus_grade": "L0",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": true,
+      "opus_disposition": "not_flagged_by_opus",
+      "note": "Astra verified incompatible hospitalization stay means (6.87 +/- 4.6 vs 4.25 +/- 1.37 in Table 1 vs 6.10 +/- 1.97 vs 4.35 +/- 1.37 in Results text) and reversed/non-containing CIs."
+    },
+    {
+      "pmcid": "PMC9903939",
+      "opus_grade": "L0",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": true,
+      "opus_disposition": "not_flagged_by_opus",
+      "note": "Astra verified mislabeled 90-day re-engagement subgroups."
+    },
+    {
+      "pmcid": "PMC13057382",
+      "opus_grade": "L1",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "opus_l1_only",
+      "note": "Astra verified ineffective-efforts CI excluding its point estimate and contradicting null result (excluded in Astra 7/50 sensitivity as asynchrony component)."
+    },
+    {
+      "pmcid": "PMC7801792",
+      "opus_grade": "L1",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": false,
+      "opus_disposition": "opus_l1_only",
+      "note": "Astra verified per-embryo implantation RR discrepancy (excluded in Astra 7/50 sensitivity)."
+    },
+    {
+      "pmcid": "PMC9930691",
+      "opus_grade": "L0",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": true,
+      "opus_disposition": "not_flagged_by_opus",
+      "note": "Astra verified direction and significance contradictions on secondary wound-care outcomes."
+    },
+    {
+      "pmcid": "PMC6977765",
+      "opus_grade": "L0",
+      "astra_grade": "L2",
+      "same_finding": false,
+      "unanimous_table_flip": false,
+      "astra_sensitivity_retained": true,
+      "opus_disposition": "not_flagged_by_opus",
+      "note": "Astra verified prose claim that both arms reached majority (>50%) seizure-free at month 4 despite control arm 20/46 (43.5%)."
+    }
+  ]
+}
