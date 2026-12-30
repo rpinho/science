@@ -1,0 +1,345 @@
+{
+  "10.1001/jamanetworkopen.2025.57241": {
+    "crossref": {
+      "status": "ok",
+      "title": "Cognitive Resilience Training to Prevent PTSD and Major Depressive Disorder in Paramedic Recruits",
+      "container_title": "JAMA Network Open",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 1
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1001/jamanetworkopen.2026.13580": {
+    "crossref": {
+      "status": "ok",
+      "title": "Intermittent Theta-Burst Stimulation for Depressive Symptoms in Parkinson Disease",
+      "container_title": "JAMA Network Open",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 6
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1002/alz.71590": {
+    "crossref": {
+      "status": "ok",
+      "title": "Prediction of cognitive outcome and progression to dementia using \u03c96\u2010PUFA/\u03c93\u2010PUFA ratio",
+      "container_title": "Alzheimer's &amp; Dementia",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 2
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1002/alz.71618": {
+    "crossref": {
+      "status": "ok",
+      "title": "From heart to mind: A narrative review of incidence, risk factors, and mechanisms of dementia after cardiac surgery",
+      "container_title": "Alzheimer's &amp; Dementia",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 1
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1002/pon.70420": {
+    "crossref": {
+      "status": "ok",
+      "title": "Efficacy of an Online Meaning\u2010Centered Psychotherapy in Caregivers of Advanced Cancer (eMCP\u2010C): A Mixed\u2010Method Pilot Randomized Controlled Trial",
+      "container_title": "Psycho-Oncology",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 2
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1038/s41380-025-03382-6": {
+    "crossref": {
+      "status": "ok",
+      "title": "MRI-derived estimation of biological aging in patients with affective disorders in a 9-year follow-up - a prospective marker of future recurrence",
+      "container_title": "Molecular Psychiatry",
+      "published_year": 2025,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 1
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1038/s41380-025-03387-1": {
+    "crossref": {
+      "status": "ok",
+      "title": "The serotonin 1B receptor is required for some of the behavioral effects of psilocybin in mice",
+      "container_title": "Molecular Psychiatry",
+      "published_year": 2025,
+      "is_retracted": false,
+      "has_correction": true,
+      "updated_by": [
+        {
+          "DOI": "10.1038/s41380-026-03488-5",
+          "type": "correction",
+          "label": "Correction",
+          "source": "publisher",
+          "updated": {
+            "date-parts": [
+              [
+                2026,
+                2,
+                12
+              ]
+            ],
+            "date-time": "2026-02-12T00:00:00Z",
+            "timestamp": 1770854400000
+          }
+        }
+      ],
+      "is_referenced_by_count": 11
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1038/s41598-026-40244-9": {
+    "crossref": {
+      "status": "ok",
+      "title": "Effectiveness of the coping and parental competence intervention on mental well-being in parents of preschool children with special educational needs: A randomized controlled trial",
+      "container_title": "Scientific Reports",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 1
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1111/jch.70329": {
+    "crossref": {
+      "status": "ok",
+      "title": "Integrating Chair Yoga and Manual Therapy Into Hypertension Management: Effects on Autonomic Regulation, Muscle Viscoelasticity, and Mental Well\u2010Being",
+      "container_title": "The Journal of Clinical Hypertension",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 1
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1177/17455057261499422": {
+    "crossref": {
+      "status": "ok",
+      "title": "Oxytocin selectively enhances the recognition of infant sadness in postpartum depression",
+      "container_title": "Women's Health",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 0
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1186/s12871-026-03839-3": {
+    "crossref": {
+      "status": "ok",
+      "title": "Efficacy and safety evaluation of intravenous esketamine in alleviating perioperative depressive symptoms in Parkinson\u2019s disease: a randomized controlled trial",
+      "container_title": "BMC Anesthesiology",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 0
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": true,
+      "total_comments": 6,
+      "url": "https://pubpeer.com/publications/BFC82097CAF10C33EDA7EB005C1194",
+      "raw_title": "Efficacy and safety evaluation of intravenous esketamine in alleviating perioperative depressive symptoms in Parkinson\u2019s disease: a randomized controlled trial"
+    }
+  },
+  "10.1186/s12888-026-07903-7": {
+    "crossref": {
+      "status": "ok",
+      "title": "Effect of probiotic supplement on improvement of depressive symptoms in patients with substance-induced depressive disorder: a randomized, double-blind, placebo-controlled clinical trial",
+      "container_title": "BMC Psychiatry",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 1
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1186/s12888-026-08425-y": {
+    "crossref": {
+      "status": "ok",
+      "title": "The relationship between dietary nutrient intake and adolescent depression based on the dietary inflammation index: a case-control study",
+      "container_title": "BMC Psychiatry",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 0
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1186/s13034-026-01098-1": {
+    "crossref": {
+      "status": "ok",
+      "title": "Emotion regulation skills training for adolescents and parents in a clinical setting: a randomised controlled trial",
+      "container_title": "Child and Adolescent Psychiatry and Mental Health",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 1
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1186/s13195-026-02182-6": {
+    "crossref": {
+      "status": "ok",
+      "title": "Prodromal onset presentations, clinical features, and longitudinal cognitive trajectories in dementia with lewy bodies: insights from the CLIMB-DLB cohort",
+      "container_title": "Alzheimer's Research &amp; Therapy",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 0
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.1192/bjp.2025.127": {
+    "crossref": {
+      "status": "ok",
+      "title": "Effectiveness of psychological therapies for depression or anxiety in adults with intellectual disabilities: retrospective, matched, observational cohort study of primary care electronic healthcare records in England",
+      "container_title": "The British Journal of Psychiatry",
+      "published_year": 2025,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 2
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  },
+  "10.21037/jtd-2026-1612": {
+    "crossref": {
+      "status": "ok",
+      "title": "Anshen Buxin Liuwei Pill for the treatment of cardiac neurosis (heyisheng-type palpitation): a randomized, double-blind clinical trial",
+      "container_title": "Journal of Thoracic Disease",
+      "published_year": 2026,
+      "is_retracted": false,
+      "has_correction": false,
+      "updated_by": [],
+      "is_referenced_by_count": 0
+    },
+    "pubpeer": {
+      "status": "ok",
+      "http_status": 200,
+      "timestamp_utc": "2026-12-30T00:45:48Z",
+      "found": false,
+      "total_comments": 0
+    }
+  }
+}

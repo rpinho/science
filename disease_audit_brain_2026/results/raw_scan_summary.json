@@ -1,0 +1,18 @@
+{
+  "total_articles_scanned": 3362,
+  "parse_errors": 0,
+  "articles_with_raw_candidates": 342,
+  "total_raw_candidates": 3289,
+  "counts_by_check": {
+    "TABLE_COUNT_GT_N": 2147,
+    "TABLE_PCT_IMPOSSIBLE_T2": 999,
+    "TABLE_SEX_SUM_GT_N": 19,
+    "GRIM_SCALE_IMPOSSIBLE": 87,
+    "STATCHECK_FALSE_NONSIG": 15,
+    "OR_CI_GROSS_LOG_ASYMMETRY": 9,
+    "STATCHECK_FALSE_SIG": 7,
+    "OR_CI_POINT_OUTSIDE_CI": 4,
+    "OR_CI_INVERTED_CI": 2
+  },
+  "elapsed_sec": 2.53
+}

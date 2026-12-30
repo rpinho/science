@@ -1,0 +1,8 @@
+[
+  {
+    "pmcid": "PMC13009181",
+    "doi": "10.1038/s41598-026-40244-9",
+    "journal": "Scientific Reports",
+    "reason_withdrawn": "Withdrawn as a false-significance finding during cross-lab refereeing: Results text prints F(2, 162) = 2.162, p = 0.026 (recomputed p = 0.118), but Table 2 prints F = 3.240, p = 0.026 (recomputed p = 0.042) and Methods use median p-values across 5 imputed datasets. Only a text-vs-table F-value transcription mismatch remains."
+  }
+]

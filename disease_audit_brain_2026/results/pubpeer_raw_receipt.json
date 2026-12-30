@@ -1,0 +1,47 @@
+{
+  "endpoint": "https://pubpeer.com/v3/publications?devkey=PubPeerChrome",
+  "method": "POST",
+  "timestamp_utc": "2026-12-30T00:45:48Z",
+  "queried_dois": [
+    "10.1001/jamanetworkopen.2025.57241",
+    "10.1001/jamanetworkopen.2026.13580",
+    "10.1002/alz.71590",
+    "10.1002/alz.71618",
+    "10.1002/pon.70420",
+    "10.1038/s41380-025-03382-6",
+    "10.1038/s41380-025-03387-1",
+    "10.1038/s41598-026-40244-9",
+    "10.1111/jch.70329",
+    "10.1177/17455057261499422",
+    "10.1186/s12871-026-03839-3",
+    "10.1186/s12888-026-07903-7",
+    "10.1186/s12888-026-08425-y",
+    "10.1186/s13034-026-01098-1",
+    "10.1186/s13195-026-02182-6",
+    "10.1192/bjp.2025.127",
+    "10.21037/jtd-2026-1612"
+  ],
+  "http_status": 200,
+  "response_json": {
+    "status": "good",
+    "feedbacks": [
+      {
+        "id": "10.1186/s12871-026-03839-3",
+        "title": "Efficacy and safety evaluation of intravenous esketamine in alleviating perioperative depressive symptoms in Parkinson\u2019s disease: a randomized controlled trial",
+        "journals": [
+          {
+            "title": "BMC Anesthesiology",
+            "publisher": "Springer Science and Business Media LLC"
+          }
+        ],
+        "total_comments": 6,
+        "total_peeriodical_comments": 0,
+        "peeriodical_links": [],
+        "last_commented_at": "2026-09-28 00:00:00",
+        "users": "Martin Pl\u00f6derl, Shu Wang, Brownea leucantha",
+        "url": "https://pubpeer.com/publications/BFC82097CAF10C33EDA7EB005C1194",
+        "updates": []
+      }
+    ]
+  }
+}
