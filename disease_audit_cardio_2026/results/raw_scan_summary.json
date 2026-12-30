@@ -1,0 +1,39 @@
+{
+  "corpus_total": 3246,
+  "parsed_ok": 3246,
+  "elapsed_sec": 3.86,
+  "denominators": {
+    "paragraphs": 196373,
+    "tables": 9520,
+    "statcheck_tested": 677,
+    "ratio_ci_tested": 15311,
+    "sex_cols_tested": 630,
+    "grim_cells_tested": 127
+  },
+  "total_raw_candidates": 47,
+  "unique_papers_with_candidates": 31,
+  "by_check": {
+    "ci_outside": 17,
+    "grim_impossible": 18,
+    "table_impossibility": 4,
+    "statcheck_decision_error": 8
+  },
+  "by_subtype": {
+    "prose_inverted_ci_bounds": 4,
+    "prose_est_below_ci_low": 3,
+    "integer_clinical_scale_mean": 18,
+    "sex_n_sum_exceeds_N": 2,
+    "prose_est_above_ci_high": 4,
+    "table_est_below_ci_low": 2,
+    "table_est_above_ci_high": 4,
+    "sex_pct_mismatch_complete_N": 2,
+    "z_reported_sig_actually_nonsig": 7,
+    "z_reported_nonsig_actually_sig": 1
+  },
+  "unique_papers_by_check": {
+    "ci_outside": 17,
+    "grim_impossible": 8,
+    "table_impossibility": 4,
+    "statcheck_decision_error": 2
+  }
+}

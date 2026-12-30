@@ -1,0 +1,79 @@
+{
+  "corpus_parsed": 3246,
+  "corpus_year_distribution": {
+    "2024": 27,
+    "2025": 468,
+    "2026": 2751
+  },
+  "corpus_stratum_distribution": {
+    "broad_original": 1000,
+    "clinical_trials": 1171,
+    "top_journals": 1075
+  },
+  "denominators": {
+    "paragraphs": 196373,
+    "tables": 9520,
+    "statcheck_tested": 677,
+    "ratio_ci_tested": 15311,
+    "sex_cols_tested": 630,
+    "grim_cells_tested": 127
+  },
+  "flow_reconciliation": {
+    "raw_candidate_occurrences": 47,
+    "raw_unique_papers": 31,
+    "duplicate_textual_occurrences_deduped": 4,
+    "excluded_occurrences": 19,
+    "excluded_unique_papers": 10,
+    "conditional_grim_occurrences": 4,
+    "conditional_grim_unique_papers": 2,
+    "unconditional_verified_instances": 20,
+    "unconditional_verified_unique_papers": 19
+  },
+  "headline_unconditional": {
+    "papers": 19,
+    "instances": 20,
+    "rate_pct": 0.585,
+    "wilson95_pct": [
+      0.375,
+      0.912
+    ],
+    "by_check_papers": {
+      "ci_outside": 15,
+      "statcheck_decision_error": 1,
+      "table_impossibility": 3
+    },
+    "by_check_instances": {
+      "ci_outside": 15,
+      "table_impossibility": 3,
+      "statcheck_decision_error": 2
+    },
+    "by_category_papers": {
+      "ci_missing_decimal": 5,
+      "ci_digit_or_decimal_shift": 7,
+      "ci_wrong_value": 3,
+      "table_n_allocation_mismatch": 1,
+      "table_pct_misprint": 2,
+      "statcheck_zp_incompatibility": 1
+    },
+    "prior_art": {
+      "crossref_retracted": 0,
+      "crossref_corrected": 0,
+      "pubpeer_api_ok": 19,
+      "pubpeer_flagged": 0
+    }
+  },
+  "sensitivity_with_conditional_grim": {
+    "papers": 21,
+    "instances": 24,
+    "rate_pct": 0.647,
+    "wilson95_pct": [
+      0.424,
+      0.987
+    ]
+  },
+  "cross_lab_referee_consensus": {
+    "opus_5_6_unconditional_agreement": "19/19 papers confirmed against raw JATS XML",
+    "gpt_6_3_astra_unconditional_agreement": "19/19 papers confirmed against raw JATS XML",
+    "revisions_applied": "Excluded PMC12246069, PMC13852640; moved PMC13810420 & PMC13872423 to conditional GRIM sensitivity appendix; fixed PubPeer batch API (31/31 HTTP 200); disclosed 2024-2026 year distribution; separated error mechanism from clinical impact."
+  }
+}

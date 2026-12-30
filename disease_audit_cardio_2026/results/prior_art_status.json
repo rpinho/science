@@ -1,0 +1,486 @@
+{
+  "10.1001/jamacardio.2025.1592": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Cellular Adhesion Molecules and Adverse Outcomes in Chronic Heart Failure",
+      "crossref_journal": "JAMA Cardiology",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1002/ehf2.14956": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Prognostic Impact of New-Onset Atrial Fibrillation in Myocardial Infarction with and Without Improved Ejection Fraction",
+      "crossref_journal": "ESC Heart Failure",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1002/ejhf.3763": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Cardio-Microcurrent Device Treatment for Heart Failure with Reduced Ejection Fraction: Results from the C-MIC II Open-Label Randomized Controlled Trial",
+      "crossref_journal": "European Journal of Heart Failure",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1007/s00228-025-03878-8": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Optimization of vitamin K antagonist treatment: Near patient monitoring versus standard of care a parallel group clinical trial in older patients with atrial fibrillation",
+      "crossref_journal": "European Journal of Clinical Pharmacology",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1016/j.ijcha.2026.102031": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Beta-blockers versus alternative pharmacotherapies for atrial fibrillation with rapid ventricular response in sepsis: a systematic narrative review",
+      "crossref_journal": "IJC Heart &amp; Vasculature",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1016/j.nicl.2026.104048": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Effects of individualized Theta frequency high-definition transcranial alternating current stimulation on cognitive function in patients with post-stroke cognitive impairment: a randomized, single-blinded, controlled trial",
+      "crossref_journal": "NeuroImage: Clinical",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1038/s41598-025-07961-z": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Transcutaneous electrical stimulation in chronic post-stroke oropharyngeal dysphagia: pooled biomechanical and kinematic analysis from a one-year randomized controlled clinical trial",
+      "crossref_journal": "Scientific Reports",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1038/s41598-026-40600-9": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "A practical ECG-based model for early identification of acute heart failure following acute myocardial infarction",
+      "crossref_journal": "Scientific Reports",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1038/s44161-025-00657-7": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Secondary analysis of the EMPACT-MI trial reveals cardiovascular–kidney efficacy and safety of empagliflozin after acute myocardial infarction",
+      "crossref_journal": "Nature Cardiovascular Research",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1093/eschf/xvag066": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Cardiogenic shock in the course of myocardial infarction: the results of the Shock-POL registry",
+      "crossref_journal": "ESC Heart Failure",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1093/eschf/xvag123": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Characterization of incident heart failure after ischaemic stroke/transient ischaemic attack: a UK Biobank study",
+      "crossref_journal": "ESC Heart Failure",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1093/eurheartj/ehaf347": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Pre-treatment lysis time of plasma-derived fibrin clots and bleeding in patients on oral anticoagulants for atrial fibrillation in the ARISTOTLE trial",
+      "crossref_journal": "European Heart Journal",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1111/jce.70430": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Impact of Carina Width on Re‐Ablation Rate of Atrial Fibrillation After Primary Cryoballoon‐Ablation",
+      "crossref_journal": "Journal of Cardiovascular Electrophysiology",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1136/bmjopen-2025-107014": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Feasibility and efficacy of virtual reality rehabilitation for upper extremity impairment in ischaemic stroke patients: an open-label, parallel-group, randomised controlled trial",
+      "crossref_journal": "BMJ Open",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1136/openhrt-2024-002975": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Heart failure and major haemorrhage in people with atrial fibrillation",
+      "crossref_journal": "Open Heart",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1161/jaha.125.042507": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Clinical Outcomes of Complete Revascularization in Acute Myocardial Infarction Patients With High Bleeding Risk and Multivessel Disease",
+      "crossref_journal": "Journal of the American Heart Association",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1186/s12872-025-05491-0": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Impact of left atrial appendage closure with or without radiofrequency ablation on cardiac remodeling in atrial fibrillation patients",
+      "crossref_journal": "BMC Cardiovascular Disorders",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1186/s12872-026-05671-6": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Prognostic factors related to all-cause mortality in very long-term follow-up of patients with heart failure: the REMADHE trial extended analysis",
+      "crossref_journal": "BMC Cardiovascular Disorders",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1186/s12872-026-06142-8": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Medication non-adherence among heart failure patients: a multi-hospital, multi-dimensional analytical study in Punjab, Pakistan",
+      "crossref_journal": "BMC Cardiovascular Disorders",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1186/s12872-026-06220-x": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Predictors of a prolonged puncture-wire time in patients with ST-Elevation Myocardial Infarction (STEMI)",
+      "crossref_journal": "BMC Cardiovascular Disorders",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1186/s12933-025-02963-7": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Associations between triglyceride-glucose-related indices and all-cause and cardiovascular mortality among individuals with atrial fibrillation and metabolic syndrome: a cohort study of the UK biobank",
+      "crossref_journal": "Cardiovascular Diabetology",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1186/s12984-026-02126-z": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Clinical and neurophysiological effects of rTMS combined with soft robotic glove training on upper-limb recovery after subacute stroke: a three-arm randomized controlled trial",
+      "crossref_journal": "Journal of NeuroEngineering and Rehabilitation",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.1371/journal.pone.0339483": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "ACEF score as a predictor of new-onset atrial fibrillation in patients with ST-elevation myocardial infarction: A retrospective cohort study",
+      "crossref_journal": "PLOS One",
+      "is_retracted": false,
+      "is_corrected": true,
+      "notices": [
+        {
+          "type": "correction",
+          "label": "Correction",
+          "doi": "10.1371/journal.pone.0342078"
+        }
+      ]
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.2147/ijgm.s637306": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Prognostic Significance of the CALLY Index in Heart Failure",
+      "crossref_journal": "International Journal of General Medicine",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.2147/rmhp.s668033": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "A Nomogram Integrating Coronary CTA and Echocardiographic Parameters for Predicting 12-Month MACCE in Patients with Coronary Heart Disease and Atrial Fibrillation",
+      "crossref_journal": "Risk Management and Healthcare Policy",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.3389/fcvm.2026.1648797": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Establishment and evaluation of predictive model for acute heart failure after PCI in patients with STEMI",
+      "crossref_journal": "Frontiers in Cardiovascular Medicine",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.3389/fcvm.2026.1823641": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Association between systemic immune-inflammation index(SII) and all-cause and cardiovascular mortality in heart failure patients: a single-center retrospective analysis",
+      "crossref_journal": "Frontiers in Cardiovascular Medicine",
+      "is_retracted": false,
+      "is_corrected": true,
+      "notices": [
+        {
+          "type": "correction",
+          "label": "Correction",
+          "doi": "10.3389/fcvm.2026.1874587"
+        }
+      ]
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.3389/fcvm.2026.2011430": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Association of predicted skeletal muscle mass index with heart failure exacerbation and cardiovascular death in patients with dilated cardiomyopathy: a retrospective cohort study",
+      "crossref_journal": "Frontiers in Cardiovascular Medicine",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.3389/fendo.2025.1579836": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Association of estimated glucose disposal rate with atrial fibrillation, heart failure and cardiovascular mortality in patients with diabetes: a prospective cohort study from the UK Biobank",
+      "crossref_journal": "Frontiers in Endocrinology",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  },
+  "10.3389/fmed.2026.1836620": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Effect and safety of Neiguan acupoint injection with astragalus injection for chronic heart failure with qi-deficiency and blood-stasis syndrome: a randomized controlled trial",
+      "crossref_journal": "Frontiers in Medicine",
+      "is_retracted": false,
+      "is_corrected": true,
+      "notices": [
+        {
+          "type": "correction",
+          "label": "Correction",
+          "doi": "10.3389/fmed.2026.1902914"
+        }
+      ]
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": true,
+      "comment_count": 2,
+      "pubpeer_url": "https://pubpeer.com/publications/DAFDD5CCB3D9D74F638600C51A170A"
+    }
+  },
+  "10.3389/fneur.2026.1953733": {
+    "crossref": {
+      "status": "ok",
+      "crossref_title": "Transcranial temporal interference stimulation combined with soft robotic glove training improves upper-limb motor function after subacute stroke: a randomized controlled pilot trial",
+      "crossref_journal": "Frontiers in Neurology",
+      "is_retracted": false,
+      "is_corrected": false,
+      "notices": []
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false,
+      "comment_count": 0
+    }
+  }
+}

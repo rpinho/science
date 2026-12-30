@@ -1,0 +1,98 @@
+[
+  {
+    "check": "grim_impossible",
+    "subtype": "integer_clinical_scale_mean",
+    "pmcid": "PMC13872423",
+    "doi": "10.2147/rmhp.s668033",
+    "journal": "Risk management and healthcare policy",
+    "pub_year": 2026,
+    "title": "A Nomogram Integrating Coronary CTA and Echocardiographic Parameters for Predicting 12-Month MACCE in Patients with Coronary Heart Disease and Atrial Fibrillation.",
+    "printed": "Table 1 | row='CHA2DS2-VASc score (points), Mean±SD' | col='MACCE Group (n=51)' (N=51) | cell='4.26±1.55'",
+    "context": "Caption: Comparison of General and Clinical Variables Between the Two Groups | Footnote: Abbreviations: MACCE, major adverse cardiovascular and cerebrovascular events; SD, standard deviation; BMI, body mass index; TIA, transient ischemic attack.",
+    "recomputed": {
+      "N_col": 51,
+      "reported_mean": 4.26,
+      "nearest_valid_sum": 217,
+      "nearest_valid_mean": 4.2549,
+      "gap": 0.0051
+    },
+    "crossref_status": "ok",
+    "crossref_retracted": false,
+    "crossref_corrected": false,
+    "pubpeer_status": "ok",
+    "pubpeer_comments": 0,
+    "sensitivity_note": "conditional_grim_complete_case_claimed_but_double_rounding_or_truncation_sensitive"
+  },
+  {
+    "check": "grim_impossible",
+    "subtype": "integer_clinical_scale_mean",
+    "pmcid": "PMC13872423",
+    "doi": "10.2147/rmhp.s668033",
+    "journal": "Risk management and healthcare policy",
+    "pub_year": 2026,
+    "title": "A Nomogram Integrating Coronary CTA and Echocardiographic Parameters for Predicting 12-Month MACCE in Patients with Coronary Heart Disease and Atrial Fibrillation.",
+    "printed": "Table 1 | row='HAS-BLED score (points), Mean±SD' | col='MACCE Group (n=51)' (N=51) | cell='2.68±0.97'",
+    "context": "Caption: Comparison of General and Clinical Variables Between the Two Groups | Footnote: Abbreviations: MACCE, major adverse cardiovascular and cerebrovascular events; SD, standard deviation; BMI, body mass index; TIA, transient ischemic attack.",
+    "recomputed": {
+      "N_col": 51,
+      "reported_mean": 2.68,
+      "nearest_valid_sum": 137,
+      "nearest_valid_mean": 2.6863,
+      "gap": 0.0063
+    },
+    "crossref_status": "ok",
+    "crossref_retracted": false,
+    "crossref_corrected": false,
+    "pubpeer_status": "ok",
+    "pubpeer_comments": 0,
+    "sensitivity_note": "conditional_grim_complete_case_claimed_but_double_rounding_or_truncation_sensitive"
+  },
+  {
+    "check": "grim_impossible",
+    "subtype": "integer_clinical_scale_mean",
+    "pmcid": "PMC13810420",
+    "doi": "10.3389/fneur.2026.1953733",
+    "journal": "Frontiers in neurology",
+    "pub_year": 2026,
+    "title": "Transcranial temporal interference stimulation combined with soft robotic glove training improves upper-limb motor function after subacute stroke: a randomized controlled pilot trial.",
+    "printed": "Table 1 | row='MMSE' | col='tTIS-SRG group (n = 22)' (N=22) | cell='26.79 ± 2.57'",
+    "context": "Caption: Recruitment and baseline characteristics. | Footnote: aIndependent-sample t-test.bPearson’s chi-squared test.cMann-Whitney U test.",
+    "recomputed": {
+      "N_col": 22,
+      "reported_mean": 26.79,
+      "nearest_valid_sum": 589,
+      "nearest_valid_mean": 26.7727,
+      "gap": 0.0173
+    },
+    "crossref_status": "ok",
+    "crossref_retracted": false,
+    "crossref_corrected": false,
+    "pubpeer_status": "ok",
+    "pubpeer_comments": 0,
+    "sensitivity_note": "conditional_grim_unreported_missingness_feasible_at_n19_n21 (also has Table 1 t-vs-F p-value mismatch and ARAT median outside IQR)"
+  },
+  {
+    "check": "grim_impossible",
+    "subtype": "integer_clinical_scale_mean",
+    "pmcid": "PMC13810420",
+    "doi": "10.3389/fneur.2026.1953733",
+    "journal": "Frontiers in neurology",
+    "pub_year": 2026,
+    "title": "Transcranial temporal interference stimulation combined with soft robotic glove training improves upper-limb motor function after subacute stroke: a randomized controlled pilot trial.",
+    "printed": "Table 1 | row='MMSE' | col='SRG group (n = 22)' (N=22) | cell='25.62 ± 4.02'",
+    "context": "Caption: Recruitment and baseline characteristics. | Footnote: aIndependent-sample t-test.bPearson’s chi-squared test.cMann-Whitney U test.",
+    "recomputed": {
+      "N_col": 22,
+      "reported_mean": 25.62,
+      "nearest_valid_sum": 564,
+      "nearest_valid_mean": 25.6364,
+      "gap": 0.0164
+    },
+    "crossref_status": "ok",
+    "crossref_retracted": false,
+    "crossref_corrected": false,
+    "pubpeer_status": "ok",
+    "pubpeer_comments": 0,
+    "sensitivity_note": "conditional_grim_unreported_missingness_feasible_at_n19_n21 (also has Table 1 t-vs-F p-value mismatch and ARAT median outside IQR)"
+  }
+]
