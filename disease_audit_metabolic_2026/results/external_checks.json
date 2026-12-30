@@ -1,0 +1,440 @@
+{
+  "10.1007/s00125-025-06466-8": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "Diabetologia",
+      "is_referenced_by_count": 39
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1007/s00406-025-01990-5": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": true,
+      "updates": [
+        {
+          "type": "correction",
+          "label": "correction",
+          "doi": "10.1007/s00406-025-02058-0"
+        }
+      ],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "European Archives of Psychiatry and Clinical Neuroscience",
+      "is_referenced_by_count": 8
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1007/s11096-024-01779-x": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "International Journal of Clinical Pharmacy",
+      "is_referenced_by_count": 27
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1007/s11892-024-01556-0": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "Current Diabetes Reports",
+      "is_referenced_by_count": 35
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1017/jns.2024.68": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Cambridge University Press (CUP)",
+      "container_title": "Journal of Nutritional Science",
+      "is_referenced_by_count": 4
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1111/dom.16253": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Wiley",
+      "container_title": "Diabetes, Obesity and Metabolism",
+      "is_referenced_by_count": 11
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1111/dom.70181": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Wiley",
+      "container_title": "Diabetes, Obesity and Metabolism",
+      "is_referenced_by_count": 1
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1111/liv.16106": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Wiley",
+      "container_title": "Liver International",
+      "is_referenced_by_count": 30
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1111/obr.13961": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Wiley",
+      "container_title": "Obesity Reviews",
+      "is_referenced_by_count": 13
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1136/bmjdrc-2025-004902": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "BMJ",
+      "container_title": "BMJ Open Diabetes Research &amp; Care",
+      "is_referenced_by_count": 17
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1177/14791641251322909": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "SAGE Publications",
+      "container_title": "Diabetes &amp; Vascular Disease Research",
+      "is_referenced_by_count": 37
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1177/26350106241262720": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "SAGE Publications",
+      "container_title": "The Science of Diabetes Self-Management and Care",
+      "is_referenced_by_count": 3
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1186/s12875-024-02561-8": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "BMC Primary Care",
+      "is_referenced_by_count": 11
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1186/s12889-025-23549-8": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "BMC Public Health",
+      "is_referenced_by_count": 11
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1186/s12933-024-02393-x": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "Cardiovascular Diabetology",
+      "is_referenced_by_count": 23
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1186/s13098-024-01412-x": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "Diabetology &amp; Metabolic Syndrome",
+      "is_referenced_by_count": 38
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.1186/s13195-024-01645-y": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Springer Science and Business Media LLC",
+      "container_title": "Alzheimer's Research &amp; Therapy",
+      "is_referenced_by_count": 47
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.2196/55483": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "JMIR Publications Inc.",
+      "container_title": "JMIR mHealth and uHealth",
+      "is_referenced_by_count": 7
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.3389/fendo.2025.1593134": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": true,
+      "updates": [
+        {
+          "type": "correction",
+          "label": "correction",
+          "doi": "10.3389/fendo.2025.1683829"
+        }
+      ],
+      "publisher": "Frontiers Media SA",
+      "container_title": "Frontiers in Endocrinology",
+      "is_referenced_by_count": 17
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.3389/fphar.2024.1349069": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Frontiers Media SA",
+      "container_title": "Frontiers in Pharmacology",
+      "is_referenced_by_count": 21
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.3389/fphar.2024.1457363": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Frontiers Media SA",
+      "container_title": "Frontiers in Pharmacology",
+      "is_referenced_by_count": 25
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.3389/fphar.2025.1613610": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Frontiers Media SA",
+      "container_title": "Frontiers in Pharmacology",
+      "is_referenced_by_count": 57
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.3389/fspor.2025.1520068": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Frontiers Media SA",
+      "container_title": "Frontiers in Sports and Active Living",
+      "is_referenced_by_count": 17
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.3390/diseases12010014": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "MDPI AG",
+      "container_title": "Diseases",
+      "is_referenced_by_count": 30
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.3390/nu16193309": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "MDPI AG",
+      "container_title": "Nutrients",
+      "is_referenced_by_count": 15
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.3390/nu17152531": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "MDPI AG",
+      "container_title": "Nutrients",
+      "is_referenced_by_count": 3
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.4103/ijem.ijem_45_24": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": false,
+      "updates": [],
+      "publisher": "Ovid Technologies (Wolters Kluwer Health)",
+      "container_title": "Indian Journal of Endocrinology and Metabolism",
+      "is_referenced_by_count": 20
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  },
+  "10.5694/mja2.70026": {
+    "crossref": {
+      "status": "ok",
+      "retracted": false,
+      "corrected": true,
+      "updates": [
+        {
+          "type": "correction",
+          "label": "correction",
+          "doi": "10.5694/mja2.70163"
+        }
+      ],
+      "publisher": "Wiley",
+      "container_title": "Medical Journal of Australia",
+      "is_referenced_by_count": 19
+    },
+    "pubpeer": {
+      "status": "ok",
+      "has_pubpeer": false
+    }
+  }
+}

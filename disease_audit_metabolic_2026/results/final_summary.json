@@ -1,0 +1,21 @@
+{
+  "corpus_articles_scanned": 3463,
+  "parse_errors": 0,
+  "unanimously_verified_errors": 21,
+  "unique_dois_affected": 20,
+  "primary_errors": 16,
+  "secondary_errors": 5,
+  "by_check": {
+    "impossible_ci": 18,
+    "statcheck_decision_error": 2,
+    "table_sum_impossibility": 1,
+    "grim_impossible_mean": 0
+  },
+  "retracted_count": 0,
+  "statistically_corrected_count": 0,
+  "pubpeer_flagged_count": 0,
+  "referees": [
+    "claude-opus-5-6 (21/21 ACCEPT)",
+    "gpt-6.3-astra (21/21 ACCEPT)"
+  ]
+}

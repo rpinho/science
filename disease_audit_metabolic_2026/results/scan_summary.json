@@ -1,0 +1,21 @@
+{
+  "articles_scanned": 3463,
+  "parse_errors": 0,
+  "total_raw_hits": 460,
+  "unique_papers_flagged": 59,
+  "hits_by_type": {
+    "table_sum_impossibility:count_exceeds_N": 315,
+    "table_sum_impossibility:pct_implies_denominator_gt_N": 78,
+    "impossible_ci:table_negative_ratio_ci": 23,
+    "grim_impossible_mean:integer_scale_grim": 15,
+    "table_sum_impossibility:sex_sum_exceeds_N": 10,
+    "table_sum_impossibility:sex_pct_sum_contradiction": 5,
+    "statcheck_decision_error:reported_sig_actually_nonsig": 4,
+    "impossible_ci:table_estimate_below_ci": 3,
+    "statcheck_decision_error:reported_nonsig_actually_sig": 3,
+    "impossible_ci:table_estimate_above_ci": 2,
+    "impossible_ci:prose_estimate_above_ci": 1,
+    "impossible_ci:table_inverted_ci_bounds": 1
+  },
+  "elapsed_sec": 4.4
+}
