@@ -1,0 +1,335 @@
+{
+  "scanner": [
+    {
+      "pmcid": "PMC13111620",
+      "hit_count": 1,
+      "level": null,
+      "review": "Single grade of a multilevel scale. The headline total combines two grades and has a different comparison."
+    },
+    {
+      "pmcid": "PMC12435606",
+      "hit_count": 2,
+      "level": 3,
+      "review": "The two screen rows concern first weaning failure and tracheotomy. Separate examination of Table 7 identifies two abstract outcomes and weaning success. See reproduced comparisons."
+    },
+    {
+      "pmcid": "PMC11827159",
+      "hit_count": 3,
+      "level": 3,
+      "review": "Use the defined combined responder rate only. The individual grades are components of the same scale."
+    },
+    {
+      "pmcid": "PMC9671241",
+      "hit_count": 1,
+      "level": null,
+      "review": "Baseline sex distribution."
+    },
+    {
+      "pmcid": "PMC8186162",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC12905838",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC11579354",
+      "hit_count": 1,
+      "level": null,
+      "review": "Baseline obesity distribution."
+    },
+    {
+      "pmcid": "PMC11078321",
+      "hit_count": 1,
+      "level": null,
+      "review": "The following line gives complete healing among those with open abscesses. The alignment of the subgroup test is ambiguous."
+    },
+    {
+      "pmcid": "PMC10082319",
+      "hit_count": 1,
+      "level": null,
+      "review": "Phase-specific missing urine cultures. The full randomized denominators do not describe the subset with observed cultures."
+    },
+    {
+      "pmcid": "PMC9631300",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC8287620",
+      "hit_count": 1,
+      "level": null,
+      "review": "Cluster trial with an adjusted comparison."
+    },
+    {
+      "pmcid": "PMC8025764",
+      "hit_count": 1,
+      "level": null,
+      "review": "Rural residency covariate. Rounded model estimate without an independently verifiable randomized effect."
+    },
+    {
+      "pmcid": "PMC7494145",
+      "hit_count": 2,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC7708638",
+      "hit_count": 1,
+      "level": null,
+      "review": "Model covariate. Multiple models with different adjustments, no reproducible test from arm totals."
+    },
+    {
+      "pmcid": "PMC7556373",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC7083321",
+      "hit_count": 1,
+      "level": null,
+      "review": "Multilevel baseline measure in a cluster trial."
+    },
+    {
+      "pmcid": "PMC6039393",
+      "hit_count": 1,
+      "level": null,
+      "review": "Noninferiority test uses a prespecified margin."
+    },
+    {
+      "pmcid": "PMC9422661",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC7902679",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC6358196",
+      "hit_count": 1,
+      "level": null,
+      "review": "Noninferiority test uses a prespecified margin."
+    },
+    {
+      "pmcid": "PMC12460919",
+      "hit_count": 1,
+      "level": null,
+      "review": "Prognostic Cox regression covariate. No independently reconstructable arm test."
+    },
+    {
+      "pmcid": "PMC12359153",
+      "hit_count": 3,
+      "level": null,
+      "review": "Cluster-adjusted analyses, clinical subgroups or baseline characteristics. Marginal counts cannot adjudicate those tests."
+    },
+    {
+      "pmcid": "PMC7221055",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC6926802",
+      "hit_count": 1,
+      "level": null,
+      "review": "Underlying disease at baseline."
+    },
+    {
+      "pmcid": "PMC12538039",
+      "hit_count": 1,
+      "level": null,
+      "review": "Adjusted workload predictor of HCV screening. No primary contrast or independently reconstructable regression."
+    },
+    {
+      "pmcid": "PMC11879799",
+      "hit_count": 1,
+      "level": null,
+      "review": "Sex distribution, not an infection endpoint."
+    },
+    {
+      "pmcid": "PMC11040948",
+      "hit_count": 3,
+      "level": null,
+      "review": "Socio-demographic or baseline variables, including multilevel categories."
+    },
+    {
+      "pmcid": "PMC9806404",
+      "hit_count": 1,
+      "level": null,
+      "review": "The severity rows have one shared p value. Mild events alone do not represent this comparison."
+    },
+    {
+      "pmcid": "PMC12952351",
+      "hit_count": 2,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC9802606",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC10035220",
+      "hit_count": 1,
+      "level": null,
+      "review": "Clinical characteristics table. Exposure to steroids rather than an efficacy endpoint."
+    },
+    {
+      "pmcid": "PMC9891789",
+      "hit_count": 1,
+      "level": null,
+      "review": "Length of stay has overlapping duration categories and inconsistent totals. Ambiguous global versus final-category test."
+    },
+    {
+      "pmcid": "PMC7406927",
+      "hit_count": 1,
+      "level": null,
+      "review": "Peptic ulcer model covariate. No randomized contrast established."
+    },
+    {
+      "pmcid": "PMC6889532",
+      "hit_count": 2,
+      "level": null,
+      "review": "Education association in community-randomized analysis. No trial-arm claim."
+    },
+    {
+      "pmcid": "PMC7222430",
+      "hit_count": 1,
+      "level": null,
+      "review": "One decimal reporting near a boundary can produce this mismatch."
+    },
+    {
+      "pmcid": "PMC5896871",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC7618906",
+      "hit_count": 1,
+      "level": null,
+      "review": "Interaction model covariate. No arm comparison from the displayed estimates."
+    },
+    {
+      "pmcid": "PMC8628312",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC5836456",
+      "hit_count": 1,
+      "level": null,
+      "review": "Baseline ethnicity."
+    },
+    {
+      "pmcid": "PMC5952437",
+      "hit_count": 1,
+      "level": null,
+      "review": "Baseline or demographic category."
+    },
+    {
+      "pmcid": "PMC6238264",
+      "hit_count": 1,
+      "level": null,
+      "review": "The article reports the crude logistic test separately. Table 2 uses the donor and immunosuppression adjusted model."
+    },
+    {
+      "pmcid": "PMC8671727",
+      "hit_count": 1,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC9162964",
+      "hit_count": 2,
+      "level": 2,
+      "review": "See verified_findings.json for the retained comparison."
+    },
+    {
+      "pmcid": "PMC12730254",
+      "hit_count": 1,
+      "level": null,
+      "review": "The text specifies Wilcoxon p = 0.03639 for genotype multiplicity among those acquiring new genotypes (17/11 versus 8/8). Table 13 cannot be interpreted as a simple binary incidence test."
+    }
+  ],
+  "registry": [
+    {
+      "pmcid": "PMC12828426",
+      "nct": "NCT04550676",
+      "decision": "Within-group 400-metre walk improvements. The abstract reports a null between-group result."
+    },
+    {
+      "pmcid": "PMC13211981",
+      "nct": "NCT04550676",
+      "decision": "Body composition and within-group changes. Between-arm results reported as null."
+    },
+    {
+      "pmcid": "PMC13712770",
+      "nct": "NCT04930744",
+      "decision": "Drug bioavailability comparisons differ from the registered severe adverse-event endpoint."
+    },
+    {
+      "pmcid": "PMC9437787",
+      "nct": "NCT04808609",
+      "decision": "Carbon monoxide changed over time in pooled arms. This does not compare verified abstinence by arm."
+    },
+    {
+      "pmcid": "PMC9872796",
+      "nct": "NCT03096639",
+      "decision": "Respiratory pressure and other secondary measures improved. The abstract explicitly reports null weaning success."
+    },
+    {
+      "pmcid": "PMC6324503",
+      "nct": "NCT02148445",
+      "decision": "The two groups had similar reductions in smoke exposure. No improvement in 12-month abstinence was claimed."
+    },
+    {
+      "pmcid": "PMC13532557",
+      "nct": "NCT03858998",
+      "decision": "Two-year linkage and adherence follow-up. The registered primary analysis addresses mortality in the first year."
+    },
+    {
+      "pmcid": "PMC13034210",
+      "nct": "NCT02815579",
+      "decision": "Household food insecurity and mental health measures. The abstract names another registration. The linked record tests viral suppression."
+    },
+    {
+      "pmcid": "PMC12614433",
+      "nct": "NCT05098015",
+      "decision": "Psychosocial effects among index participants and associations within the intervention arm. No significant randomized testing or condom-use contrast claimed."
+    },
+    {
+      "pmcid": "PMC5877500",
+      "nct": "NCT02238483",
+      "decision": "Inflammatory response in a challenge experiment. The COPD exacerbation comparison is distinct."
+    },
+    {
+      "pmcid": "PMC12542473",
+      "nct": "NCT04366440",
+      "decision": "Implementation process and completion of order-set changes. The registered endpoint measures prophylaxis among surgical cases."
+    },
+    {
+      "pmcid": "PMC12408919",
+      "nct": "NCT05664490",
+      "decision": "The positive effect was at week four. The abstract reports that it did not persist to the registered week twelve."
+    },
+    {
+      "pmcid": "PMC6330967",
+      "nct": "NCT02233543",
+      "decision": "Pulmonary function and patient-reported outcomes improved. Nighttime oxygenation is explicitly described as null."
+    }
+  ]
+}

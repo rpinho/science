@@ -1,0 +1,1337 @@
+{
+  "reviewed_registry_candidates": 13,
+  "verified_registry_discrepancies": 0,
+  "method": "Two-sided Fisher by probability ordering, Pearson and continuity-corrected chi-square with one degree of freedom. Odds ratios follow printed arm order with log-Wald intervals. Only OR calculations use 0.5 in all cells for a zero cell. XML text whitespace normalized.",
+  "reports": [
+    {
+      "citation": {
+        "title": "Clinical analysis of 45 cases of chronic respiratory failure treated by noninvasive ventilator combined with bronchodilator and anti-infective drugs",
+        "journal": "European Journal of Medical Research",
+        "authors": [
+          "Huwei Huang",
+          "Yuanyuan Xu",
+          "Qiaolian Li"
+        ],
+        "year": 2025,
+        "doi": "10.1186/s40001-025-02341-9",
+        "pmid": "39953618",
+        "pmcid": "PMC11827159",
+        "correspondence": [
+          {
+            "name": "Huwei Huang",
+            "emails": [
+              "hhw163@yeah.net"
+            ]
+          }
+        ],
+        "corresp_text": [],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11827159/"
+      },
+      "level": 3,
+      "scope": "Headline clinical efficacy. No formal primary designation identified.",
+      "evidence": [
+        "There was a statistically significant (P < 0.05) improvement in clinical efficacy between the observation group and the control group.",
+        "Clinical effective rate = (cured cases + effective cases)/total cases \u00d7 100%.",
+        "Data reported as either the number of occurrences (N) or a percentage (%) was analyzed using the \u03c72 test (see Fig. 1)."
+      ],
+      "comparisons": [
+        {
+          "table": "Table 6",
+          "xml_id": "Tab6",
+          "headers": [
+            "Group",
+            "Control group (n = 21)",
+            "Observation group (n = 24)",
+            "\u03c72 value",
+            "P value"
+          ],
+          "cells": [
+            "Total efficiency",
+            "15 (71.42)",
+            "20 (83.33)",
+            "12.016",
+            "0.000"
+          ],
+          "counts": [
+            15,
+            21,
+            20,
+            24
+          ],
+          "printed_p": "0.000",
+          "printed_chi2": "12.016",
+          "percentages": [
+            71.42857142857143,
+            83.33333333333333
+          ],
+          "statistics": {
+            "fisher": 0.4763721354759358,
+            "pearson_chi2": 0.9183673469387755,
+            "pearson": 0.33790401910300505,
+            "yates_chi2": 0.35873724489795916,
+            "yates": 0.5492083750400971,
+            "OR": 0.5,
+            "OR_Wald95": [
+              0.11949240148477912,
+              2.092183242562456
+            ],
+            "cell_increment": 0
+          }
+        }
+      ],
+      "component_rows": [
+        [
+          "Cured",
+          "4 (19.05)",
+          "11 (45.83)",
+          "10.365",
+          "0.000"
+        ],
+        [
+          "Effective",
+          "11 (52.38)",
+          "9 (37.50)",
+          "9.154",
+          "0.001"
+        ],
+        [
+          "Ineffective",
+          "6 (28.57)",
+          "4 (16.67)",
+          "8.758",
+          "0.002"
+        ]
+      ],
+      "context": "The binary total is explicitly defined. Separate grade rows were not counted. The first arm is control. The point estimate favors combination therapy. Other reported symptom, gas exchange and lung function outcomes may still favor it. The printed 0.000 is a display value."
+    },
+    {
+      "citation": {
+        "title": "Individualized Lung\u2010Protective Ventilation Strategy Based on Esophageal Pressure Monitoring in Patients With ARDS Associated With Severe Acute Pancreatitis\u2014A Randomized Controlled Trial",
+        "journal": "World Journal of Surgery",
+        "authors": [
+          "Yang Zhao",
+          "Shengxuan Zhang",
+          "Chengjiang Liu",
+          "Xiaoxia Wang"
+        ],
+        "year": 2025,
+        "doi": "10.1002/wjs.12676",
+        "pmid": "40709724",
+        "pmcid": "PMC12435606",
+        "correspondence": [
+          {
+            "name": "Chengjiang Liu",
+            "emails": [
+              "mrliu1501084334@163.com"
+            ]
+          },
+          {
+            "name": "Xiaoxia Wang",
+            "emails": [
+              "xiaxia734578771@163.com"
+            ]
+          }
+        ],
+        "corresp_text": [
+          "* Correspondence: Chengjiang Liu (mrliu1501084334@163.com) and Xiaoxia Wang (xiaxia734578771@163.com)"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12435606/"
+      },
+      "level": 3,
+      "scope": "Abstract-highlighted secondary clinical outcomes. PaO2/FiO2 is the designated primary outcome.",
+      "evidence": [
+        "The EPM\u2010guided group had shorter mechanical ventilation duration [(12.32 \u00b1 3.24) versus. (16.83 \u00b1 4.52) d, p = 0.013] and intensive care nit (ICU) length of stay [(18.53 \u00b1 4.62) versus. (23.72 \u00b1 5.83) d, p = 0.018] compared to the conventional group, along with a lower VAP incidence (14.52% vs. 25.81% and p = 0.038) and a 28\u2010day mortality rate (19.35% vs. 32.26% and p = 0.042).",
+        "Although mortality would be an important outcome measure, we chose the PaO2/FiO2 ratio as our primary endpoint for sample size calculation due to its established use in previous similar studies and its direct relationship to the physiological effects of our intervention.",
+        "The count data were expressed as counts (percentage) [n (%)], and the chi\u2010squared test was used for intergroup comparison."
+      ],
+      "comparisons": [
+        {
+          "table": "TABLE 7",
+          "xml_id": "wjs12676-tbl-0007",
+          "headers": [
+            "Indicator",
+            "EPM\u2010guided group (n = 62)",
+            "Conventional group (n = 62)",
+            "t Value/\u03c72 value",
+            "p value"
+          ],
+          "cells": [
+            "28\u2010day mortality rate [n (%)]",
+            "12 (19.35)",
+            "20 (32.26)",
+            "\u03c72 = 4.128",
+            "0.042"
+          ],
+          "counts": [
+            12,
+            62,
+            20,
+            62
+          ],
+          "printed_p": "0.042",
+          "printed_chi2": "\u03c72 = 4.128",
+          "percentages": [
+            19.35483870967742,
+            32.25806451612903
+          ],
+          "statistics": {
+            "fisher": 0.15020888690196843,
+            "pearson_chi2": 2.6956521739130435,
+            "pearson": 0.10062230917221897,
+            "yates_chi2": 2.063858695652174,
+            "yates": 0.15082781115175858,
+            "OR": 0.504,
+            "OR_Wald95": [
+              0.22088891190384277,
+              1.1499717111675487
+            ],
+            "cell_increment": 0
+          },
+          "level": 3,
+          "selection": "manual review of same table"
+        },
+        {
+          "table": "TABLE 7",
+          "xml_id": "wjs12676-tbl-0007",
+          "headers": [
+            "Indicator",
+            "EPM\u2010guided group (n = 62)",
+            "Conventional group (n = 62)",
+            "t Value/\u03c72 value",
+            "p value"
+          ],
+          "cells": [
+            "VAP incidence [n (%)]",
+            "9 (14.52)",
+            "16 (25.81)",
+            "\u03c72 = 4.324",
+            "0.038"
+          ],
+          "counts": [
+            9,
+            62,
+            16,
+            62
+          ],
+          "printed_p": "0.038",
+          "printed_chi2": "\u03c72 = 4.324",
+          "percentages": [
+            14.516129032258064,
+            25.806451612903224
+          ],
+          "statistics": {
+            "fisher": 0.17857525581057795,
+            "pearson_chi2": 2.4549494949494948,
+            "pearson": 0.11715493702489654,
+            "yates_chi2": 1.8036363636363637,
+            "yates": 0.17927349719999983,
+            "OR": 0.4882075471698113,
+            "OR_Wald95": [
+              0.19707741127711667,
+              1.2094060276569036
+            ],
+            "cell_increment": 0
+          },
+          "level": 3,
+          "selection": "manual review of same table"
+        },
+        {
+          "table": "TABLE 7",
+          "xml_id": "wjs12676-tbl-0007",
+          "headers": [
+            "Indicator",
+            "EPM\u2010guided group (n = 62)",
+            "Conventional group (n = 62)",
+            "t Value/\u03c72 value",
+            "p value"
+          ],
+          "cells": [
+            "Weaning success rate [n (%)]",
+            "53 (85.48)",
+            "46 (74.19)",
+            "\u03c72 = 4.623",
+            "0.032"
+          ],
+          "counts": [
+            53,
+            62,
+            46,
+            62
+          ],
+          "printed_p": "0.032",
+          "printed_chi2": "\u03c72 = 4.623",
+          "percentages": [
+            85.48387096774194,
+            74.19354838709677
+          ],
+          "statistics": {
+            "fisher": 0.17857525581057795,
+            "pearson_chi2": 2.4549494949494948,
+            "pearson": 0.11715493702489654,
+            "yates_chi2": 1.8036363636363637,
+            "yates": 0.17927349719999983,
+            "OR": 2.0483091787439616,
+            "OR_Wald95": [
+              0.8268521713401698,
+              5.074148242153785
+            ],
+            "cell_increment": 0
+          },
+          "level": 2,
+          "selection": "manual review of same table"
+        },
+        {
+          "table": "TABLE 7",
+          "xml_id": "wjs12676-tbl-0007",
+          "headers": [
+            "Indicator",
+            "EPM\u2010guided group (n = 62)",
+            "Conventional group (n = 62)",
+            "t Value/\u03c72 value",
+            "p value"
+          ],
+          "cells": [
+            "First weaning failure rate [n (%)]",
+            "12 (19.35)",
+            "18 (29.03)",
+            "\u03c72 = 4.126",
+            "0.042"
+          ],
+          "counts": [
+            12,
+            62,
+            18,
+            62
+          ],
+          "printed_p": "0.042",
+          "printed_chi2": "\u03c72 = 4.126",
+          "percentages": [
+            19.35483870967742,
+            29.032258064516128
+          ],
+          "statistics": {
+            "fisher": 0.2943969308029134,
+            "pearson_chi2": 1.5829787234042554,
+            "pearson": 0.2083321536645459,
+            "yates_chi2": 1.099290780141844,
+            "yates": 0.2944218011003311,
+            "OR": 0.5866666666666667,
+            "OR_Wald95": [
+              0.25447173593337374,
+              1.3525186854853344
+            ],
+            "cell_increment": 0
+          },
+          "level": 2,
+          "selection": "scanner"
+        },
+        {
+          "table": "TABLE 7",
+          "xml_id": "wjs12676-tbl-0007",
+          "headers": [
+            "Indicator",
+            "EPM\u2010guided group (n = 62)",
+            "Conventional group (n = 62)",
+            "t Value/\u03c72 value",
+            "p value"
+          ],
+          "cells": [
+            "Tracheotomy rate [n (%)]",
+            "15 (24.19)",
+            "21 (33.87)",
+            "\u03c72 = 3.924",
+            "0.048"
+          ],
+          "counts": [
+            15,
+            62,
+            21,
+            62
+          ],
+          "printed_p": "0.048",
+          "printed_chi2": "\u03c72 = 3.924",
+          "percentages": [
+            24.193548387096776,
+            33.87096774193548
+          ],
+          "statistics": {
+            "fisher": 0.3226121807740325,
+            "pearson_chi2": 1.4090909090909092,
+            "pearson": 0.23520736612154447,
+            "yates_chi2": 0.9785353535353535,
+            "yates": 0.3225606714705679,
+            "OR": 0.6231003039513677,
+            "OR_Wald95": [
+              0.28452984826720934,
+              1.3645457274474329
+            ],
+            "cell_increment": 0
+          },
+          "level": 2,
+          "selection": "scanner"
+        }
+      ],
+      "context": "EPM-guided ventilation is first. The mortality regression uses driving pressure as a predictor and does not supply the categorical arm tests. The reported oxygenation, ventilation duration and ICU stay results still favor the intervention. The three weaning and tracheotomy comparisons are secondary context."
+    },
+    {
+      "citation": {
+        "title": "A pilot randomised, open label controlled trial comparing safety and efficacy of pleural irrigation with normal saline versus intrapleural tissue plasminogen activator and DNase (fibrinolytic therapy) in pleural infection",
+        "journal": "BMC Pulmonary Medicine",
+        "authors": [
+          "Siti Nazifah Md Rozi",
+          "Mas Fazlin Mohamad Jailaini",
+          "Azat Azrai Azmel",
+          "Nik Azuan Nik Ismail",
+          "Nik Farhan Nik Fuad",
+          "Isa Azzaki Zainal",
+          "Sheah Lin Ghan",
+          "Shamsul Azhar Shah",
+          "Mohd Jazman Che Rahim",
+          "Mohamed Faisal Abdul Hamid"
+        ],
+        "year": 2026,
+        "doi": "10.1186/s12890-026-04125-1",
+        "pmid": "41566445",
+        "pmcid": "PMC12905838",
+        "correspondence": [
+          {
+            "name": "Mohamed Faisal Abdul Hamid",
+            "emails": [
+              "faisal.hamid@hctm.ukm.edu.my"
+            ]
+          }
+        ],
+        "corresp_text": [],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12905838/"
+      },
+      "level": 2,
+      "scope": "Secondary discharge survival",
+      "comparisons": [
+        {
+          "table": "Table 3",
+          "xml_id": "Tab3",
+          "headers": [
+            "Clinical outcome",
+            "IPFT group (n = 20)",
+            "Saline group (n = 20)",
+            "p-value"
+          ],
+          "cells": [
+            "Survival on hospital discharge, n(%)",
+            "19(95)",
+            "20 (100)",
+            "< 0.01c"
+          ],
+          "counts": [
+            19,
+            20,
+            20,
+            20
+          ],
+          "printed_p": "< 0.01c",
+          "printed_chi2": null,
+          "percentages": [
+            95.0,
+            100.0
+          ],
+          "statistics": {
+            "fisher": 1.0,
+            "pearson_chi2": 1.0256410256410255,
+            "pearson": 0.31118466882261814,
+            "yates_chi2": 0.0,
+            "yates": 1.0,
+            "OR": 0.3170731707317073,
+            "OR_Wald95": [
+              0.012170668584238323,
+              8.260466128217248
+            ],
+            "cell_increment": 0.5
+          }
+        }
+      ],
+      "evidence": [
+        "Data shown in n number, % percentage; median, IQR interquartile rangeamortality due to unrelated cause; ITT, intention-to-treat; PP, per-protocol; intercostal chest catheter; IPFT, intrapleural fibrinolytic; bMann-Whitney test; c Chi-square test, dSubjects on IPC were excluded in the analysis,e IPFT PP excludes one unrelated death,f Saline PP excludes two crossovers to IPFT"
+      ],
+      "context": "A single unrelated death. The safety result is unaffected. Fisher is preferable for the sparse cells. A half-count is used only for the odds ratio and its interval."
+    },
+    {
+      "citation": {
+        "title": "Comparing Surgical Site Infection and Scar Cosmesis Between Conventional Linear Skin Closure Versus Purse-string Skin Closure in Stoma Reversal - A Randomized Controlled Trial",
+        "journal": "Cureus",
+        "authors": [
+          "Sathasivam Sureshkumar",
+          "Kunnathoor Jubel",
+          "Manwar S Ali",
+          "Chellappa Vijayakumar",
+          "Anandhi Amaranathan",
+          "Sudharsanan Sundaramoorthy",
+          "Chinnakali Palanivel"
+        ],
+        "year": 2018,
+        "doi": "10.7759/cureus.2181",
+        "pmid": "29657907",
+        "pmcid": "PMC5896871",
+        "correspondence": [],
+        "corresp_text": [
+          "Sathasivam Sureshkumar drsureshkumar08@yahoo.com"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5896871/"
+      },
+      "level": 2,
+      "scope": "Secondary anastomotic leak",
+      "comparisons": [
+        {
+          "table": "Table 3",
+          "xml_id": "TAB3",
+          "headers": [
+            "Peri-operative outcome",
+            "Linear closure (n=40)",
+            "Purse-string closure (n=40)",
+            "p-value"
+          ],
+          "cells": [
+            "Anastamotic leak (n (%))",
+            "2 (5%)",
+            "1 (2.5%)",
+            "0.0002"
+          ],
+          "counts": [
+            2,
+            40,
+            1,
+            40
+          ],
+          "printed_p": "0.0002",
+          "printed_chi2": null,
+          "percentages": [
+            5.0,
+            2.5
+          ],
+          "statistics": {
+            "fisher": 1.0,
+            "pearson_chi2": 0.3463203463203463,
+            "pearson": 0.5562035203377826,
+            "yates_chi2": 0.0,
+            "yates": 1.0,
+            "OR": 2.0526315789473686,
+            "OR_Wald95": [
+              0.17860964334407278,
+              23.589411635381257
+            ],
+            "cell_increment": 0
+          }
+        }
+      ],
+      "evidence": [
+        "The percentage of wound infections and proportions were analyzed using the Chi-square test."
+      ],
+      "context": "The same printed p appears on the adjacent antibiotic-duration row. The surgical-site infection outcome is separate."
+    },
+    {
+      "citation": {
+        "title": "Efficacy of topical clotrimazole vs. topical tolnaftate in the treatment of otomycosis. A randomized controlled clinical trial\u2606",
+        "journal": "Brazilian Journal of Otorhinolaryngology",
+        "authors": [
+          "Lesly Jimenez-Garcia",
+          "Erika Celis-Aguilar",
+          "Gaudencio D\u00edaz-Pav\u00f3n",
+          "Victor Mu\u00f1oz Estrada",
+          "\u00c1ngel Castro-Urquizo",
+          "Nemiliztli Hern\u00e1ndez-Castillo",
+          "Ernesto Amaro-Flores"
+        ],
+        "year": 2020,
+        "doi": "10.1016/j.bjorl.2018.12.007",
+        "pmid": "30826311",
+        "pmcid": "PMC9422661",
+        "correspondence": [],
+        "corresp_text": [
+          "\u204eCorresponding author. erikacelis@hotmail.com"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9422661/"
+      },
+      "level": 2,
+      "scope": "Additional resolutions in week two",
+      "comparisons": [
+        {
+          "table": "Table 5",
+          "xml_id": "tbl0025",
+          "headers": [
+            "",
+            "Group 1 Clotrimazole (n = 28)",
+            "Group 2 Tolnaftate (n = 20)",
+            "p-value"
+          ],
+          "cells": [
+            "Additional patients with resolution after 2nd week of treatment",
+            "5 (17.8%)",
+            "7 (35%)",
+            "0.009"
+          ],
+          "counts": [
+            5,
+            28,
+            7,
+            20
+          ],
+          "printed_p": "0.009",
+          "printed_chi2": null,
+          "percentages": [
+            17.857142857142858,
+            35.0
+          ],
+          "statistics": {
+            "fisher": 0.19773777772414042,
+            "pearson_chi2": 1.8285714285714285,
+            "pearson": 0.17629637444051113,
+            "yates_chi2": 1.0285714285714285,
+            "yates": 0.3104944343172349,
+            "OR": 0.40372670807453415,
+            "OR_Wald95": [
+              0.10634899043352779,
+              1.5326450598943713
+            ],
+            "cell_increment": 0
+          }
+        }
+      ],
+      "week_one": {
+        "table": "Table 5",
+        "xml_id": "tbl0025",
+        "headers": [
+          "",
+          "Group 1 Clotrimazole (n = 28)",
+          "Group 2 Tolnaftate (n = 20)",
+          "p-value"
+        ],
+        "cells": [
+          "Resolution after 1st week of treatment",
+          "21 (75%)",
+          "9 (45%)",
+          "0.007"
+        ],
+        "counts": [
+          21,
+          28,
+          9,
+          20
+        ],
+        "printed_p": "0.007",
+        "printed_chi2": null,
+        "percentages": [
+          75.0,
+          45.0
+        ],
+        "statistics": {
+          "fisher": 0.0681363971465817,
+          "pearson_chi2": 4.48,
+          "pearson": 0.03429372103649278,
+          "yates_chi2": 3.2914285714285714,
+          "yates": 0.06964240479832817,
+          "OR": 3.6666666666666665,
+          "OR_Wald95": [
+            1.073983583144632,
+            12.51829604795169
+          ],
+          "cell_increment": 0
+        }
+      },
+      "sensitivity_cumulative_then_unresolved": [
+        {
+          "counts": [
+            26,
+            28,
+            16,
+            20
+          ],
+          "statistics": {
+            "fisher": 0.21847527835200747,
+            "pearson_chi2": 1.763265306122449,
+            "pearson": 0.18421775137739224,
+            "yates_chi2": 0.7836734693877551,
+            "yates": 0.3760200115733052,
+            "OR": 3.25,
+            "OR_Wald95": [
+              0.5329304872659684,
+              19.81965800865995
+            ],
+            "cell_increment": 0
+          }
+        },
+        {
+          "counts": [
+            5,
+            7,
+            7,
+            11
+          ],
+          "statistics": {
+            "fisher": 1.0,
+            "pearson_chi2": 0.11688311688311688,
+            "pearson": 0.7324398999038725,
+            "yates_chi2": 0.0,
+            "yates": 1.0,
+            "OR": 1.4285714285714286,
+            "OR_Wald95": [
+              0.18410157424752224,
+              11.085273631537559
+            ],
+            "cell_increment": 0
+          }
+        }
+      ],
+      "evidence": [
+        "The data collected were entered into an SPSS database, demographic variables and baseline characteristics were analyzed, including measures of central tendency and data dispersion, analysis of categorical variables using Chi square and comparison of continuous variables with Student's t-test."
+      ],
+      "context": "Neither cumulative resolution nor restricting to those unresolved after week one reproduces the second-week claim. Week one is the abstract comparison and remains significant by uncorrected Pearson."
+    },
+    {
+      "citation": {
+        "title": "Minimally Invasive Surfactant Administration for the Treatment of Neonatal Respiratory Distress Syndrome: A Multicenter Randomized Study in China",
+        "journal": "Frontiers in Pediatrics",
+        "authors": [
+          "Tongyan Han",
+          "Huiqiang Liu",
+          "Hui Zhang",
+          "Ming Guo",
+          "Xuefeng Zhang",
+          "Yang Duan",
+          "Fuqiang Sun",
+          "Xinjian Liu",
+          "Xiang Zhang",
+          "Mingtao Zhang",
+          "Fang Liu",
+          "Lisha Bao",
+          "Min Xiao",
+          "Weili Liu",
+          "Rui Jiang",
+          "Jun Zheng",
+          "Xiuying Tian",
+          "Qi Gao",
+          "Wanxian Zhang",
+          "Wei Guo",
+          "Ling Li",
+          "Xiaomei Tong"
+        ],
+        "year": 2020,
+        "doi": "10.3389/fped.2020.00182",
+        "pmid": "32457854",
+        "pmcid": "PMC7221055",
+        "correspondence": [],
+        "corresp_text": [
+          "*Correspondence: Xiaomei Tong tongxm2007@126.com"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7221055/"
+      },
+      "level": 2,
+      "scope": "Bronchopulmonary dysplasia numerator conflict",
+      "comparisons": [
+        {
+          "table": "Table 2",
+          "xml_id": "T2",
+          "headers": [
+            "",
+            "MISA (n = 151)",
+            "EISA (n = 147)",
+            "p"
+          ],
+          "cells": [
+            "BPD",
+            "29 (19.2)",
+            "38 (25.9)",
+            "0.170"
+          ],
+          "counts": [
+            29,
+            151,
+            38,
+            147
+          ],
+          "printed_p": "0.170",
+          "printed_chi2": null,
+          "percentages": [
+            19.205298013245034,
+            25.85034013605442
+          ],
+          "statistics": {
+            "fisher": 0.2115363660926243,
+            "pearson_chi2": 1.887205702061683,
+            "pearson": 0.1695174276861386,
+            "yates_chi2": 1.5251840243599921,
+            "yates": 0.21683667829874462,
+            "OR": 0.6818377911993098,
+            "OR_Wald95": [
+              0.3941804955770375,
+              1.1794159749760988
+            ],
+            "cell_increment": 0
+          }
+        }
+      ],
+      "evidence": [
+        "Although the comparison showed no clear benefits of MISA therapy on the incidence of BPD, there was a tendency for a reduction of incidence of BPD (29/151 vs. 138/147, 19.2 vs. 25.9%, p = 0.170)."
+      ],
+      "prose_percent": 93.87755102040816,
+      "context": "The printed percentage and test agree with Table 2. The text numerator is inconsistent. No reversal using the table."
+    },
+    {
+      "citation": {
+        "title": "Efficacy and safety of Lacticaseibacillus rhamnosus R0011 and Lactobacillus helveticus R0052 as an adjuvant for Helicobacter pylori eradication: a double-blind, randomized, placebo-controlled study",
+        "journal": "Frontiers in Gastroenterology",
+        "authors": [
+          "Anya Kiattiweerasak",
+          "Natsuda Aumpan",
+          "Soonthorn Chonprasertsuk",
+          "Bubpha Pornthisarn",
+          "Sith Siramolpiwat",
+          "Patommatat Bhanthumkomol",
+          "Pongjarat Nunanan",
+          "Navapan Issariyakulkarn",
+          "Varocha Mahachai",
+          "Yoshio Yamaoka",
+          "Ratha-korn Vilaichone"
+        ],
+        "year": 2023,
+        "doi": "10.3389/fgstr.2023.1245993",
+        "pmid": "41821821",
+        "pmcid": "PMC12952351",
+        "correspondence": [],
+        "corresp_text": [
+          "*Correspondence: Ratha-korn Vilaichone, vilaichone@hotmail.co.th"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12952351/"
+      },
+      "level": 2,
+      "scope": "Diarrhea odds ratio outside its interval",
+      "comparisons": [
+        {
+          "table": "Table 2",
+          "xml_id": "T2",
+          "headers": [
+            "Adverse events",
+            "Probiotic group(N = 44)",
+            "Placebo group(N = 44)",
+            "Odds ratio (95% CI)",
+            "p-value"
+          ],
+          "cells": [
+            "Diarrhea",
+            "6 (13.6%)",
+            "18 (40.9%)",
+            "0.23 (0.28 to 0.65)",
+            "0.006"
+          ],
+          "counts": [
+            6,
+            44,
+            18,
+            44
+          ],
+          "printed_p": "0.006",
+          "printed_chi2": null,
+          "percentages": [
+            13.636363636363637,
+            40.90909090909091
+          ],
+          "statistics": {
+            "fisher": 0.007695414754379131,
+            "pearson_chi2": 8.25,
+            "pearson": 0.004075200091520399,
+            "yates_chi2": 6.932291666666667,
+            "yates": 0.00846531513107563,
+            "OR": 0.22807017543859648,
+            "OR_Wald95": [
+              0.07981047961504037,
+              0.6517440463393694
+            ],
+            "cell_increment": 0
+          }
+        }
+      ],
+      "printed": [
+        0.23,
+        0.28,
+        0.65
+      ],
+      "context": "The count-based OR supports the reported direction. The lower interval bound excludes its own estimate."
+    },
+    {
+      "citation": {
+        "title": "Indirect effect of oral azithromycin on the gut resistome of untreated children: a randomized controlled trial",
+        "journal": "International Health",
+        "authors": [
+          "Catherine E Oldenburg",
+          "Armin Hinterwirth",
+          "Lee Worden",
+          "Ali Si\u00e9",
+          "Clarisse Dah",
+          "Lucienne Ouermi",
+          "Boubacar Coulibaly",
+          "Lina Zhong",
+          "Cindi Chen",
+          "Kevin Ruder",
+          "Thomas M Lietman",
+          "Jeremy D Keenan",
+          "Thuy Doan"
+        ],
+        "year": 2021,
+        "doi": "10.1093/inthealth/ihaa029",
+        "pmid": "32556194",
+        "pmcid": "PMC7902679",
+        "correspondence": [],
+        "corresp_text": [
+          "Corresponding author: Tel: [redacted]; E-mail: thuy.doan@ucsf.edu"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7902679/"
+      },
+      "level": 2,
+      "scope": "Beta-lactam resistance prevalence",
+      "cells": [
+        "Beta-lactams",
+        "26 (87)",
+        "21 (75)",
+        "1.55 (0.89 to 1.49)",
+        "0.27"
+      ],
+      "headers": [
+        "Antibiotic class of genetic resistance determinants",
+        "Azithromycin household (n = 30), n (%)",
+        "Placebo household (n = 28), n (%)",
+        "RR (95% CI)",
+        "p-Value"
+      ],
+      "table": "Table 2.",
+      "printed": [
+        1.55,
+        0.89,
+        1.49
+      ],
+      "counts": [
+        26,
+        30,
+        21,
+        28
+      ],
+      "crude_RR": 1.1555555555555557,
+      "context": "The crude risk ratio is compatible with the interval. The printed estimate lies above the interval. Household randomization precludes a simple test of independent individuals."
+    },
+    {
+      "citation": {
+        "title": "\u201cThe Magic Glasses Philippines\u201d: a cluster randomised controlled trial of a health education package for the prevention of intestinal worm infections in schoolchildren",
+        "journal": "The Lancet Regional Health: Western Pacific",
+        "authors": [
+          "Mary Lorraine S Mationg",
+          "Gail M Williams",
+          "Veronica L Tallo",
+          "Remigio M Olveda",
+          "Eindra Aung",
+          "Portia Alday",
+          "Mark Donald Re\u00f1osa",
+          "Chona Mae Daga",
+          "Jhoys Landicho",
+          "Maria Paz Demonteverde",
+          "Eunice Diane Santos",
+          "Thea Andrea Bravo",
+          "Franziska Angly Bieri",
+          "Andrew Bedford",
+          "Yuesheng Li",
+          "Archie C A Clements",
+          "Peter Steinmann",
+          "Kate Halton",
+          "Donald E Stewart",
+          "Donald P McManus",
+          "Darren J Gray"
+        ],
+        "year": 2022,
+        "doi": "10.1016/j.lanwpc.2021.100312",
+        "pmid": "35024651",
+        "pmcid": "PMC8671727",
+        "correspondence": [],
+        "corresp_text": [
+          "\u204eCorresponding Author: Donald P McManus, DSc, Molecular Parasitology Laboratory, Infectious Diseases Division, QIMR Berghofer Medical Research Institute, 300 Herston Rd Herston Queensland, Brisbane, 4006, Australia Don.McManus@qimrberghofer.edu.au"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8671727/"
+      },
+      "level": 2,
+      "scope": "Trichuris combined follow-up adjusted estimate",
+      "table": "Table 3",
+      "cells": [
+        "Combined effect (FU1 and FU2)",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "1\u00b71 (0\u00b79\u20141\u00b75)",
+        "0\u00b7698",
+        "1\u00b77 (0\u00b79\u20141\u00b76)",
+        "0\u00b7315"
+      ],
+      "evidence": [
+        "There was no overall effect on helminth infections (any STH; adjusted odds ratio [aOR]:1\u00b70; 95% CI: 0\u00b78\u20141\u00b73; p=0\u00b7856), Ascaris lumbricoides; aOR:1\u00b70; 95% CI: 0\u00b77\u20141\u00b76; p=0\u00b7894, or Trichuris trichiura; aOR:1\u00b77; 95% CI: 0\u00b79\u20141\u00b76; p=0\u00b7315) but sub-group analysis showed a 60% reduction in the odds of any STH infection resulting from the \u201cMagic Glasses\u201d intervention in schools with a baseline prevalence \u226415% (aOR: 0\u00b74; 95% CI: 0\u00b72\u20140\u00b77; p=0\u00b7001)."
+      ],
+      "printed": [
+        1.7,
+        0.9,
+        1.6
+      ],
+      "context": "The abstract and adjusted model table agree with each other. The point estimate exceeds its upper bound. The reported test and interval are both nonsignificant."
+    },
+    {
+      "citation": {
+        "title": "Eight-hour versus 24-h urethral catheter removal following elective caesarean section for reducing significant bacteriuria: A randomized controlled trial",
+        "journal": "Women's Health",
+        "authors": [
+          "Emeka Philip Igbodike",
+          "Ibraheem Olayemi Awowole",
+          "Olufemi O Kuti",
+          "Kayode Olusegun Ajenifuja",
+          "George Uchenna Eleje",
+          "Simeon Olugbade Olateju",
+          "Bolatito Opeyemi Olopade",
+          "Omotade Adebimpe Ijarotimi",
+          "Emmanuel Oladayo Irek",
+          "Njideka Theresa Igbodike",
+          "Oluwole Ekundayo Ayegbusi",
+          "Joseph Ifeanyichukwu Ikechebelu",
+          "Boniface Chukwuneme Okpala",
+          "Olabisi Morebisi Loto",
+          "Akintunde Olusegun Fehintola",
+          "Akinyosoye Deji Ajiboye",
+          "Olusola Fajobi",
+          "Chima Stephene Abuchi",
+          "Uchenna Uchenna Onwudiegwu",
+          "Olusola Benjamin Fasubaa",
+          "Ernest Okechukwu Orji",
+          "Olufemiwa Niyi Makinde",
+          "Alexander Tuesday Owolabi",
+          "Adebanjo Babalola Adeyemi"
+        ],
+        "year": 2021,
+        "doi": "10.1177/17455065211060637",
+        "pmid": "34812114",
+        "pmcid": "PMC8628312",
+        "correspondence": [],
+        "corresp_text": [
+          "Emeka Philip Igbodike, Department of Obstetrics and Gynaecology, Obafemi Awolowo University Teaching Hospitals Complex, Maternity unit, Phase 4, OAUTHC Ile -Ife, Osun State A234, Nigeria. Email: dr.igbodike@gmail.com"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8628312/"
+      },
+      "level": 2,
+      "scope": "Absence of urinary retention",
+      "cells": [
+        "2. No",
+        "139 (92.7)",
+        "150.0 (100.0)",
+        "0.07 (0.87 to 0.97)",
+        "0.001"
+      ],
+      "headers": [
+        "Parameter",
+        "8-h (n = 150)",
+        "24-h (n = 150)",
+        "RR (95% CI)",
+        "p value"
+      ],
+      "table": "Table 2.",
+      "printed": [
+        0.07,
+        0.87,
+        0.97
+      ],
+      "counts": [
+        139,
+        150,
+        150,
+        150
+      ],
+      "crude_RR": 0.9266666666666666,
+      "context": "The interval contains the risk ratio for absence of retention. The point estimate may reflect a different metric. No inference about the bacteriuria result."
+    },
+    {
+      "citation": {
+        "title": "Effects of a Sexual Risk-Reduction Intervention for Teenagers: A Cluster-Randomized Control Trial",
+        "journal": "AIDS and Behavior",
+        "authors": [
+          "Mayra G\u00f3mez-Lugo",
+          "Alexandra Morales",
+          "Alejandro Saavedra-Roa",
+          "Janivys Niebles-Charris",
+          "Daniella Abello-Luque",
+          "Laurent Marchal-Bertrand",
+          "Paola Garc\u00eda-Roncallo",
+          "Eileen Garc\u00eda-Monta\u00f1o",
+          "Diana P\u00e9rez-Pedraza",
+          "Jose P. Espada",
+          "Pablo Vallejo-Medina"
+        ],
+        "year": 2022,
+        "doi": "10.1007/s10461-022-03574-z",
+        "pmid": "35084613",
+        "pmcid": "PMC9162964",
+        "correspondence": [
+          {
+            "name": "Alexandra Morales",
+            "emails": [
+              "alexandra.moraless@umh.es"
+            ]
+          }
+        ],
+        "corresp_text": [],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9162964/"
+      },
+      "level": 2,
+      "scope": "Condom negotiation at six months",
+      "evidence": [
+        "Regarding sexual assertiveness, it was observed that the three measures of initiation (AOR = 3.70; 95% CI 2.39\u20135.73; p < 0.001), rejection (AOR = 2.60; 95% CI 1.42\u20134.72; p < 0.002), and negotiation of condom use (AOR = 12.06; 95% CI 0.53\u201311.01; p < 0.001) continued to show positive significant differences with respect to the posttest."
+      ],
+      "printed": [
+        12.06,
+        0.53,
+        11.01
+      ],
+      "context": "The adjusted estimate lies above its reported interval. The interval includes unity despite the printed significance claim. The correct adjusted result cannot be inferred.",
+      "cells": [
+        "STIs",
+        "1.57 (1.09, 2.26)",
+        ".01",
+        "12.06 (0.53, 11.01)",
+        "< 0.001"
+      ],
+      "table": "Table 3"
+    },
+    {
+      "citation": {
+        "title": "Reactive, self-administered malaria treatment against asymptomatic malaria infection: results of a cluster randomized controlled trial in The Gambia",
+        "journal": "Malaria Journal",
+        "authors": [
+          "Joseph Okebe",
+          "Edgard Dabira",
+          "Fatou Jaiteh",
+          "Nuredin Mohammed",
+          "John Bradley",
+          "Ndey-Fatou Drammeh",
+          "Amadou Bah",
+          "Yoriko Masunaga",
+          "Jane Achan",
+          "Joan Muela Ribera",
+          "Shunmay Yeung",
+          "Julie Balen",
+          "Koen Peeters Grietens",
+          "Umberto D\u2019Alessandro"
+        ],
+        "year": 2021,
+        "doi": "10.1186/s12936-021-03761-8",
+        "pmid": "34098984",
+        "pmcid": "PMC8186162",
+        "correspondence": [
+          {
+            "name": "Umberto D\u2019Alessandro",
+            "emails": [
+              "Umberto.Dalessandro@lshtm.ac.uk"
+            ]
+          }
+        ],
+        "corresp_text": [],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186162/"
+      },
+      "level": 2,
+      "scope": "Malaria subgroup interval",
+      "evidence": [
+        "The difference in malaria prevalence between study arms was particularly marked in children under 5 years of age (OR 0.12, 95% CI 0.2\u20130.58, p = 0.009).Table 4End-of-season prevalence of infection in study villages where at least one clinical case was reportedOutcomeInterventionControlOdds ratio (95% confidence interval)Infection prevalence 2018 (all clusters)0.9% (14/1629)1.4% (20/1399)0.51 (0.18, 1.41), p = 0.194 North bank0.2% (2/952)0.1% (1/726)1.64 (0.14, 18.1), p = 0.688 South bank1.8% (12/677)2.8% (19/673)0.61 (0.29, 1.26), p = 0.18220171.2% (12/975)2.4% (32/1322)0.51 (0.25, 1.05) p = 0.07 Combined both seasons1.0% (26/2604)1.9% (52/2721)0.51 (0.3, 0.86) p = 0.013By age Under 5 years0.5% (2/368)3.9% (15/382)0.12 (0.02, 0.58), p = 0.009 5\u201314 years0.8% (8/1072)1.2% (14/1140)0.59 (0.21, 1.64), p = 0.311 15\u201330 years1.9% (8/428)2.5% (10/403)0.71 (0.24, 2.1), p = 0.532 Above 30 years1.1% (8/736)1.6% (13/795)0.61 (0.22, 1.75), p = 0.361"
+      ],
+      "printed": [
+        0.12,
+        0.2,
+        0.58
+      ],
+      "context": "Table 4 gives a lower bound of 0.02. This subgroup is distinct from the primary endpoint.",
+      "cells": [
+        "Under 5 years",
+        "0.5% (2/368)",
+        "3.9% (15/382)",
+        "0.12 (0.02, 0.58), p = 0.009"
+      ],
+      "table": "Table 4"
+    },
+    {
+      "citation": {
+        "title": "Promoting Safe Injection Practices, Substance Use Reduction, Hepatitis C Testing, and Overdose Prevention Among Syringe Service Program Clients Using a Computer-Tailored Intervention: Pilot Randomized Controlled Trial",
+        "journal": "Journal of Medical Internet Research",
+        "authors": [
+          "Karli R Hochstatter",
+          "Shawnika J Hull",
+          "Ajay K Sethi",
+          "Marguerite E Burns",
+          "Marlon P Mundt",
+          "Ryan P Westergaard"
+        ],
+        "year": 2020,
+        "doi": "10.2196/19703",
+        "pmid": "32990630",
+        "pmcid": "PMC7556373",
+        "correspondence": [
+          {
+            "name": "Karli R Hochstatter",
+            "emails": [
+              "krh2151@columbia.edu"
+            ]
+          }
+        ],
+        "corresp_text": [
+          "Corresponding Author: Karli R Hochstatter krh2151@columbia.edu"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7556373/"
+      },
+      "level": 2,
+      "scope": "Equipment sharing estimate",
+      "evidence": [
+        "Compared with the control group, individuals who received the Hep-Net intervention were more likely to undergo HCV testing (odds ratio [OR] 2.23, 95% CI 1.05-4.74; P=.04) and receive Narcan training (OR 2.25, 95% CI 0.83-6.06; P=.11), and they shared drug equipment less frequently (OR 0.06, 95% CI 0.55-0.65; P<.001)."
+      ],
+      "printed": [
+        0.06,
+        0.55,
+        0.65
+      ],
+      "context": "The table gives 0.60 inside the same interval. Both favor the intervention.",
+      "cells": [
+        "Frequency of sharing drug equipment (n=116)",
+        "0.60 (0.55-0.65)c"
+      ],
+      "table": "Table 2"
+    },
+    {
+      "citation": {
+        "title": "Effect of oral antimicrobial prophylaxis on surgical site infection after elective colorectal surgery: multicentre, randomised, double blind, placebo controlled trial",
+        "journal": "The BMJ",
+        "authors": [
+          "Emmanuel Futier",
+          "Samir Jaber",
+          "Matthias Garot",
+          "Marie Vignaud",
+          "Yves Panis",
+          "Karem Slim",
+          "Jean-Christophe Lucet",
+          "Gilles Lebuffe",
+          "Alexandre Ouattara",
+          "Younes El Amine",
+          "Philippe Couderc",
+          "Aur\u00e9lien Dupr\u00e9",
+          "Audrey De Jong",
+          "Sigismond Lasocki",
+          "Marc Leone",
+          "Julien Pottecher",
+          "Bruno Pereira",
+          "Catherine Paugam-Burtz"
+        ],
+        "year": 2022,
+        "doi": "10.1136/bmj-2022-071476",
+        "pmid": "36328372",
+        "pmcid": "PMC9631300",
+        "correspondence": [],
+        "corresp_text": [
+          "Correspondence to: E Futier D\u00e9partement de M\u00e9decine P\u00e9riop\u00e9ratoire, Anesth\u00e9sie R\u00e9animation, Clermont-Ferrand cedex 1, France efutier@chu-clermontferrand.fr"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9631300/"
+      },
+      "level": 2,
+      "scope": "Adjusted surgical-site infection risk",
+      "evidence": [
+        "The result was unaffected by adjustment for stratification variables and covariates (adjusted relative risk 0.62, 95% confidence interval 0.44 to 0.46) (see supplementary table S3)."
+      ],
+      "printed": [
+        0.62,
+        0.44,
+        0.46
+      ],
+      "context": "The adjusted interval is internally inconsistent. The main unadjusted result still favors prophylaxis."
+    },
+    {
+      "citation": {
+        "title": "Pre-operative Vs. Post-operative Vaginal Cleansing with Povidone-iodine and Post-caesarean Infectious Morbidity: A Randomized Controlled Study",
+        "journal": "Journal of the West African College of Surgeons",
+        "authors": [
+          "Ikechukwu Ogwudu Ugadu",
+          "John Okafor Egede",
+          "Wilson Ndukwe Nwigboji",
+          "Chinyere Peace Igwe",
+          "Alegu Silas Nwali",
+          "Joshua Adeniyi Adebayo",
+          "Odidika U. J. Umeora"
+        ],
+        "year": 2022,
+        "doi": "10.4103/jwas.jwas_159_22",
+        "pmid": "36590785",
+        "pmcid": "PMC9802606",
+        "correspondence": [],
+        "corresp_text": [
+          "Address for correspondence: Dr. John Okafor Egede, Department of Obstetrics and Gynaecology, Alex Ekwueme Federal University Teaching Hospital, PMB 102, Abakaliki, Ebonyi Sate, Nigeria. E-mail: egedejohno@yahoo.com"
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9802606/"
+      },
+      "level": 2,
+      "scope": "Emergency cesarean wound infection subgroup",
+      "evidence": [
+        "However, the wound infection rate did not show statistically significant difference between the two groups (2.5% vs. 11%; P = 0.03; RR 0.23, 95% CI 0.51\u20131.02)."
+      ],
+      "printed": [
+        0.23,
+        0.51,
+        1.02
+      ],
+      "context": "The table reports a different lower bound and the same upper bound above unity.",
+      "cells": [
+        "Wound infection",
+        "2 (2.5%)",
+        "9 (11%)",
+        "0.03",
+        "0.23 (0.05\u20131.02)"
+      ],
+      "table": "Table 5"
+    },
+    {
+      "citation": {
+        "title": "Empiric Versus Clarithromycin Resistance\u2013Guided Therapy for Helicobacter pylori Based on Polymerase Chain Reaction Results in Patients With Gastric Neoplasms or Gastric Mucosa-Associated Lymphoid Tissue Lymphoma: A Randomized Controlled Trial",
+        "journal": "Clinical and Translational Gastroenterology",
+        "authors": [
+          "Jue Lie Kim",
+          "Soo-Jeong Cho",
+          "Su Jin Chung",
+          "Ayoung Lee",
+          "Jinju Choi",
+          "Hyunsoo Chung",
+          "Sang Gyun Kim"
+        ],
+        "year": 2020,
+        "doi": "10.14309/ctg.0000000000000194",
+        "pmid": "33094958",
+        "pmcid": "PMC7494145",
+        "correspondence": [],
+        "corresp_text": [
+          "Correspondence: Soo-Jeong Cho, MD, PhD. E-mail: crystal522@daum.net."
+        ],
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7494145/"
+      },
+      "level": 2,
+      "scope": "Clarithromycin resistance association",
+      "evidence": [
+        "The factor affecting eradication failure was clarithromycin resistance (odds ratio, 0.48; 95% confidence interval: 0.007\u20130.346; P = 0.003) when adjusted for other variables including age, sex, body mass index, and regimen (Table 3)."
+      ],
+      "printed": [
+        0.48,
+        0.007,
+        0.346
+      ],
+      "context": "The narrative and model table repeat the inconsistency. This is a prognostic association. It does not test the randomized contrast.",
+      "cells": [
+        "Clarithromycin resistant, n (%)",
+        "21/72 (29.2)",
+        "3/9 (33.3)",
+        "11/12 (91.7)",
+        "0.48 (0.007\u20130.346)",
+        "0.003"
+      ],
+      "table": "Table 3."
+    }
+  ]
+}

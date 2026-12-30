@@ -1,0 +1,20 @@
+{
+  "eligible_papers": 1820,
+  "selected": 1500,
+  "links": 1670,
+  "unique_studies": 1544,
+  "by_study": {
+    "no_results": 1092,
+    "missing_primary_analyses": 249,
+    "not_all_ge_0.10": 100,
+    "missing_p": 73,
+    "all_ge_0.10": 25,
+    "unavailable": 5
+  },
+  "papers_with_null_record": 30,
+  "candidate_links": 13,
+  "candidate_papers": 13,
+  "explicit_primary_links": 7,
+  "reviewed_registry_candidates": 13,
+  "verified_registry_discrepancies": 0
+}

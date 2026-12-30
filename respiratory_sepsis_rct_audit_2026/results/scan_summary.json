@@ -1,0 +1,52 @@
+{
+  "target": 4500,
+  "unretrieved": 1,
+  "screened": 32020,
+  "scanned": 4226,
+  "with_nct": 1861,
+  "nct_links": 2252,
+  "with_1_to_3": 1820,
+  "papers_flagged": 44,
+  "excluded": {
+    "full_text": 8807,
+    "scope_or_design": 6523,
+    "study_design": 1875,
+    "ancillary_analysis": 356,
+    "no_allocation": 474,
+    "nontrial_or_protocol": 620,
+    "article_type_or_missing": 452,
+    "topic": 5438,
+    "review_exclusion": 268,
+    "protocol": 276,
+    "id_mismatch": 33,
+    "animal_or_lab": 32,
+    "animal": 361,
+    "no_randomization": 4,
+    "abstract": 36,
+    "additional_immunization_terms": 6,
+    "no_direct_allocation": 2233
+  },
+  "tests": {
+    "tables": 14513,
+    "ci_checked": 9112,
+    "two_arm_tables": 2104,
+    "table_comparisons": 6065,
+    "inline_comparisons": 504
+  },
+  "hits": {
+    "TABLE_2X2_FLIP": 28,
+    "CI_OUTSIDE": 22,
+    "INLINE_2X2_FLIP": 5
+  },
+  "prior_dois": 12150,
+  "search": {
+    "retrieved": 135347,
+    "queued": 32021,
+    "metadata": 1523,
+    "publication_type": 8336,
+    "duplicate": 93455,
+    "prior": 9,
+    "title_exclusion": 3
+  },
+  "reviewed_inclusions": 289
+}

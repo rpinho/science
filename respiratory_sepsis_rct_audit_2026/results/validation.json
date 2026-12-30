@@ -1,0 +1,21 @@
+{
+  "registry_records_verified": 1539,
+  "papers": 4226,
+  "replayed_hits": 55,
+  "raw_xml_verified": 1884,
+  "reviewed_inclusions": 289,
+  "prior_overlap": 0,
+  "excluded_text_matches": 0,
+  "by_year": {
+    "2026": 529,
+    "2025": 565,
+    "2024": 392,
+    "2022": 507,
+    "2023": 397,
+    "2020": 491,
+    "2021": 472,
+    "2019": 431,
+    "2018": 442
+  },
+  "indexed_as_rct": 2547
+}
