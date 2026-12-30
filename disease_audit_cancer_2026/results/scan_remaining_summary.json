@@ -1,0 +1,16 @@
+{
+  "remaining_requested": 1905,
+  "xml_parsed_ok": 1904,
+  "flagged_articles": 9,
+  "total_raw_flags": 17,
+  "elapsed_sec": 146.2,
+  "by_check": {
+    "table_impossible_pct:implied_denom_exceeds_N": 9,
+    "table_impossible_count:count_exceeds_N": 3,
+    "impossible_ci:ci_excludes_1_but_p_nonsig": 1,
+    "impossible_ci:pct_outside_ci": 1,
+    "statcheck:decision_error": 1,
+    "table_impossible_sum:sex_sum_exceeds_N_or_100pct": 1,
+    "impossible_ci:point_outside_ci": 1
+  }
+}

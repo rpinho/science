@@ -1,0 +1,33 @@
+{
+  "scanned_requested": 2000,
+  "xml_parsed_ok": 1999,
+  "flagged_articles": 12,
+  "total_raw_flags": 65,
+  "elapsed_sec": 141.3,
+  "by_journal": {
+    "Lancet": 26,
+    "Nature": 273,
+    "Cell": 30,
+    "BMJ": 65,
+    "Nat Med": 206,
+    "Cancer Cell": 28,
+    "J Clin Oncol": 245,
+    "Proc Natl Acad Sci U S A": 356,
+    "Lancet Oncol": 10,
+    "JAMA Oncol": 73,
+    "Ann Oncol": 9,
+    "Sci Adv": 418,
+    "Nat Cancer": 75,
+    "Elife": 145,
+    "PLoS Med": 39,
+    "JAMA": 1
+  },
+  "by_check": {
+    "table_impossible_pct:implied_denom_exceeds_N": 55,
+    "impossible_ci:point_outside_ci": 2,
+    "table_impossible_count:count_exceeds_N": 5,
+    "impossible_ci:ci_excludes_1_but_p_nonsig": 1,
+    "table_impossible_sum:sex_sum_exceeds_N_or_100pct": 1,
+    "impossible_ci:ci_includes_1_but_p_sig": 1
+  }
+}

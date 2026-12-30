@@ -1,0 +1,105 @@
+{
+  "checked_utc": "2026-12-30T00:40:59.617100+00:00",
+  "pubpeer_positive_control": {
+    "doi": "10.1016/s0140-6736(20)31180-6",
+    "total_comments": 34
+  },
+  "items": [
+    {
+      "id": "CANCER-01",
+      "pmcid": "PMC11404760",
+      "doi": "10.1200/jco.23.02771",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-02",
+      "pmcid": "PMC13099413",
+      "doi": "10.1038/s41591-026-04277-x",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-03",
+      "pmcid": "PMC11333283",
+      "doi": "10.1038/s41591-024-03050-2",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-04",
+      "pmcid": "PMC11405286",
+      "doi": "10.1038/s41591-024-03195-0",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-05",
+      "pmcid": "PMC12834270",
+      "doi": "10.1200/jco-25-02558",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-06",
+      "pmcid": "PMC13781445",
+      "doi": "10.7554/elife.94480",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-07",
+      "pmcid": "PMC12058371",
+      "doi": "10.1200/jco.24.00405",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-08",
+      "pmcid": "PMC11191044",
+      "doi": "10.1200/jco.23.01386",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-09",
+      "pmcid": "PMC12981536",
+      "doi": "10.1016/j.annonc.2025.09.140",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-10",
+      "pmcid": "PMC13190242",
+      "doi": "10.1038/s41591-026-04304-x",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-11",
+      "pmcid": "PMC12136030",
+      "doi": "10.1126/sciadv.adt5708",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    },
+    {
+      "id": "CANCER-12",
+      "pmcid": "PMC13557492",
+      "doi": "10.1200/jco-25-02508",
+      "pubpeer_comments": 0,
+      "crossref_update_by_count": 0,
+      "crossref_correction_relations": {}
+    }
+  ]
+}

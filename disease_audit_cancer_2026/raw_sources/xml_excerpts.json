@@ -1,0 +1,753 @@
+[
+  {
+    "id": "CANCER-01",
+    "pmcid": "PMC11404760",
+    "doi": "10.1200/JCO.23.02771",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC11404760&retmode=xml",
+    "full_xml_sha256": "cc1777bd8661e68387b2816581638ae1fa1643a7e974805b9acc9b7bc9cc4f03",
+    "full_xml_bytes": 112215,
+    "matched_excerpts": [
+      {
+        "tag": "p",
+        "text": "Between June 2015 and June 2017, 90 patients were included, and 31% met at least one SixtyLightchain MRI (SLiM)-hypercalcemia, renal impairment, anemia, bone disease (CRAB) criterion. After a median follow-up of 70.1 months, 3 months after ASCT, in the intention-to-treat population, 56 (62%) of 90 patients had uMRD, and 4 years later, it was sustained in 29 patients (31%). Five patients progressed to MM, and the 70-month progression rate was 94% (95% CI, 84 to 89). The presence of any SLiM CRAB criteria predicted progression to MM (four of the five patients; hazard ratio, 0.12; 95% CI, 0.14 to 1.13; P = .03). Thirty-six patients showed biochemical progression, and failure to achieve uMRD at the end of treatment predicted it. The 70-month overall survival was 92% (95% CI, 82 to 89). Neutropenia and infections were the most frequent adverse events during treatment, resulting in one treatment-related death. Three second primary malignancies have been reported."
+      },
+      {
+        "tag": "p",
+        "text": "Between June 2015 and June 2017, 90 patients were included, and 31% met at least one SixtyLightchain MRI (SLiM)-hypercalcemia, renal impairment, anemia, bone disease (CRAB) criterion. After a median follow-up of 70.1 months, 3 months after ASCT, in the intention-to-treat population, 56 (62%) of 90 patients had uMRD, and 4 years later, it was sustained in 29 patients (31%). Five patients progressed to MM, and the 70-month progression rate was 94% (95% CI, 84 to 89). The presence of any SLiM CRAB criteria predicted progression to MM (four of the five patients; hazard ratio, 0.12; 95% CI, 0.14 to 1.13; P = .03). Thirty-six patients showed biochemical progression, and failure to achieve uMRD at the end of treatment predicted it. The 70-month overall survival was 92% (95% CI, 82 to 89). Neutropenia and infections were the most frequent adverse events during treatment, resulting in one treatment-related death. Three second primary malignancies have been reported."
+      },
+      {
+        "tag": "p",
+        "text": "Overall, 36 patients had biochemical progression (40%), nine during the treatment period (Table 2) and 27 during the follow-up period once they had finalized the treatment. These biochemical relapses included eight patients (9%) with biochemical progression, 20 patients (22%) with biochemical relapse from complete remission, and eight patients (9%) with ultrasensitive MRD relapse. The 70-month TTBP was 59% (95% CI, 66 to 76; Fig 2A). Eleven (25%) of 43 patients who completed the maintenance and achieved uMRD experienced biochemical progression versus 15 (55%) of 27 patients in whom the MRD was detectable (hazard ratio [HR], 0.29 [95% CI, 0.13 to 0.66]; P = .003; Fig 2B)."
+      },
+      {
+        "tag": "p",
+        "text": "Overall, five patients progressed to MM, two during the treatment phase and three during follow-up. In four patients, the progression was first biochemical. The 70-month TTP was 94% (95% CI, 84 to 89; Fig 3A). As mentioned above, 28 patients presented with any one SLiM biomarker. Although their response rate was not different from that observed in the standard high-risk–SMM population (Appendix Table A2), the presence of any SLiM biomarker predicted progression to MM (HR, 0.10 [95% CI, 0.01 to 0.96]; P = .046; Fig 3B)."
+      }
+    ]
+  },
+  {
+    "id": "CANCER-02",
+    "pmcid": "PMC13099413",
+    "doi": "10.1038/s41591-026-04277-x",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13099413&retmode=xml",
+    "full_xml_sha256": "ca7a65bbc51cbfb052b4fda2f92f8f9218f12cb466ef619e94f11f62ac87ddb5",
+    "full_xml_bytes": 134546,
+    "matched_excerpts": [
+      {
+        "tag": "p",
+        "text": "The positive predictive value (PPV) was similar in both strategies: 13.19% (95% CI 11.50%, 14.90%) in the standard strategy and 13.23% (95% CI 11.63%, 14.83%) in the AI strategy (absolute difference of 0.04% (95% CI 2.3%, 2.4%))."
+      }
+    ]
+  },
+  {
+    "id": "CANCER-03",
+    "pmcid": "PMC11333283",
+    "doi": "10.1038/s41591-024-03050-2",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC11333283&retmode=xml",
+    "full_xml_sha256": "1d4aa932f10000472c91689120973929a63ee68b91be627ea7a7827d33aba0bb",
+    "full_xml_bytes": 137654,
+    "matched_excerpts": [
+      {
+        "tag": "p",
+        "text": "The most common adverse events (AEs) (occurring in ≥10% of patients in either group) are shown in Table 3. Overall, the most common events were neutropenia (61% in IsaRd versus 56% in Isa-VRd), diarrhea (48% in both arms) and infection (39% versus 47%). The thrombocytopenia incidence rate was higher in the Isa-VRd arm compared with the IsaRd arm: 37 (27) and 19 (14) any grades, and 16 (12) and 8 (5) grade 3 and above. There were 164 AEs of grade 2 and above resulting in temporary or permanent discontinuation of bortezomib in the Isa-VRd arm among 79 patients described in Extended Data Table 1. Treatment-emergent AEs leading to death are described in Extended Data Table 2.Table 3Most common AEs of any grade (worst grade by patient) during treatment in the safety populationaEvent, no. of patients (%)IsaRd(N = 135)Isa-VRd(N = 135)Any grade≥Grade 3Any grade≥Grade 3Hematologic AENeutropenia82 (61)61 (45)77 (57)53 (40)Lymphopenia38 (280)33 (24)53 (39)44 (33)Anemia27 (20)7 (5)30 (22)13 (10)Thrombocytopenia19 (14)8 (5)37 (27)16 (12)Nonhematologic AEAny grade≥Grade 2Any grade≥Grade 2Diarrhea65 (48)30 (22)66 (49)39 (29)Constipation41 (30)19 (14)52 (39)30 (22)Nausea21 (16)7 (5)18 (13)6 (4)Infections and infestations Infection of other types48 (36)35 (28)61 (45)48 (36) Infection of the respiratory system64 (47)54 (40)65 (48)47 (35)Covid-1959 (44)31 (23)55 (41)34 (24)Rash16 (12)9 (7)21 (16)12 (9)Erythema——17 (13)6 (4)Asthenia48 (36)18 (14)41 (30)24 (18)Pain37 (27)23 (17)36 (27)18 (14)Muscle spasms28 (21)9 (7)27 (20)7 (5)Peripheral Edema27 (20)10 (7)48 (36)18 (14)Pyrexia17 (13)9 (7)——Weight decreased26 (19)12 (9)21 (16)12 (9)Dyspnea16 (12)9 (7)——Cough——16 (12)5 (4)Insomnia14 (10)6 (5)14 (10)6 (4)Nervous system disorders Peripheral neuropathy38 (28)13 (10)70 (52)37 (27) Other41 (30)17 (13)38 (28)19 (14)Psychiatric disorders32 (24)17 (13)33 (24)22 (16)Eye disorders19 (14)12 (8)20 (15)10 (7)Hepatobiliary disorders19 (14)13 (9)——Renal and urinary disorders18 (13)14 (9)24 (18)16 (12)Cardiac disorders——15 (11)11 (8)Vascular disorders34 (25)23 (17)36 (27)21 (15)Hypokalemia15 (11)11 (8)16 (12)11 (8)Shown are listed AEs of any grade and ≥grade 3 for hematologic AEs, and any grade and ≥grade 2 for nonhematologic AEs that were reported in at least 10% of patients in either treatment group.aThe safety population included all patients who received at least one dose of study treatment."
+      }
+    ]
+  },
+  {
+    "id": "CANCER-04",
+    "pmcid": "PMC11405286",
+    "doi": "10.1038/s41591-024-03195-0",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC11405286&retmode=xml",
+    "full_xml_sha256": "27f5cee51cb5dda9350c5bbd45f95aed27e4d4ae05345acf70e66de8bd9dce5b",
+    "full_xml_bytes": 176525,
+    "matched_excerpts": [
+      {
+        "tag": "p",
+        "text": "Patient characteristics are presented in Table 1. A total of 464 (11%) patients in the discovery cohort, 118 (8%) patients in the validation cohort and 98 (21%) patients in the generalizability cohort developed VTE after plasma draw. Patients with 53 different cancer types were included (Supplementary Table 1). As expected33, NSCLC and pancreatic and hepatobiliary cancers were associated with higher VTE rates, whereas melanoma, breast and colorectal cancers were associated with lower VTE rates (Extended Data Fig. 2).Table 1Patient characteristicsDiscovery n = 4,141Validation n = 1,426Generalizability n = 463Age, years64 (11–82)66 (29–83)67 (47–84)Male1,905 (46%)703 (49%)190 (41%)White3,118 (75%)1,047 (73%)293 (64%)Asian467 (11%)156 (11%)95 (21%)Black288 (7%)92 (6%)19 (4%)Treating center MSK4,141 (100%)1,426 (100%)361 (78%) Sydney0 (0%)0 (0%)102 (22%)Chemotherapy within 30 d1,400 (34%)484 (34%)139 (30%)NSCLC1,408 (34%)456 (32%)463 (100%)Breast cancer523 (13%)112 (8%)0 (0%)Pancreatic cancer408 (10%)231 (16%)0 (0%)Melanoma306 (7%)65 (5%)0 (0%)Prostate cancer222 (5%)101 (7%)0 (0%)Bladder cancer187 (5%)62 (4%)0 (0%)Esophagogastric cancer141 (3%)49 (3%)0 (0%)Hepatobiliary cancer129 (3%)62 (4%)0 (0%)Colorectal cancer116 (3%)60 (4%)0 (0%)Other cancer1,703 (20%)288 (20%)0 (0%)Time since diagnosis (d)301 (1–4,767)115 (0–4,503)20 (−8 to 1,050)+ctDNA2,522 (61%)845 (59%)303 (66%)log10(cfDNA ng ml–1 plasma)0.54 (0.02–1.57)0.48 (−0.1 to 1.53)1.33 (0.94–2.01)Stage at diagnosis I–III2,281 (55%)570 (40%)123 (27%) IV1,718 (41%)353 (25%)340 (73%) Not annotated142 (3%)503 (35%)0 (0%)KS 01,388 (34%)380 (27%)0 (0%) 11,743 (42%)516 (36%)210 (46%) 2803 (19%)389 (27%)104 (23%) 3167 (4%)101 (7%)35 (8%) 438 (1%)31 (2%)11 (2%) 52 (0%)9 (1%)1 (0%)Sites of disease at plasma draw Adrenal335 (8%)94 (7%)60 (13%) Bone1,566 (38%)460 (32%)185 (40%) Brain867 (21%)215 (15%)132 (29%) Liver1,097 (24%)370 (26%)87 (19%) Lung2,030 (49%)661 (46%)– Lymph2,204 (53%)727 (51%)254 (55%) Pleura614 (15%)161 (11%)110 (24%) Other2,382 (58%)829 (58%)168 (37%)KS and sites not annotated0 (0%)0 (0%)102 (22%)Data depicted are number (%), median (range) or median (±95th percentile) for continuous variables. A full list of cancer types is given in Supplementary Table 1."
+      }
+    ]
+  },
+  {
+    "id": "CANCER-05",
+    "pmcid": "PMC12834270",
+    "doi": "10.1200/JCO-25-02558",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC12834270&retmode=xml",
+    "full_xml_sha256": "677cbead4eaee2f5c3960f6d16c8bf02d64a376c66306aaddb7fdcbb047d1128",
+    "full_xml_bytes": 122410,
+    "matched_excerpts": [
+      {
+        "tag": "table-wrap",
+        "label": "TABLE 2.",
+        "caption": "Predictors of Overall Survival by dFLC ≥ 180 mg/L, LS ≥ –9% With European Modified Staging System and AL-ISS",
+        "thead": [
+          [
+            "Characteristic",
+            "Derivation",
+            "Validation (European/NAC)",
+            "Validation (Mayo 2015-2024)"
+          ],
+          [
+            "Univariable",
+            "Multivariable",
+            "Univariable",
+            "Multivariable",
+            "Univariable",
+            "Multivariable"
+          ],
+          [
+            "HR (95% CI)",
+            "P",
+            "HR (95% CI)",
+            "P",
+            "HR (95% CI)",
+            "P",
+            "HR (95% CI)",
+            "P",
+            "HR (95% CI)",
+            "P",
+            "HR (95% CI)",
+            "P"
+          ]
+        ],
+        "rows": [
+          [
+            "IIIa",
+            "4.66 (2.62 to 8.28)",
+            "",
+            "3.96 (2.20 to 7.11)",
+            "",
+            "3.51 (2.30 to 5.35)",
+            "",
+            "2.96 (1.88 to 4.67)",
+            "",
+            "4.09(2.22 to 8.27)",
+            "",
+            "3.23 (1.43 to 8.67)",
+            ""
+          ],
+          [
+            "IIIA",
+            "4.67 (2.63 to 8.31)",
+            "",
+            "4.53 (2.52 to 8.11)",
+            "",
+            "3.51 (2.30 to 3.35)",
+            "",
+            "3.54 (2.32 to 5.40)",
+            "",
+            "4.06(2.20 to 8.21)",
+            "",
+            "4.17 (2.25 to 8.46)",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CANCER-06",
+    "pmcid": "PMC13781445",
+    "doi": "10.7554/eLife.94480",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13781445&retmode=xml",
+    "full_xml_sha256": "5370a1b921bb1de1bcf452c4250c96607e54e13e2ed7cc44a95657e8f2aad0e4",
+    "full_xml_bytes": 244051,
+    "matched_excerpts": [
+      {
+        "tag": "table-wrap",
+        "label": "Table 4.",
+        "caption": "Overall survival and progression-free survival of the Risk score with other preoperative biomarkers and clinicopathological variables.",
+        "thead": [
+          [
+            "Variables",
+            "OS",
+            "PFS"
+          ],
+          [
+            "Univariate analysis",
+            "Multivariate analysis",
+            "Univariate analysis",
+            "Multivariate analysis"
+          ],
+          [
+            "p-Value",
+            "HR (95% CI)",
+            "p-Value",
+            "HR (95% CI)",
+            "p-Value",
+            "HR (95% CI)",
+            "p-Value",
+            "HR (95% CI)"
+          ]
+        ],
+        "rows": [
+          [
+            "CA125≥35",
+            "",
+            "3.158 (2.480–4.020)",
+            "",
+            "1.480 (0.942–1.326)",
+            "",
+            "3.296 (2.634–4.124)",
+            "",
+            "1.754 (1.164–2.642)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CANCER-07",
+    "pmcid": "PMC12058371",
+    "doi": "10.1200/JCO.24.00405",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC12058371&retmode=xml",
+    "full_xml_sha256": "f27b43ee2d4be1ad72cade80fe477905b3d0348d927e4143d36fee8887ce91d0",
+    "full_xml_bytes": 107925,
+    "matched_excerpts": [
+      {
+        "tag": "table-wrap",
+        "label": "TABLE 1.",
+        "caption": "Clinical and Radiologic Features According to Treatment Group",
+        "thead": [
+          [
+            "Variable",
+            "Surgery (n = 893)",
+            "Regrowth (n = 508)",
+            "P"
+          ]
+        ],
+        "rows": [
+          [
+            "Male",
+            "609 (68.1)",
+            "349 (68.3)",
+            ""
+          ],
+          [
+            "Female",
+            "285 (31.9)",
+            "162 (31.7)",
+            ""
+          ]
+        ]
+      },
+      {
+        "tag": "table-wrap",
+        "label": "TABLE 1.",
+        "caption": "Clinical and Radiologic Features According to Treatment Group",
+        "thead": [
+          [
+            "Variable",
+            "Surgery (n = 893)",
+            "Regrowth (n = 508)",
+            "P"
+          ]
+        ],
+        "rows": [
+          [
+            "Male",
+            "609 (68.1)",
+            "349 (68.3)",
+            ""
+          ],
+          [
+            "Female",
+            "285 (31.9)",
+            "162 (31.7)",
+            ""
+          ]
+        ]
+      },
+      {
+        "tag": "table-wrap",
+        "label": "TABLE 1.",
+        "caption": "Clinical and Radiologic Features According to Treatment Group",
+        "thead": [
+          [
+            "Variable",
+            "Surgery (n = 893)",
+            "Regrowth (n = 508)",
+            "P"
+          ]
+        ],
+        "rows": [
+          [
+            "Male",
+            "609 (68.1)",
+            "349 (68.3)",
+            ""
+          ],
+          [
+            "Female",
+            "285 (31.9)",
+            "162 (31.7)",
+            ""
+          ]
+        ]
+      },
+      {
+        "tag": "table-wrap",
+        "label": "TABLE 1.",
+        "caption": "Clinical and Radiologic Features According to Treatment Group",
+        "thead": [
+          [
+            "Variable",
+            "Surgery (n = 893)",
+            "Regrowth (n = 508)",
+            "P"
+          ]
+        ],
+        "rows": [
+          [
+            "Male",
+            "609 (68.1)",
+            "349 (68.3)",
+            ""
+          ],
+          [
+            "Female",
+            "285 (31.9)",
+            "162 (31.7)",
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CANCER-08",
+    "pmcid": "PMC11191044",
+    "doi": "10.1200/JCO.23.01386",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC11191044&retmode=xml",
+    "full_xml_sha256": "8377b6a27a552691765d3ca7ecf2cfd5e960cabeead0c2c5cd193fcd2aeed9b5",
+    "full_xml_bytes": 133582,
+    "matched_excerpts": [
+      {
+        "tag": "table-wrap",
+        "label": "TABLE 1.",
+        "caption": "Characteristics of Female 5-Year Hodgkin Lymphoma Survivors",
+        "thead": [
+          [
+            "Survivor Characteristic",
+            "Total (N = 1,964), No. (%)",
+            "BC Eventa (n = 252), No. (%)"
+          ]
+        ],
+        "rows": [
+          [
+            "1975-1986",
+            "539 (27.4)",
+            "101 (40.1)"
+          ],
+          [
+            "1987-1997",
+            "677 (34.5)",
+            "110 (34.5)"
+          ],
+          [
+            "1998-2008",
+            "748 (38.1)",
+            "41 (16.3)"
+          ],
+          [
+            "Unknown dose",
+            "44 (2.2)",
+            "2 (0.8)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CANCER-09",
+    "pmcid": "PMC12981536",
+    "doi": "10.1016/j.annonc.2025.09.140",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC12981536&retmode=xml",
+    "full_xml_sha256": "7caac7f5a5b6c06d0bc167690c58c64c4a006f20777bea166f1cd862fc396ebe",
+    "full_xml_bytes": 132584,
+    "matched_excerpts": [
+      {
+        "tag": "table-wrap",
+        "label": "Table 1.",
+        "caption": "Patient characteristics in the overall study population and in the four cohorts based on genomic subtypes",
+        "thead": [
+          [
+            "Factors",
+            "Overall",
+            "Genomic subtypes"
+          ],
+          [
+            "n = 2052",
+            "EGFR",
+            "ALK",
+            "Other AGA",
+            "Non-AGA"
+          ],
+          [
+            "n = 1610 (%)",
+            "n = 141 (%)",
+            "n = 137 (%)",
+            "n = 164 (%)"
+          ]
+        ],
+        "rows": [
+          [
+            "Female",
+            "1172 (57.1)",
+            "980 (60.9)",
+            "76 (53.9)",
+            "64 (46.7)",
+            "52 (31.7)"
+          ],
+          [
+            "Male",
+            "880 (42.9)",
+            "630 (30.1)",
+            "65 (46.1)",
+            "73 (53.3)",
+            "112 (68.3)"
+          ],
+          [
+            "Unknown",
+            "2 (0.1)",
+            "2 (0.1)",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Unknown",
+            "184 (9)",
+            "162 (10.1)",
+            "12 (8.5)",
+            "4 (2.9)",
+            "6 (3.7)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CANCER-10",
+    "pmcid": "PMC13190242",
+    "doi": "10.1038/s41591-026-04304-x",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13190242&retmode=xml",
+    "full_xml_sha256": "b9e56a5a58f94620a417ef772a6aeefe07641c583247cbbf32b10af77c205797",
+    "full_xml_bytes": 166985,
+    "matched_excerpts": [
+      {
+        "tag": "p",
+        "text": "We first aimed to develop a dynamic risk monitoring tool using clinical and biological variables that are available in patients with SMM—specifically, those with ≥10% plasma cells on BM biopsy at SMM diagnosis—and serial measurements of monoclonal protein, light chains and other routinely measured parameters. The training cohort included 1,031 patients with SMM (with 231 progressing to MM). The five validation cohorts included a total of 1,313 patients with SMM (with 421 progressing to MM). The median number of timepoints (visits with laboratory measurements) was four in the training cohort (interquartile range (IQR): 2–8), over a median follow-up time of 3.7 years (IQR: 1.8–7.1). In validation cohorts, the median number of timepoints was between one and seven, over a median follow-up time of 1.6−6.4 years. The distribution of disease and demographic characteristics and follow-up data are detailed in Table 1, with the distribution of biomarkers at baseline available in Supplementary Table 1. Unstratified time to progression was similar across cohorts, with 2-year progression rates of 12.1% in the training cohort and 12.0% in validation cohort 1 and broadly similar results in the other cohorts (Extended Data Fig. 1). In the training cohort, unstratified progression rates were 1.3% within 3 months, 3.8% within 6 months and 7.6% within 1 year of baseline (Extended Data Fig. 1). In the large cohorts (training cohort and validation cohorts 1 and 2), unstratified yearly progression rates were approximately 5% per year for the first 5 years and approximately 3% per year afterwards (Extended Data Fig. 1).Table 1Patient demographics of training and validation cohorts of the PANGEA project to integrate dynamic biomarkers into progression risk prediction for patients with SMMTraining (n = 1,031)Validation 1 (n = 485)Validation 2 (n = 447)Validation 3 (n = 240)Validation 4 (n = 67)Validation 5 (n = 74)Age at diagnosis (years) – median (IQR)61.7 (53.3−69.0)63.8 (54.0−72.9)60.0 (52.0−67.0)66.0 (58.0−74.3)67.7 (58.5−76.6)60.5 (50.5−67.0)Clinical laboratory visits – median (IQR)4 (2−8)5 (3−8)5 (2 −10)3 (1−5)7 (4−11)1 (1−3)Follow up (years) – median (IQR)3.7 (1.8−7.1)5.3 (3.0−9.7)3.4 (1.4−6.3)1.6 (0.7−2.7)3.4 (2.3−6.4)6.4 (2.2−10.8)Time between visits (months) – median (IQR)6.0 (3.7−7.6)5.5 (3.4−8.5)3.9 (3.0−6.2)6.0 (4.0−6.7)4.1 (3.4−4.9)13.6 (8.5−25.7)Sex – n (%)Female504 (49%)278 (58%)196 (44%)122 (51%)30 (45%)34 (46%)Male527 (51%)206 (42%)251 (56%)118 (49%)37 (55%)40 (54%)Race – n (%)Asian26 (3%)17 (4%)1 (1%)Black86 (8%)19 (4%)1 (1%)White882 (86%)429 (88%)66 (99%)73 (99%)Not available37 (4%)19 (4%)447 (100%)240 (100%)MM progressor – n (%)No800 (78%)326 (67%)307 (69%)181 (75%)40 (60%)38 (51%)Yes231 (22%)159 (33%)140 (31%)59 (25%)27 (40%)36 (49%)Immunofixation – n (%)Biclonal7 (1%)7 (1%)8 (2%)48 (20%)1 (1%)IgA236 (6%)123 (25%)114 (26%)63 (26%)16 (24%)21 (28%)IgG723 (70%)338 (70%)303 (68%)123 (51%)48 (72%)46 (62%)Light chain only62 (6%)12 (2%)16 (4%)1 (1%)Not available10 (1%)5 (1%)1 (0%)6 (3%)7 (10%)Censored due to – n (%)Death22 (2%)12 (2%)16 (4%)12 (5%)Early intervention233 (23%)5 (1%)16 (4%)"
+      }
+    ]
+  },
+  {
+    "id": "CANCER-11",
+    "pmcid": "PMC12136030",
+    "doi": "10.1126/sciadv.adt5708",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC12136030&retmode=xml",
+    "full_xml_sha256": "eeca01766c7751b0069ff3d727d43c259b07068b7e9a2c31ecfbddb9f872f4db",
+    "full_xml_bytes": 215463,
+    "matched_excerpts": [
+      {
+        "tag": "table-wrap",
+        "label": "Table 1.",
+        "caption": "Demographic, socioeconomic, and oncologic characteristics of the UCSF development cohort, by therapeutic clinical trial enrollment, and the external validation cohort.ISCO, International Standard Classification of Occupations; IQR, interquartile range; UCSF, University of California, San Francisco; WHO, World Health Organization; KPS, Karnofsky Performance Scale.",
+        "thead": [
+          [
+            "",
+            "UCSF trial participants (n = 350)",
+            "UCSF non-trial participants (n = 692)",
+            "P value",
+            "UCSF development cohort (n = 1042)",
+            "External validation cohort (n = 230)",
+            "P value"
+          ]
+        ],
+        "rows": [
+          [
+            "Female",
+            "144 (41.0%)",
+            "301 (43.5%)",
+            "",
+            "445 (42.7%)",
+            "89 (38.7%)",
+            "0.265"
+          ],
+          [
+            "Male",
+            "206 (58.9%)",
+            "391 (56.5%)",
+            "",
+            "597 (57.3%)",
+            "141 (61.3%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "2 (0.6%)",
+            "12 (1.7%)",
+            "",
+            "14 (1.3%)",
+            "5 (2.2%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "4 (1.1%)",
+            "17 (2.5%)",
+            "",
+            "21 (2.0%)",
+            "6 (2.6%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "4 (1.1%)",
+            "19 (2.8%)",
+            "",
+            "23 (2.2%)",
+            "6 (2.6%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "2 (0.6%)",
+            "5 (0.7%)",
+            "",
+            "7 (0.7%)"
+          ],
+          [
+            "Unknown",
+            "2 (0.6%)",
+            "8 (1.2%)",
+            "",
+            "10 (1.0%)"
+          ],
+          [
+            "Unknown",
+            "41 (11.7%)",
+            "79 (11.4%)",
+            "",
+            "120 (11.5%)",
+            "29 (12.6%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "6 (1.7%)",
+            "36 (5.2%)",
+            "",
+            "42 (4.0%)",
+            "15 (6.5%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "210 (60.0%)",
+            "457 (66.0%)",
+            "",
+            "667 (64.0%)"
+          ],
+          [
+            "Unknown",
+            "3 (0.9%)",
+            "3 (0.4%)",
+            "",
+            "6 (0.6%)"
+          ],
+          [
+            "Unknown",
+            "0 (0.0%)",
+            "31 (4.5%)",
+            "",
+            "31 (3.0%)"
+          ]
+        ]
+      },
+      {
+        "tag": "table-wrap",
+        "label": "Table 1.",
+        "caption": "Demographic, socioeconomic, and oncologic characteristics of the UCSF development cohort, by therapeutic clinical trial enrollment, and the external validation cohort.ISCO, International Standard Classification of Occupations; IQR, interquartile range; UCSF, University of California, San Francisco; WHO, World Health Organization; KPS, Karnofsky Performance Scale.",
+        "thead": [
+          [
+            "",
+            "UCSF trial participants (n = 350)",
+            "UCSF non-trial participants (n = 692)",
+            "P value",
+            "UCSF development cohort (n = 1042)",
+            "External validation cohort (n = 230)",
+            "P value"
+          ]
+        ],
+        "rows": [
+          [
+            "Female",
+            "144 (41.0%)",
+            "301 (43.5%)",
+            "",
+            "445 (42.7%)",
+            "89 (38.7%)",
+            "0.265"
+          ],
+          [
+            "Male",
+            "206 (58.9%)",
+            "391 (56.5%)",
+            "",
+            "597 (57.3%)",
+            "141 (61.3%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "2 (0.6%)",
+            "12 (1.7%)",
+            "",
+            "14 (1.3%)",
+            "5 (2.2%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "4 (1.1%)",
+            "17 (2.5%)",
+            "",
+            "21 (2.0%)",
+            "6 (2.6%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "4 (1.1%)",
+            "19 (2.8%)",
+            "",
+            "23 (2.2%)",
+            "6 (2.6%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "2 (0.6%)",
+            "5 (0.7%)",
+            "",
+            "7 (0.7%)"
+          ],
+          [
+            "Unknown",
+            "2 (0.6%)",
+            "8 (1.2%)",
+            "",
+            "10 (1.0%)"
+          ],
+          [
+            "Unknown",
+            "41 (11.7%)",
+            "79 (11.4%)",
+            "",
+            "120 (11.5%)",
+            "29 (12.6%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "6 (1.7%)",
+            "36 (5.2%)",
+            "",
+            "42 (4.0%)",
+            "15 (6.5%)",
+            ""
+          ],
+          [
+            "Unknown",
+            "210 (60.0%)",
+            "457 (66.0%)",
+            "",
+            "667 (64.0%)"
+          ],
+          [
+            "Unknown",
+            "3 (0.9%)",
+            "3 (0.4%)",
+            "",
+            "6 (0.6%)"
+          ],
+          [
+            "Unknown",
+            "0 (0.0%)",
+            "31 (4.5%)",
+            "",
+            "31 (3.0%)"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CANCER-12",
+    "pmcid": "PMC13557492",
+    "doi": "10.1200/JCO-25-02508",
+    "ncbi_efetch_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13557492&retmode=xml",
+    "full_xml_sha256": "8a757bfc7bda707378c5d68547bb73a2a0c70104777ff25854eb53e4c5b86435",
+    "full_xml_bytes": 415867,
+    "matched_excerpts": [
+      {
+        "tag": "table-wrap",
+        "label": "TABLE A2.",
+        "caption": "Baseline Clinical and Demographic Characteristics of Patients by Treatment Group (GEM v mFFX)",
+        "thead": [
+          [
+            "Variable",
+            "GEM (n = 149), No. (%)",
+            "mFFX (n = 168), No. (%)",
+            "P",
+            "ASMD"
+          ]
+        ],
+        "rows": [
+          [
+            "Female",
+            "71 (47.7)",
+            "71 (42.3)",
+            "",
+            ""
+          ],
+          [
+            "Male",
+            "78 (52.3)",
+            "97 (57.7)",
+            "",
+            ""
+          ],
+          [
+            "<70",
+            "122 (81.9)",
+            "142 (84.5)",
+            "",
+            ""
+          ],
+          [
+            "≥70",
+            "27 (18.1)",
+            "40 (15.5)",
+            "",
+            ""
+          ],
+          [
+            "Unknown",
+            "1",
+            "1",
+            "",
+            ""
+          ],
+          [
+            "Unknown",
+            "8",
+            "15",
+            "",
+            ""
+          ]
+        ]
+      }
+    ]
+  }
+]
