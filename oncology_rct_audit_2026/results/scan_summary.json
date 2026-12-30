@@ -1,0 +1,11 @@
+{
+  "total_manifest": 4000,
+  "scanned_fulltext_ok": 3980,
+  "no_fulltext_body": 20,
+  "batch_errors": 0,
+  "ci_outside_hits": 8,
+  "table_2x2_flip_hits": 19,
+  "carlisle_hits": 12,
+  "papers_with_nct": 1970,
+  "elapsed_sec": 122.2
+}

@@ -1,0 +1,878 @@
+{
+  "corpus": {
+    "years_covered": "2016-2026",
+    "wave1_manifest": 4000,
+    "wave1_fulltext_scanned": 3980,
+    "wave2_manifest": 1500,
+    "wave2_fulltext_scanned": 1498,
+    "total_fulltext_scanned": 5478,
+    "nct_eligible_papers_queried_ctgov": 1101,
+    "nct_papers_with_posted_results": 391,
+    "nct_papers_with_posted_primary_pvalue": 253,
+    "scanner_thresholds": {
+      "table_2x2_claimed_sig_min_p_threshold": 0.12,
+      "table_2x2_claimed_null_max_p_threshold": 0.01
+    },
+    "level_3_papers": 2,
+    "level_3_primary_headline_rows_nonsig_all3": 9,
+    "level_3_rows_passing_scanner_012": 5,
+    "level_2_papers_additional": 6,
+    "level_2_discrepancies_excluding_l3_fatigue": 9,
+    "level_2_discrepancies_including_l3_fatigue": 10,
+    "carlisle_flags_cleared": 12,
+    "carlisle_papers_cleared": 11
+  },
+  "level_3_findings": [
+    {
+      "id": "L3-1",
+      "pmcid": "PMC12494628",
+      "pmid": "41042339",
+      "doi": "10.1007/s00423-025-03752-2",
+      "title": "Efficacy of bupivacaine liposome transversus abdominis plane block in enhancing postoperative recovery following laparoscopic colorectal cancer resection",
+      "journal": "Langenbeck's Archives of Surgery",
+      "year": 2025,
+      "corresponding_authors": [
+        {
+          "name": "Yangyang Wang",
+          "email": "15105867907@163.com"
+        }
+      ],
+      "cancer_type": "Colorectal cancer (laparoscopic resection RCT: plain bupivacaine vs liposomal bupivacaine diluted in saline)",
+      "randomized_ns": {
+        "Bup": 30,
+        "Bup+Lip": 30
+      },
+      "analyzed_ns": {
+        "Bup": 28,
+        "Bup+Lip": 27
+      },
+      "moderate_to_severe_pain_total_rows": 10,
+      "moderate_to_severe_pain_nonsig_all3": 7,
+      "primary_rows_nonsig_all3_including_mild_rest6h": 8,
+      "moderate_to_severe_pain_scanner_012": 4,
+      "moderate_to_severe_rows": [
+        {
+          "section": "Resting VAS score (n, %)",
+          "timepoint": "Postoperative 6 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "1(3.6)",
+          "buplip_cell": "0(0.0)",
+          "reported_p": "0.029",
+          "counts": [
+            [
+              1,
+              27
+            ],
+            [
+              0,
+              27
+            ]
+          ],
+          "rate1_pct": 3.57,
+          "rate2_pct": 0.0,
+          "p_fisher": 1.0,
+          "pearson_chi2": 0.982,
+          "p_chi2": 0.32167,
+          "p_yates": 1.0,
+          "or": null,
+          "or_95ci_wald": null,
+          "rr": null,
+          "rr_95ci_wald": null,
+          "all_three_nonsig": true,
+          "passed_scanner_012": true
+        },
+        {
+          "section": "Resting VAS score (n, %)",
+          "timepoint": "Postoperative 12 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "5(17.9)",
+          "buplip_cell": "1(3.7)",
+          "reported_p": "0.012",
+          "counts": [
+            [
+              5,
+              23
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "rate1_pct": 17.86,
+          "rate2_pct": 3.7,
+          "p_fisher": 0.192715,
+          "pearson_chi2": 2.833,
+          "p_chi2": 0.09234,
+          "p_yates": 0.211085,
+          "or": 5.652,
+          "or_95ci_wald": [
+            0.614,
+            51.998
+          ],
+          "rr": 4.821,
+          "rr_95ci_wald": [
+            0.602,
+            38.63
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": false
+        },
+        {
+          "section": "Resting VAS score (n, %)",
+          "timepoint": "Postoperative 24 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "6(21.4)",
+          "buplip_cell": "2(7.4)",
+          "reported_p": "0.014",
+          "counts": [
+            [
+              6,
+              22
+            ],
+            [
+              2,
+              25
+            ]
+          ],
+          "rate1_pct": 21.43,
+          "rate2_pct": 7.41,
+          "p_fisher": 0.251559,
+          "pearson_chi2": 2.174,
+          "p_chi2": 0.140358,
+          "p_yates": 0.274862,
+          "or": 3.409,
+          "or_95ci_wald": [
+            0.623,
+            18.658
+          ],
+          "rr": 2.893,
+          "rr_95ci_wald": [
+            0.639,
+            13.102
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": true
+        },
+        {
+          "section": "Resting VAS score (n, %)",
+          "timepoint": "Postoperative 48 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "7(25.0)",
+          "buplip_cell": "1(3.7)",
+          "reported_p": "0.010",
+          "counts": [
+            [
+              7,
+              21
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "rate1_pct": 25.0,
+          "rate2_pct": 3.7,
+          "p_fisher": 0.051054,
+          "pearson_chi2": 5.015,
+          "p_chi2": 0.025123,
+          "p_yates": 0.063314,
+          "or": 8.667,
+          "or_95ci_wald": [
+            0.987,
+            76.118
+          ],
+          "rr": 6.75,
+          "rr_95ci_wald": [
+            0.889,
+            51.269
+          ],
+          "all_three_nonsig": false,
+          "passed_scanner_012": false
+        },
+        {
+          "section": "Resting VAS score (n, %)",
+          "timepoint": "Postoperative 72 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "5(17.9)",
+          "buplip_cell": "1(3.7)",
+          "reported_p": "0.018",
+          "counts": [
+            [
+              5,
+              23
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "rate1_pct": 17.86,
+          "rate2_pct": 3.7,
+          "p_fisher": 0.192715,
+          "pearson_chi2": 2.833,
+          "p_chi2": 0.09234,
+          "p_yates": 0.211085,
+          "or": 5.652,
+          "or_95ci_wald": [
+            0.614,
+            51.998
+          ],
+          "rr": 4.821,
+          "rr_95ci_wald": [
+            0.602,
+            38.63
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": false
+        },
+        {
+          "section": "Movement VAS score (n, %)",
+          "timepoint": "Postoperative 6 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "4(14.3)",
+          "buplip_cell": "0(0.0)",
+          "reported_p": "0.001",
+          "counts": [
+            [
+              4,
+              24
+            ],
+            [
+              0,
+              27
+            ]
+          ],
+          "rate1_pct": 14.29,
+          "rate2_pct": 0.0,
+          "p_fisher": 0.111492,
+          "pearson_chi2": 4.16,
+          "p_chi2": 0.041398,
+          "p_yates": 0.12846,
+          "or": null,
+          "or_95ci_wald": null,
+          "rr": null,
+          "rr_95ci_wald": null,
+          "all_three_nonsig": false,
+          "passed_scanner_012": false
+        },
+        {
+          "section": "Movement VAS score (n, %)",
+          "timepoint": "Postoperative 12 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "8(28.6)",
+          "buplip_cell": "3(11.1)",
+          "reported_p": "0.020",
+          "counts": [
+            [
+              8,
+              20
+            ],
+            [
+              3,
+              24
+            ]
+          ],
+          "rate1_pct": 28.57,
+          "rate2_pct": 11.11,
+          "p_fisher": 0.177054,
+          "pearson_chi2": 2.619,
+          "p_chi2": 0.105588,
+          "p_yates": 0.200126,
+          "or": 3.2,
+          "or_95ci_wald": [
+            0.748,
+            13.691
+          ],
+          "rr": 2.571,
+          "rr_95ci_wald": [
+            0.761,
+            8.684
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": false
+        },
+        {
+          "section": "Movement VAS score (n, %)",
+          "timepoint": "Postoperative 24 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "9(32.1)",
+          "buplip_cell": "2(7.4)",
+          "reported_p": "0.004",
+          "counts": [
+            [
+              9,
+              19
+            ],
+            [
+              2,
+              25
+            ]
+          ],
+          "rate1_pct": 32.14,
+          "rate2_pct": 7.41,
+          "p_fisher": 0.040291,
+          "pearson_chi2": 5.256,
+          "p_chi2": 0.021868,
+          "p_yates": 0.050524,
+          "or": 5.921,
+          "or_95ci_wald": [
+            1.144,
+            30.653
+          ],
+          "rr": 4.339,
+          "rr_95ci_wald": [
+            1.03,
+            18.28
+          ],
+          "all_three_nonsig": false,
+          "passed_scanner_012": false
+        },
+        {
+          "section": "Movement VAS score (n, %)",
+          "timepoint": "Postoperative 48 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "4(14.3)",
+          "buplip_cell": "1(3.7)",
+          "reported_p": "0.003",
+          "counts": [
+            [
+              4,
+              24
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "rate1_pct": 14.29,
+          "rate2_pct": 3.7,
+          "p_fisher": 0.35163,
+          "pearson_chi2": 1.862,
+          "p_chi2": 0.172344,
+          "p_yates": 0.370471,
+          "or": 4.333,
+          "or_95ci_wald": [
+            0.452,
+            41.547
+          ],
+          "rr": 3.857,
+          "rr_95ci_wald": [
+            0.46,
+            32.348
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": true
+        },
+        {
+          "section": "Movement VAS score (n, %)",
+          "timepoint": "Postoperative 72 h",
+          "row_label": "Moderate to severe pain",
+          "bup_cell": "4(14.3)",
+          "buplip_cell": "1(3.7)",
+          "reported_p": "0.005",
+          "counts": [
+            [
+              4,
+              24
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "rate1_pct": 14.29,
+          "rate2_pct": 3.7,
+          "p_fisher": 0.35163,
+          "pearson_chi2": 1.862,
+          "p_chi2": 0.172344,
+          "p_yates": 0.370471,
+          "or": 4.333,
+          "or_95ci_wald": [
+            0.452,
+            41.547
+          ],
+          "rr": 3.857,
+          "rr_95ci_wald": [
+            0.46,
+            32.348
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": true
+        }
+      ],
+      "other_primary_nonsig_rows": [
+        {
+          "section": "Resting VAS score (n, %)",
+          "timepoint": "Postoperative 6 h",
+          "row_label": "Mild pain",
+          "bup_cell": "5(17.9)",
+          "buplip_cell": "1(3.7)",
+          "reported_p": "0.009",
+          "counts": [
+            [
+              5,
+              23
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "rate1_pct": 17.86,
+          "rate2_pct": 3.7,
+          "p_fisher": 0.192715,
+          "pearson_chi2": 2.833,
+          "p_chi2": 0.09234,
+          "p_yates": 0.211085,
+          "or": 5.652,
+          "or_95ci_wald": [
+            0.614,
+            51.998
+          ],
+          "rr": 4.821,
+          "rr_95ci_wald": [
+            0.602,
+            38.63
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": false,
+          "classification": "LEVEL_3_PRIMARY_CONTEXT"
+        }
+      ],
+      "secondary_level2_safety_rows": [
+        {
+          "section": "Adverse events at 72 h (n, %)",
+          "timepoint": "72 h",
+          "row_label": "Dizziness",
+          "bup_cell": "8(28.6)",
+          "buplip_cell": "3(11.1)",
+          "reported_p": "0.008",
+          "counts": [
+            [
+              8,
+              20
+            ],
+            [
+              3,
+              24
+            ]
+          ],
+          "rate1_pct": 28.57,
+          "rate2_pct": 11.11,
+          "p_fisher": 0.177054,
+          "pearson_chi2": 2.619,
+          "p_chi2": 0.105588,
+          "p_yates": 0.200126,
+          "or": 3.2,
+          "or_95ci_wald": [
+            0.748,
+            13.691
+          ],
+          "rr": 2.571,
+          "rr_95ci_wald": [
+            0.761,
+            8.684
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": false,
+          "classification": "LEVEL_2_SECONDARY_SAFETY"
+        },
+        {
+          "section": "Adverse events at 72 h (n, %)",
+          "timepoint": "72 h",
+          "row_label": "Fatigue",
+          "bup_cell": "6(21.4)",
+          "buplip_cell": "2(7.4)",
+          "reported_p": "0.004",
+          "counts": [
+            [
+              6,
+              22
+            ],
+            [
+              2,
+              25
+            ]
+          ],
+          "rate1_pct": 21.43,
+          "rate2_pct": 7.41,
+          "p_fisher": 0.251559,
+          "pearson_chi2": 2.174,
+          "p_chi2": 0.140358,
+          "p_yates": 0.274862,
+          "or": 3.409,
+          "or_95ci_wald": [
+            0.623,
+            18.658
+          ],
+          "rr": 2.893,
+          "rr_95ci_wald": [
+            0.639,
+            13.102
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": true,
+          "classification": "LEVEL_2_SECONDARY_SAFETY"
+        }
+      ],
+      "any_pain_context": "9 of 10 time points remain statistically significant (Fisher p < 0.05) when mild and moderate-to-severe pain are combined",
+      "integrity": {
+        "retracted": false,
+        "erratum": false,
+        "pubpeer_comments": 0,
+        "checked_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "L3-2",
+      "pmcid": "PMC12644562",
+      "pmid": "41286133",
+      "doi": "10.1038/s41598-025-25728-4",
+      "title": "Efficacy analysis of TACE in combination with anlotinib and sintilimab in the treatment of unresectable hepatocellular carcinoma",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "corresponding_authors": [
+        {
+          "name": "Yue Wu",
+          "email": "wuyue225@163.com"
+        },
+        {
+          "name": "Renya Jiang",
+          "email": "jiangrenya1264@wmu.edu.cn"
+        }
+      ],
+      "cancer_type": "Hepatocellular carcinoma (unresectable, randomized trial: TACE + anlotinib +/- sintilimab)",
+      "analyzed_ns": {
+        "Control": 105,
+        "Study": 105
+      },
+      "table4_rows": [
+        {
+          "row_label": "12-month-survival rate",
+          "control_cell": "74(70.48%)",
+          "study_cell": "79(75.24%)",
+          "printed_chi2": "6.785",
+          "reported_p": "0.013",
+          "counts": [
+            [
+              79,
+              26
+            ],
+            [
+              74,
+              31
+            ]
+          ],
+          "rate1_pct": 75.24,
+          "rate2_pct": 70.48,
+          "p_fisher": 0.535011,
+          "pearson_chi2": 0.602,
+          "p_chi2": 0.437818,
+          "p_yates": 0.534793,
+          "or": 1.273,
+          "or_95ci_wald": [
+            0.692,
+            2.343
+          ],
+          "rr": 1.068,
+          "rr_95ci_wald": [
+            0.905,
+            1.26
+          ],
+          "all_three_nonsig": true,
+          "passed_scanner_012": true
+        },
+        {
+          "row_label": "18-month survival rate",
+          "control_cell": "33(31.43%)",
+          "study_cell": "56(53.33%)",
+          "printed_chi2": "6.721",
+          "reported_p": "0.011",
+          "counts": [
+            [
+              56,
+              49
+            ],
+            [
+              33,
+              72
+            ]
+          ],
+          "rate1_pct": 53.33,
+          "rate2_pct": 31.43,
+          "p_fisher": 0.002045,
+          "pearson_chi2": 10.316,
+          "p_chi2": 0.001319,
+          "p_yates": 0.002125,
+          "or": 2.494,
+          "or_95ci_wald": [
+            1.42,
+            4.378
+          ],
+          "rr": 1.697,
+          "rr_95ci_wald": [
+            1.215,
+            2.371
+          ],
+          "all_three_nonsig": false,
+          "passed_scanner_012": false
+        }
+      ],
+      "contrary_context": "18-month survival (56/105 vs 33/105, Fisher p = 0.0020) and reported OS (HR = 0.48 in Results; 0.63 in Discussion) and PFS (HR = 0.53) hazard ratios still favor the study group; follow-up ranged from 3 to 18 months, so early censoring before month 12 cannot be ruled out without IPD.",
+      "integrity": {
+        "retracted": false,
+        "erratum": false,
+        "pubpeer_comments": 0,
+        "checked_date": "2026-12-29"
+      }
+    }
+  ],
+  "level_2_findings": [
+    {
+      "id": "L2-1",
+      "pmcid": "PMC13185475",
+      "pmid": "41609418",
+      "doi": "10.1002/pros.70125",
+      "title": "Phase II Randomized Study of MK\u20102206 and Bicalutamide in Prostate Cancer Patients With Rising PSA After Primary Therapy (ECOG\u2010ACRIN E2809)",
+      "journal": "The Prostate",
+      "year": 2026,
+      "corresponding_authors": [
+        {
+          "name": "Anna C. Ferrari",
+          "email": "aferrari@montefiore.org"
+        }
+      ],
+      "nct": "NCT01251861",
+      "category": "Registry primary ITT numerical omission (disclosed switch)",
+      "summary": "ClinicalTrials.gov primary ITT endpoint (44-wk undetectable PSA: 9.3% vs 14.8%, 5/54 vs 8/54, one-sided Fisher p = 0.28) omitted numerically; authors disclose attrition-driven switch to evaluable-patient analysis (exploratory primary endpoint EP1 null: 9/49 vs 7/37) and frame favorable subgroup results as exploratory.",
+      "integrity": {
+        "retracted": false,
+        "erratum": false,
+        "pubpeer_comments": 0
+      }
+    },
+    {
+      "id": "L2-2",
+      "pmcid": "PMC12100857",
+      "pmid": "40405290",
+      "doi": "10.1186/s13058-025-02048-z",
+      "title": "Docosahexaenoic acid (DHA) supplementation attenuates changes in the concentration, phenotype, and response of immune peripheral blood cells in breast cancer patients undergoing neoadjuvant therapy. Secondary findings from the DHA-WIN trial",
+      "journal": "Breast Cancer Research : BCR",
+      "year": 2025,
+      "corresponding_authors": [
+        {
+          "name": "Catherine J. Field",
+          "email": "cjfield@ualberta.ca"
+        }
+      ],
+      "category": "Effect estimates outside 95% CIs (3 instances; probable typos)",
+      "summary": "Three ORs fall outside printed 95% CIs: OR=0.32 [0.14, 0.16] in Abstract (Results prints [0.14, 0.76], confirming a 1-digit abstract typo), OR=0.13 [0.32, 0.49], and OR=0.11 [0.02, 0.066].",
+      "integrity": {
+        "retracted": false,
+        "erratum": false,
+        "pubpeer_comments": 0
+      }
+    },
+    {
+      "id": "L2-3",
+      "pmcid": "PMC12847656",
+      "pmid": "41589575",
+      "doi": "10.1177/15347354251409081",
+      "title": "Adjuvant Chemotherapy with Traditional Chinese Herbal Granules Versus Placebo in Resected Non-Small Cell Lung Cancer: Updated Survival Analysis of a Multicenter, Randomized, Double-Blind, Placebo-Controlled Trial",
+      "journal": "Integrative Cancer Therapies",
+      "year": 2026,
+      "corresponding_authors": [
+        {
+          "name": "",
+          "email": "xulq67h@163.com"
+        },
+        {
+          "name": "",
+          "email": "gongyabin@hotmail.com"
+        }
+      ],
+      "nct": "NCT01441752",
+      "category": "Internal count inconsistency (Table 3 vs Table 1)",
+      "summary": "Table 3 reports 154 + 55 = 209 NC chemotherapy patients in a 234-patient subset, exceeding the 204 NC patients in the full trial (Table 1); printed p=0.30 vs 2x2 Fisher p=0.0043 reflects impossible or mislabeled subset counts rather than a verified regimen imbalance.",
+      "integrity": {
+        "retracted": false,
+        "erratum": false,
+        "pubpeer_comments": 0
+      }
+    },
+    {
+      "id": "L2-4",
+      "pmcid": "PMC13461527",
+      "pmid": "42581008",
+      "doi": "10.1002/cnr2.70651",
+      "title": "Association Between Metformin Use and Risk of Lung Cancer in Patients With Type 2 Diabetes: A Systematic Review and Meta\u2010Analysis",
+      "journal": "Cancer Reports",
+      "year": 2026,
+      "corresponding_authors": [
+        {
+          "name": "Mehdi Karimi",
+          "email": "karimi9010@gmail.com"
+        },
+        {
+          "name": "Masoud Mortezazadeh",
+          "email": "masoudmm1990@yahoo.com"
+        }
+      ],
+      "category": "Effect estimate outside 95% CI (probable typo)",
+      "summary": "Lung cancer meta-analysis Results reports HR=0.87 [0.89-0.95]; Abstract prints 0.79 and Table 4 prints 0.80 as the lower bound.",
+      "integrity": {
+        "retracted": false,
+        "erratum": false,
+        "pubpeer_comments": 0
+      }
+    },
+    {
+      "id": "L2-5",
+      "pmcid": "PMC13318708",
+      "pmid": "42388614",
+      "doi": "10.3389/fonc.2026.1858453",
+      "title": "Comparative effectiveness and integrated safety of goserelin sustained-release microspheres versus implants in prostate cancer: a patient-based real-world study and systematic review with meta-analysis",
+      "journal": "Frontiers in Oncology",
+      "year": 2026,
+      "corresponding_authors": [
+        {
+          "name": "Yaodong Ping",
+          "email": ""
+        }
+      ],
+      "category": "Baseline Table 1 p-value mismatches (2 flagged rows; imbalance disclosed in prose)",
+      "summary": "Table 1 prints p=0.1206 for Metastatic 18/44 vs 33/43 (Fisher p=0.0010) and p=0.1674 for Prior therapy None 31/44 vs 17/43 (Fisher p=0.0051); note authors acknowledge the disease-stage imbalance in prose.",
+      "stats_metastatic": {
+        "counts": [
+          [
+            18,
+            26
+          ],
+          [
+            33,
+            10
+          ]
+        ],
+        "rate1_pct": 40.91,
+        "rate2_pct": 76.74,
+        "p_fisher": 0.001011,
+        "pearson_chi2": 11.513,
+        "p_chi2": 0.000691,
+        "p_yates": 0.001496,
+        "or": 0.21,
+        "or_95ci_wald": [
+          0.083,
+          0.531
+        ],
+        "rr": 0.533,
+        "rr_95ci_wald": [
+          0.36,
+          0.788
+        ]
+      },
+      "stats_none": {
+        "counts": [
+          [
+            31,
+            13
+          ],
+          [
+            17,
+            26
+          ]
+        ],
+        "rate1_pct": 70.45,
+        "rate2_pct": 39.53,
+        "p_fisher": 0.00508,
+        "pearson_chi2": 8.406,
+        "p_chi2": 0.003739,
+        "p_yates": 0.00728,
+        "or": 3.647,
+        "or_95ci_wald": [
+          1.497,
+          8.886
+        ],
+        "rr": 1.782,
+        "rr_95ci_wald": [
+          1.175,
+          2.702
+        ]
+      },
+      "integrity": {
+        "retracted": false,
+        "erratum": false,
+        "pubpeer_comments": 0
+      }
+    },
+    {
+      "id": "L2-6",
+      "pmcid": "PMC13494611",
+      "pmid": "42630515",
+      "doi": "10.1016/j.jncc.2026.04.002",
+      "title": "Sorafenib plus hepatic arterial infusion chemotherapy versus sorafenib plus transarterial chemoembolization in advanced hepatocellular carcinoma: a phase III trial and biomarker analyses",
+      "journal": "Journal of the National Cancer Center",
+      "year": 2026,
+      "corresponding_authors": [
+        {
+          "name": "",
+          "email": "shiming@mail.sysu.edu.cn"
+        },
+        {
+          "name": "",
+          "email": "annakan@sysucc.org.cn"
+        },
+        {
+          "name": "",
+          "email": "hemk@sysucc.org.cn"
+        },
+        {
+          "name": "",
+          "email": "shiming@mail.sysu.edu.cn"
+        },
+        {
+          "name": "",
+          "email": "annakan@sysucc.org.cn"
+        },
+        {
+          "name": "",
+          "email": "hemk@sysucc.org.cn"
+        }
+      ],
+      "category": "Prose vs binary any-grade incidence mismatch (table p-value consistent with multi-grade test)",
+      "summary": "Any-grade AST elevation is 133/140 (95.0%) vs 59/60 (98.3%), binary Fisher p=0.4397; however, a 4-grade severity distribution test (none/1-2/3/4) yields p=0.0001, consistent with the printed '<0.001'. Only the prose claim of higher overall incidence is unsupported by the any-grade counts.",
+      "stats_any_grade": {
+        "counts": [
+          [
+            133,
+            7
+          ],
+          [
+            59,
+            1
+          ]
+        ],
+        "rate1_pct": 95.0,
+        "rate2_pct": 98.33,
+        "p_fisher": 0.439659,
+        "pearson_chi2": 1.215,
+        "p_chi2": 0.270289,
+        "p_yates": 0.478521,
+        "or": 0.322,
+        "or_95ci_wald": [
+          0.039,
+          2.677
+        ],
+        "rr": 0.966,
+        "rr_95ci_wald": [
+          0.919,
+          1.016
+        ]
+      },
+      "integrity": {
+        "retracted": false,
+        "erratum": false,
+        "pubpeer_comments": 0
+      }
+    }
+  ]
+}
