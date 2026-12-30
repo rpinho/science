@@ -1,0 +1,387 @@
+{
+  "corpus": {
+    "accounts_loaded": 166,
+    "raw_tweets": 14838,
+    "normalized_kols": 140,
+    "mature_roots": 6529
+  },
+  "tests": {
+    "C01_cold_start_50k_cap": {
+      "follower_bins": [
+        {
+          "bin": "<10k",
+          "n_authors": 6,
+          "median_views_per_follower": 0.7904,
+          "median_of_median_views": 1444.2,
+          "mean_pct_posts_under_200_views": 32.115,
+          "total_posts_under_200": 89,
+          "total_posts": 194,
+          "mean_pct_viral_10x": 8.43,
+          "mean_pct_posts_gt_followers": 44.99
+        },
+        {
+          "bin": "10k-25k",
+          "n_authors": 18,
+          "median_views_per_follower": 0.3646,
+          "median_of_median_views": 6651.8,
+          "mean_pct_posts_under_200_views": 9.069,
+          "total_posts_under_200": 58,
+          "total_posts": 834,
+          "mean_pct_viral_10x": 4.51,
+          "mean_pct_posts_gt_followers": 18.85
+        },
+        {
+          "bin": "25k-50k",
+          "n_authors": 26,
+          "median_views_per_follower": 0.1538,
+          "median_of_median_views": 5439.5,
+          "mean_pct_posts_under_200_views": 3.213,
+          "total_posts_under_200": 26,
+          "total_posts": 1132,
+          "mean_pct_viral_10x": 5.32,
+          "mean_pct_posts_gt_followers": 10.04
+        },
+        {
+          "bin": "50k-100k",
+          "n_authors": 17,
+          "median_views_per_follower": 0.134,
+          "median_of_median_views": 11455.0,
+          "mean_pct_posts_under_200_views": 0.406,
+          "total_posts_under_200": 2,
+          "total_posts": 588,
+          "mean_pct_viral_10x": 3.77,
+          "mean_pct_posts_gt_followers": 8.88
+        },
+        {
+          "bin": "100k-250k",
+          "n_authors": 19,
+          "median_views_per_follower": 0.1241,
+          "median_of_median_views": 25641.5,
+          "mean_pct_posts_under_200_views": 0.077,
+          "total_posts_under_200": 1,
+          "total_posts": 868,
+          "mean_pct_viral_10x": 2.91,
+          "mean_pct_posts_gt_followers": 8.07
+        },
+        {
+          "bin": "250k+",
+          "n_authors": 54,
+          "median_views_per_follower": 0.0389,
+          "median_of_median_views": 35316.5,
+          "mean_pct_posts_under_200_views": 0.213,
+          "total_posts_under_200": 5,
+          "total_posts": 2913,
+          "mean_pct_viral_10x": 1.72,
+          "mean_pct_posts_gt_followers": 4.56
+        }
+      ],
+      "local_rd_25k_50k_vs_50k_100k": {
+        "n_below": 26,
+        "n_above": 17,
+        "median_vpf_below": 0.1538,
+        "median_vpf_above": 0.134,
+        "mw_vpf_p": 0.9209,
+        "median_views_below": 5439.5,
+        "median_views_above": 11455.0,
+        "mw_views_p": 0.0113
+      },
+      "local_rd_35k_50k_vs_50k_80k": {
+        "n_below": 17,
+        "n_above": 9,
+        "median_vpf_below": 0.1693,
+        "median_vpf_above": 0.1566,
+        "mw_vpf_p": 0.9785
+      },
+      "log_log_step_test_50k": {
+        "n_authors": 140,
+        "slope_log_followers": 0.663,
+        "step_above_50k_log10": 0.0334,
+        "step_multiplier": 1.08,
+        "t_stat": 0.231,
+        "p_value": 0.8177
+      }
+    },
+    "C02_C09_engagement_ratios_joint_ols": {
+      "n_posts_likes_ge_5": 5981,
+      "univariate_within_author_r": {
+        "bookmark_per_like": {
+          "r": 0.21,
+          "p": 6.032e-62
+        },
+        "quote_per_like": {
+          "r": 0.1878,
+          "p": 1.91e-49
+        },
+        "reply_per_like": {
+          "r": -0.098,
+          "p": 2.672e-14
+        },
+        "retweet_per_like": {
+          "r": 0.0725,
+          "p": 1.929e-08
+        }
+      },
+      "joint_standardized_ols": {
+        "bookmark_per_like": {
+          "beta_std": 0.1818,
+          "t_stat": 15.1,
+          "p_value": 1.496e-50
+        },
+        "quote_per_like": {
+          "beta_std": 0.1884,
+          "t_stat": 15.24,
+          "p_value": 1.786e-51
+        },
+        "reply_per_like": {
+          "beta_std": -0.1353,
+          "t_stat": -11.12,
+          "p_value": 1.889e-28
+        },
+        "retweet_per_like": {
+          "beta_std": 0.0163,
+          "t_stat": 1.34,
+          "p_value": 0.1798
+        }
+      },
+      "r_squared": 0.0913
+    },
+    "C03a_cinna_10am_2pm_CT": {
+      "n_true": 2098,
+      "n_false": 4431,
+      "n_paired_authors": 138,
+      "n_paired_true": 2098,
+      "n_paired_false": 4366,
+      "diff_z_all": -0.0325,
+      "diff_z_paired": -0.0327,
+      "rel_median_ratio": 0.9882,
+      "perm_p": 0.18391,
+      "split_half_rep": 0.72
+    },
+    "C03b_9am_NY_slot_8_11am_ET": {
+      "n_true": 1304,
+      "n_false": 5225,
+      "n_paired_authors": 125,
+      "n_paired_true": 1304,
+      "n_paired_false": 4794,
+      "diff_z_all": 0.0436,
+      "diff_z_paired": 0.0444,
+      "rel_median_ratio": 1.0058,
+      "perm_p": 0.13343,
+      "split_half_rep": 0.77
+    },
+    "C03c_cinna_own_timeline": {
+      "n_roots": 44,
+      "n_in_10_14_CT": 13,
+      "n_outside": 31,
+      "median_views_in": 21183.0,
+      "median_views_out": 6183.0,
+      "mean_z_diff": 1.0215,
+      "mw_p": 0.0038,
+      "pct_posts_gt_followers": 11.4,
+      "total_views_from_gt_followers_posts_pct": 35.4
+    },
+    "C04a_link_in_post1_vs_no_link": {
+      "n_true": 2651,
+      "n_false": 3878,
+      "n_paired_authors": 107,
+      "n_paired_true": 2091,
+      "n_paired_false": 3017,
+      "diff_z_all": -0.0666,
+      "diff_z_paired": -0.085,
+      "rel_median_ratio": 0.9789,
+      "perm_p": 0.0005,
+      "split_half_rep": 0.955
+    },
+    "C04b_link_in_reply1_vs_link_in_post1": {
+      "n_true": 303,
+      "n_false": 2646,
+      "n_paired_authors": 67,
+      "n_paired_true": 272,
+      "n_paired_false": 912,
+      "diff_z_all": 0.1435,
+      "diff_z_paired": 0.2016,
+      "rel_median_ratio": 1.0426,
+      "perm_p": 0.002,
+      "split_half_rep": 0.97
+    },
+    "C05a_builder_hook_all": {
+      "n_true": 67,
+      "n_false": 6462,
+      "n_paired_authors": 39,
+      "n_paired_true": 67,
+      "n_paired_false": 1858,
+      "diff_z_all": 0.4006,
+      "diff_z_paired": 0.4108,
+      "rel_median_ratio": 1.3323,
+      "perm_p": 0.0005,
+      "split_half_rep": 0.99
+    },
+    "C05b_builder_hook_with_link": {
+      "n_true": 18,
+      "n_false": 6511,
+      "n_paired_authors": 13,
+      "n_paired_true": 18,
+      "n_paired_false": 637,
+      "diff_z_all": 0.1617,
+      "diff_z_paired": 0.1658,
+      "rel_median_ratio": 0.9265,
+      "perm_p": 0.46577,
+      "split_half_rep": 0.43
+    },
+    "C06_post_viral_cooldown_next3": {
+      "n_true": 510,
+      "n_false": 6019,
+      "n_paired_authors": 77,
+      "n_paired_true": 510,
+      "n_paired_false": 3277,
+      "diff_z_all": 0.0522,
+      "diff_z_paired": 0.0556,
+      "rel_median_ratio": 1.1032,
+      "perm_p": 0.21589,
+      "split_half_rep": 0.685
+    },
+    "C06b_post_viral_cooldown_next1": {
+      "n_true": 188,
+      "n_false": 6341,
+      "n_paired_authors": 77,
+      "n_paired_true": 188,
+      "n_paired_false": 3599,
+      "diff_z_all": 0.1238,
+      "diff_z_paired": 0.1265,
+      "rel_median_ratio": 1.1372,
+      "perm_p": 0.08546,
+      "split_half_rep": 0.885
+    },
+    "C10_native_video": {
+      "n_true": 778,
+      "n_false": 5751,
+      "n_paired_authors": 82,
+      "n_paired_true": 778,
+      "n_paired_false": 3154,
+      "diff_z_all": 0.2416,
+      "diff_z_paired": 0.2653,
+      "rel_median_ratio": 1.1166,
+      "perm_p": 0.0005,
+      "split_half_rep": 1.0
+    },
+    "C11_oon_reach_dominance": {
+      "n_posts": 6529,
+      "total_views": 981758651,
+      "pct_posts_exceeding_followers": 7.14,
+      "pct_total_views_from_posts_exceeding_followers": 49.31
+    },
+    "C12_age_gt_48h_vs_6_48h": {
+      "n_true": 6068,
+      "n_false": 461,
+      "n_paired_authors": 61,
+      "n_paired_true": 2530,
+      "n_paired_false": 384,
+      "diff_z_all": 0.142,
+      "diff_z_paired": 0.1825,
+      "rel_median_ratio": 1.0505,
+      "perm_p": 0.0005,
+      "split_half_rep": 1.0
+    },
+    "C14a_long_form_gt280": {
+      "n_true": 1578,
+      "n_false": 4951,
+      "n_paired_authors": 119,
+      "n_paired_true": 1558,
+      "n_paired_false": 3645,
+      "diff_z_all": 0.1372,
+      "diff_z_paired": 0.1504,
+      "rel_median_ratio": 1.0812,
+      "perm_p": 0.0005,
+      "split_half_rep": 1.0
+    },
+    "C14b_self_reply_thread": {
+      "n_true": 1546,
+      "n_false": 4983,
+      "n_paired_authors": 124,
+      "n_paired_true": 1515,
+      "n_paired_false": 3853,
+      "diff_z_all": 0.4161,
+      "diff_z_paired": 0.4515,
+      "rel_median_ratio": 1.3173,
+      "perm_p": 0.0005,
+      "split_half_rep": 1.0
+    },
+    "C14c_hashtags": {
+      "n_true": 619,
+      "n_false": 5910,
+      "n_paired_authors": 45,
+      "n_paired_true": 619,
+      "n_paired_false": 1880,
+      "diff_z_all": -0.0564,
+      "diff_z_paired": -0.0679,
+      "rel_median_ratio": 0.9794,
+      "perm_p": 0.07546,
+      "split_half_rep": 0.63
+    },
+    "C15_edited_tweets": {
+      "n_true": 139,
+      "n_false": 6390,
+      "n_paired_authors": 53,
+      "n_paired_true": 139,
+      "n_paired_false": 2353,
+      "diff_z_all": 0.0404,
+      "diff_z_paired": 0.0419,
+      "rel_median_ratio": 1.0,
+      "perm_p": 0.61869,
+      "split_half_rep": 0.285
+    },
+    "C15b_spacing_lt3h": {
+      "n_true": 2171,
+      "n_false": 4218,
+      "n_paired_authors": 129,
+      "n_paired_true": 2159,
+      "n_paired_false": 3979,
+      "diff_z_all": -0.1022,
+      "diff_z_paired": -0.1036,
+      "rel_median_ratio": 0.973,
+      "perm_p": 0.0005,
+      "split_half_rep": 1.0
+    },
+    "PLACEBO_odd_tweet_id": {
+      "n_true": 3231,
+      "n_false": 3298,
+      "n_paired_authors": 140,
+      "n_paired_true": 3231,
+      "n_paired_false": 3298,
+      "diff_z_all": 0.0175,
+      "diff_z_paired": 0.0175,
+      "rel_median_ratio": 1.0077,
+      "perm_p": 0.48076,
+      "split_half_rep": 0.575
+    },
+    "PLACEBO_even_second": {
+      "n_true": 2995,
+      "n_false": 3534,
+      "n_paired_authors": 140,
+      "n_paired_true": 2995,
+      "n_paired_false": 3534,
+      "diff_z_all": 0.041,
+      "diff_z_paired": 0.041,
+      "rel_median_ratio": 1.0103,
+      "perm_p": 0.10195,
+      "split_half_rep": 0.9
+    },
+    "PLACEBO_random_50k_step": {
+      "step_log10": -0.0069,
+      "t_stat": -0.071,
+      "p_value": 0.9437
+    }
+  },
+  "wave4_ref": {
+    "source": "../wave4_reply_sweet_spot/summary.json",
+    "keys": [
+      "generated_utc",
+      "cohort",
+      "tests",
+      "placebos",
+      "ols_models",
+      "grids",
+      "rpinho_sci"
+    ]
+  }
+}
