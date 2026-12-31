@@ -2,7 +2,7 @@
 
 # science: Open-Science Audit Scorecard, Live Ledger & Replication Hub
 
-**Start Here:** [**Full Scorecard & Human-Readable Ledger (`LEDGER.md`)**](LEDGER.md) | [**Machine-Readable JSON Database (`audit_ledger.json`)**](audit_ledger.json) | [**Full 262-Paper Detail Table (`AUDIT_LEDGER.md`)**](AUDIT_LEDGER.md)  
+**Start Here:** [**Full Scorecard & Human-Readable Ledger (`LEDGER.md`)**](LEDGER.md) | [**Machine-Readable JSON Database (`audit_ledger.json`)**](audit_ledger.json) | [**Full 265-Paper Detail Table (`AUDIT_LEDGER.md`)**](AUDIT_LEDGER.md)  
 **For AI Agents:** [`AGENTS.md`](AGENTS.md) | [`CLAUDE.md`](CLAUDE.md) | **18 MIT-Licensed `$0` Detectors:** [`rpinho/rstack/skills/literature-audit-factory`](https://github.com/rpinho/rstack/tree/main/skills/literature-audit-factory)
 
 > **Pro-Science Base Rate:** Across `115,369+` full-text articles, clinical-trial XMLs, and supplementary workbooks screened (plus `~1,000,000` PubMed Central records in our text-reuse screen), **over 99% of scanned papers pass every deterministic check cleanly**. Science works. When automated checks catch a real math, spreadsheet, or code bug, two independent AI labs (`Claude Opus 5.6` and `GPT-6.3 Astra`) verify it blind against primary sources before we email authors privately. Authors overwhelmingly welcome concrete bug reports and move quickly to fix the record. Every entry measures mathematical and code reproducibility, never author intent.
@@ -14,13 +14,13 @@
 | **Total Full-Text Papers & Workbooks Screened** | **`115,369+`** (`68,206` unified `v2` resweep + `47,163` active-wave files; plus `~1,000,000` PMC text-reuse screen) |
 | **Published Audit Studies & Zenodo DOIs** | **`34` studies** / **`33` unique Zenodo DOIs** (`27` in `rpinho/science` + `7` companion hubs) |
 | **Historical `@rpinho_sci` X Launch Threads** | **`25` root threads** (Dec 9 - Dec 31, 2026) |
-| **Active-Wave Dual-Refereed `Major` / `Fatal` Findings** | **`262`** (`61` Fatal / `201` Major) |
-| **Author-Confirmed Corrections (Written Confirmation)** | **`19` confirmed** (`+ 22` active author investigations; zero author emails published) |
+| **Peer-Reviewed Dual-Refereed `Major` / `Fatal` Findings** | **`265`** (`61` Fatal / `204` Major) |
+| **Author-Confirmed Papers (All-Time Written Confirmation)** | **`42` confirmed** (`27` peer-reviewed journals + `15` arXiv preprints; `17` Historical Pre-Dec 29 + `25` Dec 29-31 Wave; `+ 45` investigating, `2` explained benign, `3` disputed; zero author emails published) |
 | **Pro-Science Base Rate & Verification Standard** | **>99% clean** | Dual cross-lab blind refereeing + **ERROR (`error.reviews`)** taxonomy |
 
 ### Recent Author-Confirmed Highlights (Plain-English Claim -> Reality)
 
-All **19 author-confirmed papers** (with DOIs and plain-English Claim -> Reality summaries) are listed in [**Table 2 of `LEDGER.md`**](LEDGER.md#table-2-confirmed-author-corrections-19-papers-plain-english-claim---reality) and structured in [`audit_ledger.json`](audit_ledger.json). Representative examples:
+All **42 all-time author-confirmed papers** (`27` peer-reviewed journal papers + `15` arXiv preprints, broken down into `17` Historical Pre-Dec 29 + `25` Dec 29-31 Wave) are listed in [**Table 2 of `LEDGER.md`**](LEDGER.md#table-2-all-time-confirmed-author-corrections-42-papers-27-peer-reviewed-journals--15-arxiv-preprints) and structured in [`audit_ledger.json`](audit_ledger.json). Representative examples:
 
 - ***BMC Medicine* (2025, `10.1186/s12916-025-03969-4`):** Claimed gut-bacteria patterns in smokers predicted obesity and fatty liver across 220 siblings (`4` headline links at `p < 0.001`). **Reality:** Impossible error bars in Table 1; when the authors reran the model properly, `3` of `4` headline links vanished into noise. Formal correction being submitted.
 - ***Nature* (2026, `10.1038/s41586-026-10366-1`):** Reported separate 21-row statistical comparison tables across two panels. **Reality:** `19/21` ten-decimal p-values were duplicated with two transcription errors that flipped significance. Authors confirmed and are contacting *Nature* for a correction.
@@ -65,7 +65,7 @@ All **18 deterministic `$0` detector families** run offline on pure Python 3.10+
 | [`homelessness_interventions_audit_2026`](homelessness_interventions_audit_2026/README.md) | `408` US CoCs (2007-2025 HUD PIT/HIC) + `5` flagship RCTs (`6,037` randomized units) | Non-partisan 3-Model Court `ACCEPT` econometric and primary-RCT effectiveness synthesis | [`10.5281/zenodo.25722760`](https://doi.org/10.5281/zenodo.25722760) |
 | [`x_algorithm_empirical_audit_2026`](x_algorithm_empirical_audit_2026/README.md) | Open-source ranking code audit + within-author fixed-effects study of `14,838` timeline posts (`6,484` mature roots, `140` creators) | Quantifies signal vs noise across self-reply threads, native video, `<3h` spacing dip, paired visual replies (`1.59x`), and viral folklore | [`10.5281/zenodo.25761595`](https://doi.org/10.5281/zenodo.25761595) |
 
-*See [`LEDGER.md`](LEDGER.md), [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md), and [`audit_ledger.json`](audit_ledger.json) for the full 34-study / 33-DOI Zenodo archive index, all 25 historical X launch threads, all 19 author-confirmed Claim -> Reality corrections, and the 262-paper active-wave dual-refereed `Major`/`Fatal` ledger with live `author_status` tracking.*
+*See [`LEDGER.md`](LEDGER.md), [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md), and [`audit_ledger.json`](audit_ledger.json) for the full 34-study / 33-DOI Zenodo archive index, all 25 historical X launch threads, all 42 all-time author-confirmed Claim -> Reality corrections (27 peer-reviewed journals + 15 arXiv preprints), and the 265-paper peer-reviewed dual-refereed `Major`/`Fatal` ledger with live `author_status` tracking.*
 
 ## The Conclusion-Impact Pyramid
 

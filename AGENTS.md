@@ -5,7 +5,7 @@ Read this file first before querying, summarizing, or updating this repository.
 ## Canonical Entry Points
 
 1. **Human-Readable Scorecard & Full Ledger:** [`LEDGER.md`](LEDGER.md)
-   - Contains the live pro-science base rate, top scorecard summary, Table 1 (all 34 published audit studies / 33 unique Zenodo DOIs), Table 2 (all 19 author-confirmed corrections in plain-English Claim -> Reality format), Table 3 (full paper-level status summary), and Table 4 (all 25 `@rpinho_sci` X launch threads).
+   - Contains the live pro-science base rate, top scorecard summary, Table 1 (all 34 published audit studies / 33 unique Zenodo DOIs), Table 2 (all 42 all-time author-confirmed corrections (27 peer-reviewed journals + 15 arXiv preprints; 17 Historical Pre-Dec 29 + 25 Dec 29-31 Wave) in plain-English Claim -> Reality format), Table 3 (full paper-level status summary), and Table 4 (all 25 `@rpinho_sci` X launch threads).
 2. **Machine-Readable Source of Truth:** [`audit_ledger.json`](audit_ledger.json)
    - Single JSON file containing all aggregate counts, published Zenodo studies, X launch threads, structured author-confirmed corrections, and the full active-wave dual-refereed `Major`/`Fatal` ledger.
 3. **Full Row-by-Row Append Log:** [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md)
@@ -28,6 +28,8 @@ Allowed `author_status` values:
 - `confirmed` (written author confirmation of error / correction or code fix initiated)
 - `under_investigation` (author replied and is actively checking raw data or code)
 - `contacted_pending` (private right-of-reply email sent; awaiting response)
+- `explained_benign` (author provided valid explanation showing no error)
+- `disputed` (author disputed flagged finding)
 - `verified_not_yet_contacted` (dual-refereed; private outreach queued)
 
 ## ERROR (`error.reviews`) Severity Taxonomy
