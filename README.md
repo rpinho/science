@@ -1,24 +1,62 @@
 ![rpinho/science: Open-Science Replication, Clinical Trial & Literature Audits](assets/social_preview.png)
 
-# science: Open-Science Meta-Research, Clinical Trial & Literature Audits
+# science: Open-Science Literature Audit Hub, Live Tally & Ledger
 
-Open-science meta-research hub housing the Conclusion-Impact Pyramid, clinical-trial and journal source-data forensics, replication audits, and empirical platform audits with blind cross-model referee reports.
+Open-science meta-research hub housing the **Live Literature Audit Ledger** ([`AUDIT_LEDGER.md`](AUDIT_LEDGER.md) | [`audit_ledger.json`](audit_ledger.json)), the Conclusion-Impact Pyramid (`v1`-`v8`), clinical-trial and journal source-data forensics, replication audits, and empirical platform audits with independent dual cross-lab blind referee reports.
+
+## Open-Science Literature Audit Live Tally
+
+**Full Ledger & Machine-Readable Database:** [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md) | [`audit_ledger.json`](audit_ledger.json)  
+**MIT-Licensed Open-Source Detector Suite (18 Deterministic `$0` Detector Families):** [`rpinho/rstack/skills/literature-audit-factory`](https://github.com/rpinho/rstack/tree/main/skills/literature-audit-factory)
+
+| Live Pipeline Metric | Count / Standard |
+|---|---:|
+| Published / Zenodo-archived studies in `rpinho/science` | **27** |
+| Unique archived PMC OA articles screened in unified `v2` resweep | **68,206** |
+| Additional raw XML & supplement files screened across `70` active waves | **47,163** |
+| Published clinical-trial & disease-audit verified error papers (Zenodo-archived) | **165** |
+| Active-wave dual-refereed `>= Major` findings in [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md) | **260** (`61` Fatal / `199` Major) |
+| Author status: `confirmed_correction_in_progress` / `under_investigation` / `contacted_pending` | **5** / **23** / **213** |
+| Deterministic `$0` detector families (pure Python 3.10+ stdlib, MIT) | **18** |
+| Verification & taxonomy standard | **Dual cross-lab blind refereeing** (`Opus 5.6` + `GPT-6.3 Astra`) + **ERROR (`error.reviews`)** |
+
+*Every entry measures mathematical and code reproducibility against primary sources (PMC JATS XML, supplementary workbooks, ClinicalTrials.gov v2, or deposited code), never author intent. Authors of dual-refereed `Major` and `Fatal` findings receive polite, open-ended private right-of-reply emails (no deadlines or countdowns) and `author_status` is updated as responses arrive.*
+
+### MIT-Licensed Open-Source Detectors (`rpinho/rstack`)
+
+All **18 deterministic `$0` detector families** run offline on pure Python 3.10+ standard library (zero external dependencies) in [`rpinho/rstack/tree/main/skills/literature-audit-factory`](https://github.com/rpinho/rstack/tree/main/skills/literature-audit-factory):
+
+- **XML & Clinical-Trial Arithmetic (`screen_paper.py`):** impossible CIs, Statcheck p-value recomputation, table %/sum arithmetic, 2x2 Fisher/chi2 flips, mean/SD t-test flips, 3+ arm ANOVA flips, duplicated columns/rows, GRIM, and exploratory Carlisle baseline checks.
+- **Supplementary Spreadsheet Forensics (`screen_supplements.py`):** within/cross-sheet digit-swap blocks, exact duplicate blocks, constant additive-offset copies, order-independent shuffled/transposed blocks, and IEEE-754 `float32` / ADC quantization diagnostics.
+- **PRNG Seed Fingerprinting (`prng_fingerprint.py`):** affine-invariant rank-permutation PRNG seed detection (`random.Random`, NumPy MT19937, NumPy PCG64; `R^2 > 0.999999`).
+- **OOXML `.xlsx` Forensics (`ooxml_forensics.py`):** live volatile `RAND`/`RANDBETWEEN`/`NORM.INV` formulas, hidden/`veryHidden` numeric scratch sheets, isolated style fractures, and `calcChain.xml` edit-order anomalies.
+- **Registry, CONSORT, Spin & Paper-Mill (`screen_design.py`, `screen_papermill.py`):** ClinicalTrials.gov v2 outcome switching (`--ctgov`), subgroup spin, CONSORT attrition imbalance, unadjusted multiplicity, tortured phrases, and consortium-guarded citation cliques.
+- **ORCID Portfolio & Calibration (`fetch_author_portfolio.py`, `eval_recall_precision.py`):** ORCID-disambiguated OpenAlex/EPMC fetcher and built-in `--self-test` precision-recall harness.
 
 ## Clinical-Trial & Open-Science Audit Index (Dec 2026)
 
-**Audit Engine:** [Open-Science Audit Factory (`rpinho/rstack`)](https://github.com/rpinho/rstack/blob/main/docs/open-science-audit-factory.md) (deterministic PMC JATS XML screening, synthetic mutation calibration, dual cross-lab blind refereeing, 2-day Level-3 author right-of-reply, Zenodo DOI archiving, and community registry workers).
-
 | Study / Module | Scope | Key Output | Zenodo DOI |
 |---|---|---|---|
-| [`rct_audit_calibration_2026`](rct_audit_calibration_2026/README.md) | `N = 100` synthetic XML mutation injection-recovery (`50` mutated + `50` untouched controls) and `N = 50` blind unflagged archive audit | Unified `v1` (`60.0%` recall, `100.0%` precision) vs `v2` (`92.0%` recall, `97.9%` precision); `0/50` (`0.0%`) Level-3 FOP across both labs; 6-case Python verification pack | [`10.5281/zenodo.25792394`](https://doi.org/10.5281/zenodo.25792394) |
-| [`rct_v2_retroactive_resweep_2026`](rct_v2_retroactive_resweep_2026/README.md) | Retroactive `v2` deterministic scanner resweep across `68,206` unique archived PMC Open Access articles from 15 prior corpora | `2,885` `v2`-delta flagged articles (`2,166` previously `v1`-clean); `0` unanimous new Level-3 reversals and `11` verified new Level-2 discrepancies | [`10.5281/zenodo.25793266`](https://doi.org/10.5281/zenodo.25793266) |
-| [`disease_audit_cancer_2026`](disease_audit_cancer_2026/REPORT.md) | `3,903` full-text 2024-2026 PMC OA oncology articles across 16 journals | `12` verified error papers (`0` false positives, `0` PubPeer/Crossref prior notices; Level 3 = `0`, Level 2 = `1`, Level 1 = `11`) | [`10.5281/zenodo.25773994`](https://doi.org/10.5281/zenodo.25773994) |
-| [`disease_audit_metabolic_2026`](disease_audit_metabolic_2026/README.md) | `3,463` full-text 2024-2026 PMC OA diabetes, obesity, and GLP-1 articles | `21` verified errors across `20` unique DOIs (`16` primary, `5` secondary; `21/21` unanimous cross-lab ACCEPT) | [`10.5281/zenodo.25773922`](https://doi.org/10.5281/zenodo.25773922) |
-| [`disease_audit_brain_2026`](disease_audit_brain_2026/README.md) | `3,362` full-text 2024-2026 PMC OA Alzheimer's, dementia, Parkinson's, depression, and anxiety articles | `13` verified 2026 error papers (`0` Crossref corrections/retractions; `12/13` with `0` PubPeer comments) | [`10.5281/zenodo.25773998`](https://doi.org/10.5281/zenodo.25773998) |
-| [`disease_audit_cardio_2026`](disease_audit_cardio_2026/README.md) | `3,246` full-text 2024-2026 PMC OA cardiovascular and stroke articles (`196,373` paragraphs, `9,520` tables) | `19` unconditional error papers (`0.585%`, `20` instances; `0` PubPeer/Crossref prior notices) | [`10.5281/zenodo.25774036`](https://doi.org/10.5281/zenodo.25774036) |
-| [`x_algorithm_empirical_audit_2026`](x_algorithm_empirical_audit_2026/README.md) | Open-source ranking code audit + within-author fixed-effects study of `14,838` timeline posts (`6,484` mature roots, `140` creators), including [`wave5_viral_folklore/`](x_algorithm_empirical_audit_2026/wave5_viral_folklore/) | Quantifies signal vs noise across self-reply threads, native video, `<3h` spacing dip, paired visual replies (`1.59x`), and viral creator folklore | [`10.5281/zenodo.25761595`](https://doi.org/10.5281/zenodo.25761595) |
+| [`rct_v2_retroactive_resweep_2026`](rct_v2_retroactive_resweep_2026/README.md) | Retroactive `v2` deterministic scanner resweep across `68,206` unique archived PMC Open Access articles from 15 prior corpora | `2,885` `v2`-delta flagged articles (`2,166` previously `v1`-clean); `0` unanimous new Fatal reversals and `11` verified new Major discrepancies | [`10.5281/zenodo.25793266`](https://doi.org/10.5281/zenodo.25793266) |
+| [`rct_audit_calibration_2026`](rct_audit_calibration_2026/README.md) | `N = 100` synthetic XML mutation injection-recovery (`50` mutated + `50` untouched controls) and `N = 50` blind unflagged archive audit | Unified `v1` (`60.0%` recall, `100.0%` precision) vs `v2` (`92.0%` recall, `97.9%` precision); `0/50` (`0.0%`) Fatal FOP across both labs | [`10.5281/zenodo.25792394`](https://doi.org/10.5281/zenodo.25792394) |
+| [`journal_forensics_2026`](journal_forensics_2026/README.md) | `10,581` full-text 2024-2026 PMC OA articles across 5 flagship journals (`11,405` NHST statistics recalculated) | `24` court-verified error papers (`5` irreconcilable significance reversals, `16` impossible stat typos, `3` impossible % tables; `0/24` PubPeer/Crossref) | [`10.5281/zenodo.25730882`](https://doi.org/10.5281/zenodo.25730882) |
+| [`oncology_rct_audit_2026`](oncology_rct_audit_2026/README.md) | `5,478` PMC OA oncology clinical trials & meta-analyses (2016-2026) | `8` verified error papers (`2` Fatal row-level significance-reversing, `6` Major; `0` prior Crossref/PubPeer) | [`10.5281/zenodo.25775399`](https://doi.org/10.5281/zenodo.25775399) |
+| [`pediatrics_fertility_rct_audit_2026`](pediatrics_fertility_rct_audit_2026/README.md) | `5,351` PMC OA pediatrics, fertility & obstetrics papers (`14,949` tables + `600` CT.gov pairs) | `10` verified error papers (`3` Fatal primary/abstract, `7` Major) | [`10.5281/zenodo.25776407`](https://doi.org/10.5281/zenodo.25776407) |
+| [`longevity_nutrition_rct_audit_2026`](longevity_nutrition_rct_audit_2026/README.md) | `4,650` PMC OA longevity, supplements, nutrition & exercise articles + `3,006` CT.gov v2 records | `10` verified error papers (`1` Fatal primary outcome component, `9` Major) | [`10.5281/zenodo.25776271`](https://doi.org/10.5281/zenodo.25776271) |
+| [`cardio_autoimmune_rct_audit_2026`](cardio_autoimmune_rct_audit_2026/README.md) | `4,496` PMC OA cardiology, stroke, autoimmune & pain trials + `750` CT.gov v2 records | `3` dual-refereed verified error papers (`1` Fatal, `2` Major; `0` prior Crossref/PubPeer) | [`10.5281/zenodo.25775622`](https://doi.org/10.5281/zenodo.25775622) |
+| [`glp1_metabolic_rct_audit_2026`](glp1_metabolic_rct_audit_2026/README.md) | `4,450` PMC OA GLP-1, diabetes, obesity & fasting trials + `2,681` CT.gov v2 records | `5` verified error papers (`2` Fatal unanimous ACCEPT, `3` Major) | [`10.5281/zenodo.25775016`](https://doi.org/10.5281/zenodo.25775016) |
+| [`ortho_derm_eye_rct_audit_2026`](ortho_derm_eye_rct_audit_2026/README.md) | `4,314` PMC OA orthopedics, dermatology & ophthalmology papers (`10,355` records screened) | `8` verified error papers (`2` Fatal primary-outcome table contradictions, `6` Major) | [`10.5281/zenodo.25776256`](https://doi.org/10.5281/zenodo.25776256) |
+| [`brain_psych_rct_audit_2026`](brain_psych_rct_audit_2026/README.md) | `4,250` PMC OA brain, neurology, psychiatry & sleep clinical articles | `6` verified primary table & statistical reporting error papers | [`10.5281/zenodo.25775524`](https://doi.org/10.5281/zenodo.25775524) |
+| [`respiratory_sepsis_rct_audit_2026`](respiratory_sepsis_rct_audit_2026/README.md) | `4,226` PMC OA respiratory, sepsis & non-COVID infectious disease trials (`14,513` tables) | `16` verified error papers (`2` Fatal significance-reversing on 3 abstract outcomes, `14` Major) | [`10.5281/zenodo.25776850`](https://doi.org/10.5281/zenodo.25776850) |
+| [`disease_audit_cancer_2026`](disease_audit_cancer_2026/REPORT.md) | `3,903` full-text 2024-2026 PMC OA oncology articles across 16 journals | `12` verified error papers (`0` Fatal, `1` Major, `11` Minor; `0` prior Crossref/PubPeer) | [`10.5281/zenodo.25773994`](https://doi.org/10.5281/zenodo.25773994) |
+| [`disease_audit_metabolic_2026`](disease_audit_metabolic_2026/README.md) | `3,463` full-text 2024-2026 PMC OA diabetes, obesity & GLP-1 articles | `20` unique verified error papers (`21` errors; `21/21` unanimous cross-lab ACCEPT) | [`10.5281/zenodo.25773922`](https://doi.org/10.5281/zenodo.25773922) |
+| [`disease_audit_brain_2026`](disease_audit_brain_2026/README.md) | `3,362` full-text 2024-2026 PMC OA Alzheimer's, dementia, Parkinson's & depression articles | `13` verified 2026 error papers (`0` Crossref notices; `12/13` zero PubPeer) | [`10.5281/zenodo.25773998`](https://doi.org/10.5281/zenodo.25773998) |
+| [`disease_audit_cardio_2026`](disease_audit_cardio_2026/README.md) | `3,246` full-text 2024-2026 PMC OA cardiovascular & stroke articles (`9,520` tables) | `19` unconditional error papers (`20` instances; `0` prior Crossref/PubPeer) | [`10.5281/zenodo.25774036`](https://doi.org/10.5281/zenodo.25774036) |
+| [`glp1_tirz_vs_sema_faers`](glp1_tirz_vs_sema_faers/README.md) | `274,497` primary-suspect FDA FAERS reports (`63,342` serious in 2024-2026 common window) | `11` of `12` crude tirzepatide-vs-semaglutide signals persist after adjustment; suicidal ideation control vanishes (`ROR 1.052`) | [`10.5281/zenodo.25464391`](https://doi.org/10.5281/zenodo.25464391) |
+| [`homelessness_interventions_audit_2026`](homelessness_interventions_audit_2026/README.md) | `408` US CoCs (2007-2025 HUD PIT/HIC) + `5` flagship RCTs (`6,037` randomized units) | Non-partisan 3-Model Court `ACCEPT` econometric and primary-RCT effectiveness synthesis | [`10.5281/zenodo.25722760`](https://doi.org/10.5281/zenodo.25722760) |
+| [`x_algorithm_empirical_audit_2026`](x_algorithm_empirical_audit_2026/README.md) | Open-source ranking code audit + within-author fixed-effects study of `14,838` timeline posts (`6,484` mature roots, `140` creators) | Quantifies signal vs noise across self-reply threads, native video, `<3h` spacing dip, paired visual replies (`1.59x`), and viral folklore | [`10.5281/zenodo.25761595`](https://doi.org/10.5281/zenodo.25761595) |
 
-*Note: Additional domain-specific clinical-trial cohorts are archived only after independent dual-lab refereeing and any applicable 2-day author right-of-reply window.*
+*See [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md) and [`audit_ledger.json`](audit_ledger.json) for the full 27-study Zenodo archive index and the 260-paper active-wave dual-refereed `Major`/`Fatal` ledger with live `author_status` tracking.*
 
 ## The Conclusion-Impact Pyramid
 
