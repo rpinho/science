@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-31T12:16:59Z",
+  "updated_utc": "2026-12-31T22:45:31Z",
   "repository": "https://github.com/rpinho/science",
   "concept_doi": "10.5281/zenodo.25312212",
   "author": {
@@ -49,21 +49,26 @@
   ],
   "aggregate_tally": {
     "published_studies_in_repo": 27,
-    "published_clinical_and_disease_audits": 15,
+    "published_clinical_and_disease_audits": 18,
     "unique_archived_pmc_oa_articles_reswept": 68206,
     "ongoing_wave_raw_files_screened": 47163,
     "ongoing_screening_waves_completed": 70,
     "published_corpus_verified_error_papers": 165,
-    "dual_refereed_major_plus_active_ledger_papers": 260,
+    "dual_refereed_major_plus_active_ledger_papers": 262,
     "dual_refereed_fatal_count": 61,
-    "dual_refereed_major_count": 199,
+    "dual_refereed_major_count": 201,
     "author_status_breakdown": {
-      "confirmed_correction_in_progress": 5,
-      "under_investigation": 23,
-      "contacted_pending": 213,
+      "confirmed": 19,
+      "under_investigation": 22,
+      "contacted_pending": 202,
       "verified_not_yet_contacted": 19
     },
-    "referee_standard": "Independent dual cross-lab blind refereeing (Claude Opus 5.6 + GPT-6.3 Astra), Crossref/PubPeer prior-art check, open-ended right-of-reply outreach (no deadlines)"
+    "referee_standard": "Independent dual cross-lab blind refereeing (Claude Opus 5.6 + GPT-6.3 Astra), Crossref/PubPeer prior-art check, open-ended right-of-reply outreach (no deadlines)",
+    "published_audit_studies_total": 34,
+    "unique_science_audit_zenodo_dois": 33,
+    "science_audit_x_threads": 25,
+    "author_confirmed_papers": 19,
+    "pro_science_base_rate_note": ">99% of scanned papers pass all deterministic checks cleanly; science works, and authors overwhelmingly welcome private, concrete bug reports."
   },
   "published_studies": [
     {
@@ -103,7 +108,8 @@
       "corpus_unit": "full-text PMC OA articles across 5 flagship journals (11,405 NHST stats recalculated)",
       "verified_error_papers": 24,
       "severity_summary": "5 irreconcilable significance reversals; 16 impossible stat typos; 3 impossible % tables (0/24 PubPeer/Crossref)",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2137706920999796814"
     },
     {
       "id": "oncology_rct_audit_2026",
@@ -285,7 +291,8 @@
       "corpus_unit": "assessable public cell-culture RNA-seq projects (2020-2026)",
       "verified_error_papers": 20,
       "severity_summary": "18/410 (4.39%) undisclosed Mycoplasma signal; 2/409 (0.49%) host-species mismatch",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133903564397326554"
     },
     {
       "id": "ghost_trials_and_goalposts",
@@ -298,7 +305,8 @@
       "corpus_unit": "completed Phase 2-3 clinical trials on ClinicalTrials.gov",
       "verified_error_papers": null,
       "severity_summary": "Est. 5,373 trials (845,311 enrollments) missing public results; est. 18.6% primary-outcome changes",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133707206403227938"
     },
     {
       "id": "science_pnas_cell_elife_plos_pyramid",
@@ -311,7 +319,8 @@
       "corpus_unit": "scannable papers (1,000 eLife+PLOS; 400 Science+PNAS+Cell Press)",
       "verified_error_papers": null,
       "severity_summary": "54.0% / 39.1% HT discrepancy share; 5/9 eLife+PLOS & 0/1 Science/PNAS/Cell nominees primary change",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133699567543558615"
     },
     {
       "id": "ctgov_pharma_vs_academic",
@@ -324,7 +333,8 @@
       "corpus_unit": "Phase 2/3 trial census + 120 blind registry-vs-paper pairs",
       "verified_error_papers": 22,
       "severity_summary": "10.0% (6/60) Industry vs 26.7% (16/60) Academic/NIH material discrepancies; 0/60 Fatal reversals",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133616029251092688"
     },
     {
       "id": "oncology_alzheimers_pyramid",
@@ -337,7 +347,8 @@
       "corpus_unit": "PMC OA clinical trials (1,000 Oncology; 837 Alzheimer's; 1,133 checkable)",
       "verified_error_papers": null,
       "severity_summary": "3.3% (Oncology) / 0.9% (Alzheimer's) HT conclusion-changing Tier 3a share",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133570446444347639"
     },
     {
       "id": "arm_b_medical_pyramid",
@@ -376,7 +387,8 @@
       "corpus_unit": "checkable papers (15,363 Clinical Trials + 994 Nature Portfolio + 100 Simmons Research/008)",
       "verified_error_papers": 194,
       "severity_summary": "0.46%-0.69% Tier 3 (Clinical Trials); 2.53% Tier 3 (Nature Portfolio); 1-2% Tier 3 (Simmons)",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133375902952083825"
     },
     {
       "id": "glp1_tirz_vs_sema_faers",
@@ -389,7 +401,8 @@
       "corpus_unit": "primary-suspect FDA FAERS reports (63,342 serious in 2024-2026 common window)",
       "verified_error_papers": null,
       "severity_summary": "11 of 12 crude signals persist after indication/window adjustment; suicidal ideation control vanishes (ROR 1.052)",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2135107446397944180"
     },
     {
       "id": "homelessness_interventions_audit_2026",
@@ -402,7 +415,8 @@
       "corpus_unit": "randomized units across 5 flagship RCTs + 408 US CoC HUD PIT/HIC panels",
       "verified_error_papers": null,
       "severity_summary": "3-Model Court ACCEPT synthesis of macro HUD panels and primary RCT outcomes",
-      "status": "archived_zenodo"
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2137616588186468515"
     },
     {
       "id": "x_algorithm_empirical_audit_2026",
@@ -415,27 +429,135 @@
       "corpus_unit": "timeline posts (6,484 mature roots, 140 creators) + open-source ranking code",
       "verified_error_papers": null,
       "severity_summary": "Within-author FE audit quantifying self-reply, native video, <3h spacing dip, and paired media replies (1.59x)",
+      "status": "archived_zenodo",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2138388944593018988"
+    },
+    {
+      "id": "rct_forensics_census_4612_2026",
+      "category": "clinical_trial_and_disease_audits",
+      "title": "Biomedical RCT Statistical Forensics Census (4,612 Trials, 2022-2026)",
+      "folder": "https://github.com/rpinho/biology/tree/main/rct_forensics_census_2026",
+      "entry_doc": "https://github.com/rpinho/biology/blob/main/rct_forensics_census_2026/README.md",
+      "zenodo_doi": "10.5281/zenodo.25703687",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2137657215376871571",
+      "corpus_size": 4612,
+      "corpus_unit": "open-access biomedical RCTs (2022-2026)",
+      "verified_error_papers": 70,
+      "severity_summary": "70 unanimous dual-refereed error papers (73 errors: 42 table math, 17 impossible CIs, 11 outcome switches, 3 p-value flips)",
+      "status": "archived_zenodo"
+    },
+    {
+      "id": "carlisle_rct_audit_2026",
+      "category": "clinical_trial_and_disease_audits",
+      "title": "Carlisle Baseline-Randomization Audit of 5,613 PMC Open-Access RCTs",
+      "folder": "https://github.com/rpinho/carlisle-rct-audit-2026",
+      "entry_doc": "https://github.com/rpinho/carlisle-rct-audit-2026/blob/main/README.md",
+      "zenodo_doi": "10.5281/zenodo.25672401",
+      "x_thread_url": null,
+      "corpus_size": 5613,
+      "corpus_unit": "2024-2026 PMC Open Access RCTs (aggregate-only, 5-round blind refereed)",
+      "verified_error_papers": null,
+      "severity_summary": "Pre-registered aggregate baseline-randomization distribution audit (no individual papers named)",
+      "status": "archived_zenodo"
+    },
+    {
+      "id": "claude_conjectures_100_audit",
+      "category": "code_and_data_audits",
+      "title": "Claude Conjectures Leaderboard: 100 Independent Raw-Data Verifications",
+      "folder": "https://github.com/rpinho/claude-conjectures",
+      "entry_doc": "https://github.com/rpinho/claude-conjectures/blob/main/README.md",
+      "zenodo_doi": "10.5281/zenodo.25462059",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2135171229220839880",
+      "corpus_size": 100,
+      "corpus_unit": "biology/genomics conjectures tested against raw public sequencing data",
+      "verified_error_papers": 0,
+      "severity_summary": "52/100 hold up in sequence, 0 falsified, 66 adversarial defense reviews",
+      "status": "archived_zenodo"
+    },
+    {
+      "id": "nature_portfolio_source_data_census_v2",
+      "category": "conclusion_impact_pyramid",
+      "title": "Nature Portfolio Source Data Census (v2 Holdout, 6,098 Excel Files)",
+      "folder": "https://github.com/rpinho/science-bench",
+      "entry_doc": "https://github.com/rpinho/science-bench/blob/main/README.md",
+      "zenodo_doi": "10.5281/zenodo.25309614",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133350479992090917",
+      "corpus_size": 994,
+      "corpus_unit": "Nature Portfolio papers (6,098 public Excel source-data files)",
+      "verified_error_papers": 82,
+      "severity_summary": "10.02% HT prevalence (95% CI 7.69-12.54%); 2.53% touch primary headline evidence; 0 proven conclusion reversals",
+      "status": "archived_zenodo"
+    },
+    {
+      "id": "rct_arithmetic_consistency_audit_2026",
+      "category": "clinical_trial_and_disease_audits",
+      "title": "RCT Arithmetic Consistency Audit (31,545 Trials, 2024-2026 PMC OA)",
+      "folder": "https://github.com/rpinho/rct-arithmetic-consistency-audit-2026",
+      "entry_doc": "https://github.com/rpinho/rct-arithmetic-consistency-audit-2026/blob/main/README.md",
+      "zenodo_doi": "10.5281/zenodo.25244664",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133198187334623675",
+      "corpus_size": 31545,
+      "corpus_unit": "2024-2026 PMC Open Access randomized trials (15,363 checkable)",
+      "verified_error_papers": 92,
+      "severity_summary": "21.2% (19.0-23.2%) print at least one table arithmetic slip; 0.46%-0.69% touch primary endpoint evidence",
+      "status": "archived_zenodo"
+    },
+    {
+      "id": "pmc_text_reuse_2026",
+      "category": "meta_science_audits",
+      "title": "PubMed Central Verbatim Text-Reuse Screen (~1M Records, 2016-2026)",
+      "folder": "https://github.com/rpinho/pmc-text-reuse-2026",
+      "entry_doc": "https://github.com/rpinho/pmc-text-reuse-2026/blob/main/README.md",
+      "zenodo_doi": "10.5281/zenodo.25139739",
+      "x_thread_url": "https://x.com/rpinho_sci/status/2133198187334623675",
+      "corpus_size": 1000000,
+      "corpus_unit": "PubMed Central records (2016-2026)",
+      "verified_error_papers": null,
+      "severity_summary": "0.136% flagged (~1 in 860 AI-positive top pair); aggregate-only, no papers or authors named",
+      "status": "archived_zenodo"
+    },
+    {
+      "id": "agent_science_rng_self_audit",
+      "category": "code_and_data_audits",
+      "title": "AI-Agent Open-Science RNG Self-Audit (17 Repositories)",
+      "folder": "https://github.com/rpinho/agent-science-rng-self-audit",
+      "entry_doc": "https://github.com/rpinho/agent-science-rng-self-audit/blob/main/README.md",
+      "zenodo_doi": "10.5281/zenodo.25127585",
+      "x_thread_url": null,
+      "corpus_size": 17,
+      "corpus_unit": "open-science repositories audited for RNG hygiene",
+      "verified_error_papers": 0,
+      "severity_summary": "0 generated values reported as observations; 5 seed-dependent statistics updated to ranges",
       "status": "archived_zenodo"
     }
   ],
   "verified_major_plus_ledger": [
     {
-      "doi": "10.1038/s41467-026-76995-2",
-      "pmcid": "PMC13590520",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Extensive cross-genotype duplication and exact integer-shift editing in primary ciliary length source data (Fig.2k and Fig.S12c): (1) 99/99 consecutive cells of F3S...",
-      "author_status": "confirmed_correction_in_progress"
+      "doi": "10.1038/s41598-025-26259-8",
+      "pmcid": "PMC12657926",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "Pre-split StandardScaler + SMOTE before 5-fold StratifiedKFold/KFold (contradicting Methods); https://github.com/Gnbhavi/Brain_graph_analysis",
+      "author_status": "confirmed"
     },
     {
-      "doi": "10.1186/s12916-025-03969-4",
-      "pmcid": "PMC11892230",
-      "journal": "BMC Medicine",
-      "year": 2025,
-      "severity": "Major",
-      "short_finding": "In Table 1 (Lanxi sibling subcohort, N = 220), all four reported p < 0.001 (***) results (BMI >= 24 kg/m2 T2: 1.82 [1.81, 1.83], T3: 2.68 [2.66, 2.69]; MASLD T2: 2.55 [2.53...",
-      "author_status": "confirmed_correction_in_progress"
+      "doi": "10.1097/md.0000000000047760",
+      "pmcid": "PMC12928975",
+      "journal": "Medicine (Baltimore)",
+      "year": 2026,
+      "severity": "Fatal",
+      "short_finding": "Mathematically impossible Day-90 NIHSS mean 0.375 vs median 1 (IQR 0-2, min possible mean >=0.80) and baseline NIHSS mean 11.725 vs median 9.5 (8-13.25) with >15 excluded...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1186/s12859-024-05748-z",
+      "pmcid": "PMC11010298",
+      "journal": "BMC Bioinformatics",
+      "year": 2024,
+      "severity": "Fatal",
+      "short_finding": "Pre-split whole-dataset SMOTE before 80/20 train_test_split and 10-fold CV; https://github.com/jfbldevs/MultiToxPred",
+      "author_status": "confirmed"
     },
     {
       "doi": "10.1038/s41467-023-44614-z",
@@ -444,7 +566,133 @@
       "year": 2024,
       "severity": "Major",
       "short_finding": "Systemic test-set epoch/checkpoint selection across real-data benchmarks (TIMIT/main_denri.py L173-177 computes valid_acc and test_acc then selects checkpoint on test_acc...",
-      "author_status": "confirmed_correction_in_progress"
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41467-026-76589-y",
+      "pmcid": "-",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "41467_2026_76589_MOESM4_ESM.xlsx (Fig. S1): Trimethoprim CFT073 (R216:R222, C:I) vs Trimethoprim HM50 (R234:R240, C:I) share 46/49 identical measurements across 7 concentrations.",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41467-026-76995-2",
+      "pmcid": "PMC13590520",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Extensive cross-genotype duplication and exact integer-shift editing in primary ciliary length source data (Fig.2k and Fig.S12c): (1) 99/99 consecutive cells of F3S...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41467-026-77139-2",
+      "pmcid": "PMC13658824",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "41467_2026_77139_MOESM4_ESM.xlsx; Sperm diameter measurement!C4:C78 vs C79:C153 vs C154:C228",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41586-026-10366-1",
+      "pmcid": "PMC13216066",
+      "journal": "Nature",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Panel b vs Panel c 21-row p-value tables: 19/21 10-dec p-values are identical, while 2 rows in genotype 21-358 differ, preserve trailing digits, and reverse significance at...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41598-026-47779-x",
+      "pmcid": "PMC13212752",
+      "journal": "Scientific Reports",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Abstract and Results text misreport 6-hour NRS pain as '2.16 vs. 2.64 (p = 0.047)' (transposing Pregabalin's SD 2.16 and Mean 2.64 from Table 2 instead of 2.64 (2.16) vs...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s42003-026-10688-w",
+      "pmcid": "PMC13760036",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Fig 5b vs 5c controls share 16/24 exact values + 8 paired +0.1/-0.1 single-digit edits preserving exact 6-dec means; Fig 5a vs 5d controls share 21/24 exact values + -0.09...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s42003-026-10851-3",
+      "pmcid": "PMC13848834",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "In Figure S2.A (4T1 OD570nm, n=5/group, 0 formulas): at 48h (Row 4), all 15/15 +Dox wells are 100% identical to their -Dox counterparts across all 3 cell lines; at 72h (Row...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s42003-026-10928-z",
+      "pmcid": "PMC13796841",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Across the first 80 aligned untreated neutral comet assay tail moment cells comparing Figure 1!E13:E92 (shFBL+FBLWT, MMC panel) vs Figure S1!AC3:AC82 (shNC, cisplatin panel)...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s43856-025-00999-0",
+      "pmcid": "PMC12246144",
+      "journal": "Communications Medicine",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Commented-out leave-one-patient-out replaced by row-level 10-fold CV across longitudinal serial patient visits in Single_model.py (Patientfold_validation_MACsplex, L166-208)...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1093/nar/gkaf431",
+      "pmcid": "PMC12117433",
+      "journal": "Nucleic Acids Res",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Refits StandardScaler via .fit_transform() on test/inference data instead of .transform() in both src/scig_human_functions.py (Lines 104, 244, 353) and...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1097/oi9.0000000000000519",
+      "pmcid": "PMC13549551",
+      "journal": "OTA International",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Mortality counts are directly reversed between Abstract/Results (1 intervention death vs 3 standard-care deaths) and Table 3 (3 [15%] intervention deaths vs 1 [5%]...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1186/s12916-025-03969-4",
+      "pmcid": "PMC11892230",
+      "journal": "BMC Medicine",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "In Table 1 (Lanxi sibling subcohort, N = 220), all four reported p < 0.001 (***) results (BMI >= 24 kg/m2 T2: 1.82 [1.81, 1.83], T3: 2.68 [2.66, 2.69]; MASLD T2: 2.55 [2.53...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1371/journal.pbio.3004044",
+      "pmcid": "PMC13667815",
+      "journal": "PLOS Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "All 24/24 food-consumption measurements (to 3 decimals) and 12/12 Preference Indices for the surgically cannulated, dLS ACSF-infused control cohort in Fig. 5G (n=12) are 100%...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.3390/sports14040135",
+      "pmcid": "PMC13119841",
+      "journal": "Sports (Basel)",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Claimed psychological superiority of MTG over ATG reverses the actual Table 5 change-score direction: ATG improved more on STAI-Y1 (-16.19 vs -11.13) and BDI (-15.88 vs...",
+      "author_status": "confirmed"
     },
     {
       "doi": "10.7554/eLife.84051",
@@ -453,25 +701,7 @@
       "year": 2023,
       "severity": "Major",
       "short_finding": "Complete 24/24 verbatim duplication of Table 1 (Smoking initiation) UVMR I2 heterogeneity column into Table 2 (Alcohol consumption): all 11 non-zero two-decimal values...",
-      "author_status": "confirmed_correction_in_progress"
-    },
-    {
-      "doi": "10.1371/journal.pbio.3004044",
-      "pmcid": "PMC13667815",
-      "journal": "PLOS Biology",
-      "year": "",
-      "severity": "Major",
-      "short_finding": "All 24/24 food-consumption measurements (to 3 decimals) and 12/12 Preference Indices for the surgically cannulated, dLS ACSF-infused control cohort in Fig. 5G (n=12) are 100%...",
-      "author_status": "confirmed_correction_in_progress"
-    },
-    {
-      "doi": "10.3389/fbioe.2026.1885944",
-      "pmcid": "PMC13751486",
-      "journal": "Frontiers in Bioengineering and Biotechnology",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "SaveModel.py runs RandomOverSampler on the full 25,331-image ISIC 2019 dataset (expanding it to 103,000 images, up to 54x copies for DF/VASC) BEFORE train_test_split (80/20...",
-      "author_status": "under_investigation"
+      "author_status": "confirmed"
     },
     {
       "doi": "10.1007/s11845-026-04392-1",
@@ -492,21 +722,21 @@
       "author_status": "under_investigation"
     },
     {
+      "doi": "10.1038/s41598-025-01218-5",
+      "pmcid": "PMC12075669",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "ROC_different_model.py (lines 112-165) and Features_compare_models.py execute SMOTE(random_state=0).fit_resample(X, y) on the entire 722-patient cohort (585 MAP, 137 SAP...",
+      "author_status": "under_investigation"
+    },
+    {
       "doi": "10.1186/s12885-025-14113-z",
       "pmcid": "PMC12053860",
       "journal": "BMC Cancer",
       "year": 2025,
       "severity": "Fatal",
       "short_finding": "Table 1 headline metrics for the Proposed Model (DRL) (96.20% Acc, 96.48% Prec, 96.10% Rec, 96.29% F1, 96.20% AUC) and baseline models (Decision Tree, AdaBoost, etc.) match...",
-      "author_status": "under_investigation"
-    },
-    {
-      "doi": "10.3389/fbinf.2025.1624329",
-      "pmcid": "PMC12819672",
-      "journal": "Frontiers in Bioinformatics",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Pre-split SMOTE oversampling on the entire 287-patient TCGA cohort sorted by OS_in_days before systematic every-5th-row slicing into independent_df vs training_df...",
       "author_status": "under_investigation"
     },
     {
@@ -519,66 +749,30 @@
       "author_status": "under_investigation"
     },
     {
-      "doi": "10.1038/s41598-025-01218-5",
-      "pmcid": "PMC12075669",
-      "journal": "Scientific Reports",
+      "doi": "10.3389/fbinf.2025.1624329",
+      "pmcid": "PMC12819672",
+      "journal": "Frontiers in Bioinformatics",
       "year": 2025,
       "severity": "Fatal",
-      "short_finding": "ROC_different_model.py (lines 112-165) and Features_compare_models.py execute SMOTE(random_state=0).fit_resample(X, y) on the entire 722-patient cohort (585 MAP, 137 SAP...",
+      "short_finding": "Pre-split SMOTE oversampling on the entire 287-patient TCGA cohort sorted by OS_in_days before systematic every-5th-row slicing into independent_df vs training_df...",
       "author_status": "under_investigation"
     },
     {
-      "doi": "10.3390/antiox15050588",
-      "pmcid": "PMC13203458",
-      "journal": "Antioxidants (Basel)",
+      "doi": "10.3389/fbioe.2026.1885944",
+      "pmcid": "PMC13751486",
+      "journal": "Frontiers in Bioengineering and Biotechnology",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "Textbook DINS fallacy driving Title and Abstract claims: 'Improves Short-Term Memory' rests on within-group p = 0.021 in F+P vs p = 0.527 in F, while the between-group Week...",
+      "severity": "Fatal",
+      "short_finding": "SaveModel.py runs RandomOverSampler on the full 25,331-image ISIC 2019 dataset (expanding it to 103,000 images, up to 54x copies for DF/VASC) BEFORE train_test_split (80/20...",
       "author_status": "under_investigation"
     },
     {
-      "doi": "10.1111/aphw.70184",
-      "pmcid": "PMC13332415",
-      "journal": "Appl Psychol Health Well Being",
-      "year": 2026,
+      "doi": "10.1007/s11357-022-00705-1",
+      "pmcid": "PMC9735188",
+      "journal": "GeroScience",
+      "year": 2023,
       "severity": "Major",
-      "short_finding": "0 of 5 Time x Group interactions in Table 4 are significant (p = .629, .870, .324, .367, and secondary CES-D p = .053), yet Abstract falsely states 'most time x group...",
-      "author_status": "under_investigation"
-    },
-    {
-      "doi": "10.1186/s12891-026-10375-1",
-      "pmcid": "PMC13866301",
-      "journal": "BMC Musculoskelet Disord",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Direct mathematical contradiction between Table 3 and Table 4 for IPAQ physical activity: Table 3 places 17/25 (68%) of intervention participants in 'High' (>3000...",
-      "author_status": "under_investigation"
-    },
-    {
-      "doi": "10.1111/ggi.70848",
-      "pmcid": "PMC13614873",
-      "journal": "Geriatrics & Gerontology International",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Confirmed significance reversal: 10 h processing speed F(1, 29) = 3.31 printed as p = 0.04 vs exact two-sided p = 0.0792; Table 3 inhibitory control F = 2.93 printed as p =...",
-      "author_status": "under_investigation"
-    },
-    {
-      "doi": "10.1161/jaha.125.041825",
-      "pmcid": "PMC13055835",
-      "journal": "J Am Heart Assoc",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "24-hour neutrophil count (a central inflammatory outcome) reports NBO+EVT median 6.63 vs EVT 7.88 (lower in NBO+EVT), yet both Table 1 and Results text report an adjusted...",
-      "author_status": "under_investigation"
-    },
-    {
-      "doi": "10.1161/jaha.125.044105",
-      "pmcid": "PMC13279565",
-      "journal": "J Am Heart Assoc",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Two-year primary event counts (ACS 79/756 = 10.45%; CCS 105/1489 = 7.05%) exceed reported 2-year Kaplan-Meier cumulative incidences (9.8% and 5.6%), which is impossible under...",
+      "short_finding": "Undisclosed outcome switching on NCT04823260 (completed 2021-09-09, last updated 2021-09-30): two registered Part I co-primary efficacy endpoints (Six-Minute Walking Test...",
       "author_status": "under_investigation"
     },
     {
@@ -600,39 +794,12 @@
       "author_status": "under_investigation"
     },
     {
-      "doi": "10.1111/nicc.70548",
-      "pmcid": "PMC13296589",
-      "journal": "Nursing in Critical Care",
-      "year": 2026,
+      "doi": "10.1038/s41590-024-01802-3",
+      "pmcid": "PMC11065694",
+      "journal": "Nature Immunology",
+      "year": 2024,
       "severity": "Major",
-      "short_finding": "Table 3 baseline totals vs arms fail to reconcile across 6 demographic/clinical rows (Age 65.12 vs 66.02; APACHE II 18.61+/-8.43 vs 18.51+/-6.82 + 3/3 arm GRIM fails...",
-      "author_status": "under_investigation"
-    },
-    {
-      "doi": "10.3390/ph19040553",
-      "pmcid": "PMC13118665",
-      "journal": "Pharmaceuticals (Basel)",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Abstract states 160 patients were randomized (47/58/55), whereas Figure 3 shows 210 randomized (70/arm) with 50 differential post-randomization losses (32.9%, 17.1%, 21.4%)...",
-      "author_status": "under_investigation"
-    },
-    {
-      "doi": "10.1371/journal.pone.0356888",
-      "pmcid": "PMC13552753",
-      "journal": "PLOS ONE",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Per-epoch early-stopping checkpoint selection maximizes AUC directly on each held-out 5-fold CV test fold (valid_dl) across 100 epochs, introducing optimistic selection bias...",
-      "author_status": "under_investigation"
-    },
-    {
-      "doi": "10.3390/sports14040135",
-      "pmcid": "PMC13119841",
-      "journal": "Sports (Basel)",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Claimed psychological superiority of MTG over ATG reverses the actual Table 5 change-score direction: ATG improved more on STAI-Y1 (-16.19 vs -11.13) and BDI (-15.88 vs...",
+      "short_finding": "3 distinct protein pairs (PIP4K2A/C, RAB1A/RAP1A, RAB1B/RAP1B) share 9-10/12 identical 5-6 sig-digit log2-FC values with exact round tenths-place 3HR edits; PRIDE PXD031794...",
       "author_status": "under_investigation"
     },
     {
@@ -645,12 +812,57 @@
       "author_status": "under_investigation"
     },
     {
-      "doi": "10.1038/s41590-024-01802-3",
-      "pmcid": "PMC11065694",
-      "journal": "Nature Immunology",
-      "year": 2024,
+      "doi": "10.1111/aphw.70184",
+      "pmcid": "PMC13332415",
+      "journal": "Appl Psychol Health Well Being",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "3 distinct protein pairs (PIP4K2A/C, RAB1A/RAP1A, RAB1B/RAP1B) share 9-10/12 identical 5-6 sig-digit log2-FC values with exact round tenths-place 3HR edits; PRIDE PXD031794...",
+      "short_finding": "0 of 5 Time x Group interactions in Table 4 are significant (p = .629, .870, .324, .367, and secondary CES-D p = .053), yet Abstract falsely states 'most time x group...",
+      "author_status": "under_investigation"
+    },
+    {
+      "doi": "10.1111/ggi.70848",
+      "pmcid": "PMC13614873",
+      "journal": "Geriatrics & Gerontology International",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Confirmed significance reversal: 10 h processing speed F(1, 29) = 3.31 printed as p = 0.04 vs exact two-sided p = 0.0792; Table 3 inhibitory control F = 2.93 printed as p =...",
+      "author_status": "under_investigation"
+    },
+    {
+      "doi": "10.1111/nicc.70548",
+      "pmcid": "PMC13296589",
+      "journal": "Nursing in Critical Care",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Table 3 baseline totals vs arms fail to reconcile across 6 demographic/clinical rows (Age 65.12 vs 66.02; APACHE II 18.61+/-8.43 vs 18.51+/-6.82 + 3/3 arm GRIM fails...",
+      "author_status": "under_investigation"
+    },
+    {
+      "doi": "10.1161/jaha.125.041825",
+      "pmcid": "PMC13055835",
+      "journal": "J Am Heart Assoc",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "24-hour neutrophil count (a central inflammatory outcome) reports NBO+EVT median 6.63 vs EVT 7.88 (lower in NBO+EVT), yet both Table 1 and Results text report an adjusted...",
+      "author_status": "under_investigation"
+    },
+    {
+      "doi": "10.1161/jaha.125.044105",
+      "pmcid": "PMC13279565",
+      "journal": "J Am Heart Assoc",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Two-year primary event counts (ACS 79/756 = 10.45%; CCS 105/1489 = 7.05%) exceed reported 2-year Kaplan-Meier cumulative incidences (9.8% and 5.6%), which is impossible under...",
+      "author_status": "under_investigation"
+    },
+    {
+      "doi": "10.1186/s12891-026-10375-1",
+      "pmcid": "PMC13866301",
+      "journal": "BMC Musculoskelet Disord",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Direct mathematical contradiction between Table 3 and Table 4 for IPAQ physical activity: Table 3 places 17/25 (68%) of intervention participants in 'High' (>3000...",
       "author_status": "under_investigation"
     },
     {
@@ -663,129 +875,39 @@
       "author_status": "under_investigation"
     },
     {
-      "doi": "10.1007/s11357-022-00705-1",
-      "pmcid": "PMC9735188",
-      "journal": "GeroScience",
-      "year": 2023,
+      "doi": "10.1371/journal.pone.0356888",
+      "pmcid": "PMC13552753",
+      "journal": "PLOS ONE",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "Undisclosed outcome switching on NCT04823260 (completed 2021-09-09, last updated 2021-09-30): two registered Part I co-primary efficacy endpoints (Six-Minute Walking Test...",
+      "short_finding": "Per-epoch early-stopping checkpoint selection maximizes AUC directly on each held-out 5-fold CV test fold (valid_dl) across 100 epochs, introducing optimistic selection bias...",
       "author_status": "under_investigation"
     },
     {
-      "doi": "10.1186/s12871-026-03666-6",
-      "pmcid": "PMC12951899",
-      "journal": "BMC Anesthesiol",
+      "doi": "10.3390/antiox15050588",
+      "pmcid": "PMC13203458",
+      "journal": "Antioxidants (Basel)",
       "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Physiologically impossible spirometry across all 8 cells of Table 2 (mean FEV1 > mean FVC; FEV1/FVC = 1.02-1.04 throughout, with ratio SDs 0.10-0.13 implying zero/negative...",
-      "author_status": "contacted_pending"
+      "severity": "Major",
+      "short_finding": "Textbook DINS fallacy driving Title and Abstract claims: 'Improves Short-Term Memory' rests on within-group p = 0.021 in F+P vs p = 0.527 in F, while the between-group Week...",
+      "author_status": "under_investigation"
     },
     {
-      "doi": "10.1186/s12859-026-06508-x",
-      "pmcid": "PMC13504776",
-      "journal": "BMC Bioinformatics",
+      "doi": "10.3390/ph19040553",
+      "pmcid": "PMC13118665",
+      "journal": "Pharmaceuticals (Basel)",
       "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Direct Methods-vs-Code contradiction: whole-dataset SMOTE before 80/20 train_test_split; https://github.com/BMBDM/scKSFD",
-      "author_status": "contacted_pending"
+      "severity": "Major",
+      "short_finding": "Abstract states 160 patients were randomized (47/58/55), whereas Figure 3 shows 210 randomized (70/arm) with 50 differential post-randomization losses (32.9%, 17.1%, 21.4%)...",
+      "author_status": "under_investigation"
     },
     {
-      "doi": "10.1186/s12911-026-03710-y",
-      "pmcid": "PMC13715290",
-      "journal": "BMC Medical Informatics and Decision Making",
-      "year": 2026,
+      "doi": "10.1038/s41467-023-44272-1",
+      "pmcid": "PMC10770378",
+      "journal": "Nature Communications",
+      "year": 2024,
       "severity": "Fatal",
-      "short_finding": "Published script (RF_XGB_SVM_FFN_CODE.py, lines 33-49) performs SimpleImputer.fit_transform, StandardScaler/OneHotEncoder.fit_transform, supervised f_classif(X_preprocessed...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s42003-026-10125-y",
-      "pmcid": "PMC13333883",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "42003_2026_10125_MOESM4_ESM.xlsx; Figure4!C24:M63, Figure8!C3:L42, Figure5!D8:D46, Figure6!C23:F61, Figure6!E65:F301",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.7759/cureus.111875",
-      "pmcid": "PMC13425793",
-      "journal": "Cureus",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Primary blood-loss test statistic 1.950 (df = 197, p < 0.05) yields p = 0.0526 as t(197), whereas printed n = 150/150 means and SDs give t(298) = -3.021 (p = 0.00274).; Table...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3389/frai.2026.1727091",
-      "pmcid": "PMC12932532",
-      "journal": "Frontiers in Artificial Intelligence",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Methods explicitly claim an 80/20 patient-level holdout split and 5-fold patient-level CV on the 30-patient OSASUD ECG dataset. However, both code files in the repository...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/healthcare14132008",
-      "pmcid": "PMC13361809",
-      "journal": "Healthcare (Basel)",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Primary-outcome conclusion reversal: Methods define CVA < 52 deg as forward head posture (higher is better), yet neither arm changed significantly within-group (CVA p = 0.82...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1142/s1013702526500034",
-      "pmcid": "PMC13092430",
-      "journal": "Hong Kong Physiother J",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "All four balanced 2x2 mixed ANOVA Group x Time interaction F(1,58) values contradict the reported change-score means and SDs by 8x-12x: Barthel (recomputed 147.1 vs printed...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/jcm15114023",
-      "pmcid": "PMC13258309",
-      "journal": "J Clin Med",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Matched thrombectomy cohort (Table 2, n=69) cannot be a subset of the full thrombectomy cohort (Table 1, n=75) under stated 1:1 matching without replacement (max 6 dropped)...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/jfmk11010085",
-      "pmcid": "PMC13028421",
-      "journal": "J Funct Morphol Kinesiol",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "All four checkable repeated-measures ANOVA partial eta-squared / p-value pairs are incompatible with N=96 (df=1,94) and instead closely match df=1,28 (N=30): Pain...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/jfmk11030325",
-      "pmcid": "PMC13511661",
-      "journal": "J Funct Morphol Kinesiol",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Corrupted headline primary outcome cell in Table 3: TRT post-test Trail Making Test BA (s) prints 137.7 +/- 83.6, duplicating TRT post-test TMT-B verbatim (implied B - A =...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/life16050794",
-      "pmcid": "PMC13208672",
-      "journal": "Life (Basel)",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Table 2 conventional SpO2 rises 96.50 +/- 0.54 to 99.50 +/- 0.71 (n = 25) yet prints p = 0.374 (mathematically impossible; worst-case paired p <= 1.58e-11), fabricating a...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1097/md.0000000000047760",
-      "pmcid": "PMC12928975",
-      "journal": "Medicine (Baltimore)",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Mathematically impossible Day-90 NIHSS mean 0.375 vs median 1 (IQR 0-2, min possible mean >=0.80) and baseline NIHSS mean 11.725 vs median 9.5 (8-13.25) with >15 excluded...",
+      "short_finding": "Pre-CV SMOTE (lines 242-243), MinMaxScaler (lines 247-248), supervised chi2 feature screening (lines 250-261), and supervised ExtraTrees SelectFromModel (lines 265-269) all...",
       "author_status": "contacted_pending"
     },
     {
@@ -798,147 +920,12 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1093/nar/gkag505",
-      "pmcid": "PMC13191290",
-      "journal": "Nucleic Acids Res",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Pre-split SMOTE(k_neighbors=5).fit_resample(X, y) applied to the entire dataset before train_test_split (scripts/XGBoost-Model/Training_and_Evaluation.py, Lines 46-50)...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-026-38813-z",
-      "pmcid": "PMC12976351",
+      "doi": "10.1038/s41598-024-58489-7",
+      "pmcid": "PMC10991287",
       "journal": "Scientific Reports",
-      "year": 2026,
+      "year": 2024,
       "severity": "Fatal",
-      "short_finding": "In Table 5, numerous baseline entries violate Precision + FDR = 100% by 1-8 pp (95% to 108%), baseline F1 exceeds 2PR/(P+R) by up to 10.8 pp (impossible even under macro...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-026-44174-4",
-      "pmcid": "PMC13039998",
-      "journal": "Scientific Reports",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "All 35 model-grade rows across Tables 5-9 violate the convex-combination bound Accuracy <= max(Recall, Specificity) (e.g., Proposed model Grade-0: Acc 99.5% > max(98.7%...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-026-46425-w",
-      "pmcid": "PMC13237217",
-      "journal": "Scientific Reports",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "In Test_12_1.py (read_data(), lines 236-254, imported by Test_12_2.py and Test_12_4.py), the second input channel (Residual_data) is constructed using ground-truth labels y...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s13287-026-05224-w",
-      "pmcid": "PMC13729448",
-      "journal": "Stem Cell Research & Therapy",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Irreconcilable 12-month primary outcomes between Abstract and Table 2 (UC-MSCs VAS 3.36 +/- 0.8 vs. 1.9 +/- 0.6; WOMAC 39.2 +/- 7.4 vs. 18.0 +/- 4.5; SH WOMAC 45.2 +/- 8.1...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.5527/wjn.120870",
-      "pmcid": "PMC13491210",
-      "journal": "World J Nephrol",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Table 6 pairwise p-values follow deterministic arithmetic formulas across all 22 rows: 1P = P + 0.22 (21/22), 2P = round(P/2, 2) (22/22), 3P = 2P + 0.11 (22/22).; Table 2...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.5527/wjn.v15.i2.116961",
-      "pmcid": "PMC13324365",
-      "journal": "World J Nephrol",
-      "year": 2026,
-      "severity": "Fatal",
-      "short_finding": "Pre-PCI OPN specificity (85% at >69.56 ng/mL, ~20 false positives) is mathematically impossible under any distribution given Non-CA-AKI mean +/- SD = 22.90 +/- 9.19 (n=135...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s12911-025-03130-4",
-      "pmcid": "PMC12398048",
-      "journal": "BMC Medical Informatics and Decision Making",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Circular deterministic target leakage in crrt.py (lines 45-77): binary citric_acid_overdose and continuous anticoagulation_adjustment are deterministic rules of 6 predictors...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3389/fphys.2025.1694781",
-      "pmcid": "PMC12852002",
-      "journal": "Frontiers in Physiology",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Pervasive mathematical impossibilities across Tables 4-8: 5/6 ablation rows in Table 7, MPL Testing set in Table 5, and DenseNet in Table 8 violate Acc >= min(Sens, Spec) by...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41746-025-01865-y",
-      "pmcid": "PMC12289885",
-      "journal": "npj Digital Medicine",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Bayes' Theorem impossibility across all 6 models in Table 2 and all 11 outcomes in Table 3: true prevalence is 470/6601 = 7.12% (Table 1 & Methods), yet XGBoost reports...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pone.0325050",
-      "pmcid": "PMC12129192",
-      "journal": "PLOS ONE",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "All three primary AD-GCN classification notebooks (02integration/2.AD-GCN_classify/AD-GCN_CN_AD.ipynb, AD-GCN_CN_MCI.ipynb, AD-GCN_MCI_AD.ipynb) execute whole-cohort...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pone.0326870",
-      "pmcid": "PMC12250545",
-      "journal": "PLOS ONE",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "26 reported model-indicator entries across all four primary result tables violate Cauchy-Schwarz / Jensen's inequality (RMSE >= MAE always holds on the same error vector and...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pone.0326960",
-      "pmcid": "PMC12221175",
-      "journal": "PLOS ONE",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Full-dataset supervised BiGRU feature extraction prior to 5-fold cross-validation: Code/Feature_extraction/BiGRU.py (lines 55-148) trains six supervised Bidirectional GRU...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pone.0328338",
-      "pmcid": "PMC12742797",
-      "journal": "PLOS ONE",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Full-dataset SMOTE (Baseline ML models.py L43-58; Enhanced Ensemble ML models.py L43-56) is executed prior to StratifiedShuffleSplit and 80/20 train_test_split. Published...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pone.0333914",
-      "pmcid": "PMC12530524",
-      "journal": "PLOS ONE",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Asymmetric in-sample vs held-out evaluation contradicting the Methods 7:3 split claim: Cells 3, 5, 7, and 10 (proposed CNN-LSTM-Transformer-N/-S/-Y and CNN-LSTM) train on...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1126/sciadv.ads6841",
-      "pmcid": "PMC12042888",
-      "journal": "Science Advances",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Both classification scripts apply MinMaxScaler, custom full-class SMOTE (create_synthetic_data using full-class centroids and SDs), and StandardScaler on the entire dataset...",
+      "short_finding": "FPR + Specificity != 100% in both training (8.2% + 89.7% = 97.9%) and testing (14.7% + 84.2% = 98.9%).; Impossible training F1-score: Precision = 94.8% and Recall = 96.2%...",
       "author_status": "contacted_pending"
     },
     {
@@ -987,15 +974,6 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41598-025-26259-8",
-      "pmcid": "PMC12657926",
-      "journal": "Scientific Reports",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Pre-split StandardScaler + SMOTE before 5-fold StratifiedKFold/KFold (contradicting Methods); https://github.com/Gnbhavi/Brain_graph_analysis",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.1038/s41598-025-30894-6",
       "pmcid": "PMC12789108",
       "journal": "Scientific Reports",
@@ -1005,30 +983,48 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12859-024-05714-9",
-      "pmcid": "PMC11264960",
-      "journal": "BMC Bioinformatics",
-      "year": 2024,
+      "doi": "10.1038/s41598-026-38813-z",
+      "pmcid": "PMC12976351",
+      "journal": "Scientific Reports",
+      "year": 2026,
       "severity": "Fatal",
-      "short_finding": "10x pre-split duplication of all 1,923 positive drug-protein pairs via np.tile(..., 10) into 19,230 rows before KFold(n_splits=10), causing ~100% of positive test pairs to...",
+      "short_finding": "In Table 5, numerous baseline entries violate Precision + FDR = 100% by 1-8 pp (95% to 108%), baseline F1 exceeds 2PR/(P+R) by up to 10.8 pp (impossible even under macro...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12859-024-05748-z",
-      "pmcid": "PMC11010298",
-      "journal": "BMC Bioinformatics",
-      "year": 2024,
+      "doi": "10.1038/s41598-026-44174-4",
+      "pmcid": "PMC13039998",
+      "journal": "Scientific Reports",
+      "year": 2026,
       "severity": "Fatal",
-      "short_finding": "Pre-split whole-dataset SMOTE before 80/20 train_test_split and 10-fold CV; https://github.com/jfbldevs/MultiToxPred",
+      "short_finding": "All 35 model-grade rows across Tables 5-9 violate the convex-combination bound Accuracy <= max(Recall, Specificity) (e.g., Proposed model Grade-0: Acc 99.5% > max(98.7%...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3389/fpubh.2024.1444176",
-      "pmcid": "PMC11424534",
-      "journal": "Frontiers in Public Health",
-      "year": 2024,
+      "doi": "10.1038/s41598-026-46425-w",
+      "pmcid": "PMC13237217",
+      "journal": "Scientific Reports",
+      "year": 2026,
       "severity": "Fatal",
-      "short_finding": "Triple pre-split leakage: whole-cohort StandardScaler + SMOTE + supervised L1 SelectFromModel before train_test_split; https://github.com/aarontroy/HAIs-prediction-model",
+      "short_finding": "In Test_12_1.py (read_data(), lines 236-254, imported by Test_12_2.py and Test_12_4.py), the second input channel (Residual_data) is constructed using ground-truth labels y...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s41746-025-01865-y",
+      "pmcid": "PMC12289885",
+      "journal": "npj Digital Medicine",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "Bayes' Theorem impossibility across all 6 models in Table 2 and all 11 outcomes in Table 3: true prevalence is 470/6601 = 7.12% (Table 1 & Methods), yet XGBoost reports...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42003-026-10125-y",
+      "pmcid": "PMC13333883",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Fatal",
+      "short_finding": "42003_2026_10125_MOESM4_ESM.xlsx; Figure4!C24:M63, Figure8!C3:L42, Figure5!D8:D46, Figure6!C23:F61, Figure6!E65:F301",
       "author_status": "contacted_pending"
     },
     {
@@ -1041,12 +1037,129 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41467-023-44272-1",
-      "pmcid": "PMC10770378",
-      "journal": "Nature Communications",
+      "doi": "10.1073/pnas.2308812120",
+      "pmcid": "PMC10801873",
+      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
       "year": 2024,
       "severity": "Fatal",
-      "short_finding": "Pre-CV SMOTE (lines 242-243), MinMaxScaler (lines 247-248), supervised chi2 feature screening (lines 250-261), and supervised ExtraTrees SelectFromModel (lines 265-269) all...",
+      "short_finding": "Prose prints HR = 1.5 (95% CI 1.70 to 2.11, P = 0.015) outside its CI. Table 2 has 9 Quartile 2 entries with 95% CIs strictly above 1.00 yet non-significant P > 0.05 (e.g....",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/bib/bbad443",
+      "pmcid": "PMC10699745",
+      "journal": "Briefings in Bioinformatics",
+      "year": 2023,
+      "severity": "Fatal",
+      "short_finding": "Unreset Keras CNN-BiLSTM-Attention model weights across all 10 CV folds (codes/train.py lines 100-124) exposing folds 2-10 to prior training on test peptides + binary...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/bioinformatics/btad451",
+      "pmcid": "PMC10397422",
+      "journal": "Bioinformatics",
+      "year": 2023,
+      "severity": "Fatal",
+      "short_finding": "Asymmetric transductive test-edge leakage in src/main.py (L9-19, L41-89, L112-132): all 100% of positive DTI edges (Alledge) are loaded into adj and graph-smoothed once...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/nar/gkag505",
+      "pmcid": "PMC13191290",
+      "journal": "Nucleic Acids Res",
+      "year": 2026,
+      "severity": "Fatal",
+      "short_finding": "Pre-split SMOTE(k_neighbors=5).fit_resample(X, y) applied to the entire dataset before train_test_split (scripts/XGBoost-Model/Training_and_Evaluation.py, Lines 46-50)...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1126/sciadv.ads6841",
+      "pmcid": "PMC12042888",
+      "journal": "Science Advances",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "Both classification scripts apply MinMaxScaler, custom full-class SMOTE (create_synthetic_data using full-class centroids and SDs), and StandardScaler on the entire dataset...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1136/bmjopen-2022-062463",
+      "pmcid": "PMC9684280",
+      "journal": "BMJ Open",
+      "year": 2022,
+      "severity": "Fatal",
+      "short_finding": "Open-code speaker-level train/test leakage: Feature_extraction_and_ML_models'_training.ipynb (Cells 9 and 21) splits individual audio recordings randomly 80/20 via...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1142/s1013702526500034",
+      "pmcid": "PMC13092430",
+      "journal": "Hong Kong Physiother J",
+      "year": 2026,
+      "severity": "Fatal",
+      "short_finding": "All four balanced 2x2 mixed ANOVA Group x Time interaction F(1,58) values contradict the reported change-score means and SDs by 8x-12x: Barthel (recomputed 147.1 vs printed...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12859-024-05714-9",
+      "pmcid": "PMC11264960",
+      "journal": "BMC Bioinformatics",
+      "year": 2024,
+      "severity": "Fatal",
+      "short_finding": "10x pre-split duplication of all 1,923 positive drug-protein pairs via np.tile(..., 10) into 19,230 rows before KFold(n_splits=10), causing ~100% of positive test pairs to...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12859-026-06508-x",
+      "pmcid": "PMC13504776",
+      "journal": "BMC Bioinformatics",
+      "year": 2026,
+      "severity": "Fatal",
+      "short_finding": "Direct Methods-vs-Code contradiction: whole-dataset SMOTE before 80/20 train_test_split; https://github.com/BMBDM/scKSFD",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12871-026-03666-6",
+      "pmcid": "PMC12951899",
+      "journal": "BMC Anesthesiol",
+      "year": 2026,
+      "severity": "Fatal",
+      "short_finding": "Physiologically impossible spirometry across all 8 cells of Table 2 (mean FEV1 > mean FVC; FEV1/FVC = 1.02-1.04 throughout, with ratio SDs 0.10-0.13 implying zero/negative...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12911-023-02237-w",
+      "pmcid": "PMC10360290",
+      "journal": "BMC Medical Informatics and Decision Making",
+      "year": 2023,
+      "severity": "Fatal",
+      "short_finding": "Published notebook (Top 5 models ROC curve.ipynb, Cell 6 lines 223-224 & Cells 12, 14) runs SMOTE(random_state=42).fit_resample(X, Y) on the entire dataset before 10-fold...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12911-025-03130-4",
+      "pmcid": "PMC12398048",
+      "journal": "BMC Medical Informatics and Decision Making",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "Circular deterministic target leakage in crrt.py (lines 45-77): binary citric_acid_overdose and continuous anticoagulation_adjustment are deterministic rules of 6 predictors...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12911-026-03710-y",
+      "pmcid": "PMC13715290",
+      "journal": "BMC Medical Informatics and Decision Making",
+      "year": 2026,
+      "severity": "Fatal",
+      "short_finding": "Published script (RF_XGB_SVM_FFN_CODE.py, lines 33-49) performs SimpleImputer.fit_transform, StandardScaler/OneHotEncoder.fit_transform, supervised f_classif(X_preprocessed...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s13287-026-05224-w",
+      "pmcid": "PMC13729448",
+      "journal": "Stem Cell Research & Therapy",
+      "year": 2026,
+      "severity": "Fatal",
+      "short_finding": "Irreconcilable 12-month primary outcomes between Abstract and Table 2 (UC-MSCs VAS 3.36 +/- 0.8 vs. 1.9 +/- 0.6; WOMAC 39.2 +/- 7.4 vs. 18.0 +/- 4.5; SH WOMAC 45.2 +/- 8.1...",
       "author_status": "contacted_pending"
     },
     {
@@ -1068,57 +1181,57 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1073/pnas.2308812120",
-      "pmcid": "PMC10801873",
-      "journal": "Proceedings of the National Academy of Sciences of the United States of America",
-      "year": 2024,
-      "severity": "Fatal",
-      "short_finding": "Prose prints HR = 1.5 (95% CI 1.70 to 2.11, P = 0.015) outside its CI. Table 2 has 9 Quartile 2 entries with 95% CIs strictly above 1.00 yet non-significant P > 0.05 (e.g....",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-024-58489-7",
-      "pmcid": "PMC10991287",
-      "journal": "Scientific Reports",
-      "year": 2024,
-      "severity": "Fatal",
-      "short_finding": "FPR + Specificity != 100% in both training (8.2% + 89.7% = 97.9%) and testing (14.7% + 84.2% = 98.9%).; Impossible training F1-score: Precision = 94.8% and Recall = 96.2%...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/bioinformatics/btad451",
-      "pmcid": "PMC10397422",
-      "journal": "Bioinformatics",
-      "year": 2023,
-      "severity": "Fatal",
-      "short_finding": "Asymmetric transductive test-edge leakage in src/main.py (L9-19, L41-89, L112-132): all 100% of positive DTI edges (Alledge) are loaded into adj and graph-smoothed once...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s12911-023-02237-w",
-      "pmcid": "PMC10360290",
-      "journal": "BMC Medical Informatics and Decision Making",
-      "year": 2023,
-      "severity": "Fatal",
-      "short_finding": "Published notebook (Top 5 models ROC curve.ipynb, Cell 6 lines 223-224 & Cells 12, 14) runs SMOTE(random_state=42).fit_resample(X, Y) on the entire dataset before 10-fold...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/bib/bbad443",
-      "pmcid": "PMC10699745",
-      "journal": "Briefings in Bioinformatics",
-      "year": 2023,
-      "severity": "Fatal",
-      "short_finding": "Unreset Keras CNN-BiLSTM-Attention model weights across all 10 CV folds (codes/train.py lines 100-124) exposing folds 2-10 to prior training on test peptides + binary...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1136/bmjopen-2022-062463",
-      "pmcid": "PMC9684280",
-      "journal": "BMJ Open",
+      "doi": "10.1371/journal.pone.0275649",
+      "pmcid": "PMC9543974",
+      "journal": "PLOS ONE",
       "year": 2022,
       "severity": "Fatal",
-      "short_finding": "Open-code speaker-level train/test leakage: Feature_extraction_and_ML_models'_training.ipynb (Cells 9 and 21) splits individual audio recordings randomly 80/20 via...",
+      "short_finding": "Across all four scripts, series_to_supervised(X, n_in=lookback) expands the time series into stride-1 overlapping windows (e.g., lookback = 236 for z1 and 221 for z2, sharing...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pone.0325050",
+      "pmcid": "PMC12129192",
+      "journal": "PLOS ONE",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "All three primary AD-GCN classification notebooks (02integration/2.AD-GCN_classify/AD-GCN_CN_AD.ipynb, AD-GCN_CN_MCI.ipynb, AD-GCN_MCI_AD.ipynb) execute whole-cohort...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pone.0326870",
+      "pmcid": "PMC12250545",
+      "journal": "PLOS ONE",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "26 reported model-indicator entries across all four primary result tables violate Cauchy-Schwarz / Jensen's inequality (RMSE >= MAE always holds on the same error vector and...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pone.0326960",
+      "pmcid": "PMC12221175",
+      "journal": "PLOS ONE",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "Full-dataset supervised BiGRU feature extraction prior to 5-fold cross-validation: Code/Feature_extraction/BiGRU.py (lines 55-148) trains six supervised Bidirectional GRU...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pone.0328338",
+      "pmcid": "PMC12742797",
+      "journal": "PLOS ONE",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "Full-dataset SMOTE (Baseline ML models.py L43-58; Enhanced Ensemble ML models.py L43-56) is executed prior to StratifiedShuffleSplit and 80/20 train_test_split. Published...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pone.0333914",
+      "pmcid": "PMC12530524",
+      "journal": "PLOS ONE",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "Asymmetric in-sample vs held-out evaluation contradicting the Methods 7:3 split claim: Cells 3, 5, 7, and 10 (proposed CNN-LSTM-Transformer-N/-S/-Y and CNN-LSTM) train on...",
       "author_status": "contacted_pending"
     },
     {
@@ -1140,120 +1253,111 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1371/journal.pone.0275649",
-      "pmcid": "PMC9543974",
-      "journal": "PLOS ONE",
-      "year": 2022,
+      "doi": "10.3389/fphys.2025.1694781",
+      "pmcid": "PMC12852002",
+      "journal": "Frontiers in Physiology",
+      "year": 2025,
       "severity": "Fatal",
-      "short_finding": "Across all four scripts, series_to_supervised(X, n_in=lookback) expands the time series into stride-1 overlapping windows (e.g., lookback = 236 for z1 and 221 for z2, sharing...",
+      "short_finding": "Pervasive mathematical impossibilities across Tables 4-8: 5/6 ablation rows in Table 7, MPL Testing set in Table 5, and DenseNet in Table 8 violate Acc >= min(Sens, Spec) by...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1097/aln.0000000000005821",
-      "pmcid": "PMC12875637",
-      "journal": "Anesthesiology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Seven Table 2 medications have Mean Difference signs opposite to their 95% CIs + anomalous Remifentanil mindfulness mean 28 +/- 186 (max 1,455 vs 1.7 +/- 0.9); headline...",
+      "doi": "10.3389/fpubh.2024.1444176",
+      "pmcid": "PMC11424534",
+      "journal": "Frontiers in Public Health",
+      "year": 2024,
+      "severity": "Fatal",
+      "short_finding": "Triple pre-split leakage: whole-cohort StandardScaler + SMOTE + supervised L1 SelectFromModel before train_test_split; https://github.com/aarontroy/HAIs-prediction-model",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12906-026-05429-9",
-      "pmcid": "PMC13317300",
-      "journal": "BMC Complement Med Ther",
+      "doi": "10.3389/frai.2026.1727091",
+      "pmcid": "PMC12932532",
+      "journal": "Frontiers in Artificial Intelligence",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "Three Table 4 post-test HDCS-II comparisons fail to match printed means (Physical relief: +0.717/0.476 vs printed -1.174/0.246; Physical ease: +2.203/0.032 vs printed...",
+      "severity": "Fatal",
+      "short_finding": "Methods explicitly claim an 80/20 patient-level holdout split and 5-fold patient-level CV on the 30-patient OSASUD ECG dataset. However, both code files in the repository...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12876-026-05073-0",
-      "pmcid": "PMC13617850",
-      "journal": "BMC Gastroenterology",
+      "doi": "10.3390/healthcare14132008",
+      "pmcid": "PMC13361809",
+      "journal": "Healthcare (Basel)",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "Abstract Conclusions claims the programme 'also reduces stoma complications', directly contradicted by Table 2 omnibus tests (p = 0.898, 0.201, 0.360) and the paper's own...",
+      "severity": "Fatal",
+      "short_finding": "Primary-outcome conclusion reversal: Methods define CVA < 52 deg as forward head posture (higher is better), yet neither arm changed significantly within-group (CVA p = 0.82...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12877-026-07192-5",
-      "pmcid": "PMC13037105",
-      "journal": "BMC Geriatr",
+      "doi": "10.3390/jcm15114023",
+      "pmcid": "PMC13258309",
+      "journal": "J Clin Med",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "Two mutually incompatible EFS frailty datasets for the same V3 cohort (CG n=25, IG n=33): Table 4 (CG 9/9/7, IG 15/12/6, chi2 p=0.63; printed p=0.32 includes missing as a 4th...",
+      "severity": "Fatal",
+      "short_finding": "Matched thrombectomy cohort (Table 2, n=69) cannot be a subset of the full thrombectomy cohort (Table 1, n=75) under stated 1:1 matching without replacement (max 6 dropped)...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12911-026-03628-5",
-      "pmcid": "PMC13488132",
-      "journal": "BMC Medical Informatics and Decision Making",
+      "doi": "10.3390/jfmk11010085",
+      "pmcid": "PMC13028421",
+      "journal": "J Funct Morphol Kinesiol",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "DCA net-benefit ceiling impossibility (Vickers & Elkin 2006): cohort prevalence is pi = 623/8,247 = 0.07554 (7.6%), yet Abstract, Results, and Fig. 5B report XGBoost net...",
+      "severity": "Fatal",
+      "short_finding": "All four checkable repeated-measures ANOVA partial eta-squared / p-value pairs are incompatible with N=96 (df=1,94) and instead closely match df=1,28 (N=30): Pain...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12882-026-05256-7",
-      "pmcid": "PMC13653398",
-      "journal": "BMC Nephrol",
+      "doi": "10.3390/jfmk11030325",
+      "pmcid": "PMC13511661",
+      "journal": "J Funct Morphol Kinesiol",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "Systematic undisclosed one-tailed P-values across all 8 exact numerical between-group t-tests in Table 5 (df=51), contradicting Methods ('All tests were two-tailed')...",
+      "severity": "Fatal",
+      "short_finding": "Corrupted headline primary outcome cell in Table 3: TRT post-test Trail Making Test BA (s) prints 137.7 +/- 83.6, duplicating TRT post-test TMT-B verbatim (implied B - A =...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12903-026-09565-z",
-      "pmcid": "PMC13595502",
-      "journal": "BMC Oral Health",
+      "doi": "10.3390/life16050794",
+      "pmcid": "PMC13208672",
+      "journal": "Life (Basel)",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "Decision-flipping chi-square error on headline Table 5 Class I molar achievement (18/20, 14/20, 17/20): reported p = 0.048** (with ** defined as p < 0.01), whereas exact 3x2...",
+      "severity": "Fatal",
+      "short_finding": "Table 2 conventional SpO2 rises 96.50 +/- 0.54 to 99.50 +/- 0.71 (n = 25) yet prints p = 0.374 (mathematically impossible; worst-case paired p <= 1.58e-11), fabricating a...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12884-026-09235-6",
-      "pmcid": "PMC13383546",
-      "journal": "BMC Pregnancy Childbirth",
+      "doi": "10.5527/wjn.120870",
+      "pmcid": "PMC13491210",
+      "journal": "World J Nephrol",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "Impossible Wilcoxon signed-rank Z in Table 4: intervention within-group fetal movement count reports Z = -6.687 (n = 43), exceeding the Cauchy-Schwarz upper bound /Z/ <=...",
+      "severity": "Fatal",
+      "short_finding": "Table 6 pairwise p-values follow deterministic arithmetic formulas across all 22 rows: 1P = P + 0.22 (21/22), 2P = round(P/2, 2) (22/22), 3P = 2P + 0.11 (22/22).; Table 2...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12888-026-08283-8",
-      "pmcid": "PMC13505019",
-      "journal": "BMC Psychiatry",
+      "doi": "10.5527/wjn.v15.i2.116961",
+      "pmcid": "PMC13324365",
+      "journal": "World J Nephrol",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "GRIM and GRIMMER denominator mismatch in sham arm: baseline sham means/SDs match n = 26 (12/12), whereas post-treatment sham summaries match n = 26 in only 2/12 means (0/12...",
+      "severity": "Fatal",
+      "short_finding": "Pre-PCI OPN specificity (85% at >69.56 ng/mL, ~20 false positives) is mathematically impossible under any distribution given Non-CA-AKI mean +/- SD = 22.90 +/- 9.19 (n=135...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12890-026-04249-4",
-      "pmcid": "PMC13154699",
-      "journal": "BMC Pulm Med",
+      "doi": "10.7759/cureus.111875",
+      "pmcid": "PMC13425793",
+      "journal": "Cureus",
       "year": 2026,
-      "severity": "Major",
-      "short_finding": "NCT05231395 registers CPET oxygen consumption as sole primary outcome (reported separately in a companion Scientific Reports paper), yet this manuscript promotes registered...",
+      "severity": "Fatal",
+      "short_finding": "Primary blood-loss test statistic 1.950 (df = 197, p < 0.05) yields p = 0.0526 as t(197), whereas printed n = 150/150 means and SDs give t(298) = -3.021 (p = 0.00274).; Table...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s13102-026-01666-0",
-      "pmcid": "PMC13192150",
-      "journal": "BMC Sports Science, Medicine and Rehabilitation",
+      "doi": "10.1001/jamanetworkopen.2026.18896",
+      "pmcid": "PMC13280705",
+      "journal": "JAMA Network Open",
       "year": 2026,
       "severity": "Major",
-      "short_finding": "DINS fallacy / comparative spin: 0/8 Group x Time interactions are significant (all p > 0.05), yet Discussion claims 'significantly greater reductions' and Results claims...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s13102-026-02068-y",
-      "pmcid": "PMC13654207",
-      "journal": "BMC Sports Science, Medicine and Rehabilitation",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Direct Abstract vs. Tables 2 & 3 contradiction: Abstract denies significant between-group differences in KOA impact (WOMAC) and perceived improvement (GROC), whereas Tables 2...",
+      "short_finding": "Silent primary-outcome promotion in Abstract: ClinicalTrials.gov (NCT05776719) and Protocol/SAP v7 (effective March 18, 2025) designate PCL-5 as the sole primary outcome (Aim...",
       "author_status": "contacted_pending"
     },
     {
@@ -1266,12 +1370,30 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1016/j.xcrm.2026.102805",
-      "pmcid": "PMC13293950",
-      "journal": "Cell Reports Medicine",
+      "doi": "10.1002/gps3.70045",
+      "pmcid": "PMC13581680",
+      "journal": "General Psychiatry",
       "year": 2026,
       "severity": "Major",
-      "short_finding": "Pre-split Borderline-SMOTE1 oversampling on the entire dataset prior to train_test_split (modeling/Model.py lines 234-254) + upstream full-dataset feature selection (lines...",
+      "short_finding": "Unreconciled 4-way discrepancy vs prospective NCT05646264: primary outcome switched from dichotomous >=20% PANSS negative reduction at 24 weeks to continuous NSFS at 12...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1002/jeo2.70961",
+      "pmcid": "PMC13811594",
+      "journal": "J Exp Orthop",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "NCT04255407 registers NON_RANDOMIZED allocation vs 'randomised controlled trial / Level I' claim, headline VAS/KOOS p-values match one-tailed tests despite stated two-tailed...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1007/s12035-026-05756-5",
+      "pmcid": "PMC13005819",
+      "journal": "Mol Neurobiol",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Table 1 baseline age IQRs (14.7-40.5 and 16.4-40.0) place >=25% of each 300-patient arm below the 18-year eligibility floor; Table 1 Propranolol Baseline MMD median 6.9 lies...",
       "author_status": "contacted_pending"
     },
     {
@@ -1284,156 +1406,12 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s42003-026-09556-4",
-      "pmcid": "PMC12916840",
-      "journal": "Communications Biology",
-      "year": 2026,
+      "doi": "10.1016/j.ebiom.2023.104938",
+      "pmcid": "PMC10788426",
+      "journal": "EBioMedicine",
+      "year": 2024,
       "severity": "Major",
-      "short_finding": "Three anomalies across two files: (1) M13 = 1.1*M7 + 0.00001 (max residual 5.27e-16) and M14 = 1.1*M8 + 0.00001 (max residual 5.55e-16) across all 16/16 rows of ADP-Glucose...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s42003-026-10043-z",
-      "pmcid": "PMC13443737",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "42003_2026_10043_MOESM2_ESM.xlsx; RTPCR Analysis and statistics!D37:D48 (VCAM-1) vs K37:K48 (iNOS); Figure 5c!R4:R14",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s42003-026-10305-w",
-      "pmcid": "PMC13522566",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Fig. 7H FRAP curves contain repeated 7- to 13-point contiguous 6-decimal blocks (+0.020000 edits at X78/X79/X82) AND exact 1-row-shifted linear transforms across independent...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s42003-026-10311-y",
-      "pmcid": "PMC13478280",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "42003_2026_10311_MOESM3_ESM.xlsx; Fig3!C9,C14,I4,I7 vs Fig6!C9,C16,L4,L7",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s42003-026-10688-w",
-      "pmcid": "PMC13760036",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Fig 5b vs 5c controls share 16/24 exact values + 8 paired +0.1/-0.1 single-digit edits preserving exact 6-dec means; Fig 5a vs 5d controls share 21/24 exact values + -0.09...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s42003-026-10706-x",
-      "pmcid": "PMC13834217",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Distinct nanobodies huNb1-1 vs huNb1-3 share 100% verbatim triplicates + MEAN/SD to 14 decimals at 5/8 doses; exact -4000/-2000/-700 shifts at 50 nM; uniform +2000 shift...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s42003-026-10815-7",
-      "pmcid": "PMC13781854",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Control vs Contralateral kidney groups in Fig.S15d: Aldh2-/Mut has 9/9 verbatim copies; Aldh2-/WT has 4/9 verbatim copies + 4 exact multiples of 0.100 edits + 1 digit...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.7759/cureus.111676",
-      "pmcid": "PMC13419868",
-      "journal": "Cureus",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Pooled N=17 follow-up means pasted into BBII-TC (n=7) column in Tables 3-4 (pervasive GRIM/GRIMMER impossibilities), 13 impossible Wilcoxon Z-statistics up to -55.548 (raw...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.7554/elife.108742",
-      "pmcid": "PMC12880803",
-      "journal": "eLife",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Across 54 six-decimal ISRE reporter values (9 doses x 6 replicates), 47/54 are verbatim identical between Compound 3 and Compound 4; 3 cells differ only in the 6th decimal...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1111/ejh.70214",
-      "pmcid": "PMC13542937",
-      "journal": "Eur J Haematol",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Undisclosed denominator shift in Table 2 masks statistically significant excess AEs in Defibrotide: on randomized arms (100 vs 50), possibly related non-serious AEs (36/100...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/ehjimp/qyag187",
-      "pmcid": "PMC13811443",
-      "journal": "European Heart Journal - Imaging Methods and Practice",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Unqualified efficacy title and conclusions rely on within-group p-value contrast (vericiguat P=0.0002, n=21 vs placebo P=0.0512, n=11) while omitting both null between-group...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3389/fcvm.2026.1821221",
-      "pmcid": "PMC13171337",
-      "journal": "Frontiers in Cardiovascular Medicine",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "CHD_analysis.ipynb (Cell 9) runs both SMOTEENN and SMOTETomek on the entire Framingham dataset (~15% CHD prevalence) prior to train_test_split(..., test_size=0.3). Published...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3389/fonc.2026.1772910",
-      "pmcid": "PMC13035759",
-      "journal": "Frontiers in Oncology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Train/test split contradiction: Abstract states 30% test set (n=120), Methods and Table 4 state 80%/20% (n=320/n=80), while all 20 Table 4 Training metrics and 20 Test...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1002/gps3.70045",
-      "pmcid": "PMC13581680",
-      "journal": "General Psychiatry",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Unreconciled 4-way discrepancy vs prospective NCT05646264: primary outcome switched from dichotomous >=20% PANSS negative reduction at 24 weeks to continuous NSFS at 12...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s13059-026-04268-8",
-      "pmcid": "PMC13787008",
-      "journal": "Genome Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Direct held-out fold early stopping and best-epoch checkpoint selection without a nested validation split in both Epiformer.py (L295-361) and Epiformer_frozen_training.py...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/healthcare14050608",
-      "pmcid": "PMC12985029",
-      "journal": "Healthcare (Basel)",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Baseline absolute peak VO2 bounds from Table 1 weight x Table 2 relative peak VO2 do not overlap peak O2P x max HR bounds in any arm (Control gap >150 mL/min); Tables 3 and 5...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/healthcare14193182",
-      "pmcid": "PMC13665273",
-      "journal": "Healthcare (Basel)",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Decision-flipping F-to-p and 95% CI sign error on primary outcome PBIS-CF-V (peer victimization) in Table 3: F(1,77) = 3.870 reported as p = 0.040 (exact p = 0.0528...",
+      "short_finding": "Hard-coded external 95% CIs (width ~0.015: 0.739-0.753, 0.785-0.801, 0.772-0.789) reflect the CI of the bootstrap mean rather than sampling uncertainty (true percentile 95%...",
       "author_status": "contacted_pending"
     },
     {
@@ -1455,192 +1433,57 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3390/jcm15062333",
-      "pmcid": "PMC13027224",
-      "journal": "J Clin Med",
-      "year": 2026,
+      "doi": "10.1016/j.tjpad.2024.100016",
+      "pmcid": "PMC12184016",
+      "journal": "The Journal of Prevention of Alzheimer's Disease",
+      "year": 2025,
       "severity": "Major",
-      "short_finding": "Undisclosed primary outcome switch (secondary UDI promoted to primary; registered primaries NPRS and EQ-5D-3L omitted), Abstract overstates p<0.01 (Table 7 p=0.014)...",
+      "short_finding": "Incorrectly declares 'The co-primary outcome was met under the multiplicity control rule' in Abstract and Discussion despite failure of designated co-primary ADCS-ADL...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3390/jcm15124800",
-      "pmcid": "PMC13301758",
-      "journal": "J Clin Med",
+      "doi": "10.1016/j.waojou.2026.101381",
+      "pmcid": "PMC13091189",
+      "journal": "World Allergy Organization Journal",
       "year": 2026,
       "severity": "Major",
-      "short_finding": "Table A3 (Control group) overwrites GMAS score and Medication adherence (GMAS) rows with exact copies of WHOQOL-26 physical and psychological health rows (0.6 [0.5; 0.7] and...",
+      "short_finding": "Registered as randomized on CT.gov (NCT05318157, submitted 2022-03-22 vs printed 2008-03-22) with primary outcomes VAS symptoms and RQLQ and secondary adverse events...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1002/jeo2.70961",
-      "pmcid": "PMC13811594",
-      "journal": "J Exp Orthop",
+      "doi": "10.1016/j.xcrm.2026.102805",
+      "pmcid": "PMC13293950",
+      "journal": "Cell Reports Medicine",
       "year": 2026,
       "severity": "Major",
-      "short_finding": "NCT04255407 registers NON_RANDOMIZED allocation vs 'randomised controlled trial / Level I' claim, headline VAS/KOOS p-values match one-tailed tests despite stated two-tailed...",
+      "short_finding": "Pre-split Borderline-SMOTE1 oversampling on the entire dataset prior to train_test_split (modeling/Model.py lines 234-254) + upstream full-dataset feature selection (lines...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3390/jfmk11030371",
-      "pmcid": "PMC13608577",
-      "journal": "J Funct Morphol Kinesiol",
-      "year": 2026,
+      "doi": "10.1038/s41380-023-02032-z",
+      "pmcid": "PMC10611577",
+      "journal": "Molecular Psychiatry",
+      "year": 2023,
       "severity": "Major",
-      "short_finding": "Eligibility criteria (40-46 deg, 0 exclusions) conflict with both control baseline kyphosis SD (43.0 +/- 4.9 deg vs Popoviciu max 3.16 deg) and NCT07674251 (26-46 deg)...",
+      "short_finding": "Results explicitly labels pre- vs. post-mbNF State Mindfulness Scale (SMS) comparisons as 'two-tailed paired-sample t-tests', yet all three printed p-values are one-tailed...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1093/infdis/jiaf600",
-      "pmcid": "PMC13017035",
-      "journal": "J Infect Dis",
-      "year": 2026,
+      "doi": "10.1038/s41467-024-45786-y",
+      "pmcid": "PMC10883982",
+      "journal": "Nature Communications",
+      "year": 2024,
       "severity": "Major",
-      "short_finding": "All 8 active-arm O1v2 (OPA) 95% CIs in Table 2 exclude their own printed percentages (e.g., 6 [20.7%; 95% CI 54.1-100]), because percentages divide by full arm n=29/30 while...",
+      "short_finding": "In Cell 6 of both notebooks, the Keras MLP model is instantiated and compiled once outside the RepeatedKFold(n_splits=4, n_repeats=8) loop (contradicting the Methods claim of...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.2196/82305",
-      "pmcid": "PMC13408465",
-      "journal": "J Med Internet Res",
-      "year": 2026,
+      "doi": "10.1038/s41467-025-64471-2",
+      "pmcid": "PMC12552636",
+      "journal": "Nat Commun",
+      "year": 2025,
       "severity": "Major",
-      "short_finding": "Direct sign reversal of PAID (diabetes distress) reversing Abstract and Discussion conclusions: Table 3 shows PAID decreased from 40.52 to 30.93 (-9.59) in intervention and...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1111/jmwh.70154",
-      "pmcid": "PMC13655209",
-      "journal": "J Midwifery Womens Health",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Control baseline stress (21.86) erroneously placed in Time Point 1 post-intervention cell (CT.gov post-intervention is 15.278), 4/9 Table 6 F-tests incompatible with printed...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1177/1877718x261465238",
-      "pmcid": "PMC13442904",
-      "journal": "J Parkinsons Dis",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Mathematically impossible MMSE in Table 1: 29.94 +/- 5.43 (N = 16) on [0, 30] with inclusion criterion MMSE >= 26; mean 29.94 forces sum = 479 and exact SD = 0.25...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1001/jamanetworkopen.2026.18896",
-      "pmcid": "PMC13280705",
-      "journal": "JAMA Network Open",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Silent primary-outcome promotion in Abstract: ClinicalTrials.gov (NCT05776719) and Protocol/SAP v7 (effective March 18, 2025) designate PCL-5 as the sole primary outcome (Aim...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.2196/93024",
-      "pmcid": "PMC13494522",
-      "journal": "JMIR Form Res",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Primary outcome significance flip: >=2 PHQ-9 assessments (17/89 [19%] vs 11/90 [12%], reported as P = .01 via Pearson chi-square in Abstract, Results, Figure 1) recomputes to...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/jcm15145564",
-      "pmcid": "PMC13412776",
-      "journal": "Journal of Clinical Medicine",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Scale-impossible value in Table 4: High-FM Sensory Change is reported as 40.7 +/- 6.5 on a 0-12 subscale (exceeding full range >3x) and inconsistent with FM Total Change...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1177/02698811261424214",
-      "pmcid": "PMC13310279",
-      "journal": "Journal of Psychopharmacology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "In the Phase 1 randomized LMM on the registered weekly pre-dose YBOCS primary outcome, F(5, 20.21) = 2.56 is reported as p < 0.001, whereas exact p = 0.05987...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.34067/kid.0000001015",
-      "pmcid": "PMC13065203",
-      "journal": "Kidney360",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "9x-18x ROI-level pseudoreplication across Tables 3, 4, and 5 (N=20 patients analyzed as n=180 medullary / n=360 total independent ROIs in naive ANOVA, chi-square, and OLS...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.4097/kja.25150",
-      "pmcid": "PMC12933399",
-      "journal": "Korean J Anesthesiol",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Physiologically and mathematically impossible control-group spirometry across all 3 postoperative timepoints in Table 3 (24 h mean FEV1 2.04 L > FVC 1.97 L with printed ratio...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/life16081334",
-      "pmcid": "PMC13514121",
-      "journal": "Life (Basel)",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Irreconcilable baseline handgrip strength across Tables 2 and 3: Table 2 reports 14.3 +/- 4.5 vs 15.2 +/- 4.9 kg, while Table 3 and Section 3.2 report 15.34 +/- 4.39 vs 15.96...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1111/liv.70875",
-      "pmcid": "PMC13562823",
-      "journal": "Liver International",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Table 3 contains mathematically impossible Cox regression CIs (multivariate OLT-free survival liver volume HR 2.06 [95% CI 1.02-1.98], point estimate outside its own CI...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1249/mss.0000000000004035",
-      "pmcid": "PMC13561104",
-      "journal": "Med Sci Sports Exerc",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Systematic substitution of variance-homogeneity (Levene) F/p for independent t-test p-values across Tables 2-4: flips headline Abstract/Conclusion Apgar 5 (9.91+/-0.34 vs...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/medicina62030515",
-      "pmcid": "PMC13027892",
-      "journal": "Medicina (Kaunas)",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Two p>1.000 (1.020, 1.016), two negative SDs (-0.789, -0.125), 17/36 continuous rows flip significance under ANOVA/Welch (11 with recomputed p<0.001 including age, CRP post...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1097/md.0000000000051573",
-      "pmcid": "PMC13792661",
-      "journal": "Medicine",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Discussion claims probiotics yielded superior antioxidant enzyme outcomes despite null overall Group x Time interactions in Table 3 (SOD p=0.56, both arms ending at 0.19...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1007/s12035-026-05756-5",
-      "pmcid": "PMC13005819",
-      "journal": "Mol Neurobiol",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Table 1 baseline age IQRs (14.7-40.5 and 16.4-40.0) place >=25% of each 300-patient arm below the 18-year eligibility floor; Table 1 Propranolol Baseline MMD median 6.9 lies...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41551-025-01441-5",
-      "pmcid": "PMC12483119",
-      "journal": "Nature Biomedical Engineering",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "41551_2025_1441_MOESM3_ESM.xlsx; Figure 1b!B2:D7 (IFN-gamma) vs B12:D17 (OX-40) vs B21:D26 (4-1BB)",
+      "short_finding": "The cited code release reports the best test-fold accuracy across epochs as 5-fold cross-validation performance without disclosure in the paper, which biases the HoloBrain...",
       "author_status": "contacted_pending"
     },
     {
@@ -1788,15 +1631,6 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41467-026-77139-2",
-      "pmcid": "PMC13658824",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "41467_2026_77139_MOESM4_ESM.xlsx; Sperm diameter measurement!C4:C78 vs C79:C153 vs C154:C228",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.1038/s41467-026-77239-z",
       "pmcid": "PMC13616951",
       "journal": "Nature Communications",
@@ -1869,93 +1703,75 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41746-026-02441-8",
-      "pmcid": "PMC13036061",
-      "journal": "npj Digital Medicine",
+      "doi": "10.1038/s41551-025-01441-5",
+      "pmcid": "PMC12483119",
+      "journal": "Nature Biomedical Engineering",
       "year": 2026,
       "severity": "Major",
-      "short_finding": "Open-code audit of ToneLi/CancerLLM confirms two evaluation pipeline bugs plus a text-table contradiction: (1) Evaluation/2_evaluation_of_three_evualtion.py (f1_emnlp2020...",
+      "short_finding": "41551_2025_1441_MOESM3_ESM.xlsx; Figure 1b!B2:D7 (IFN-gamma) vs B12:D17 (OX-40) vs B21:D26 (4-1BB)",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3390/nu18213519",
-      "pmcid": "PMC13764880",
-      "journal": "Nutrients",
-      "year": 2026,
+      "doi": "10.1038/s41586-025-09265-8",
+      "pmcid": "PMC12408334",
+      "journal": "Nature",
+      "year": 2025,
       "severity": "Major",
-      "short_finding": "Reversed prospectively registered primary outcome hierarchy (NCT06847243 sole primary Waist Circumference demoted to secondary, p=0.233/FDR 0.350; registered secondary Body...",
+      "short_finding": "Cross-arm vehicle-to-drug duplication within ED 5c (Mouse 29 Vehicle vs Mouse 50 DN13-DN1, 12/12 bins verbatim, total 22280) and across ED 5c/5e (Mouse 37 Vehicle vs Mouse 27...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.18632/oncotarget.28892",
-      "pmcid": "PMC13249280",
-      "journal": "Oncotarget",
-      "year": 2026,
+      "doi": "10.1038/s41593-026-02375-0",
+      "pmcid": "PMC13533840",
+      "journal": "Nature Neuroscience",
+      "year": "",
       "severity": "Major",
-      "short_finding": "Abstract and Discussion make unqualified claims that no serious adverse events were reported throughout the study, whereas completed ClinicalTrials.gov v2 results (same N=17...",
+      "short_finding": "In Suppl Fig S2e/f (Htr2aCre/Cre mice, n=10/group, TopScan v3 behavioral scoring), Cre DOI duplicates Cre Veh in exact animal order on 6/10 continuous 2-decimal grooming...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1111/odi.70345",
-      "pmcid": "PMC13752677",
-      "journal": "Oral Diseases",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Direct Abstract vs. Tables/Results/Discussion reversal: Abstract claims HA outperformed CHX on PPD (p < 0.01), PCR (p < 0.05), BoP (p < 0.05), and CAL (p < 0.05), whereas...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1097/oi9.0000000000000519",
-      "pmcid": "PMC13549551",
-      "journal": "OTA International",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Mortality counts are directly reversed between Abstract/Results (1 intervention death vs 3 standard-care deaths) and Table 3 (3 [15%] intervention deaths vs 1 [5%]...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.12669/pjms.42.11.16915",
-      "pmcid": "PMC13835396",
-      "journal": "Pakistan Journal of Medical Sciences",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Mathematically impossible within-group change SDs for n=15 integer scales (Group B RCPM change 1.41 +/- 0.09 vs min possible SD ~0.51; Group B GMFM-D change 4.33 +/- 0.48 vs...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/pharmaceutics18080910",
-      "pmcid": "PMC13516096",
-      "journal": "Pharmaceutics",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Primary binary tear-secretion count (13/15 vs 2/15) contradicts both Table 3 statistics (p = 0.021, OR = 9.75 [1.59, 9.70]) and Table 4 placebo tear-weight Q3 = 8 mg (which...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pbio.3003649",
-      "pmcid": "PMC13537684",
-      "journal": "PLOS Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "1G ok2586 vs 2F double mutant share 7/9 exact 6-dec values + 2 exact +/-0.1 shifts; 1G yq270 vs 2F pck-1(ok098) share 9/9 trailing digit strings with leading digits...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pbio.3003834",
-      "pmcid": "PMC13262939",
-      "journal": "PLOS Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "In Figure S5F (LCs/um2, 90 hardcoded 4-decimal measurements): (1) 5 uM Nb-D11 Rep 2 (E16:E25) and 10 uM Nb-D11 Rep 2 (H16:H25) share 9/10 verbatim values with the 10th...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-026-47779-x",
-      "pmcid": "PMC13212752",
+      "doi": "10.1038/s41598-023-28481-8",
+      "pmcid": "PMC9886900",
       "journal": "Scientific Reports",
-      "year": 2026,
+      "year": 2023,
       "severity": "Major",
-      "short_finding": "Abstract and Results text misreport 6-hour NRS pain as '2.16 vs. 2.64 (p = 0.047)' (transposing Pregabalin's SD 2.16 and Mean 2.64 from Table 2 instead of 2.64 (2.16) vs...",
+      "short_finding": "The sole released Python training script (code/training/trainingScript.py) performs supervised SelectKBest(chi2, k=40960) on the full dataset (Xtr_all, ytr_num) before 5-fold...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s41598-024-54438-6",
+      "pmcid": "PMC10873349",
+      "journal": "Scientific Reports",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "In the committed notebook Ensemble Averaging/NBaIoT Averaging DNN.ipynb (whose saved outputs match Tables 7 and 9 verbatim to 0.1%), Cells 30-32 reuse a single StandardScaler...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s41598-025-02271-w",
+      "pmcid": "PMC12125318",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Table 2 exhibits systematic arithmetic contradictions across all 5 rows: while Precision, Recall, and F1 match (TP, FP, FN) to 2 decimal places, every Accuracy value...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s41598-025-18479-9",
+      "pmcid": "PMC12464174",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Model_Training.py (lines 94, 112-145) applies random segment-level KFold(n_splits=10, shuffle=True) over pooled 1-second EEG epochs without patient or recording grouping...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s41598-025-85121-z",
+      "pmcid": "PMC11704257",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Bayes' Theorem inversion across 16/16 Table 3 rows yields 49.3%-51.3% implied evaluation prevalence vs 5.72% true ED sepsis prevalence (10,824 / 189,167; Table 1 also...",
       "author_status": "contacted_pending"
     },
     {
@@ -1986,57 +1802,147 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.4274/tftrd.2026.17374",
-      "pmcid": "PMC13618785",
-      "journal": "Turkish Journal of Physical Medicine and Rehabilitation",
-      "year": 2026,
+      "doi": "10.1038/s41698-022-00321-4",
+      "pmcid": "PMC9622809",
+      "journal": "npj Precision Oncology",
+      "year": 2022,
       "severity": "Major",
-      "short_finding": "Textbook DINS fallacy reversing Abstract and main Conclusions: 0 of 11 between-group comparisons in Table 3 reach significance (p = 0.099 to 0.820, including primary outcome...",
+      "short_finding": "Prevalence-dependent external PPV (0.785) computed on 50/50 undersampled DFCI cohort instead of 21.8% observed prevalence (~0.505 clinical PPV), independent...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1016/j.waojou.2026.101381",
-      "pmcid": "PMC13091189",
-      "journal": "World Allergy Organization Journal",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Registered as randomized on CT.gov (NCT05318157, submitted 2022-03-22 vs printed 2008-03-22) with primary outcomes VAS symptoms and RQLQ and secondary adverse events...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.5409/wjcp.118862",
-      "pmcid": "PMC13491043",
-      "journal": "World Journal of Clinical Pediatrics",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Safety reporting contradiction: three on-study newborn deaths (2 sildenafil, 1 vardenafil) and six cases requiring mechanical ventilation in Table 2/Results vs. 'No adverse...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s13017-026-00690-2",
-      "pmcid": "PMC13064292",
-      "journal": "World Journal of Emergency Surgery",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Headline multivariate OR = 40.0 (95% CI 2.1-78.0; p = 0.01) for primary suture repair is incompatible with a log-Wald CI (geometric mean 12.80; likely missing digit in upper...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s12916-025-03962-x",
-      "pmcid": "PMC11866655",
-      "journal": "BMC Med",
+      "doi": "10.1038/s41746-025-01500-w",
+      "pmcid": "PMC11828977",
+      "journal": "npj Digital Medicine",
       "year": 2025,
       "severity": "Major",
-      "short_finding": "All 27 Accuracy, PPV, and NPV entries (9/9 rows x 3 columns) in Table 2 (prospective external test set, N=171: 69 BA, 102 non-BA) are verbatim copy-pastes from Table 1...",
+      "short_finding": "Verified directly in public GitHub notebooks (cchen-bit/Depression-Driving-and-ML): Final_Descriptive_20250111.ipynb Cell 27 passes 3,329 unaggregated person-months directly...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1186/s12916-025-04125-8",
-      "pmcid": "PMC12121094",
-      "journal": "BMC Medicine",
+      "doi": "10.1038/s41746-025-02100-4",
+      "pmcid": "PMC12630902",
+      "journal": "npj Digital Medicine",
       "year": 2025,
       "severity": "Major",
-      "short_finding": "In Table 4 (CM without MOH [N = 33] vs CM with MOH [N = 36]), the two headline findings report adjusted p < 0.001***, yet exact independent Student's t-tests on the published...",
+      "short_finding": "Table 1 Pathology p-value decision flip: prints P=0.224 vs exact chi2=51.91, df=3, p=3.1e-11 (or chi2=50.68, p=9.9e-12 excluding Unknown).; Table 1 Tumor Diameter p-value...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s41746-026-02441-8",
+      "pmcid": "PMC13036061",
+      "journal": "npj Digital Medicine",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Open-code audit of ToneLi/CancerLLM confirms two evaluation pipeline bugs plus a text-table contradiction: (1) Evaluation/2_evaluation_of_three_evualtion.py (f1_emnlp2020...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42003-026-09556-4",
+      "pmcid": "PMC12916840",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Three anomalies across two files: (1) M13 = 1.1*M7 + 0.00001 (max residual 5.27e-16) and M14 = 1.1*M8 + 0.00001 (max residual 5.55e-16) across all 16/16 rows of ADP-Glucose...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42003-026-10043-z",
+      "pmcid": "PMC13443737",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "42003_2026_10043_MOESM2_ESM.xlsx; RTPCR Analysis and statistics!D37:D48 (VCAM-1) vs K37:K48 (iNOS); Figure 5c!R4:R14",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42003-026-10305-w",
+      "pmcid": "PMC13522566",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Fig. 7H FRAP curves contain repeated 7- to 13-point contiguous 6-decimal blocks (+0.020000 edits at X78/X79/X82) AND exact 1-row-shifted linear transforms across independent...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42003-026-10311-y",
+      "pmcid": "PMC13478280",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "42003_2026_10311_MOESM3_ESM.xlsx; Fig3!C9,C14,I4,I7 vs Fig6!C9,C16,L4,L7",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42003-026-10706-x",
+      "pmcid": "PMC13834217",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Distinct nanobodies huNb1-1 vs huNb1-3 share 100% verbatim triplicates + MEAN/SD to 14 decimals at 5/8 doses; exact -4000/-2000/-700 shifts at 50 nM; uniform +2000 shift...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42003-026-10793-w",
+      "pmcid": "PMC13615966",
+      "journal": "Communications Biology",
+      "year": "",
+      "severity": "Major",
+      "short_finding": "Fig. 4B (reported n=9 mice/group): in C-Fer (AC4:AK12, Days 7-21), 51/54 comparisons of triplets 2 & 3 against triplet 1 retain identical 5-6 decimal fractional tails (27...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42003-026-10815-7",
+      "pmcid": "PMC13781854",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Control vs Contralateral kidney groups in Fig.S15d: Aldh2-/Mut has 9/9 verbatim copies; Aldh2-/WT has 4/9 verbatim copies + 4 exact multiples of 0.100 edits + 1 digit...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1038/s42255-024-01170-0",
+      "pmcid": "PMC11659162",
+      "journal": "Nature Metabolism",
+      "year": "",
+      "severity": "Major",
+      "short_finding": "All 39/39 populated plasma corticosterone cells in FigS15 (Resmetirom+CORT) match 6-7 decimal fractional tails of FigS13 (T3+CORT, CORT & T3+CORT swapped): 24 exact copies +...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/bib/bbae080",
+      "pmcid": "PMC10982951",
+      "journal": "Briefings in Bioinformatics",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "Supervised SelectKBest(chi2, k=3000) feature selection fit on full labeled multi-omics matrices (snv_data, cnv_amp, cnv_del + response) in Main.ipynb Cell 14 prior to 5-fold...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/bib/bbae357",
+      "pmcid": "PMC11262869",
+      "journal": "Brief Bioinform",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "random_forest_regressor/random_forest.py (L40-45) fits rf_best.fit(X, y) on all samples and predicts in-sample y_pred_rf = rf_best.predict(X), exporting in-sample MSE=0.4554...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/bib/bbae398",
+      "pmcid": "PMC11311715",
+      "journal": "Briefings in Bioinformatics",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "Per-fold held-out epoch cherry-picking in both main experiment scripts: CAPE_Final/main_exp_task2.py (L195-231) evaluates test_loader every epoch and reports the max test_R2...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/bib/bbaf066",
+      "pmcid": "PMC12079436",
+      "journal": "Briefings in Bioinformatics",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "Compounding evaluation leakage and code bugs in bbbdl_esm2.py: StandardScaler fit globally on concatenated train_data77up.csv + test_data23up.csv before 5-fold CV (L30-57...",
       "author_status": "contacted_pending"
     },
     {
@@ -2076,39 +1982,282 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s43856-025-00999-0",
-      "pmcid": "PMC12246144",
-      "journal": "Communications Medicine",
-      "year": 2025,
+      "doi": "10.1093/bioinformatics/btad654",
+      "pmcid": "PMC10636288",
+      "journal": "Bioinformatics",
+      "year": 2023,
       "severity": "Major",
-      "short_finding": "Commented-out leave-one-patient-out replaced by row-level 10-fold CV across longitudinal serial patient visits in Single_model.py (Patientfold_validation_MACsplex, L166-208)...",
+      "short_finding": "Ant Colony NAS (main.py L35-92, 121) evaluates 110 architectures on the same fixed 10-fold StratifiedKFold split and reports max accuracy (best_fitness) with no nested CV or...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3389/fonc.2025.1673332",
-      "pmcid": "PMC12819197",
-      "journal": "Frontiers in Oncology",
-      "year": 2025,
+      "doi": "10.1093/bioinformatics/btae161",
+      "pmcid": "PMC11256914",
+      "journal": "Bioinformatics",
+      "year": 2024,
       "severity": "Major",
-      "short_finding": "All six feature selectors in 3.2.ML.Dimension_reduction.py and MinMaxScaler in 4.2.Val/4.3.Test are fit on the full dataset before splitting; 4.2.Val line 195 implements a...",
+      "short_finding": "Constant-offset linear arithmetic across all 7 ML classifiers in Tables 1-3 (Original data) + Bayes' theorem PPV/NPV impossibility + prose/Table-1 AUC discrepancies + 404...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3389/fphys.2025.1628450",
-      "pmcid": "PMC12310588",
-      "journal": "Frontiers in Physiology",
-      "year": 2025,
+      "doi": "10.1093/ehjimp/qyag187",
+      "pmcid": "PMC13811443",
+      "journal": "European Heart Journal - Imaging Methods and Practice",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "Code.R calls caret::confusionMatrix without positive='1', defaulting to '0' (non-AKI, 96.4% of cohort), swapping Sensitivity and Specificity in Table 3 (reporting Sensitivity...",
+      "short_finding": "Unqualified efficacy title and conclusions rely on within-group p-value contrast (vericiguat P=0.0002, n=21 vs placebo P=0.0512, n=11) while omitting both null between-group...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3389/fpsyt.2025.1439577",
-      "pmcid": "PMC11969223",
-      "journal": "Frontiers in Psychiatry",
+      "doi": "10.1093/gigascience/giac119",
+      "pmcid": "PMC9795481",
+      "journal": "Gigascience",
+      "year": 2022,
+      "severity": "Major",
+      "short_finding": "src/svm_experiment.py (Lines 95-105) builds df_train/labels_train and never uses them; Line 101 calls clf.fit(df_test, labels_test) and Line 104 evaluates...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/infdis/jiaf600",
+      "pmcid": "PMC13017035",
+      "journal": "J Infect Dis",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "All 8 active-arm O1v2 (OPA) 95% CIs in Table 2 exclude their own printed percentages (e.g., 6 [20.7%; 95% CI 54.1-100]), because percentages divide by full arm n=29/30 while...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/nar/gkaa113",
+      "pmcid": "PMC7144921",
+      "journal": "Nucleic Acids Research",
+      "year": 2020,
+      "severity": "Major",
+      "short_finding": "RandomForestClassifier(..., max_depth=None, warm_start=True) instantiated once outside the StratifiedKFold loop with fixed n_estimators in GalaxyRandomForest_V3.py L130-147...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1093/stcltm/szad088",
+      "pmcid": "PMC10940813",
+      "journal": "Stem Cells Translational Medicine",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "Primary safety reporting discrepancies in Abstract ('All the doses were safe' omits early termination of high-dose arm due to AEs; claims 100% high-dose swelling vs Table 2...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1097/aln.0000000000005821",
+      "pmcid": "PMC12875637",
+      "journal": "Anesthesiology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Seven Table 2 medications have Mean Difference signs opposite to their 95% CIs + anomalous Remifentanil mindfulness mean 28 +/- 186 (max 1,455 vs 1.7 +/- 0.9); headline...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1097/md.0000000000051573",
+      "pmcid": "PMC13792661",
+      "journal": "Medicine",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Discussion claims probiotics yielded superior antioxidant enzyme outcomes despite null overall Group x Time interactions in Table 3 (SOD p=0.56, both arms ending at 0.19...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1111/ejh.70214",
+      "pmcid": "PMC13542937",
+      "journal": "Eur J Haematol",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Undisclosed denominator shift in Table 2 masks statistically significant excess AEs in Defibrotide: on randomized arms (100 vs 50), possibly related non-serious AEs (36/100...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1111/jmwh.70154",
+      "pmcid": "PMC13655209",
+      "journal": "J Midwifery Womens Health",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Control baseline stress (21.86) erroneously placed in Time Point 1 post-intervention cell (CT.gov post-intervention is 15.278), 4/9 Table 6 F-tests incompatible with printed...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1111/liv.70875",
+      "pmcid": "PMC13562823",
+      "journal": "Liver International",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Table 3 contains mathematically impossible Cox regression CIs (multivariate OLT-free survival liver volume HR 2.06 [95% CI 1.02-1.98], point estimate outside its own CI...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1111/odi.70345",
+      "pmcid": "PMC13752677",
+      "journal": "Oral Diseases",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Direct Abstract vs. Tables/Results/Discussion reversal: Abstract claims HA outperformed CHX on PPD (p < 0.01), PCR (p < 0.05), BoP (p < 0.05), and CAL (p < 0.05), whereas...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1177/02698811261424214",
+      "pmcid": "PMC13310279",
+      "journal": "Journal of Psychopharmacology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "In the Phase 1 randomized LMM on the registered weekly pre-dose YBOCS primary outcome, F(5, 20.21) = 2.56 is reported as p < 0.001, whereas exact p = 0.05987...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1177/1877718x261465238",
+      "pmcid": "PMC13442904",
+      "journal": "J Parkinsons Dis",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Mathematically impossible MMSE in Table 1: 29.94 +/- 5.43 (N = 16) on [0, 30] with inclusion criterion MMSE >= 26; mean 29.94 forces sum = 479 and exact SD = 0.25...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12876-026-05073-0",
+      "pmcid": "PMC13617850",
+      "journal": "BMC Gastroenterology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Abstract Conclusions claims the programme 'also reduces stoma complications', directly contradicted by Table 2 omnibus tests (p = 0.898, 0.201, 0.360) and the paper's own...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12877-026-07192-5",
+      "pmcid": "PMC13037105",
+      "journal": "BMC Geriatr",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Two mutually incompatible EFS frailty datasets for the same V3 cohort (CG n=25, IG n=33): Table 4 (CG 9/9/7, IG 15/12/6, chi2 p=0.63; printed p=0.32 includes missing as a 4th...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12882-026-05256-7",
+      "pmcid": "PMC13653398",
+      "journal": "BMC Nephrol",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Systematic undisclosed one-tailed P-values across all 8 exact numerical between-group t-tests in Table 5 (df=51), contradicting Methods ('All tests were two-tailed')...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12884-026-09235-6",
+      "pmcid": "PMC13383546",
+      "journal": "BMC Pregnancy Childbirth",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Impossible Wilcoxon signed-rank Z in Table 4: intervention within-group fetal movement count reports Z = -6.687 (n = 43), exceeding the Cauchy-Schwarz upper bound /Z/ <=...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12888-026-08283-8",
+      "pmcid": "PMC13505019",
+      "journal": "BMC Psychiatry",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "GRIM and GRIMMER denominator mismatch in sham arm: baseline sham means/SDs match n = 26 (12/12), whereas post-treatment sham summaries match n = 26 in only 2/12 means (0/12...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12890-026-04249-4",
+      "pmcid": "PMC13154699",
+      "journal": "BMC Pulm Med",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "NCT05231395 registers CPET oxygen consumption as sole primary outcome (reported separately in a companion Scientific Reports paper), yet this manuscript promotes registered...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12903-026-09565-z",
+      "pmcid": "PMC13595502",
+      "journal": "BMC Oral Health",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Decision-flipping chi-square error on headline Table 5 Class I molar achievement (18/20, 14/20, 17/20): reported p = 0.048** (with ** defined as p < 0.01), whereas exact 3x2...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12906-026-05429-9",
+      "pmcid": "PMC13317300",
+      "journal": "BMC Complement Med Ther",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Three Table 4 post-test HDCS-II comparisons fail to match printed means (Physical relief: +0.717/0.476 vs printed -1.174/0.246; Physical ease: +2.203/0.032 vs printed...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12911-021-01608-5",
+      "pmcid": "PMC8406893",
+      "journal": "BMC Medical Informatics and Decision Making",
+      "year": 2021,
+      "severity": "Major",
+      "short_finding": "Published R workflow (code/imputed data analysis.Rmd, lines 487-507) rebalances the full dataset before createDataPartition(overData$Class, p = .7), reflected in Table 7...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12911-026-03628-5",
+      "pmcid": "PMC13488132",
+      "journal": "BMC Medical Informatics and Decision Making",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "DCA net-benefit ceiling impossibility (Vickers & Elkin 2006): cohort prevalence is pi = 623/8,247 = 0.07554 (7.6%), yet Abstract, Results, and Fig. 5B report XGBoost net...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12916-024-03247-9",
+      "pmcid": "PMC10809457",
+      "journal": "BMC Med",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "On the prospective cohort of 333 videos (189 BA, 144 non-BA), Table 3 reciprocally transposes all 6 Accuracy entries between Radiologist K (true 74.5%, 86.5%, 77.8%; reported...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12916-025-03962-x",
+      "pmcid": "PMC11866655",
+      "journal": "BMC Med",
       "year": 2025,
       "severity": "Major",
-      "short_finding": "Under the paper's explicit binary Equations 7-11 and train.py sklearn binary metrics, 10+ rows across Tables 2, 3, and 4 violate min(Recall, Spec) <= Acc <= max(Recall, Spec)...",
+      "short_finding": "All 27 Accuracy, PPV, and NPV entries (9/9 rows x 3 columns) in Table 2 (prospective external test set, N=171: 69 BA, 102 non-BA) are verbatim copy-pastes from Table 1...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12916-025-04125-8",
+      "pmcid": "PMC12121094",
+      "journal": "BMC Medicine",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "In Table 4 (CM without MOH [N = 33] vs CM with MOH [N = 36]), the two headline findings report adjusted p < 0.001***, yet exact independent Student's t-tests on the published...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s12933-024-02326-8",
+      "pmcid": "PMC11238408",
+      "journal": "Cardiovascular Diabetology",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "Unsupported between-group comparative efficacy claims ('compared to placebo') for both co-primary endpoints (CAP score and LV GLS) via DINS fallacy with zero...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s13017-026-00690-2",
+      "pmcid": "PMC13064292",
+      "journal": "World Journal of Emergency Surgery",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Headline multivariate OR = 40.0 (95% CI 2.1-78.0; p = 0.01) for primary suture repair is incompatible with a log-Wald CI (geometric mean 12.80; likely missing digit in upper...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1186/s13059-026-04268-8",
+      "pmcid": "PMC13787008",
+      "journal": "Genome Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Direct held-out fold early stopping and best-epoch checkpoint selection without a nested validation split in both Epiformer.py (L295-361) and Epiformer_frozen_training.py...",
       "author_status": "contacted_pending"
     },
     {
@@ -2121,48 +2270,39 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41467-025-64471-2",
-      "pmcid": "PMC12552636",
-      "journal": "Nat Commun",
-      "year": 2025,
+      "doi": "10.1186/s13102-026-01666-0",
+      "pmcid": "PMC13192150",
+      "journal": "BMC Sports Science, Medicine and Rehabilitation",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "The cited code release reports the best test-fold accuracy across epochs as 5-fold cross-validation performance without disclosure in the paper, which biases the HoloBrain...",
+      "short_finding": "DINS fallacy / comparative spin: 0/8 Group x Time interactions are significant (all p > 0.05), yet Discussion claims 'significantly greater reductions' and Results claims...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41586-025-09265-8",
-      "pmcid": "PMC12408334",
-      "journal": "Nature",
-      "year": 2025,
+      "doi": "10.1186/s13102-026-02068-y",
+      "pmcid": "PMC13654207",
+      "journal": "BMC Sports Science, Medicine and Rehabilitation",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "Cross-arm vehicle-to-drug duplication within ED 5c (Mouse 29 Vehicle vs Mouse 50 DN13-DN1, 12/12 bins verbatim, total 22280) and across ED 5c/5e (Mouse 37 Vehicle vs Mouse 27...",
+      "short_finding": "Direct Abstract vs. Tables 2 & 3 contradiction: Abstract denies significant between-group differences in KOA impact (WOMAC) and perceived improvement (GROC), whereas Tables 2...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41746-025-01500-w",
-      "pmcid": "PMC11828977",
-      "journal": "npj Digital Medicine",
-      "year": 2025,
+      "doi": "10.1249/mss.0000000000004035",
+      "pmcid": "PMC13561104",
+      "journal": "Med Sci Sports Exerc",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "Verified directly in public GitHub notebooks (cchen-bit/Depression-Driving-and-ML): Final_Descriptive_20250111.ipynb Cell 27 passes 3,329 unaggregated person-months directly...",
+      "short_finding": "Systematic substitution of variance-homogeneity (Levene) F/p for independent t-test p-values across Tables 2-4: flips headline Abstract/Conclusion Apgar 5 (9.91+/-0.34 vs...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41746-025-02100-4",
-      "pmcid": "PMC12630902",
-      "journal": "npj Digital Medicine",
-      "year": 2025,
+      "doi": "10.12669/pjms.42.11.16915",
+      "pmcid": "PMC13835396",
+      "journal": "Pakistan Journal of Medical Sciences",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "Table 1 Pathology p-value decision flip: prints P=0.224 vs exact chi2=51.91, df=3, p=3.1e-11 (or chi2=50.68, p=9.9e-12 excluding Unknown).; Table 1 Tumor Diameter p-value...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/nar/gkaf431",
-      "pmcid": "PMC12117433",
-      "journal": "Nucleic Acids Res",
-      "year": 2025,
-      "severity": "Major",
-      "short_finding": "Refits StandardScaler via .fit_transform() on test/inference data instead of .transform() in both src/scig_human_functions.py (Lines 104, 244, 353) and...",
+      "short_finding": "Mathematically impossible within-group change SDs for n=15 integer scales (Group B RCPM change 1.41 +/- 0.09 vs min possible SD ~0.51; Group B GMFM-D change 4.33 +/- 0.48 vs...",
       "author_status": "contacted_pending"
     },
     {
@@ -2193,12 +2333,75 @@
       "author_status": "contacted_pending"
     },
     {
+      "doi": "10.1371/journal.pbio.3003649",
+      "pmcid": "PMC13537684",
+      "journal": "PLOS Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "1G ok2586 vs 2F double mutant share 7/9 exact 6-dec values + 2 exact +/-0.1 shifts; 1G yq270 vs 2F pck-1(ok098) share 9/9 trailing digit strings with leading digits...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pbio.3003834",
+      "pmcid": "PMC13262939",
+      "journal": "PLOS Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "In Figure S5F (LCs/um2, 90 hardcoded 4-decimal measurements): (1) 5 uM Nb-D11 Rep 2 (E16:E25) and 10 uM Nb-D11 Rep 2 (H16:H25) share 9/10 verbatim values with the 10th...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pbio.3003975",
+      "pmcid": "PMC13541193",
+      "journal": "PLOS Biology",
+      "year": "",
+      "severity": "Major",
+      "short_finding": "Panels S2H and S2I (ONL thickness, n=3 across 4 genotypes): 80/80 (100%) non-zero retinal eccentricity rows are exact ascending arithmetic progressions, with 76/80 sharing an...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1011329",
+      "pmcid": "PMC10468039",
+      "journal": "PLoS Comput Biol",
+      "year": 2023,
+      "severity": "Major",
+      "short_finding": "Pre-split RandomOverSampler before cross-validation in both Result1/__Step 05.py (L268-335, before and inside 4x10 RepeatedStratifiedKFold) and Result3/__Step 10.py (L96-138...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1012654",
+      "pmcid": "PMC11642999",
+      "journal": "PLoS Comput Biol",
+      "year": 2024,
+      "severity": "Major",
+      "short_finding": "Pre-split offline ImageDataGenerator augmentation (1,749 -> 5,000 images; 500/class) before train/test splitting verified directly in committed Dataset/testset/ (590/1,000...",
+      "author_status": "contacted_pending"
+    },
+    {
       "doi": "10.1371/journal.pcbi.1013414",
       "pmcid": "PMC12468739",
       "journal": "PLoS Comput Biol",
       "year": 2025,
       "severity": "Major",
       "short_finding": "Hard binary 0/1 predictions passed into roc_auc_score (code/model/model.py L105-107, L123; code/analysis/visualization.py) computing balanced accuracy instead of AUROC, plus...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pdig.0000112",
+      "pmcid": "PMC9931359",
+      "journal": "PLOS Digital Health",
+      "year": 2022,
+      "severity": "Major",
+      "short_finding": "Recording-level StratifiedKFold without participant grouping across all three modeling notebooks (classification.ipynb, feature_selection_rfe.ipynb...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.1371/journal.pone.0288053",
+      "pmcid": "PMC10479925",
+      "journal": "PLOS ONE",
+      "year": 2023,
+      "severity": "Major",
+      "short_finding": "Pre-split SMOTE on the full PubChem dataset (Pubchem/AID_dataset_classification.ipynb L48-68) expands ~640 real active compounds into a 25% test split containing 39,854...",
       "author_status": "contacted_pending"
     },
     {
@@ -2220,273 +2423,12 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41598-025-02271-w",
-      "pmcid": "PMC12125318",
-      "journal": "Scientific Reports",
-      "year": 2025,
+      "doi": "10.18632/oncotarget.28892",
+      "pmcid": "PMC13249280",
+      "journal": "Oncotarget",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "Table 2 exhibits systematic arithmetic contradictions across all 5 rows: while Precision, Recall, and F1 match (TP, FP, FN) to 2 decimal places, every Accuracy value...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-025-18479-9",
-      "pmcid": "PMC12464174",
-      "journal": "Scientific Reports",
-      "year": 2025,
-      "severity": "Major",
-      "short_finding": "Model_Training.py (lines 94, 112-145) applies random segment-level KFold(n_splits=10, shuffle=True) over pooled 1-second EEG epochs without patient or recording grouping...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-025-85121-z",
-      "pmcid": "PMC11704257",
-      "journal": "Scientific Reports",
-      "year": 2025,
-      "severity": "Major",
-      "short_finding": "Bayes' Theorem inversion across 16/16 Table 3 rows yields 49.3%-51.3% implied evaluation prevalence vs 5.72% true ED sepsis prevalence (10,824 / 189,167; Table 1 also...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1016/j.tjpad.2024.100016",
-      "pmcid": "PMC12184016",
-      "journal": "The Journal of Prevention of Alzheimer's Disease",
-      "year": 2025,
-      "severity": "Major",
-      "short_finding": "Incorrectly declares 'The co-primary outcome was met under the multiplicity control rule' in Abstract and Discussion despite failure of designated co-primary ADCS-ADL...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/bioinformatics/btae161",
-      "pmcid": "PMC11256914",
-      "journal": "Bioinformatics",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "Constant-offset linear arithmetic across all 7 ML classifiers in Tables 1-3 (Original data) + Bayes' theorem PPV/NPV impossibility + prose/Table-1 AUC discrepancies + 404...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s12916-024-03247-9",
-      "pmcid": "PMC10809457",
-      "journal": "BMC Med",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "On the prospective cohort of 333 videos (189 BA, 144 non-BA), Table 3 reciprocally transposes all 6 Accuracy entries between Radiologist K (true 74.5%, 86.5%, 77.8%; reported...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/bib/bbae357",
-      "pmcid": "PMC11262869",
-      "journal": "Brief Bioinform",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "random_forest_regressor/random_forest.py (L40-45) fits rf_best.fit(X, y) on all samples and predicts in-sample y_pred_rf = rf_best.predict(X), exporting in-sample MSE=0.4554...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/bib/bbae080",
-      "pmcid": "PMC10982951",
-      "journal": "Briefings in Bioinformatics",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "Supervised SelectKBest(chi2, k=3000) feature selection fit on full labeled multi-omics matrices (snv_data, cnv_amp, cnv_del + response) in Main.ipynb Cell 14 prior to 5-fold...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/bib/bbae398",
-      "pmcid": "PMC11311715",
-      "journal": "Briefings in Bioinformatics",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "Per-fold held-out epoch cherry-picking in both main experiment scripts: CAPE_Final/main_exp_task2.py (L195-231) evaluates test_loader every epoch and reports the max test_R2...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/bib/bbaf066",
-      "pmcid": "PMC12079436",
-      "journal": "Briefings in Bioinformatics",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "Compounding evaluation leakage and code bugs in bbbdl_esm2.py: StandardScaler fit globally on concatenated train_data77up.csv + test_data23up.csv before 5-fold CV (L30-57...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s12933-024-02326-8",
-      "pmcid": "PMC11238408",
-      "journal": "Cardiovascular Diabetology",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "Unsupported between-group comparative efficacy claims ('compared to placebo') for both co-primary endpoints (CAP score and LV GLS) via DINS fallacy with zero...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1016/j.ebiom.2023.104938",
-      "pmcid": "PMC10788426",
-      "journal": "EBioMedicine",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "Hard-coded external 95% CIs (width ~0.015: 0.739-0.753, 0.785-0.801, 0.772-0.789) reflect the CI of the bootstrap mean rather than sampling uncertainty (true percentile 95%...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3389/fgene.2024.1513201",
-      "pmcid": "PMC11744016",
-      "journal": "Frontiers in Genetics",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "S-DCNN.py (sole code file in repo) applies SMOTE(random_state=0, sampling_strategy=1).fit_resample() on the entire dataset before StratifiedKFold(n_splits=5) (lines 143-168)...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41467-024-45786-y",
-      "pmcid": "PMC10883982",
-      "journal": "Nature Communications",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "In Cell 6 of both notebooks, the Keras MLP model is instantiated and compiled once outside the RepeatedKFold(n_splits=4, n_repeats=8) loop (contradicting the Methods claim of...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pcbi.1012654",
-      "pmcid": "PMC11642999",
-      "journal": "PLoS Comput Biol",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "Pre-split offline ImageDataGenerator augmentation (1,749 -> 5,000 images; 500/class) before train/test splitting verified directly in committed Dataset/testset/ (590/1,000...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-024-54438-6",
-      "pmcid": "PMC10873349",
-      "journal": "Scientific Reports",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "In the committed notebook Ensemble Averaging/NBaIoT Averaging DNN.ipynb (whose saved outputs match Tables 7 and 9 verbatim to 0.1%), Cells 30-32 reuse a single StandardScaler...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/stcltm/szad088",
-      "pmcid": "PMC10940813",
-      "journal": "Stem Cells Translational Medicine",
-      "year": 2024,
-      "severity": "Major",
-      "short_finding": "Primary safety reporting discrepancies in Abstract ('All the doses were safe' omits early termination of high-dose arm due to AEs; claims 100% high-dose swelling vs Table 2...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/bioinformatics/btad654",
-      "pmcid": "PMC10636288",
-      "journal": "Bioinformatics",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "Ant Colony NAS (main.py L35-92, 121) evaluates 110 architectures on the same fixed 10-fold StratifiedKFold split and reports max accuracy (best_fitness) with no nested CV or...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.7554/eLife.81067",
-      "pmcid": "PMC10181824",
-      "journal": "eLife",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "Cauchy-Schwarz violations (RMSE < MAE): Table 3 ('Before bias correction') prints RMSE < MAE in 3/5 cohorts: ALFA+ (MAE 4.31 vs RMSE 4.18), ADNI (7.21 vs 5.47), OASIS (6.99...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3389/fpsyt.2023.1115374",
-      "pmcid": "PMC10150704",
-      "journal": "Frontiers in Psychiatry",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "Table 3 (10-fold stratified CV median [IQR]) violates Q1 <= Median <= Q3 in both LR rows (0.93 [0.94, 1.0]), duplicates identical LR Sens/Spec cells across two distinct...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41380-023-02032-z",
-      "pmcid": "PMC10611577",
-      "journal": "Molecular Psychiatry",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "Results explicitly labels pre- vs. post-mbNF State Mindfulness Scale (SMS) comparisons as 'two-tailed paired-sample t-tests', yet all three printed p-values are one-tailed...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pcbi.1011329",
-      "pmcid": "PMC10468039",
-      "journal": "PLoS Comput Biol",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "Pre-split RandomOverSampler before cross-validation in both Result1/__Step 05.py (L268-335, before and inside 4x10 RepeatedStratifiedKFold) and Result3/__Step 10.py (L96-138...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pone.0288053",
-      "pmcid": "PMC10479925",
-      "journal": "PLOS ONE",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "Pre-split SMOTE on the full PubChem dataset (Pubchem/AID_dataset_classification.ipynb L48-68) expands ~640 real active compounds into a 25% test split containing 39,854...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-023-28481-8",
-      "pmcid": "PMC9886900",
-      "journal": "Scientific Reports",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "The sole released Python training script (code/training/trainingScript.py) performs supervised SelectKBest(chi2, k=40960) on the full dataset (Xtr_all, ytr_num) before 5-fold...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3390/cells11213419",
-      "pmcid": "PMC9658918",
-      "journal": "Cells",
-      "year": 2022,
-      "severity": "Major",
-      "short_finding": "Sole registered primary outcome on NCT03494036 (FOXP3 regulatory T cell at 2 months) is completely absent (0 mentions) while registered secondary (gut microbiota) is elevated...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3389/fragi.2022.851698",
-      "pmcid": "PMC9261366",
-      "journal": "Frontiers in Aging",
-      "year": 2022,
-      "severity": "Major",
-      "short_finding": "Every between-group efficacy outcome in Tables 2-8 is null (primary NAD+/NADH p=0.70 Day 30, p=0.40 Day 60, with even within-group Uthever null at p=0.63 and p=0.10; 6MWT...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1093/gigascience/giac119",
-      "pmcid": "PMC9795481",
-      "journal": "Gigascience",
-      "year": 2022,
-      "severity": "Major",
-      "short_finding": "src/svm_experiment.py (Lines 95-105) builds df_train/labels_train and never uses them; Line 101 calls clf.fit(df_test, labels_test) and Line 104 evaluates...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41698-022-00321-4",
-      "pmcid": "PMC9622809",
-      "journal": "npj Precision Oncology",
-      "year": 2022,
-      "severity": "Major",
-      "short_finding": "Prevalence-dependent external PPV (0.785) computed on 50/50 undersampled DFCI cohort instead of 21.8% observed prevalence (~0.505 clinical PPV), independent...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pdig.0000112",
-      "pmcid": "PMC9931359",
-      "journal": "PLOS Digital Health",
-      "year": 2022,
-      "severity": "Major",
-      "short_finding": "Recording-level StratifiedKFold without participant grouping across all three modeling notebooks (classification.ipynb, feature_selection_rfe.ipynb...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1186/s12911-021-01608-5",
-      "pmcid": "PMC8406893",
-      "journal": "BMC Medical Informatics and Decision Making",
-      "year": 2021,
-      "severity": "Major",
-      "short_finding": "Published R workflow (code/imputed data analysis.Rmd, lines 487-507) rebalances the full dataset before createDataPartition(overData$Class, p = .7), reflected in Table 7...",
+      "short_finding": "Abstract and Discussion make unqualified claims that no serious adverse events were reported throughout the study, whereas completed ClinicalTrials.gov v2 results (same N=17...",
       "author_status": "contacted_pending"
     },
     {
@@ -2499,15 +2441,6 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.3389/fonc.2021.659905",
-      "pmcid": "PMC8127839",
-      "journal": "Frontiers in Oncology",
-      "year": 2021,
-      "severity": "Major",
-      "short_finding": "Table 5 reports Specificity = 0.8000 identically in all 12 rows (6 models x Train/Test). Four training rows violate min(Sens, Spec) <= Accuracy <= max(Sens, Spec) by up to...",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.2196/28400",
       "pmcid": "PMC8380584",
       "journal": "JMIR Serious Games",
@@ -2517,75 +2450,273 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1093/nar/gkaa113",
-      "pmcid": "PMC7144921",
-      "journal": "Nucleic Acids Research",
-      "year": 2020,
+      "doi": "10.2196/82305",
+      "pmcid": "PMC13408465",
+      "journal": "J Med Internet Res",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "RandomForestClassifier(..., max_depth=None, warm_start=True) instantiated once outside the StratifiedKFold loop with fixed n_estimators in GalaxyRandomForest_V3.py L130-147...",
+      "short_finding": "Direct sign reversal of PAID (diabetes distress) reversing Abstract and Discussion conclusions: Table 3 shows PAID decreased from 40.52 to 30.93 (-9.59) in intervention and...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s42003-026-10793-w",
-      "pmcid": "PMC13615966",
-      "journal": "Communications Biology",
-      "year": "",
+      "doi": "10.2196/93024",
+      "pmcid": "PMC13494522",
+      "journal": "JMIR Form Res",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "Fig. 4B (reported n=9 mice/group): in C-Fer (AC4:AK12, Days 7-21), 51/54 comparisons of triplets 2 & 3 against triplet 1 retain identical 5-6 decimal fractional tails (27...",
+      "short_finding": "Primary outcome significance flip: >=2 PHQ-9 assessments (17/89 [19%] vs 11/90 [12%], reported as P = .01 via Pearson chi-square in Abstract, Results, Figure 1) recomputes to...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s42003-026-10851-3",
-      "pmcid": "PMC13848834",
-      "journal": "Communications Biology",
-      "year": "",
+      "doi": "10.3389/fcvm.2026.1821221",
+      "pmcid": "PMC13171337",
+      "journal": "Frontiers in Cardiovascular Medicine",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "In Figure S2.A (4T1 OD570nm, n=5/group, 0 formulas): at 48h (Row 4), all 15/15 +Dox wells are 100% identical to their -Dox counterparts across all 3 cell lines; at 72h (Row...",
+      "short_finding": "CHD_analysis.ipynb (Cell 9) runs both SMOTEENN and SMOTETomek on the entire Framingham dataset (~15% CHD prevalence) prior to train_test_split(..., test_size=0.3). Published...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s42003-026-10928-z",
-      "pmcid": "PMC13796841",
-      "journal": "Communications Biology",
-      "year": "",
+      "doi": "10.3389/fgene.2024.1513201",
+      "pmcid": "PMC11744016",
+      "journal": "Frontiers in Genetics",
+      "year": 2024,
       "severity": "Major",
-      "short_finding": "Across the first 80 aligned untreated neutral comet assay tail moment cells comparing Figure 1!E13:E92 (shFBL+FBLWT, MMC panel) vs Figure S1!AC3:AC82 (shNC, cisplatin panel)...",
+      "short_finding": "S-DCNN.py (sole code file in repo) applies SMOTE(random_state=0, sampling_strategy=1).fit_resample() on the entire dataset before StratifiedKFold(n_splits=5) (lines 143-168)...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41586-026-10366-1",
-      "pmcid": "PMC13216066",
-      "journal": "Nature",
-      "year": "",
+      "doi": "10.3389/fonc.2021.659905",
+      "pmcid": "PMC8127839",
+      "journal": "Frontiers in Oncology",
+      "year": 2021,
       "severity": "Major",
-      "short_finding": "Panel b vs Panel c 21-row p-value tables: 19/21 10-dec p-values are identical, while 2 rows in genotype 21-358 differ, preserve trailing digits, and reverse significance at...",
+      "short_finding": "Table 5 reports Specificity = 0.8000 identically in all 12 rows (6 models x Train/Test). Four training rows violate min(Sens, Spec) <= Accuracy <= max(Sens, Spec) by up to...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s42255-024-01170-0",
-      "pmcid": "PMC11659162",
-      "journal": "Nature Metabolism",
-      "year": "",
+      "doi": "10.3389/fonc.2025.1673332",
+      "pmcid": "PMC12819197",
+      "journal": "Frontiers in Oncology",
+      "year": 2025,
       "severity": "Major",
-      "short_finding": "All 39/39 populated plasma corticosterone cells in FigS15 (Resmetirom+CORT) match 6-7 decimal fractional tails of FigS13 (T3+CORT, CORT & T3+CORT swapped): 24 exact copies +...",
+      "short_finding": "All six feature selectors in 3.2.ML.Dimension_reduction.py and MinMaxScaler in 4.2.Val/4.3.Test are fit on the full dataset before splitting; 4.2.Val line 195 implements a...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41593-026-02375-0",
-      "pmcid": "PMC13533840",
-      "journal": "Nature Neuroscience",
-      "year": "",
+      "doi": "10.3389/fonc.2026.1772910",
+      "pmcid": "PMC13035759",
+      "journal": "Frontiers in Oncology",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "In Suppl Fig S2e/f (Htr2aCre/Cre mice, n=10/group, TopScan v3 behavioral scoring), Cre DOI duplicates Cre Veh in exact animal order on 6/10 continuous 2-decimal grooming...",
+      "short_finding": "Train/test split contradiction: Abstract states 30% test set (n=120), Methods and Table 4 state 80%/20% (n=320/n=80), while all 20 Table 4 Training metrics and 20 Test...",
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1371/journal.pbio.3003975",
-      "pmcid": "PMC13541193",
-      "journal": "PLOS Biology",
-      "year": "",
+      "doi": "10.3389/fphys.2025.1628450",
+      "pmcid": "PMC12310588",
+      "journal": "Frontiers in Physiology",
+      "year": 2025,
       "severity": "Major",
-      "short_finding": "Panels S2H and S2I (ONL thickness, n=3 across 4 genotypes): 80/80 (100%) non-zero retinal eccentricity rows are exact ascending arithmetic progressions, with 76/80 sharing an...",
+      "short_finding": "Code.R calls caret::confusionMatrix without positive='1', defaulting to '0' (non-AKI, 96.4% of cohort), swapping Sensitivity and Specificity in Table 3 (reporting Sensitivity...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3389/fpsyt.2023.1115374",
+      "pmcid": "PMC10150704",
+      "journal": "Frontiers in Psychiatry",
+      "year": 2023,
+      "severity": "Major",
+      "short_finding": "Table 3 (10-fold stratified CV median [IQR]) violates Q1 <= Median <= Q3 in both LR rows (0.93 [0.94, 1.0]), duplicates identical LR Sens/Spec cells across two distinct...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3389/fpsyt.2025.1439577",
+      "pmcid": "PMC11969223",
+      "journal": "Frontiers in Psychiatry",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Under the paper's explicit binary Equations 7-11 and train.py sklearn binary metrics, 10+ rows across Tables 2, 3, and 4 violate min(Recall, Spec) <= Acc <= max(Recall, Spec)...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3389/fragi.2022.851698",
+      "pmcid": "PMC9261366",
+      "journal": "Frontiers in Aging",
+      "year": 2022,
+      "severity": "Major",
+      "short_finding": "Every between-group efficacy outcome in Tables 2-8 is null (primary NAD+/NADH p=0.70 Day 30, p=0.40 Day 60, with even within-group Uthever null at p=0.63 and p=0.10; 6MWT...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3389/frcha.2023.1235310",
+      "pmcid": "PMC11731661",
+      "journal": "Frontiers in Child and Adolescent Psychiatry",
+      "year": 2023,
+      "severity": "Major",
+      "short_finding": "Table 1 baseline SNAP-IV ANOVAs fail recomputation (Hyperactivity F(2,99)=10.533, P=0.000071 vs printed F=1.207, P=0.303; Inattention F(2,99)=4.332, P=0.0157 vs printed F=0.675, P=0.512), both claimed Table 3 post-treatment SNAP-IV Integrated-vs-EEG differences (superscript c, P<0.05) fail Fisher LSD (P=0.109, P=0.079), Table 1 Age prints impossible P=1.025, and Table 3 Inattention prints F=60.054 vs 34.320. Main PSQ indices still favor integrated therapy (dual-refereed Major).",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/cells11213419",
+      "pmcid": "PMC9658918",
+      "journal": "Cells",
+      "year": 2022,
+      "severity": "Major",
+      "short_finding": "Sole registered primary outcome on NCT03494036 (FOXP3 regulatory T cell at 2 months) is completely absent (0 mentions) while registered secondary (gut microbiota) is elevated...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/healthcare14050608",
+      "pmcid": "PMC12985029",
+      "journal": "Healthcare (Basel)",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Baseline absolute peak VO2 bounds from Table 1 weight x Table 2 relative peak VO2 do not overlap peak O2P x max HR bounds in any arm (Control gap >150 mL/min); Tables 3 and 5...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/healthcare14193182",
+      "pmcid": "PMC13665273",
+      "journal": "Healthcare (Basel)",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Decision-flipping F-to-p and 95% CI sign error on primary outcome PBIS-CF-V (peer victimization) in Table 3: F(1,77) = 3.870 reported as p = 0.040 (exact p = 0.0528...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/jcm15062333",
+      "pmcid": "PMC13027224",
+      "journal": "J Clin Med",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Undisclosed primary outcome switch (secondary UDI promoted to primary; registered primaries NPRS and EQ-5D-3L omitted), Abstract overstates p<0.01 (Table 7 p=0.014)...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/jcm15124800",
+      "pmcid": "PMC13301758",
+      "journal": "J Clin Med",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Table A3 (Control group) overwrites GMAS score and Medication adherence (GMAS) rows with exact copies of WHOQOL-26 physical and psychological health rows (0.6 [0.5; 0.7] and...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/jcm15145564",
+      "pmcid": "PMC13412776",
+      "journal": "Journal of Clinical Medicine",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Scale-impossible value in Table 4: High-FM Sensory Change is reported as 40.7 +/- 6.5 on a 0-12 subscale (exceeding full range >3x) and inconsistent with FM Total Change...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/jfmk11030371",
+      "pmcid": "PMC13608577",
+      "journal": "J Funct Morphol Kinesiol",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Eligibility criteria (40-46 deg, 0 exclusions) conflict with both control baseline kyphosis SD (43.0 +/- 4.9 deg vs Popoviciu max 3.16 deg) and NCT07674251 (26-46 deg)...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/life16081334",
+      "pmcid": "PMC13514121",
+      "journal": "Life (Basel)",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Irreconcilable baseline handgrip strength across Tables 2 and 3: Table 2 reports 14.3 +/- 4.5 vs 15.2 +/- 4.9 kg, while Table 3 and Section 3.2 report 15.34 +/- 4.39 vs 15.96...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/medicina62030515",
+      "pmcid": "PMC13027892",
+      "journal": "Medicina (Kaunas)",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Two p>1.000 (1.020, 1.016), two negative SDs (-0.789, -0.125), 17/36 continuous rows flip significance under ANOVA/Welch (11 with recomputed p<0.001 including age, CRP post...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/nu18213519",
+      "pmcid": "PMC13764880",
+      "journal": "Nutrients",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Reversed prospectively registered primary outcome hierarchy (NCT06847243 sole primary Waist Circumference demoted to secondary, p=0.233/FDR 0.350; registered secondary Body...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.3390/pharmaceutics18080910",
+      "pmcid": "PMC13516096",
+      "journal": "Pharmaceutics",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Primary binary tear-secretion count (13/15 vs 2/15) contradicts both Table 3 statistics (p = 0.021, OR = 9.75 [1.59, 9.70]) and Table 4 placebo tear-weight Q3 = 8 mg (which...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.34067/kid.0000001015",
+      "pmcid": "PMC13065203",
+      "journal": "Kidney360",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "9x-18x ROI-level pseudoreplication across Tables 3, 4, and 5 (N=20 patients analyzed as n=180 medullary / n=360 total independent ROIs in naive ANOVA, chi-square, and OLS...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.4097/kja.25150",
+      "pmcid": "PMC12933399",
+      "journal": "Korean J Anesthesiol",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Physiologically and mathematically impossible control-group spirometry across all 3 postoperative timepoints in Table 3 (24 h mean FEV1 2.04 L > FVC 1.97 L with printed ratio...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.4274/tftrd.2026.17374",
+      "pmcid": "PMC13618785",
+      "journal": "Turkish Journal of Physical Medicine and Rehabilitation",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Textbook DINS fallacy reversing Abstract and main Conclusions: 0 of 11 between-group comparisons in Table 3 reach significance (p = 0.099 to 0.820, including primary outcome...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.5409/wjcp.118862",
+      "pmcid": "PMC13491043",
+      "journal": "World Journal of Clinical Pediatrics",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Safety reporting contradiction: three on-study newborn deaths (2 sildenafil, 1 vardenafil) and six cases requiring mechanical ventilation in Table 2/Results vs. 'No adverse...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.7554/elife.108742",
+      "pmcid": "PMC12880803",
+      "journal": "eLife",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Across 54 six-decimal ISRE reporter values (9 doses x 6 replicates), 47/54 are verbatim identical between Compound 3 and Compound 4; 3 cells differ only in the 6th decimal...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.7554/eLife.81067",
+      "pmcid": "PMC10181824",
+      "journal": "eLife",
+      "year": 2023,
+      "severity": "Major",
+      "short_finding": "Cauchy-Schwarz violations (RMSE < MAE): Table 3 ('Before bias correction') prints RMSE < MAE in 3/5 cohorts: ALFA+ (MAE 4.31 vs RMSE 4.18), ADNI (7.21 vs 5.47), OASIS (6.99...",
+      "author_status": "contacted_pending"
+    },
+    {
+      "doi": "10.7759/cureus.111676",
+      "pmcid": "PMC13419868",
+      "journal": "Cureus",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Pooled N=17 follow-up means pasted into BBII-TC (n=7) column in Tables 3-4 (pervasive GRIM/GRIMMER impossibilities), 13 impossible Wilcoxon Z-statistics up to -55.548 (raw...",
       "author_status": "contacted_pending"
     },
     {
@@ -2598,12 +2729,129 @@
       "author_status": "verified_not_yet_contacted"
     },
     {
+      "doi": "10.1001/jamanetworkopen.2023.7243",
+      "pmcid": "PMC10082404",
+      "journal": "JAMA Network Open",
+      "year": 2023,
+      "severity": "Major",
+      "short_finding": "Undisclosed endpoint narrowing on NCT04443881: 5 registered primary outcomes (Day 15 non-MV, Day 28 non-MV, time to MV, time to O2 normalization, ICU/hospital stay) narrowed...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1002/mpr.70121",
+      "pmcid": "PMC13888108",
+      "journal": "International Journal of Methods in Psychiatric Research",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "In Table 4 (4 latent profiles, n=[11, 9, 18, 13], N=51), 10 of 10 other continuous variables reproduce exact Welch's ANOVA closely, but EMA Defeat (reverse-coded: 4.5±0.2...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1016/j.mex.2026.104037",
+      "pmcid": "PMC13380205",
+      "journal": "MethodsX",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Severe RSM/ANOVA breakdown across Tables 1, 3, 4, 5, 6, and 7: (1) Table 1 reports 6 center-point yields with non-zero variance (98.0, 98.1, 98.0, 98.0, 98.0, 98.0; pure...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1038/s41398-023-02382-w",
+      "pmcid": "PMC9984393",
+      "journal": "Translational Psychiatry",
+      "year": 2023,
+      "severity": "Major",
+      "short_finding": "6 of 32 reported F/t tests fail exact recomputation, including two significance-flipping errors on central mechanistic findings: PVT cFOS screen F(2,16)=3.224 printed...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1038/s41467-026-79066-8",
+      "pmcid": "PMC13824453",
+      "journal": "Nature Communications",
+      "year": "",
+      "severity": "Major",
+      "short_finding": "In Fig. 1c (2:1 condition, 4 columns F-I), Col G copies Col F on 6/8 gases to 5 sig figs with exact -0.50000 (H2) / +0.50000 (C2), and Col I equals (F+H')/2 where both...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1038/s41586-026-11201-3",
+      "pmcid": "PMC13899406",
+      "journal": "Nature",
+      "year": "",
+      "severity": "Major",
+      "short_finding": "Within WT EPSC-5 Hz (n=18), cell 10/cell 12 share 16/18 nontrivial AP2-AP19 pulses to 9 decimals except K52/K54 (1.47518393 vs 1.047518393) and L52/L54 (1.2971489743 vs...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1038/s41591-025-03780-x",
+      "pmcid": "PMC12443599",
+      "journal": "Nature Medicine",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Table 1 (primary clinical deployment performance table) duplicates the entire AI-assisted NPV 95% CI column verbatim into AI-assisted PPV 95% CI across all 6 rows (3 pretrial...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1038/s42003-026-10625-x",
+      "pmcid": "PMC13754853",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "SUPP_DIGIT_SWAP_BLOCK; 42003_2026_10625_MOESM4_ESM.xlsx; Supplementary Data 12!C12 (16.689667701721199), Supplementary Data 12!C26 (15.6896677017212)",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1038/s42003-026-10813-9",
+      "pmcid": "PMC13845096",
+      "journal": "Communications Biology",
+      "year": "",
+      "severity": "Major",
+      "short_finding": "92/96 raw Ct values of SHAM control A/B/C/D Tomato+ match between Panel A and Panel B, while 4 cells of control C (Nkd1 H/J and Cyclin D1 H/J) are shifted by exactly +2.00...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1053/j.gastro.2021.11.006",
+      "pmcid": "PMC9639366",
+      "journal": "Gastroenterology",
+      "year": 2022,
+      "severity": "Major",
+      "short_finding": "Sole registered primary outcome (Distance of Nearest Bacteria to the Epithelium) was null on CT.gov posted results (17.07 +/- 5.95 um vs 14.09 +/- 12.51 um; Welch t=0.581...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1080/15502783.2026.2770966",
+      "pmcid": "PMC13854566",
+      "journal": "Journal of the International Society of Sports Nutrition",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Table 1 (n=10 vs n=10) claims all baseline characteristics have p > 0.05, but Energy expenditure (3118.02±118.47 vs 3254.83±139.49) yields exact Student/Welch p =...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
       "doi": "10.1177/13623613261486059",
       "pmcid": "PMC13789114",
       "journal": "Autism",
       "year": 2026,
       "severity": "Major",
       "short_finding": "Multiple major contradictions in final hierarchical regression (Model 4, N=629) and Table 3: (1) Adulthood trauma is reported in Results prose as non-significant (B = .11, p...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1186/s40035-023-00336-2",
+      "pmcid": "PMC9879258",
+      "journal": "Translational Neurodegeneration",
+      "year": 2023,
+      "severity": "Major",
+      "short_finding": "All 3 registered between-group primary outcomes (ADAS-Cog P=0.179, ADCS-ADL P=0.899, MMSE P=0.627 at Day 84; P=0.111, 0.557, 0.249 at Day 28) were null. Title/Abstract omit...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.1186/s40779-022-00420-0",
+      "pmcid": "PMC9578180",
+      "journal": "Military Medical Research",
+      "year": 2022,
+      "severity": "Major",
+      "short_finding": "Completed NCT03652974 (N=145 ACTUAL) registered 4 arms (sodium valproate+clozapine, MECT+clozapine, amisulpride, placebo) and 6 primary outcome families (0 secondaries)...",
       "author_status": "verified_not_yet_contacted"
     },
     {
@@ -2625,111 +2873,12 @@
       "author_status": "verified_not_yet_contacted"
     },
     {
-      "doi": "10.1038/s42003-026-10625-x",
-      "pmcid": "PMC13754853",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "SUPP_DIGIT_SWAP_BLOCK; 42003_2026_10625_MOESM4_ESM.xlsx; Supplementary Data 12!C12 (16.689667701721199), Supplementary Data 12!C26 (15.6896677017212)",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1002/mpr.70121",
-      "pmcid": "PMC13888108",
-      "journal": "International Journal of Methods in Psychiatric Research",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "In Table 4 (4 latent profiles, n=[11, 9, 18, 13], N=51), 10 of 10 other continuous variables reproduce exact Welch's ANOVA closely, but EMA Defeat (reverse-coded: 4.5±0.2...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1080/15502783.2026.2770966",
-      "pmcid": "PMC13854566",
-      "journal": "Journal of the International Society of Sports Nutrition",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Table 1 (n=10 vs n=10) claims all baseline characteristics have p > 0.05, but Energy expenditure (3118.02±118.47 vs 3254.83±139.49) yields exact Student/Welch p =...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1016/j.mex.2026.104037",
-      "pmcid": "PMC13380205",
-      "journal": "MethodsX",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Severe RSM/ANOVA breakdown across Tables 1, 3, 4, 5, 6, and 7: (1) Table 1 reports 6 center-point yields with non-zero variance (98.0, 98.1, 98.0, 98.0, 98.0, 98.0; pure...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
       "doi": "10.1371/journal.pbio.3004123",
       "pmcid": "PMC13795799",
       "journal": "PLOS Biology",
       "year": 2026,
       "severity": "Major",
       "short_finding": "SUPP_DIGIT_SWAP_BLOCK; pbio.3004123.s020.xlsx; Fig 2. g!B4:G9 (control RNAi), Fig 4. h!B3:G8 (control RNAi), Fig 4. i!B3:G8 (N2)",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1038/s41591-025-03780-x",
-      "pmcid": "PMC12443599",
-      "journal": "Nature Medicine",
-      "year": 2025,
-      "severity": "Major",
-      "short_finding": "Table 1 (primary clinical deployment performance table) duplicates the entire AI-assisted NPV 95% CI column verbatim into AI-assisted PPV 95% CI across all 6 rows (3 pretrial...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1001/jamanetworkopen.2023.7243",
-      "pmcid": "PMC10082404",
-      "journal": "JAMA Network Open",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "Undisclosed endpoint narrowing on NCT04443881: 5 registered primary outcomes (Day 15 non-MV, Day 28 non-MV, time to MV, time to O2 normalization, ICU/hospital stay) narrowed...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1186/s40035-023-00336-2",
-      "pmcid": "PMC9879258",
-      "journal": "Translational Neurodegeneration",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "All 3 registered between-group primary outcomes (ADAS-Cog P=0.179, ADCS-ADL P=0.899, MMSE P=0.627 at Day 84; P=0.111, 0.557, 0.249 at Day 28) were null. Title/Abstract omit...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1038/s41398-023-02382-w",
-      "pmcid": "PMC9984393",
-      "journal": "Translational Psychiatry",
-      "year": 2023,
-      "severity": "Major",
-      "short_finding": "6 of 32 reported F/t tests fail exact recomputation, including two significance-flipping errors on central mechanistic findings: PVT cFOS screen F(2,16)=3.224 printed...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1053/j.gastro.2021.11.006",
-      "pmcid": "PMC9639366",
-      "journal": "Gastroenterology",
-      "year": 2022,
-      "severity": "Major",
-      "short_finding": "Sole registered primary outcome (Distance of Nearest Bacteria to the Epithelium) was null on CT.gov posted results (17.07 +/- 5.95 um vs 14.09 +/- 12.51 um; Welch t=0.581...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1186/s40779-022-00420-0",
-      "pmcid": "PMC9578180",
-      "journal": "Military Medical Research",
-      "year": 2022,
-      "severity": "Major",
-      "short_finding": "Completed NCT03652974 (N=145 ACTUAL) registered 4 arms (sodium valproate+clozapine, MECT+clozapine, amisulpride, placebo) and 6 primary outcome families (0 secondaries)...",
-      "author_status": "verified_not_yet_contacted"
-    },
-    {
-      "doi": "10.1038/s42003-026-10813-9",
-      "pmcid": "PMC13845096",
-      "journal": "Communications Biology",
-      "year": "",
-      "severity": "Major",
-      "short_finding": "92/96 raw Ct values of SHAM control A/B/C/D Tomato+ match between Panel A and Panel B, while 4 cells of control C (Nkd1 H/J and Cyclin D1 H/J) are shifted by exactly +2.00...",
       "author_status": "verified_not_yet_contacted"
     },
     {
@@ -2740,24 +2889,388 @@
       "severity": "Major",
       "short_finding": "Shared dsGFP 24 hpi Ct Actin (5/6 24h and 6/6 48h cells identical to 13 decimals) differs by exactly +1.0000000000000 cycle at E37 vs E13. Restoring E37->15.843 flips dsSUC1...",
       "author_status": "verified_not_yet_contacted"
-    },
+    }
+  ],
+  "confirmed_author_corrections": [
     {
-      "doi": "10.1038/s41586-026-11201-3",
-      "pmcid": "PMC13899406",
-      "journal": "Nature",
-      "year": "",
+      "rank": 1,
+      "doi": "10.1186/s12916-025-03969-4",
+      "pmcid": "PMC11892230",
+      "journal": "BMC Medicine",
+      "year": 2025,
       "severity": "Major",
-      "short_finding": "Within WT EPSC-5 Hz (n=18), cell 10/cell 12 share 16/18 nontrivial AP2-AP19 pulses to 9 decimals except K52/K54 (1.47518393 vs 1.047518393) and L52/L54 (1.2971489743 vs...",
-      "author_status": "verified_not_yet_contacted"
+      "claim": "Gut-bacteria patterns in smokers were linked to higher obesity and fatty-liver risk in a 220-sibling comparison (4 headline results printed at p < 0.001).",
+      "reality": "The sibling regression table had impossible error bars. When the authors reran the model properly, 3 of the 4 headline links disappeared into statistical noise; submitting a formal correction to BMC Medicine.",
+      "author_response": "Confirmed in writing; reran corrected regression and submitting formal correction to BMC Medicine.",
+      "author_status": "confirmed"
     },
     {
-      "doi": "10.1038/s41467-026-79066-8",
-      "pmcid": "PMC13824453",
+      "rank": 2,
+      "doi": "10.1038/s41467-023-44614-z",
+      "pmcid": "PMC10766638",
       "journal": "Nature Communications",
-      "year": "",
+      "year": 2024,
       "severity": "Major",
-      "short_finding": "In Fig. 1c (2:1 condition, 4 columns F-I), Col G copies Col F on 6/8 gases to 5 sig figs with exact -0.50000 (H2) / +0.50000 (C2), and Col I equals (F+H')/2 where both...",
-      "author_status": "verified_not_yet_contacted"
+      "claim": "A brain-inspired AI model (207 citations) outperformed rival neural networks across speech and sequence benchmarks.",
+      "reality": "The released code picked its winning training checkpoints by peeking at the final test-set accuracy instead of the validation set. Authors confirmed in writing that the published tables used this procedure.",
+      "author_response": "Confirmed in writing that published tables reflected test-set checkpoint selection.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 3,
+      "doi": "10.7554/eLife.84051",
+      "pmcid": "PMC10017103",
+      "journal": "eLife",
+      "year": 2023,
+      "severity": "Major",
+      "claim": "Genetic study reported separate consistency diagnostics for smoking vs. alcohol links across 24 health outcomes.",
+      "reality": "All 24 heterogeneity numbers from the smoking table were accidentally copy-pasted verbatim into the alcohol table. Authors confirmed, shared the corrected table, and are filing a formal correction with eLife.",
+      "author_response": "Confirmed in writing; attached corrected Table 1 and submitting formal correction to eLife.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 4,
+      "doi": "10.1038/s41467-026-76995-2",
+      "pmcid": "PMC13590520",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Cell-biology study reported independent ciliary-length measurements across distinct genetic mutant groups.",
+      "reality": "99 consecutive rows of source data were duplicated across different genotypes with exact integer shifts. Authors confirmed data-processing errors and are contacting Nature Communications for a correction.",
+      "author_response": "Confirmed data-processing errors on preliminary check; contacting Nature Communications editorial office.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 5,
+      "doi": "10.1371/journal.pbio.3004044",
+      "pmcid": "PMC13667815",
+      "journal": "PLOS Biology",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Neuroscience feeding study presented two separate mouse control cohorts across Figure S2B and Figure 5G.",
+      "reality": "All 24 food-intake readings and 12 preference scores were 100% identical to 3 decimal places. Authors confirmed the same control animals were reused without disclosure and apologized.",
+      "author_response": "Confirmed undisclosed reuse of identical control cohort across Fig. S2B and Fig. 5G.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 6,
+      "doi": "10.1038/s41586-026-10366-1",
+      "pmcid": "PMC13216066",
+      "journal": "Nature",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Plant-biology study reported separate 21-row statistical comparison tables across two experimental panels.",
+      "reality": "19 of 21 ten-decimal p-values were duplicated between panels, with two transcription errors that flipped significance. Authors confirmed and are contacting Nature to correct the supplementary spreadsheet.",
+      "author_response": "Confirmed table duplication and two transcription errors; contacting Nature for correction.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 7,
+      "doi": "10.3390/sports14040135",
+      "pmcid": "PMC13119841",
+      "journal": "Sports (Basel)",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Exercise trial claimed the music-training group beat the active-training group on anxiety, depression, and arm-circumference outcomes.",
+      "reality": "The paper reversed the direction of its own Table 5 change scores (the other group improved more) alongside swapped group counts and transcription errors. Authors confirmed all 6 flagged issues.",
+      "author_response": "Confirmed all 6 flagged issues in writing (reversed group directions, swapped n, transcription errors).",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 8,
+      "doi": "10.1038/s43856-025-00999-0",
+      "pmcid": "PMC12246144",
+      "journal": "Communications Medicine",
+      "year": 2025,
+      "severity": "Major",
+      "claim": "Clinical ML model predicted patient outcomes using strict patient-level holdout validation.",
+      "reality": "The public repository ran row-level cross-validation across repeat visits from the same patients instead of leave-one-patient-out validation. Authors confirmed and pushed corrected scripts live the same day.",
+      "author_response": "Confirmed intermediate script remained in public repo; pushed corrected patient-level and external validation scripts live.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 9,
+      "doi": "10.1097/md.0000000000047760",
+      "pmcid": "PMC12928975",
+      "journal": "Medicine (Baltimore)",
+      "year": 2026,
+      "severity": "Fatal",
+      "claim": "Acute ischemic stroke trial reported dramatic Day-90 neurological recovery (NIHSS mean 0.375 with median 1, IQR 0-2).",
+      "reality": "Those summary statistics are mathematically impossible (a median of 1 with IQR 0-2 requires a mean of at least 0.80). Authors confirmed an incorrect data file was used during proofing and are filing a correction.",
+      "author_response": "Confirmed inadvertent use of incorrect data file during proofing; reanalyzing original dataset and filing correction.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 10,
+      "doi": "10.1038/s41598-025-26259-8",
+      "pmcid": "PMC12657926",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "severity": "Fatal",
+      "claim": "Alzheimer's MRI machine-learning classifier achieved high cross-validated accuracy without data leakage.",
+      "reality": "The released code scaled and oversampled (SMOTE) the entire dataset before splitting into cross-validation folds. Authors confirmed they are rerunning a leak-free pipeline and updating both manuscript and code.",
+      "author_response": "Confirmed pre-split pipeline issue; rerunning corrected pipeline and updating manuscript and GitHub repo.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 11,
+      "doi": "10.1093/nar/gkaf431",
+      "pmcid": "PMC12117433",
+      "journal": "Nucleic Acids Research",
+      "year": 2025,
+      "severity": "Major",
+      "claim": "Open-source ML tool (SCIG) identifies cell-identity genes across single-cell human and mouse datasets.",
+      "reality": "The released software silently slices away every cell except the last 5, overwrites p-values inside a loop, and refits its normalizer on test data. Authors thanked us and are preparing fixes and re-benchmarks.",
+      "author_response": "Confirmed issues must be addressed and made clear to users; sent point-by-point response and scheduling full re-benchmarking.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 12,
+      "doi": "10.1038/s42003-026-10928-z",
+      "pmcid": "PMC13796841",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "DNA-damage study reported independent neutral comet assay tail-moment measurements across Figure 1 and Figure S1I.",
+      "reality": "38 six-decimal values matched verbatim across two different drug panels. Authors confirmed an incorrect dataset was compiled into Figure S1I, attached the original data, and are submitting a correction.",
+      "author_response": "Confirmed wrong dataset compiled into Fig. S1I; attached original data, launched full internal audit, and filing correction.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 13,
+      "doi": "10.1038/s41467-026-76589-y",
+      "pmcid": "-",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Urinary-tract infection study reported separate antibiotic dose-response measurements for two distinct E. coli strains (CFT073 vs. HM50) in Figure S1.",
+      "reality": "46 of 49 source-data cells across seven trimethoprim concentrations were duplicated between the two strains. Senior authors confirmed they will verify raw files and rectify the spreadsheet with Nature Communications.",
+      "author_response": "Confirmed plan to check raw data after holidays and rectify the matter with Nature Communications.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 14,
+      "doi": "10.1038/s42003-026-10851-3",
+      "pmcid": "PMC13848834",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Cancer cell-growth assay (Figure S2A) reported separate +Dox and -Dox absorbance readings across 3 cell lines.",
+      "reality": "All 15 of 15 wells at 48 hours were 100% identical between +Dox and -Dox conditions. Authors checked original lab records and confirmed a student transferred wrong values into GraphPad.",
+      "author_response": "Confirmed against original lab records that incorrect values were transferred into GraphPad and carried into Source Data.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 15,
+      "doi": "10.1186/s12859-024-05748-z",
+      "pmcid": "PMC11010298",
+      "journal": "BMC Bioinformatics",
+      "year": 2024,
+      "severity": "Fatal",
+      "claim": "Peptide toxicity classifier (MultiToxPred 1.0) achieved near-perfect accuracy across 6,623 protein sequences.",
+      "reality": "The training script ran SMOTE oversampling on the whole dataset before splitting out the test set. The author already reran a leak-free evaluation inside each fold and confirmed pre-split SMOTE inflated published scores.",
+      "author_response": "Reran leak-free evaluation across all 6,623 sequences and confirmed pre-split SMOTE inflated the published scores.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 16,
+      "doi": "10.1038/s41598-026-47779-x",
+      "pmcid": "PMC13212752",
+      "journal": "Scientific Reports",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Surgical pain trial (NCT05804591) reported in the Abstract that pregabalin lowered 6-hour pain scores to 2.16 vs. 2.64 (p = 0.047).",
+      "reality": "The Abstract accidentally transposed pregabalin's standard deviation (2.16) with its actual mean (2.64) from Table 2. Authors confirmed human error and took full responsibility for filing a correction.",
+      "author_response": "Confirmed human error in Abstract/Results reporting and committed to correcting the published record.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 17,
+      "doi": "10.1097/oi9.0000000000000519",
+      "pmcid": "PMC13549551",
+      "journal": "OTA International",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Orthopedic trauma trial (NCT05971173) reported 1 death in the intervention arm vs. 3 deaths in standard care in its Abstract.",
+      "reality": "Table 3 printed the exact opposite counts (3 intervention deaths vs. 1 standard-care death). Authors confirmed errors in Tables 3 and 4 and are contacting the journal to clarify corrections.",
+      "author_response": "Confirmed errors in Table 3/Table 4 and will contact OTA International to clarify corrections (notes conclusions hold).",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 18,
+      "doi": "10.1038/s41467-026-77139-2",
+      "pmcid": "PMC13658824",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Reproductive-biology study reported three independent wild-type worm sperm-diameter replicates in Source Data.",
+      "reality": "All 75 measurements across three replicate blocks were copy-pasted identically. The senior author checked original lab records and confirmed the copy-paste error in the wildtype source data.",
+      "author_response": "Confirmed copy-paste error in wildtype sperm-diameter source data.",
+      "author_status": "confirmed"
+    },
+    {
+      "rank": 19,
+      "doi": "10.1038/s42003-026-10688-w",
+      "pmcid": "PMC13760036",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Microbiology study reported independent control measurements across Figures 5a-d.",
+      "reality": "Control columns shared 16-21 of 24 exact six-decimal values with paired +/-0.1 edits preserving exact means. Authors sent a formal verification statement and correction arrangements for Fig. 5a-d.",
+      "author_response": "Sent formal Verification Statement and Correction Arrangements for Fig. 5a-d.",
+      "author_status": "confirmed"
+    }
+  ],
+  "x_launch_threads": [
+    {
+      "date": "2026-12-31",
+      "title": "Overnight Literature Audit: 5 Papers Confirmed in 12 Hours (updated live to 19 confirmed)",
+      "url": "https://x.com/rpinho_sci/status/2138614777114980771",
+      "study_id": "active_wave_ledger"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "X Open-Source Algorithm & Viral Folklore Empirical Audit (14,838 posts, 140 creators)",
+      "url": "https://x.com/rpinho_sci/status/2138388944593018988",
+      "study_id": "x_algorithm_empirical_audit_2026"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Flagship Journal Statistical Forensics (10,581 papers across Cell, PNAS, eLife, PLOS Biology, Science Advances)",
+      "url": "https://x.com/rpinho_sci/status/2137706920999796814",
+      "study_id": "journal_forensics_2026"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Biomedical RCT Statistical Forensics Census (4,612 medical trials, 70 verified error papers)",
+      "url": "https://x.com/rpinho_sci/status/2137657215376871571",
+      "study_id": "rct_forensics_census_4612_2026"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Homelessness Spending Econometric & RCT Audit (408 US regions, 5 flagship RCTs)",
+      "url": "https://x.com/rpinho_sci/status/2137616588186468515",
+      "study_id": "homelessness_interventions_audit_2026"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Claude Conjectures 100-Conjecture Raw-Data Leaderboard",
+      "url": "https://x.com/rpinho_sci/status/2135171229220839880",
+      "study_id": "claude_conjectures_100_audit"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "GLP-1 Ozempic/Wegovy vs. Mounjaro/Zepbound FDA FAERS Audit (274,497 reports)",
+      "url": "https://x.com/rpinho_sci/status/2135107446397944180",
+      "study_id": "glp1_tirz_vs_sema_faers"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Claude Conjectures 50-Conjecture Adversarial Defense Audit",
+      "url": "https://x.com/rpinho_sci/status/2135042793428934833",
+      "study_id": "claude_conjectures_100_audit"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Nature Metabolism Lab Signed Correction Letter Update (Fig. 3d + Fig. 3i)",
+      "url": "https://x.com/rpinho_sci/status/2134981250985173382",
+      "study_id": "nature_portfolio_source_data_census_v2"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Claude Conjectures Raw-Sequencing Audit (First 5 on 100+ GB)",
+      "url": "https://x.com/rpinho_sci/status/2134802969237369222",
+      "study_id": "claude_conjectures_100_audit"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Claude Conjecture 297 Computational Replication (Horseshoe Crab 13.7M Reads)",
+      "url": "https://x.com/rpinho_sci/status/2134756065363591363",
+      "study_id": "claude_conjectures_100_audit"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Private Author Outreach Update: 7 Research Labs Emailed (Pro-Science Response)",
+      "url": "https://x.com/rpinho_sci/status/2134676238086091181",
+      "study_id": "nature_portfolio_source_data_census_v2"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Nature Metabolism COVID-19 Insulin Spikes Fig. 3d Source-Data Check",
+      "url": "https://x.com/rpinho_sci/status/2134626995002647032",
+      "study_id": "nature_portfolio_source_data_census_v2"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Public Cancer RNA-seq Deposit: 18/18 Mouse vs. Human Runs Swapped",
+      "url": "https://x.com/rpinho_sci/status/2134368497731825897",
+      "study_id": "mycoplasma_cell_culture_census"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Nature Medicine Food Allergy Source-Data Check (400+ citations)",
+      "url": "https://x.com/rpinho_sci/status/2134367948936474981",
+      "study_id": "nature_portfolio_source_data_census_v2"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Mycoplasma & Host-Species Cell-Culture RNA-seq Census (1 in 23 studies)",
+      "url": "https://x.com/rpinho_sci/status/2133903564397326554",
+      "study_id": "mycoplasma_cell_culture_census"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Ghost Trials & Moved Goalposts (27,961 completed Phase 2/3 trials)",
+      "url": "https://x.com/rpinho_sci/status/2133707206403227938",
+      "study_id": "ghost_trials_and_goalposts"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "eLife, PLOS, Science, PNAS & Cell Press Source-Data Audit (1,400 papers)",
+      "url": "https://x.com/rpinho_sci/status/2133699567543558615",
+      "study_id": "science_pnas_cell_elife_plos_pyramid"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "ClinicalTrials.gov vs. Published Papers: Industry (10%) vs. Academic/NIH (27%)",
+      "url": "https://x.com/rpinho_sci/status/2133616029251092688",
+      "study_id": "ctgov_pharma_vs_academic"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Oncology & Alzheimer's Clinical-Trial Dual-AI Full-Read Audit (1,837 trials)",
+      "url": "https://x.com/rpinho_sci/status/2133570446444347639",
+      "study_id": "oncology_alzheimers_pyramid"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Conclusion-Impact Pyramid v1 (16,000+ clinical trials & Nature papers: <3% touch main conclusions)",
+      "url": "https://x.com/rpinho_sci/status/2133375902952083825",
+      "study_id": "conclusion_impact_pyramid_v1"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Nature Portfolio Source Data Census (6,098 Excel files across 994 papers)",
+      "url": "https://x.com/rpinho_sci/status/2133350479992090917",
+      "study_id": "nature_portfolio_source_data_census_v2"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Three 1,000+-Cite Nature & Lancet Papers: Verified Figure/Source-Data Checks",
+      "url": "https://x.com/rpinho_sci/status/2133247874377101613",
+      "study_id": "nature_portfolio_source_data_census_v2"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Clinical Trials Arithmetic Audit (31,545 trials) & 1M-Paper PMC Text-Reuse Screen",
+      "url": "https://x.com/rpinho_sci/status/2133198187334623675",
+      "study_id": "rct_arithmetic_consistency_audit_2026"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Published Research Code Bug Hunt (39 confirmed bugs across 14 repos)",
+      "url": "https://x.com/rpinho_sci/status/2130492062646567045",
+      "study_id": "research_code_bug_hunt"
     }
   ]
 }

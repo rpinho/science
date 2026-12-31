@@ -1,26 +1,35 @@
 ![rpinho/science: Open-Science Replication, Clinical Trial & Literature Audits](assets/social_preview.png)
 
-# science: Open-Science Literature Audit Hub, Live Tally & Ledger
+# science: Open-Science Audit Scorecard, Live Ledger & Replication Hub
 
-Open-science meta-research hub housing the **Live Literature Audit Ledger** ([`AUDIT_LEDGER.md`](AUDIT_LEDGER.md) | [`audit_ledger.json`](audit_ledger.json)), the Conclusion-Impact Pyramid (`v1`-`v8`), clinical-trial and journal source-data forensics, replication audits, and empirical platform audits with independent dual cross-lab blind referee reports.
+**Start Here:** [**Full Scorecard & Human-Readable Ledger (`LEDGER.md`)**](LEDGER.md) | [**Machine-Readable JSON Database (`audit_ledger.json`)**](audit_ledger.json) | [**Full 262-Paper Detail Table (`AUDIT_LEDGER.md`)**](AUDIT_LEDGER.md)  
+**For AI Agents:** [`AGENTS.md`](AGENTS.md) | [`CLAUDE.md`](CLAUDE.md) | **18 MIT-Licensed `$0` Detectors:** [`rpinho/rstack/skills/literature-audit-factory`](https://github.com/rpinho/rstack/tree/main/skills/literature-audit-factory)
 
-## Open-Science Literature Audit Live Tally
+> **Pro-Science Base Rate:** Across `115,369+` full-text articles, clinical-trial XMLs, and supplementary workbooks screened (plus `~1,000,000` PubMed Central records in our text-reuse screen), **over 99% of scanned papers pass every deterministic check cleanly**. Science works. When automated checks catch a real math, spreadsheet, or code bug, two independent AI labs (`Claude Opus 5.6` and `GPT-6.3 Astra`) verify it blind against primary sources before we email authors privately. Authors overwhelmingly welcome concrete bug reports and move quickly to fix the record. Every entry measures mathematical and code reproducibility, never author intent.
 
-**Full Ledger & Machine-Readable Database:** [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md) | [`audit_ledger.json`](audit_ledger.json)  
-**MIT-Licensed Open-Source Detector Suite (18 Deterministic `$0` Detector Families):** [`rpinho/rstack/skills/literature-audit-factory`](https://github.com/rpinho/rstack/tree/main/skills/literature-audit-factory)
+## Live Open-Science Audit Scorecard
 
-| Live Pipeline Metric | Count / Standard |
+| Scorecard Metric | Verified Count |
 |---|---:|
-| Published / Zenodo-archived studies in `rpinho/science` | **27** |
-| Unique archived PMC OA articles screened in unified `v2` resweep | **68,206** |
-| Additional raw XML & supplement files screened across `70` active waves | **47,163** |
-| Published clinical-trial & disease-audit verified error papers (Zenodo-archived) | **165** |
-| Active-wave dual-refereed `>= Major` findings in [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md) | **260** (`61` Fatal / `199` Major) |
-| Author status: `confirmed_correction_in_progress` / `under_investigation` / `contacted_pending` | **5** / **23** / **213** |
-| Deterministic `$0` detector families (pure Python 3.10+ stdlib, MIT) | **18** |
-| Verification & taxonomy standard | **Dual cross-lab blind refereeing** (`Opus 5.6` + `GPT-6.3 Astra`) + **ERROR (`error.reviews`)** |
+| **Total Full-Text Papers & Workbooks Screened** | **`115,369+`** (`68,206` unified `v2` resweep + `47,163` active-wave files; plus `~1,000,000` PMC text-reuse screen) |
+| **Published Audit Studies & Zenodo DOIs** | **`34` studies** / **`33` unique Zenodo DOIs** (`27` in `rpinho/science` + `7` companion hubs) |
+| **Historical `@rpinho_sci` X Launch Threads** | **`25` root threads** (Dec 9 - Dec 31, 2026) |
+| **Active-Wave Dual-Refereed `Major` / `Fatal` Findings** | **`262`** (`61` Fatal / `201` Major) |
+| **Author-Confirmed Corrections (Written Confirmation)** | **`19` confirmed** (`+ 22` active author investigations; zero author emails published) |
+| **Pro-Science Base Rate & Verification Standard** | **>99% clean** | Dual cross-lab blind refereeing + **ERROR (`error.reviews`)** taxonomy |
 
-*Every entry measures mathematical and code reproducibility against primary sources (PMC JATS XML, supplementary workbooks, ClinicalTrials.gov v2, or deposited code), never author intent. Authors of dual-refereed `Major` and `Fatal` findings receive polite, open-ended private right-of-reply emails (no deadlines or countdowns) and `author_status` is updated as responses arrive.*
+### Recent Author-Confirmed Highlights (Plain-English Claim -> Reality)
+
+All **19 author-confirmed papers** (with DOIs and plain-English Claim -> Reality summaries) are listed in [**Table 2 of `LEDGER.md`**](LEDGER.md#table-2-confirmed-author-corrections-19-papers-plain-english-claim---reality) and structured in [`audit_ledger.json`](audit_ledger.json). Representative examples:
+
+- ***BMC Medicine* (2025, `10.1186/s12916-025-03969-4`):** Claimed gut-bacteria patterns in smokers predicted obesity and fatty liver across 220 siblings (`4` headline links at `p < 0.001`). **Reality:** Impossible error bars in Table 1; when the authors reran the model properly, `3` of `4` headline links vanished into noise. Formal correction being submitted.
+- ***Nature* (2026, `10.1038/s41586-026-10366-1`):** Reported separate 21-row statistical comparison tables across two panels. **Reality:** `19/21` ten-decimal p-values were duplicated with two transcription errors that flipped significance. Authors confirmed and are contacting *Nature* for a correction.
+- ***Nature Communications* (2024, `10.1038/s41467-023-44614-z`, 207 cites):** Claimed a brain-inspired neural network beat rival models on speech benchmarks. **Reality:** Released code picked winning checkpoints by peeking at final test-set accuracy instead of validation accuracy; confirmed in writing by the authors.
+- ***BMC Bioinformatics* (2024, `10.1186/s12859-024-05748-z`):** Claimed near-perfect peptide toxicity prediction across `6,623` sequences. **Reality:** Pre-split SMOTE oversampling leaked test data; the author reran a leak-free fold-by-fold evaluation and confirmed published scores were inflated.
+- ***Nucleic Acids Research* (2025, `10.1093/nar/gkaf431`):** Released an open-source single-cell ML tool (`SCIG`). **Reality:** The public code silently dropped all cells except the last 5, overwrote p-values in a loop, and refit its scaler on test data; authors confirmed and scheduled fixes and re-benchmarking.
+- ***OTA International* (2026, `10.1097/oi9.0000000000000519`) & *Scientific Reports* (2026, `10.1038/s41598-026-47779-x`):** Clinical trials whose abstracts reversed death counts (`1 vs 3` vs `3 vs 1` in Table 3) or transposed a drug's standard deviation with its mean; both author teams confirmed the reporting errors and committed to journal corrections.
+
+*Only author-confirmed cases are highlighted publicly while unconfirmed flags remain under private review.*
 
 ### MIT-Licensed Open-Source Detectors (`rpinho/rstack`)
 
@@ -56,7 +65,7 @@ All **18 deterministic `$0` detector families** run offline on pure Python 3.10+
 | [`homelessness_interventions_audit_2026`](homelessness_interventions_audit_2026/README.md) | `408` US CoCs (2007-2025 HUD PIT/HIC) + `5` flagship RCTs (`6,037` randomized units) | Non-partisan 3-Model Court `ACCEPT` econometric and primary-RCT effectiveness synthesis | [`10.5281/zenodo.25722760`](https://doi.org/10.5281/zenodo.25722760) |
 | [`x_algorithm_empirical_audit_2026`](x_algorithm_empirical_audit_2026/README.md) | Open-source ranking code audit + within-author fixed-effects study of `14,838` timeline posts (`6,484` mature roots, `140` creators) | Quantifies signal vs noise across self-reply threads, native video, `<3h` spacing dip, paired visual replies (`1.59x`), and viral folklore | [`10.5281/zenodo.25761595`](https://doi.org/10.5281/zenodo.25761595) |
 
-*See [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md) and [`audit_ledger.json`](audit_ledger.json) for the full 27-study Zenodo archive index and the 260-paper active-wave dual-refereed `Major`/`Fatal` ledger with live `author_status` tracking.*
+*See [`LEDGER.md`](LEDGER.md), [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md), and [`audit_ledger.json`](audit_ledger.json) for the full 34-study / 33-DOI Zenodo archive index, all 25 historical X launch threads, all 19 author-confirmed Claim -> Reality corrections, and the 262-paper active-wave dual-refereed `Major`/`Fatal` ledger with live `author_status` tracking.*
 
 ## The Conclusion-Impact Pyramid
 
