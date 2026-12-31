@@ -210,7 +210,7 @@ def main():
     # --- 2. PMC12870050 (LEVEL-2 DUAL VERIFIED) ---
     r2 = ET.parse(XML_DIR / "PMC12870050.xml").getroot()
     m2 = get_meta(r2)
-    email_map = {"Zong-ming Jiang": "jiangzhejiang120@163.com", "Shuyun Liu": "liushuyun8912@163.com"}
+    email_map = {"Zong-ming Jiang": "[redacted - see original publication]", "Shuyun Liu": "[redacted - see original publication]"}
     for a in m2["corresponding_authors"]:
         if not a["email"] and a["name"] in email_map:
             a["email"] = email_map[a["name"]]

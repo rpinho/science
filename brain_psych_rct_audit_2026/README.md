@@ -24,7 +24,7 @@ All six findings below are reproduced directly from `raw_sources/pmc_xml/` by `c
 
 ### 1. Infant Sleep Randomized Controlled Trial: Unadjusted 2x2 Table Threshold Discrepancy
 - **Paper:** Sinthong et al., *BMC Pediatrics* (2024), [DOI: 10.1186/s12887-024-04771-6](https://doi.org/10.1186/s12887-024-04771-6) (`PMC11069131`, PMID `38704536`)
-- **Corresponding Author:** Dussadee Ngernlangtawee (`dussadee.n@nmu.ac.th`, from PMC XML)
+- **Corresponding Author:** Dussadee Ngernlangtawee (`[redacted - see original publication]`, from PMC XML)
 - **Primary Source Location:** Table 3 (`Outcomes of infant nighttime sleep quality assessed at 6-month age`, Early Sleep Intervention N = 148 vs Usual Care N = 158; Methods list chi-square, independent t-test, and Mann-Whitney U tests among group comparisons).
 - **Reported:** `Night awakening <= 2 times`: 120/148 (81.1%) vs 114/158 (72.2%), **`P = 0.006`**.
 - **Recomputed from exact 2x2 counts (`[[120, 28], [114, 44]]`):**
@@ -35,7 +35,7 @@ All six findings below are reproduced directly from `raw_sources/pmc_xml/` by `c
 
 ### 2. Double-Blind Esketamine RCT: Secondary Adverse-Reaction Table Discrepancy Conflicting with Abstract
 - **Paper:** Zhou et al., *BMC Anesthesiology* (2025), [DOI: 10.1186/s12871-025-03173-0](https://doi.org/10.1186/s12871-025-03173-0) (`PMC12255002`, PMID `40652217`)
-- **Corresponding Authors:** Guangfen Zhang (`wfzhgf87@126.com`); Yue Tian (`tianyue_sj@163.com`, from PMC XML)
+- **Corresponding Authors:** Guangfen Zhang (`[redacted - see original publication]`); Yue Tian (`[redacted - see original publication]`, from PMC XML)
 - **Primary Source Location:** Table 2 (`Incidence of carboprost-related adverse reactions`, Control Group C n = 41 vs Esketamine Group E n = 40; Methods specify two-sided Pearson chi-square or Fisher's exact test at alpha = 0.05, with no multiplicity correction described for these categorical comparisons).
 - **Reported:** `Flushed face`: 13/41 (31.7%) vs 3/40 (7.5%), **`P = 0.06`** in Table 2.
 - **Recomputed from exact 2x2 counts (`[[13, 28], [3, 37]]`):**
@@ -46,7 +46,7 @@ All six findings below are reproduced directly from `raw_sources/pmc_xml/` by `c
 
 ### 3. Elderly Coronary Heart Disease & Anxiety RCT: Impossible ANOVA F/P Pairings and Multiple Threshold-Crossing Comparisons
 - **Paper:** Yuan et al., *Clinical Interventions in Aging* (2026), [DOI: 10.2147/CIA.S590893](https://doi.org/10.2147/CIA.S590893) (`PMC13311215`, PMID `42376182`)
-- **Corresponding Authors:** Qing Wu (`qwu@suda.edu.cn`); Yuan Xue (`xueyuan80@126.com`, from PMC XML)
+- **Corresponding Authors:** Qing Wu (`[redacted - see original publication]`); Yuan Xue (`[redacted - see original publication]`, from PMC XML)
 - **Primary Source Location:** Table 5 (`Comparison of Anxiety, Psychological Capital, Treatment Adherence, and Clinical Indices Between Intervention and Control`, completer analysis of n = 120 vs n = 120 out of 309 randomized participants; 22 protocol/non-compliance withdrawals occurred in the intervention arm).
 - **Mathematically Impossible ANOVA F/P Pairings (Table 5 prints no df; recomputed under assumed standard df and checked under conservative lower-bound df = [1, 238]):**
   - **SBP Group main effect:** printed `F = 23.435, P = 0.165` -> exact `p = 2.33e-6` (assumed df = 1, 238)
@@ -65,7 +65,7 @@ All six findings below are reproduced directly from `raw_sources/pmc_xml/` by `c
 
 ### 4. Vascular Cognitive Impairment (VCI) Acupuncture RCT: Printed t-Statistics Incompatible with Reported Non-Significant P-Values
 - **Paper:** Bai et al., *Medicine* (2025), [DOI: 10.1097/MD.0000000000044257](https://doi.org/10.1097/MD.0000000000044257) (`PMC12459471`, PMID `40988272`)
-- **Corresponding Author:** Hong-Liang Cheng (`chenghl19750817@163.com`, from PMC XML)
+- **Corresponding Author:** Hong-Liang Cheng (`[redacted - see original publication]`, from PMC XML)
 - **Primary Source Location:** Table 1 (`Clinical characteristics`) and Table 2 (`MMSE and MoCA scores`, n = 48 vs n = 49, df = 95).
 - **Reported vs Recomputed (printed t-statistics closely match displayed means/SDs, but printed P-values are incompatible with those t-statistics at df = 95):**
   - **Baseline MMSE (Table 2, main outcome):** `20.29 +/- 2.43` vs `21.90 +/- 2.09`, printed **`t = -3.488, P = .226`** -> Student `t = -3.5008, p = 0.000708` (Welch `p = 0.000729`; exact p for printed `t = -3.488, df = 95` is **`0.000739`**).
@@ -75,14 +75,14 @@ All six findings below are reproduced directly from `raw_sources/pmc_xml/` by `c
 
 ### 5. Isolated REM Sleep Behavior Disorder Cognitive Training RCT (CogTrAiL-RBD): Duplicated 6-Month Column Across 12 of 13 Outcomes
 - **Paper:** Ophey et al., *Alzheimer's & Dementia* (2026), [DOI: 10.1002/alz.71707](https://doi.org/10.1002/alz.71707) (`PMC13440496`, PMID `42555286`)
-- **Corresponding Authors:** Anja Ophey (`anja.ophey@uk-koeln.de`); Elke Kalbe (`elke.kalbe@uk-koeln.de`, from PMC XML)
+- **Corresponding Authors:** Anja Ophey (`[redacted - see original publication]`); Elke Kalbe (`[redacted - see original publication]`, from PMC XML)
 - **Primary Source Location:** Table 2 (`Results of LME models to assess training effects in primary and secondary outcomes`, N = 82).
 - **Finding:** Across **12 of 13 outcomes** (**24 numeric cells**: 12 EMMs and 12 SEs, including both Purdue Pegboard rows; only `MDS-UPDRS-III` differs), the 6-month follow-up (`t2-t0`) Intervention column is verbatim identical to the 6-week (`t1-t0`) Intervention column.
 - **Direct Primary-Outcome Prose vs Table Contradiction:** For the primary outcome (`Executive functions`), Results prose reports the six-month Intervention change as **`0.294 (SE 0.051)`**, whereas Table 2 prints **`0.342 (SE 0.050)`** (identical to `t1-t0`). Using the prose value (`(0.294 - 0.097) / (0.342 - 0.094) = 0.794`) matches the reported effect-size ratio (`0.397 / 0.500 = 0.794`), which is consistent with a table transcription error (without independently establishing the validity of the effect size).
 
 ### 6. Double-Blind RCT in Insomnia with Depressive Symptoms: Identical 24-Cell PSG Blocks Contradicting Full-Sample Narrative
 - **Paper:** Xin et al., *BMC Complementary Medicine and Therapies* (2025), [DOI: 10.1186/s12906-025-05142-z](https://doi.org/10.1186/s12906-025-05142-z) (`PMC12535106`, PMID `41107798`)
-- **Corresponding Author:** Bin Zhang (`zhang73bin@hotmail.com`, via Southern Medical University directory; email absent from PMC XML)
+- **Corresponding Author:** Bin Zhang (`[redacted - see original publication]`, via Southern Medical University directory; email absent from PMC XML)
 - **Primary Source Location:** Table 3 (`Analysis of least squares means differences in PSG outcomes among the ZS and ZP groups`, secondary objective PSG outcomes, N = 59; major depressive disorder was explicitly excluded).
 - **Finding:** All **3 rows (24 numeric cells across Week 4 and Week 8)** of Total Sleep Time (`TST, min`) are verbatim identical to Sleep Latency (`SL, min`), printing `ZS: -12.1 min (p < 0.001)` and `ZP: -9.0 min (p = 0.002)` at Week 4 and `ZS: -9.6 min (p = 0.009)` and `ZP: -11.9 min (p = 0.002)` at Week 8.
 - **Context & Scope:** The identical 24-cell TST and SL blocks are directly documented in Table 3. As an inference from the block's Cohen's d values, the implied baseline SDs (~27 and ~82 min) match Table 1 SL SDs (26.6 and 83.4 min) rather than TST SDs (67.9 and 87.0 min), consistent with true full-sample TST values being missing from Table 3. Results prose cites `-12.1` and `-9.6 min` as TST improvements, whereas the abstract's claim that ZS increased TST at 8 weeks is unsupported by Table 3 (though Table 4's exploratory sleep-fragmentation subgroup reports positive TST change in ZS: `+29.6 min, p = 0.022` vs ZP `-5.4 min, p = 0.691`). The nonsignificant primary ISI outcome is unaffected.

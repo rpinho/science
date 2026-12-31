@@ -20,7 +20,7 @@ All three forks have completed and all recomputations match. Let me compile the 
 | PMID | 37516871 | MATCH |
 | Year | 2023 | MATCH |
 | Journal | BMC Musculoskeletal Disorders | MATCH |
-| Corresponding author | Arezoo Abasi, `arezoo_abasi@modares.ac.ir` | MATCH (from `<contrib corresp="yes">`) |
+| Corresponding author | Arezoo Abasi, `[redacted - see original publication]` | MATCH (from `<contrib corresp="yes">`) |
 
 **Table 2 structure** — Confirmed: label "Table 2" (id=Tab2), caption "Changes in variables within and between the Wii and CL groups pre- and post-intervention", headers with "Mean ± SD", footnote **a** = "Significant difference between groups (independent sample t-test) post-intervention". All 4 flagged rows are primary/main outcomes per the abstract.
 
@@ -45,7 +45,7 @@ All match the report to full precision. The rounding-sensitivity lower bound (0.
 | PMID | 39243289 | MATCH |
 | Year | 2024 | MATCH |
 | Journal | International Orthopaedics | MATCH |
-| Corresponding author | Michael Axenhus, `michael.axenhus@ki.se` | MATCH (from `<contrib corresp="yes">`) |
+| Corresponding author | Michael Axenhus, `[redacted - see original publication]` | MATCH (from `<contrib corresp="yes">`) |
 
 **Arithmetic contradiction** — Confirmed directly from XML cell values:
 - Zone 2, 6 yr: 3D − Standard = 11.2 − (−11.3) = **+22.5**, not −0.1 as printed

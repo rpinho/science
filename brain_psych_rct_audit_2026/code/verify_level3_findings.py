@@ -397,7 +397,7 @@ def verify_all() -> list[dict]:
         "domain": "Insomnia with Depressive Symptoms (Double-Blind RCT, N=59)",
         "error_class": "Identical 24-cell PSG outcome blocks (TST and SL) contradicting full-sample narrative",
         "corresponding_author": "Bin Zhang",
-        "corresponding_email": "zhang73bin@hotmail.com",
+        "corresponding_email": "[redacted - see original publication]",
         "email_source": "Southern Medical University directory (absent from PMC XML)",
         "raw_table": "Table 3 (Tab3)",
         "recomputed": {"exact_duplicated_cells": exact_match_cells, "TST_rows": tst_rows, "SL_rows": sl_rows},

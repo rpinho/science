@@ -11,7 +11,7 @@
     "domain": "Sleep (Infant RCT)",
     "error_class": "Unadjusted 2x2 significance threshold discrepancy in outcome table",
     "corresponding_author": "Dussadee Ngernlangtawee",
-    "corresponding_email": "dussadee.n@nmu.ac.th",
+    "corresponding_email": "[redacted - see original publication]",
     "email_source": "PMC XML",
     "raw_table": "Table 3 (Tab3)",
     "arm_n": [
@@ -57,7 +57,7 @@
     "domain": "Esketamine (Double-Blind RCT)",
     "error_class": "Secondary adverse-reaction 2x2 table discrepancy conflicting with abstract",
     "corresponding_author": "Guangfen Zhang; Yue Tian",
-    "corresponding_email": "wfzhgf87@126.com; tianyue_sj@163.com",
+    "corresponding_email": "[redacted - see original publication]; [redacted - see original publication]",
     "email_source": "PMC XML",
     "raw_table": "Table 2 (Tab2)",
     "arm_n": [
@@ -103,7 +103,7 @@
     "domain": "Anxiety & CHD (RCT completer analysis, N=240 of 309 randomized)",
     "error_class": "Incompatible ANOVA F/P pairings (under assumed df) and 8 rounding-robust summary-stat crossings",
     "corresponding_author": "Qing Wu; Yuan Xue",
-    "corresponding_email": "qwu@suda.edu.cn; xueyuan80@126.com",
+    "corresponding_email": "[redacted - see original publication]; [redacted - see original publication]",
     "email_source": "PMC XML",
     "raw_table": "Table 5 (t0005)",
     "arm_n": [
@@ -311,7 +311,7 @@
     "domain": "Vascular Cognitive Impairment (RCT, N=97)",
     "error_class": "Printed t-statistics incompatible with reported non-significant P-values across Table 1 and Table 2",
     "corresponding_author": "Hong-Liang Cheng",
-    "corresponding_email": "chenghl19750817@163.com",
+    "corresponding_email": "[redacted - see original publication]",
     "email_source": "PMC XML",
     "raw_table": "Table 1 (T1) & Table 2 (T2)",
     "arm_n": [
@@ -387,7 +387,7 @@
     "domain": "iRBD Cognitive Training (RCT, N=82)",
     "error_class": "Identical 6-month and 6-week intervention column across 12 of 13 outcomes (24 identical cells)",
     "corresponding_author": "Anja Ophey; Elke Kalbe",
-    "corresponding_email": "anja.ophey@uk-koeln.de; elke.kalbe@uk-koeln.de",
+    "corresponding_email": "[redacted - see original publication]; [redacted - see original publication]",
     "email_source": "PMC XML",
     "raw_table": "Table 2 (alz71707-tbl-0002)",
     "recomputed": {
@@ -524,7 +524,7 @@
     "domain": "Insomnia with Depressive Symptoms (Double-Blind RCT, N=59)",
     "error_class": "Identical 24-cell PSG outcome blocks (TST and SL) contradicting full-sample narrative",
     "corresponding_author": "Bin Zhang",
-    "corresponding_email": "zhang73bin@hotmail.com",
+    "corresponding_email": "[redacted - see original publication]",
     "email_source": "Southern Medical University directory (absent from PMC XML)",
     "raw_table": "Table 3 (Tab3)",
     "recomputed": {

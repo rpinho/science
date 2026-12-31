@@ -19,7 +19,7 @@ Direct extraction from [PMC10916465.xml](raw_sources/PMC10916465.xml) confirms e
 | Journal | Women's Health |
 | Publication date | 5 March 2024 |
 | Corresponding author | Abdul Ghani Nur Azurah |
-| Email | azurah@ppukm.ukm.edu.my |
+| Email | [redacted - see original publication] |
 
 **Exact title**
 

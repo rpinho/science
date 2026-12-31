@@ -23,7 +23,7 @@ Across 4,226 scanned full-text trial reports:
 
 ### 1. Chronic Respiratory Failure Noninvasive Ventilation RCT (`PMC11827159`)
 - **Citation:** Huang H, Xu Y, Li Q. *European Journal of Medical Research* (2025) | DOI: `10.1186/s40001-025-02341-9` | PMID: `39953618`
-- **Corresponding Author (from PMC XML):** Huwei Huang (`hhw163@yeah.net`)
+- **Corresponding Author (from PMC XML):** Huwei Huang (`[redacted - see original publication]`)
 - **Title:** *Clinical analysis of 45 cases of chronic respiratory failure treated by noninvasive ventilator combined with bronchodilator and anti-infective drugs*
 - **Design:** Two-arm randomized controlled trial (`n = 21` control group vs `n = 24` observation group, randomly allocated via computer-generated random number table).
 - **Finding:** The Abstract highlights a statistically significant (`P < 0.05`) improvement in clinical efficacy. The Methods ("Diagnosis criteria for efficacy") define total clinical efficiency as `(cured + effective) / total`, and Table 6 reports `15/21 (71.42%)` vs `20/24 (83.33%)` with a printed `chi2 = 12.016, P = 0.000`. Exact recomputation from the printed counts overturns the significance claim across all three two-sided tests:
@@ -36,7 +36,7 @@ Across 4,226 scanned full-text trial reports:
 
 ### 2. ICU ARDS Esophageal Pressure-Guided Ventilation RCT (`PMC12435606`)
 - **Citation:** Zhao Y, Zhang S, Liu C, Wang X. *World Journal of Surgery* (2025) | DOI: `10.1002/wjs.12676` | PMID: `40709724`
-- **Corresponding Authors (from PMC XML):** Chengjiang Liu (`mrliu1501084334@163.com`), Xiaoxia Wang (`xiaxia734578771@163.com`)
+- **Corresponding Authors (from PMC XML):** Chengjiang Liu (`[redacted - see original publication]`), Xiaoxia Wang (`[redacted - see original publication]`)
 - **Title:** *Individualized Lung-Protective Ventilation Strategy Based on Esophageal Pressure Monitoring in Patients With ARDS Associated With Severe Acute Pancreatitis - A Randomized Controlled Trial*
 - **Design:** Two-arm ICU randomized controlled trial (`n = 62` EPM-guided group vs `n = 62` conventional lung-protective ventilation group).
 - **Finding:** The Abstract and Table 7 explicitly report statistically significant reductions in **28-day mortality** (`19.35% vs 32.26%, p = 0.042`) and **ventilator-associated pneumonia (VAP) incidence** (`14.52% vs 25.81%, p = 0.038`), alongside three additional categorical Table 7 rows (weaning success, first weaning failure, and tracheotomy rate) that also print `p < 0.05`. Exact recomputation from the printed `n = 62` vs `n = 62` counts overturns significance on all five binary rows across all three two-sided tests:

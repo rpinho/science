@@ -205,7 +205,7 @@ def review(k, entry, flags):
 
     if k == "PMC10386671":
         out["corresponding_author"] = author(
-            x, "Arezoo Abasi", "arezoo_abasi@modares.ac.ir", "Tarbiat Modares University"
+            x, "Arezoo Abasi", "[redacted - see original publication]", "Tarbiat Modares University"
         )
         rows = check_table(
             1, ["", "Wii Group (n = 10)Mean ± SD", "CL Group (n = 10)Mean ± SD", "P-value"]
@@ -227,7 +227,7 @@ def review(k, entry, flags):
         )
     elif k == "PMC11490515":
         out["corresponding_author"] = author(
-            x, "Michael Axenhus", "michael.axenhus@ki.se", "Karolinska Institutet"
+            x, "Michael Axenhus", "[redacted - see original publication]", "Karolinska Institutet"
         )
         rows = check_table(
             1,

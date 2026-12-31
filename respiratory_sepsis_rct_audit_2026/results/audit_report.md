@@ -32,7 +32,7 @@ Odds ratios use the first arm divided by the second. Intervals use the log-Wald 
 
 Huwei Huang, Yuanyuan Xu, Qiaolian Li. *European Journal of Medical Research* (2025). [10.1186/s40001-025-02341-9](https://doi.org/10.1186/s40001-025-02341-9) · [PMID 39953618](https://pubmed.ncbi.nlm.nih.gov/39953618/) · [PMC11827159](https://pmc.ncbi.nlm.nih.gov/articles/PMC11827159/) · [Local XML](../raw_sources/PMC11827159.xml)
 
-Correspondence: Huwei Huang (hhw163@yeah.net)
+Correspondence: Huwei Huang ([redacted - see original publication])
 
 Headline clinical efficacy. No formal primary designation identified. The binary total is explicitly defined. Separate grade rows were not counted. The first arm is control. The point estimate favors combination therapy. Other reported symptom, gas exchange and lung function outcomes may still favor it. The printed 0.000 is a display value.
 
@@ -46,7 +46,7 @@ Table 6 combines cured and effective cases. The totals are 4 + 11 in the control
 
 Yang Zhao, Shengxuan Zhang, Chengjiang Liu, Xiaoxia Wang. *World Journal of Surgery* (2025). [10.1002/wjs.12676](https://doi.org/10.1002/wjs.12676) · [PMID 40709724](https://pubmed.ncbi.nlm.nih.gov/40709724/) · [PMC12435606](https://pmc.ncbi.nlm.nih.gov/articles/PMC12435606/) · [Local XML](../raw_sources/PMC12435606.xml)
 
-Correspondence: Chengjiang Liu (mrliu1501084334@163.com), Xiaoxia Wang (xiaxia734578771@163.com)
+Correspondence: Chengjiang Liu ([redacted - see original publication]), Xiaoxia Wang ([redacted - see original publication])
 
 Abstract-highlighted secondary clinical outcomes. PaO2/FiO2 is the designated primary outcome. EPM-guided ventilation is first. The mortality regression uses driving pressure as a predictor and does not supply the categorical arm tests. The reported oxygenation, ventilation duration and ICU stay results still favor the intervention. The three weaning and tracheotomy comparisons are secondary context.
 

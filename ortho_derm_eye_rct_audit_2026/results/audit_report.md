@@ -51,7 +51,7 @@ Twenty athletes completed a randomized pilot comparison of Wii rehabilitation an
 
 The distance row has an internal space in the printed p-value, preserved in JSON. Even the smallest conservative p bound across the four rows exceeds .479. A change analysis would answer a different question. Table 3 separately gives progression rates, and its printed p-values align with the abstract for these outcomes (note that Table 3 SLHT progression itself prints .013 while its displayed arm summaries yield Student p = 1.43 × 10⁻⁷). These four rows are the selected detector-positive primary examples and are non-exhaustive: in the same Table 2, posterolateral reach prints .042 (Student p = .1499, Welch p = .1521) and knee flexion prints .023 with a nonsignificance footnote (Student p = .1198). Other measures and within-group improvements may favor the intervention. The contradiction applies to Table 2's post-treatment claims.
 
-**Corresponding author:** Arezoo Abasi, Department of Medical Informatics, Faculty of Medical Sciences, Tarbiat Modares University, Tehran, Iran. <arezoo_abasi@modares.ac.ir>
+**Corresponding author:** Arezoo Abasi, Department of Medical Informatics, Faculty of Medical Sciences, Tarbiat Modares University, Tehran, Iran. <[redacted - see original publication]>
 
 ### Total hip arthroplasty · Table 2
 
@@ -68,7 +68,7 @@ The randomized trial follow-up defines changes in four periacetabular bone miner
 
 The combined ten-year row reports −17.7% versus −5.7%, consistent with the abstract's 12-point advantage for the 3D implant. Clinical outcomes were reported as similar. The two highlighted rows are selected detector-positive primary examples and are non-exhaustive: additional ten-year arithmetic discrepancies occur in Zone 1 (+15.7 versus printed +14.9) and Zone 3 (+20.1 versus printed +11.5). The finding is confined to the printed zone rows.
 
-**Corresponding author:** Michael Axenhus, Division of Orthopaedics, Department of Clinical Sciences at Danderyd Hospital, Karolinska Institutet, Entrévägen 2, 182 88, Danderyd, Stockholm, Sweden. <michael.axenhus@ki.se>
+**Corresponding author:** Michael Axenhus, Division of Orthopaedics, Department of Clinical Sciences at Danderyd Hospital, Karolinska Institutet, Entrévägen 2, 182 88, Danderyd, Stockholm, Sweden. <[redacted - see original publication]>
 
 Both contacts come from the JATS corresponding contributor, email and linked affiliation elements.
 
