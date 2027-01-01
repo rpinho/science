@@ -1,6 +1,6 @@
 {
-  "schema_version": "1.0.0",
-  "generated_utc": "2027-01-01T12:35:00Z",
+  "schema_version": "1.1.0",
+  "release_snapshot_utc": "2027-01-01T13:15:00Z",
   "seed": 20270101,
   "n_mc_draws": 100000,
   "capture_recapture_rng_wave": {
@@ -24,12 +24,18 @@
     "implied_missed_by_both_papers": 435.8,
     "implied_missed_by_both_pct": 34.1,
     "implied_single_scanner_recall_blacklight_pct": 39.1,
+    "implied_single_scanner_miss_blacklight_pct": 60.9,
     "implied_single_scanner_recall_observatory_pct": 44.1,
+    "implied_single_scanner_miss_observatory_pct": 55.9,
     "implied_combined_union_recall_pct": 65.9,
-    "caveat": "Assumes closed target universe of detectable seeded-PRNG papers and approximate capture independence. Positive capture heterogeneity (easy-to-find papers caught by both scanners) makes Chapman N_hat a conservative LOWER bound on the true detectable seeded-PRNG universe."
+    "caveat": "Assumes a closed population, comparable scanner eligibility, and approximate capture independence. Because Blacklight (~1M deposits) and Metascience Observatory (~9.49M PMC articles) have different coverage and verification pipelines, dependence and absolute recall remain unidentified; positive capture heterogeneity could increase the number missed by both scanners, whereas non-shared coverage can bias N_hat upward."
   },
   "generative_bias_inversion": {
-    "model_equation": "Observed_Flag_Rate = P(True_Defect) * P(Auditable_Data_Shared) * P(Detector_Sensitivity) + (1 - P(True_Defect)) * P(False_Positive)",
+    "model_equations": [
+      "Flag_Rate_open = P(Defect | open) * Sensitivity + (1 - P(Defect | open)) * FP_clean",
+      "odds(Defect | closed) = odds(Defect | open) / OR_open",
+      "P(Defect_all) = P(open) * P(Defect | open) + (1 - P(open)) * P(Defect | closed)"
+    ],
     "n_monte_carlo_draws": 100000,
     "serious_defects_open_data_only": {
       "median_pct": 5.8,
@@ -52,215 +58,287 @@
       "ci95_hi_pct": 12.02
     },
     "deliberate_fraud_bik_image_inversion": {
-      "median_pct": 3.33,
-      "mean_pct": 3.43,
-      "ci50_lo_pct": 2.88,
-      "ci50_hi_pct": 3.88,
-      "ci80_lo_pct": 2.55,
-      "ci80_hi_pct": 4.47,
+      "median_pct": 3.34,
+      "mean_pct": 3.45,
+      "ci50_lo_pct": 2.89,
+      "ci50_hi_pct": 3.9,
+      "ci80_lo_pct": 2.56,
+      "ci80_hi_pct": 4.49,
       "ci95_lo_pct": 2.24,
-      "ci95_hi_pct": 5.21
+      "ci95_hi_pct": 5.23
     },
-    "whole_corpus_blind_spot_multiplier": {
-      "description": "Ratio of true defects in full literature to defects caught by a single open-data scanner (1 / [P(open) * P(sensitivity)])",
+    "inverse_screening_coverage_equal_prevalence": {
+      "description": "Inverse screening coverage under equal open/closed prevalence: 1 / [P(open) * P(sensitivity)]",
       "median_x": 11.9,
       "ci95_lo_x": 7.0,
       "ci95_hi_x": 22.3
     },
+    "whole_corpus_blind_spot_multiplier": {
+      "description": "Selection-adjusted ratio of true defects in full literature to true defects caught by a single open-data scanner: P(Defect_all) / [P(open) * P(Defect | open) * P(sensitivity)]",
+      "median_x": 14.9,
+      "ci95_lo_x": 8.0,
+      "ci95_hi_x": 31.0
+    },
     "prior_specifications": {
-      "p_open_data_shared": "Triangular(7%, mode=14%, 25%) [Serghiou 2021: 8.9%; Gabelica 2022: 6.86%]",
-      "p_detector_sensitivity_open": "Triangular(35%, mode=55%, 80%) [Capture-recapture ~40% single-scanner recall]",
-      "p_false_positive_clean": "Triangular(0.1%, mode=0.3%, 0.8%) [rpinho/science benign+disputed rate]",
-      "or_transparency_paradox": "Triangular(0.40, mode=0.75, 1.15) [Open-data papers slightly cleaner or similar to closed-data papers]"
+      "p_open_data_shared": "Triangular(7%, mode=14%, 25%) [Serghiou 2021: 8.86% PMC OA data mentions; Gabelica 2022: 6.86% supplied on request]",
+      "p_detector_sensitivity_open": "Triangular(35%, mode=55%, 80%) [Analyst sensitivity range informed by RNG single-scanner recall]",
+      "p_false_positive_clean": "Triangular(0.1%, mode=0.3%, 0.8%) [Assumed clean-paper false-positive sensitivity range informed by rpinho/science experience]",
+      "or_transparency_paradox": "Triangular(0.40, mode=0.75, 1.15) [Open-data papers slightly cleaner, equal, or slightly noisier than closed-data papers]",
+      "bik_cat23_intent_fraction": "Triangular(50%, mode=70%, 85%) [Sensitivity assumption for deliberate intent among Cat II+III image alterations]",
+      "bik_visual_sensitivity": "Triangular(30%, mode=50%, 75%) [Sensitivity assumption for visual blot/image screening]",
+      "bik_false_positive_clean": "Triangular(0.05%, mode=0.15%, 0.30%) [Assumed clean-paper visual false-positive range]"
     }
   },
   "multi_pillar_triangulation": {
-    "methodology_note": "All intervals below are sensitivity-adjusted 95% credibility intervals from 100,000 Monte Carlo draws combining within-study sampling uncertainty, explicit detector-sensitivity/open-data-selection priors, and between-method epistemic disagreement. They are NOT naive binomial confidence intervals.",
+    "methodology_note": "All intervals below are 95% Monte Carlo sensitivity intervals (and across-method mixture intervals) from 100,000 draws combining within-study sampling uncertainty, evidence-informed and analyst-specified bias/scaling priors, and Dirichlet(2,2,2,2) stream weighting. They quantify uncertainty under the stated model assumptions; they are NOT naive binomial confidence intervals and their coverage for the global population of published papers has not been established.",
+    "all_stream_priors": {
+      "fanelli_2009": "Beta(mean=1.97%, sd=0.90%) [published 95% CI 0.86%-4.45%] * underreport Tri(1.1, mode=1.5, 2.5) * paper_scale Tri(0.55, mode=0.75, 1.00)",
+      "gopalakrishna_2022": "Beta(mean=8.30%, sd=1.05%) [published 95% CI 6.2%-10.3%] * paper_scale Tri(0.30, mode=0.45, 0.70)",
+      "fda_bimo_oai_falsification": "Beta(14.5, 630.5) [~2% of 644] * Beta(22.5, 35.5) [22/57 OAI falsification, Seife 2015] / sens Tri(0.50, mode=0.70, 0.90)",
+      "bik_2016_cat23": "[(Beta(552.5, 20069.5) - FP Tri(0.05%, 0.15%, 0.30%)) / (sens Tri(30%, 50%, 75%) - FP)] * intent Tri(50%, 70%, 85%)",
+      "scienceaudit_inverted": "Conditional open-data inversion of Beta(1373.5, 36269.5) with FP Tri(0.1%, 0.3%, 0.8%), sens Tri(35%, 55%, 80%), P(open) Tri(7%, 14%, 25%), OR_open Tri(0.40, 0.75, 1.15)",
+      "statcheck_gross": "Beta(2150.5, 14545.5) * scope_blend Tri(0.55, mode=0.78, 1.00) * substantive_impact Tri(0.50, mode=0.70, 0.90)",
+      "carlisle_2017_unretracted": "Beta(82.5, 4933.5) / baseline_sens Tri(0.15, mode=0.25, 0.45), capped at 0.30",
+      "simmons_tier3_owner_reaudit": "[Beta(298.5, 702.5) * Beta(6.5, 24.5)] / sens Tri(0.50, mode=0.70, 0.90), capped at 0.35",
+      "stream_weights": "Dirichlet(2, 2, 2, 2) across each 4-stream set"
+    },
     "floor_to_ceiling_ladder": {
       "1_hard_floor_observed_surface": {
         "range_pct": [
           0.05,
-          0.3
+          0.31
         ],
         "anchors": [
-          "Crossref 2025 retractions flow ratio: 0.25% (16,775 / 6.72M)",
-          "rpinho/science dual-refereed Fatal yield: 0.053% (61 / 115,369 mixed records)",
-          "Audit Science novel high/critical yield: 0.225% (4,737 / 2,108,351)",
-          "DUPED verified image dupes yield: 0.306% (3,677 / 1.20M)"
+          "Crossref 2025 retraction flow ratio: 0.25% (16,775 notices / 6.72M new articles; notices mostly concern older papers)",
+          "rpinho/science dual-refereed Fatal yield: 0.053% (61 / 115,369 mixed articles and raw files)",
+          "Audit Science novel high/critical yield: 0.225% (4,737 / 2,108,351 flagged papers)",
+          "DUPED verified image-duplication yield: 0.306% (3,677 / 1.20M papers)"
         ],
-        "interpretation": "Minimum observable surface detection rate; strictly underestimates true prevalence due to closed data, narrow single-mode detectors, and massive under-reporting (e.g., Seife 2015: 96% of FDA OAI trials unmentioned in literature)."
+        "interpretation": "Observed surface indicators spanning ~0.05%-0.31% across different units, eligibility criteria, and verification standards. Strictly under-counts true prevalence due to closed data, single-mode detector limits, and low disclosure."
       },
       "2_deliberate_fraud_ffp_estimate": {
         "triangulated_consensus": {
-          "median_pct": 3.35,
-          "mean_pct": 3.38,
-          "ci50_lo_pct": 3.02,
-          "ci50_hi_pct": 3.7,
-          "ci80_lo_pct": 2.75,
-          "ci80_hi_pct": 4.04,
-          "ci95_lo_pct": 2.46,
-          "ci95_hi_pct": 4.46
+          "median_pct": 2.78,
+          "mean_pct": 2.82,
+          "ci50_lo_pct": 2.39,
+          "ci50_hi_pct": 3.2,
+          "ci80_lo_pct": 2.07,
+          "ci80_hi_pct": 3.63,
+          "ci95_lo_pct": 1.73,
+          "ci95_hi_pct": 4.17
+        },
+        "sensitivity_excluding_fda_oai": {
+          "median_pct": 3.3,
+          "mean_pct": 3.34,
+          "ci50_lo_pct": 2.87,
+          "ci50_hi_pct": 3.77,
+          "ci80_lo_pct": 2.5,
+          "ci80_hi_pct": 4.24,
+          "ci95_lo_pct": 2.09,
+          "ci95_hi_pct": 4.83
         },
         "epistemic_mixture_across_domains": {
-          "median_pct": 3.31,
-          "mean_pct": 3.37,
-          "ci50_lo_pct": 2.66,
-          "ci50_hi_pct": 4.01,
-          "ci80_lo_pct": 2.11,
-          "ci80_hi_pct": 4.68,
-          "ci95_lo_pct": 1.63,
-          "ci95_hi_pct": 5.44
+          "median_pct": 2.89,
+          "mean_pct": 2.82,
+          "ci50_lo_pct": 1.55,
+          "ci50_hi_pct": 3.81,
+          "ci80_lo_pct": 1.04,
+          "ci80_hi_pct": 4.59,
+          "ci95_lo_pct": 0.73,
+          "ci95_hi_pct": 5.49
         },
         "component_streams": {
           "fanelli_2009_adjusted": {
-            "median_pct": 2.47,
-            "mean_pct": 2.57,
-            "ci50_lo_pct": 2.02,
-            "ci50_hi_pct": 3.01,
-            "ci80_lo_pct": 1.68,
-            "ci80_hi_pct": 3.59,
-            "ci95_lo_pct": 1.38,
-            "ci95_hi_pct": 4.32
+            "median_pct": 2.33,
+            "mean_pct": 2.58,
+            "ci50_lo_pct": 1.62,
+            "ci50_hi_pct": 3.27,
+            "ci80_lo_pct": 1.13,
+            "ci80_hi_pct": 4.32,
+            "ci95_lo_pct": 0.73,
+            "ci95_hi_pct": 5.78
           },
           "gopalakrishna_2022_paper_scaled": {
-            "median_pct": 3.95,
-            "mean_pct": 4.02,
-            "ci50_lo_pct": 3.43,
-            "ci50_hi_pct": 4.54,
-            "ci80_lo_pct": 3.04,
-            "ci80_hi_pct": 5.09,
-            "ci95_lo_pct": 2.67,
-            "ci95_hi_pct": 5.69
+            "median_pct": 3.93,
+            "mean_pct": 4.01,
+            "ci50_lo_pct": 3.38,
+            "ci50_hi_pct": 4.56,
+            "ci80_lo_pct": 2.96,
+            "ci80_hi_pct": 5.18,
+            "ci95_lo_pct": 2.57,
+            "ci95_hi_pct": 5.89
           },
-          "fda_bimo_oai_adjusted": {
-            "median_pct": 3.16,
-            "mean_pct": 3.26,
-            "ci50_lo_pct": 2.58,
-            "ci50_hi_pct": 3.82,
-            "ci80_lo_pct": 2.14,
-            "ci80_hi_pct": 4.5,
-            "ci95_lo_pct": 1.73,
-            "ci95_hi_pct": 5.37
+          "fda_bimo_oai_falsification_adjusted": {
+            "median_pct": 1.21,
+            "mean_pct": 1.26,
+            "ci50_lo_pct": 0.96,
+            "ci50_hi_pct": 1.51,
+            "ci80_lo_pct": 0.77,
+            "ci80_hi_pct": 1.82,
+            "ci95_lo_pct": 0.61,
+            "ci95_hi_pct": 2.23
           },
           "bik_2016_cat23_adjusted": {
-            "median_pct": 3.55,
-            "mean_pct": 3.66,
-            "ci50_lo_pct": 3.07,
-            "ci50_hi_pct": 4.14,
-            "ci80_lo_pct": 2.71,
-            "ci80_hi_pct": 4.75,
-            "ci95_lo_pct": 2.39,
-            "ci95_hi_pct": 5.52
+            "median_pct": 3.35,
+            "mean_pct": 3.45,
+            "ci50_lo_pct": 2.89,
+            "ci50_hi_pct": 3.9,
+            "ci80_lo_pct": 2.55,
+            "ci80_hi_pct": 4.49,
+            "ci95_lo_pct": 2.24,
+            "ci95_hi_pct": 5.22
           }
         },
-        "interpretation": "Estimated prevalence of deliberate fabrication, falsification, or intentional manipulation across published scientific papers."
+        "interpretation": "Model-based scenario estimate of deliberate fabrication or falsification (FF) across published scientific papers."
       },
       "3_serious_or_fatal_errors_estimate": {
         "triangulated_consensus": {
           "median_pct": 7.29,
           "mean_pct": 7.44,
           "ci50_lo_pct": 6.55,
-          "ci50_hi_pct": 8.14,
-          "ci80_lo_pct": 5.96,
-          "ci80_hi_pct": 9.08,
-          "ci95_lo_pct": 5.34,
-          "ci95_hi_pct": 10.4
+          "ci50_hi_pct": 8.16,
+          "ci80_lo_pct": 5.95,
+          "ci80_hi_pct": 9.09,
+          "ci95_lo_pct": 5.33,
+          "ci95_hi_pct": 10.41
+        },
+        "sensitivity_excluding_simmons_owner_reaudit": {
+          "median_pct": 6.81,
+          "mean_pct": 6.89,
+          "ci50_lo_pct": 6.17,
+          "ci50_hi_pct": 7.52,
+          "ci80_lo_pct": 5.64,
+          "ci80_hi_pct": 8.26,
+          "ci95_lo_pct": 5.1,
+          "ci95_hi_pct": 9.2
         },
         "epistemic_mixture_across_domains": {
-          "median_pct": 7.01,
-          "mean_pct": 7.45,
+          "median_pct": 7.03,
+          "mean_pct": 7.46,
           "ci50_lo_pct": 5.87,
-          "ci50_hi_pct": 8.46,
-          "ci80_lo_pct": 4.97,
-          "ci80_hi_pct": 10.43,
-          "ci95_lo_pct": 4.15,
-          "ci95_hi_pct": 13.7
+          "ci50_hi_pct": 8.48,
+          "ci80_lo_pct": 4.98,
+          "ci80_hi_pct": 10.41,
+          "ci95_lo_pct": 4.14,
+          "ci95_hi_pct": 13.72
+        },
+        "implied_honest_major_errors": {
+          "median_pct": 4.51,
+          "mean_pct": 4.62,
+          "ci50_lo_pct": 3.65,
+          "ci50_hi_pct": 5.45,
+          "ci80_lo_pct": 2.9,
+          "ci80_hi_pct": 6.43,
+          "ci95_lo_pct": 2.1,
+          "ci95_hi_pct": 7.78
         },
         "component_streams": {
           "scienceaudit_inverted": {
-            "median_pct": 7.29,
-            "mean_pct": 7.57,
+            "median_pct": 7.3,
+            "mean_pct": 7.58,
             "ci50_lo_pct": 6.21,
-            "ci50_hi_pct": 8.65,
+            "ci50_hi_pct": 8.67,
             "ci80_lo_pct": 5.42,
-            "ci80_hi_pct": 10.08,
-            "ci95_lo_pct": 4.74,
-            "ci95_hi_pct": 11.99
+            "ci80_hi_pct": 10.11,
+            "ci95_lo_pct": 4.73,
+            "ci95_hi_pct": 11.95
           },
           "statcheck_gross_adjusted": {
-            "median_pct": 6.95,
+            "median_pct": 6.94,
             "mean_pct": 7.0,
-            "ci50_lo_pct": 6.16,
+            "ci50_lo_pct": 6.15,
             "ci50_hi_pct": 7.79,
             "ci80_lo_pct": 5.51,
             "ci80_hi_pct": 8.57,
             "ci95_lo_pct": 4.89,
-            "ci95_hi_pct": 9.42
+            "ci95_hi_pct": 9.43
           },
           "carlisle_rct_adjusted": {
             "median_pct": 5.9,
-            "mean_pct": 6.1,
-            "ci50_lo_pct": 4.94,
+            "mean_pct": 6.11,
+            "ci50_lo_pct": 4.95,
             "ci50_hi_pct": 7.04,
-            "ci80_lo_pct": 4.27,
-            "ci80_hi_pct": 8.21,
-            "ci95_lo_pct": 3.73,
-            "ci95_hi_pct": 9.64
+            "ci80_lo_pct": 4.28,
+            "ci80_hi_pct": 8.22,
+            "ci95_lo_pct": 3.74,
+            "ci95_hi_pct": 9.66
           },
           "simmons_tier3_adjusted": {
-            "median_pct": 8.68,
+            "median_pct": 8.7,
             "mean_pct": 9.07,
-            "ci50_lo_pct": 6.65,
+            "ci50_lo_pct": 6.64,
             "ci50_hi_pct": 11.08,
-            "ci80_lo_pct": 5.11,
-            "ci80_hi_pct": 13.5,
-            "ci95_lo_pct": 3.67,
-            "ci95_hi_pct": 16.66
+            "ci80_lo_pct": 5.07,
+            "ci80_hi_pct": 13.56,
+            "ci95_lo_pct": 3.65,
+            "ci95_hi_pct": 16.65
           }
         },
         "implied_fraud_share_of_serious_errors": {
-          "median_pct": 45.73,
-          "mean_pct": 46.69,
-          "ci50_lo_pct": 39.29,
-          "ci50_hi_pct": 53.04,
-          "ci80_lo_pct": 34.05,
-          "ci80_hi_pct": 60.48,
-          "ci95_lo_pct": 28.82,
-          "ci95_hi_pct": 70.08
+          "median_pct": 37.87,
+          "mean_pct": 39.07,
+          "ci50_lo_pct": 31.38,
+          "ci50_hi_pct": 45.37,
+          "ci80_lo_pct": 26.25,
+          "ci80_hi_pct": 53.34,
+          "ci95_lo_pct": 21.23,
+          "ci95_hi_pct": 63.77
         },
+        "draws_where_honest_errors_exceed_fraud_pct": 85.0,
         "fang_2012_retraction_benchmark": {
           "misconduct_pct": 67.4,
-          "fraud_pct": 43.4,
+          "fraud_or_suspected_fraud_pct": 43.4,
           "honest_error_pct": 21.3,
-          "reconciliation": "Fang et al. (2012) found 43.4% fraud vs 21.3% honest error among RETRACTED papers. In the UNRETRACTED literature, our triangulation implies fraud accounts for roughly a third to half of serious/fatal defects, while honest major errors (coding bugs, statistical/arithmetic errors, mislabeled data) are at least as common but far less likely to trigger formal retraction."
+          "reconciliation": "Fang et al. (2012) found 43.4% fraud or suspected fraud vs 21.3% honest error among RETRACTED PubMed biomedical papers. In our modeled published literature, the central scenario places major honest errors slightly above deliberate FF (honest errors exceed FF in most draws, though the sensitivity interval includes FF being the majority)."
         },
-        "interpretation": "Estimated prevalence of papers with serious/fatal defects (deliberate fraud PLUS major honest computational, statistical, or data-handling errors)."
+        "interpretation": "Model-based scenario estimate of papers with serious/fatal defects (deliberate FF PLUS major honest computational, statistical, or data-handling errors)."
       },
       "4_hard_ceiling_non_reproducibility": {
         "pooled_empirical_benchmarks": {
-          "median_pct": 50.36,
-          "mean_pct": 48.66,
-          "ci50_lo_pct": 37.79,
+          "median_pct": 50.31,
+          "mean_pct": 48.62,
+          "ci50_lo_pct": 37.78,
           "ci50_hi_pct": 59.33,
-          "ci80_lo_pct": 30.28,
-          "ci80_hi_pct": 65.31,
-          "ci95_lo_pct": 23.63,
+          "ci80_lo_pct": 30.25,
+          "ci80_hi_pct": 65.33,
+          "ci95_lo_pct": 23.69,
           "ci95_hi_pct": 70.04
         },
-        "anchors": [
-          "Hardwicke 2018 (Cognition, computational repro even with author help): 37.1% failed (13/35)",
-          "Camerer 2018 (Nature/Science Social Science): 38.1% failed (8/21)",
-          "Errington 2021 (Cancer Biology): 54.5% failed overall (61/112); 59.8% positive effects (58/97); 74.1% of 193 planned experiments unattemptable",
-          "Open Science Collaboration 2015 (Psychology): 63.9% failed p<0.05 (62/97); 61.0% subjective",
-          "Prinz 2011 (Bayer): ~65% inconsistent across 67 projects",
-          "Begley & Ellis 2012 (Amgen): 88.7% failed (47/53)"
+        "direct_replication_three_study_mixture": {
+          "median_pct": 54.78,
+          "mean_pct": 52.24,
+          "ci50_lo_pct": 44.64,
+          "ci50_hi_pct": 61.62,
+          "ci80_lo_pct": 32.87,
+          "ci80_hi_pct": 66.48,
+          "ci95_lo_pct": 24.08,
+          "ci95_hi_pct": 70.68
+        },
+        "raw_four_study_median_pct": 46.28,
+        "raw_four_study_range_pct": [
+          37.14,
+          63.92
         ],
-        "interpretation": "Empirical upper bound combining fraud, honest bugs, QRPs (34%-51% of researchers), underpowered designs, publication bias, and chance."
+        "raw_three_direct_replication_median_pct": 54.46,
+        "raw_three_direct_replication_range_pct": [
+          38.1,
+          63.92
+        ],
+        "anchors": [
+          "Hardwicke 2018 (Cognition, computational reproduction even with author help; no clear evidence original conclusions seriously impacted): 37.1% failed (13/35)",
+          "Camerer 2018 (Nature/Science Social Science direct replication): 38.1% failed (8/21)",
+          "Errington 2021 (Cancer Biology direct replication): 54.5% failed overall (61/112 effects on >=3/5 criteria); 59.8% positive effects (58/97); 74.1% (143/193) of planned experiments not completed",
+          "Open Science Collaboration 2015 (Psychology direct replication): 63.9% failed p<0.05 in original direction (62/97); 61.0% subjective",
+          "Prinz 2011 (Bayer): ~65% inconsistent across 67 projects",
+          "Begley & Ellis 2012 (Amgen): 88.7% not confirmed (47/53)"
+        ],
+        "interpretation": "Empirical non-reproducibility benchmark (illustrative ceiling) combining fraud, honest bugs, QRPs, underpowered designs, publication bias, and chance. Note: this is an illustrative benchmark, not a strict mathematical upper bound, because a defective paper can still report a true effect that replicates."
       }
     },
     "inversion_summary_ref": {
       "serious_all_literature_median_pct": 7.31,
-      "blind_spot_multiplier_median_x": 11.9
+      "inverse_screening_coverage_median_x": 11.9,
+      "blind_spot_multiplier_median_x": 14.9
     }
   }
 }
