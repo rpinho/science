@@ -1,0 +1,1532 @@
+{
+  "as_of": "2027-01-01",
+  "units": "Percent fields are in percentage points, e.g. 0.09 means 0.09%. Raw integer pairs take precedence over rounded results.",
+  "ledger_2025": {
+    "rw": 6041,
+    "crossref": 6719628,
+    "pct": 0.08990081,
+    "source": "detectives_ledger.json",
+    "provenance": "The database cofounder challenged the earlier count. The audit team supplied the correction. No independent endorsement of the ratio or model was found."
+  },
+  "rw": {
+    "sources": {
+      "rw.csv": {
+        "url": "https://api.labs.crossref.org/data/retractionwatch",
+        "sha256": "2c08fec263100e48cacf49fa80f40f20618aaa9aa5c3c8caaa55d3965be9d928",
+        "http_status": 200
+      },
+      "git.csv": {
+        "url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
+        "sha256": "35f28c91773431a1787664665229941ca1836b477a7dc513b072de4c3f976626",
+        "http_status": 200
+      },
+      "pinned": {
+        "url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/90b37afe6261ff32ef8d9b50558f9e6260f418f4/retraction_watch.csv",
+        "sha256": "35f28c91773431a1787664665229941ca1836b477a7dc513b072de4c3f976626",
+        "http_status": 200
+      }
+    },
+    "rows": 75141,
+    "nature_counts": {
+      "Correction": 1587,
+      "Expression of concern": 3752,
+      "Retraction": 69635,
+      "Reinstatement": 167
+    },
+    "unique_retraction_ids": 69635,
+    "last_retraction_date": "2026-12-17",
+    "by_notice_year": {
+      "1756": 1,
+      "1927": 1,
+      "1960": 1,
+      "1966": 1,
+      "1967": 2,
+      "1968": 1,
+      "1970": 7,
+      "1971": 1,
+      "1975": 2,
+      "1977": 31,
+      "1979": 5,
+      "1980": 14,
+      "1981": 3,
+      "1982": 5,
+      "1983": 13,
+      "1984": 8,
+      "1985": 14,
+      "1986": 28,
+      "1987": 12,
+      "1988": 6,
+      "1989": 15,
+      "1990": 20,
+      "1991": 23,
+      "1992": 25,
+      "1993": 28,
+      "1994": 22,
+      "1995": 25,
+      "1996": 26,
+      "1997": 46,
+      "1998": 71,
+      "1999": 51,
+      "2000": 41,
+      "2001": 37,
+      "2002": 124,
+      "2003": 89,
+      "2004": 128,
+      "2005": 140,
+      "2006": 215,
+      "2007": 334,
+      "2008": 450,
+      "2009": 1188,
+      "2010": 5011,
+      "2011": 4936,
+      "2012": 1160,
+      "2013": 1450,
+      "2014": 1115,
+      "2015": 1546,
+      "2016": 1684,
+      "2017": 1711,
+      "2018": 2534,
+      "2019": 2907,
+      "2020": 3209,
+      "2021": 3957,
+      "2022": 5594,
+      "2023": 13377,
+      "2024": 6521,
+      "2025": 6041,
+      "2026": 3628
+    },
+    "all_retractions": {
+      "n": 69635,
+      "earlier": 50755,
+      "same": 18879,
+      "later": 1,
+      "valid_earlier": 48989,
+      "conference": 14103,
+      "original_dois": 63580,
+      "notice_dois": 59793,
+      "lag": {
+        "n": 62388,
+        "median_days": 549.5,
+        "median_years": 1.5045,
+        "unknown_flag": 7246,
+        "negative_unflagged": 1
+      },
+      "hindawi": 11486,
+      "top_publishers": {
+        "Hindawi": 11486,
+        "IEEE: Institute of Electrical and Electronics Engineers": 10094,
+        "Elsevier": 7526,
+        "Springer": 4493,
+        "Wiley": 4409
+      },
+      "paper_mill": 11724,
+      "compromised_review": 11787,
+      "misconduct_by_author": 1852,
+      "error_in": 5263,
+      "hindawi_and_mill": 7393
+    },
+    "notice_2023_original_2022": 7997
+  },
+  "crossref_2025_checks": {
+    "crtype": {
+      "url": "https://api.crossref.org/types/journal-article/works?filter=from-pub-date:2025-01-01,until-pub-date:2025-12-31&rows=0",
+      "count": 6719653
+    },
+    "crupdate": {
+      "url": "https://api.crossref.org/works?filter=update-type:retraction,from-update-date:2025-01-01,until-update-date:2025-12-31&rows=0",
+      "count": 16775
+    },
+    "crpub": {
+      "url": "https://api.crossref.org/works?filter=update-type:retraction,from-pub-date:2025-01-01,until-pub-date:2025-12-31&rows=0",
+      "count": 7803
+    }
+  },
+  "annual": [
+    {
+      "year": 2015,
+      "rw": {
+        "n": 1546,
+        "earlier": 1126,
+        "same": 420,
+        "later": 0,
+        "valid_earlier": 1105,
+        "conference": 48,
+        "original_dois": 1470,
+        "notice_dois": 1357,
+        "lag": {
+          "n": 1463,
+          "median_days": 504,
+          "median_years": 1.3799,
+          "unknown_flag": 83,
+          "negative_unflagged": 0
+        },
+        "hindawi": 35,
+        "top_publishers": {
+          "Elsevier": 315,
+          "Springer": 211,
+          "Wiley": 200,
+          "Taylor and Francis": 68,
+          "BioMed Central (BMC)": 55
+        },
+        "paper_mill": 0,
+        "compromised_review": 178,
+        "misconduct_by_author": 125,
+        "error_in": 199,
+        "hindawi_and_mill": 0
+      },
+      "crossref_journal_articles": 3348847,
+      "openalex_articles": 5481673,
+      "openalex_default": 5479161,
+      "flow_crossref_pct": 0.04616514,
+      "flow_openalex_pct": 0.02820307,
+      "openalex_flagged": 1991,
+      "openalex_stock_pct": 0.03632103,
+      "med_articles": 1009107,
+      "med_retracted": 1215,
+      "med_stock_pct": 0.12040349,
+      "rw_original_year_rows": 2777,
+      "rw_fixed_horizons": {
+        "5": {
+          "rows": 1958,
+          "distinct_original_dois": 1215,
+          "doi_per_crossref_pct": 0.03628114
+        },
+        "10": {
+          "rows": 2567,
+          "distinct_original_dois": 1704,
+          "doi_per_crossref_pct": 0.05088318
+        }
+      }
+    },
+    {
+      "year": 2016,
+      "rw": {
+        "n": 1684,
+        "earlier": 1274,
+        "same": 410,
+        "later": 0,
+        "valid_earlier": 1243,
+        "conference": 36,
+        "original_dois": 1527,
+        "notice_dois": 1394,
+        "lag": {
+          "n": 1581,
+          "median_days": 596,
+          "median_years": 1.6318,
+          "unknown_flag": 103,
+          "negative_unflagged": 0
+        },
+        "hindawi": 47,
+        "top_publishers": {
+          "Elsevier": 269,
+          "Wiley": 205,
+          "Springer": 151,
+          "Taylor and Francis": 74,
+          "Bentham Open": 66
+        },
+        "paper_mill": 2,
+        "compromised_review": 189,
+        "misconduct_by_author": 115,
+        "error_in": 251,
+        "hindawi_and_mill": 0
+      },
+      "crossref_journal_articles": 3585359,
+      "openalex_articles": 5422075,
+      "openalex_default": 5419503,
+      "flow_crossref_pct": 0.0469688,
+      "flow_openalex_pct": 0.03105822,
+      "openalex_flagged": 2043,
+      "openalex_stock_pct": 0.0376793,
+      "med_articles": 1036607,
+      "med_retracted": 1160,
+      "med_stock_pct": 0.11190355,
+      "rw_original_year_rows": 2473,
+      "rw_fixed_horizons": {
+        "5": {
+          "rows": 1831,
+          "distinct_original_dois": 1199,
+          "doi_per_crossref_pct": 0.03344156
+        }
+      }
+    },
+    {
+      "year": 2017,
+      "rw": {
+        "n": 1711,
+        "earlier": 1282,
+        "same": 429,
+        "later": 0,
+        "valid_earlier": 1270,
+        "conference": 95,
+        "original_dois": 1418,
+        "notice_dois": 1197,
+        "lag": {
+          "n": 1599,
+          "median_days": 658,
+          "median_years": 1.8015,
+          "unknown_flag": 112,
+          "negative_unflagged": 0
+        },
+        "hindawi": 27,
+        "top_publishers": {
+          "Springer": 238,
+          "Elsevier": 237,
+          "Wiley": 130,
+          "Taylor and Francis": 63,
+          "IEEE: Institute of Electrical and Electronics Engineers": 45
+        },
+        "paper_mill": 3,
+        "compromised_review": 168,
+        "misconduct_by_author": 59,
+        "error_in": 226,
+        "hindawi_and_mill": 0
+      },
+      "crossref_journal_articles": 3794370,
+      "openalex_articles": 5193743,
+      "openalex_default": 5190550,
+      "flow_crossref_pct": 0.04509312,
+      "flow_openalex_pct": 0.03294349,
+      "openalex_flagged": 2646,
+      "openalex_stock_pct": 0.05094592,
+      "med_articles": 1061476,
+      "med_retracted": 1646,
+      "med_stock_pct": 0.1550671,
+      "rw_original_year_rows": 2570,
+      "rw_fixed_horizons": {
+        "5": {
+          "rows": 1624,
+          "distinct_original_dois": 1288,
+          "doi_per_crossref_pct": 0.03394503
+        }
+      }
+    },
+    {
+      "year": 2018,
+      "rw": {
+        "n": 2534,
+        "earlier": 1554,
+        "same": 980,
+        "later": 0,
+        "valid_earlier": 1466,
+        "conference": 662,
+        "original_dois": 2034,
+        "notice_dois": 1501,
+        "lag": {
+          "n": 2241,
+          "median_days": 436,
+          "median_years": 1.1937,
+          "unknown_flag": 293,
+          "negative_unflagged": 0
+        },
+        "hindawi": 23,
+        "top_publishers": {
+          "University of El Qued": 430,
+          "Elsevier": 345,
+          "Wiley": 145,
+          "Springer": 124,
+          "IEEE: Institute of Electrical and Electronics Engineers": 68
+        },
+        "paper_mill": 4,
+        "compromised_review": 110,
+        "misconduct_by_author": 123,
+        "error_in": 368,
+        "hindawi_and_mill": 0
+      },
+      "crossref_journal_articles": 4101538,
+      "openalex_articles": 5216637,
+      "openalex_default": 5212443,
+      "flow_crossref_pct": 0.0617817,
+      "flow_openalex_pct": 0.04857536,
+      "openalex_flagged": 3640,
+      "openalex_stock_pct": 0.06977675,
+      "med_articles": 1097732,
+      "med_retracted": 1974,
+      "med_stock_pct": 0.17982531,
+      "rw_original_year_rows": 3420,
+      "rw_fixed_horizons": {
+        "5": {
+          "rows": 2496,
+          "distinct_original_dois": 2236,
+          "doi_per_crossref_pct": 0.05451614
+        }
+      }
+    },
+    {
+      "year": 2019,
+      "rw": {
+        "n": 2907,
+        "earlier": 2364,
+        "same": 543,
+        "later": 0,
+        "valid_earlier": 2205,
+        "conference": 145,
+        "original_dois": 1760,
+        "notice_dois": 1610,
+        "lag": {
+          "n": 2567,
+          "median_days": 1308,
+          "median_years": 3.5812,
+          "unknown_flag": 340,
+          "negative_unflagged": 0
+        },
+        "hindawi": 44,
+        "top_publishers": {
+          "Elsevier": 292,
+          "Springer": 199,
+          "Wiley": 141,
+          "PLoS": 104,
+          "Taylor and Francis": 75
+        },
+        "paper_mill": 4,
+        "compromised_review": 88,
+        "misconduct_by_author": 76,
+        "error_in": 404,
+        "hindawi_and_mill": 0
+      },
+      "crossref_journal_articles": 4441437,
+      "openalex_articles": 5485265,
+      "openalex_default": 5480595,
+      "flow_crossref_pct": 0.06545179,
+      "flow_openalex_pct": 0.05299653,
+      "openalex_flagged": 4079,
+      "openalex_stock_pct": 0.07436286,
+      "med_articles": 1154182,
+      "med_retracted": 2430,
+      "med_stock_pct": 0.21053872,
+      "rw_original_year_rows": 3537,
+      "rw_fixed_horizons": {
+        "5": {
+          "rows": 2610,
+          "distinct_original_dois": 2400,
+          "doi_per_crossref_pct": 0.05403657
+        }
+      }
+    },
+    {
+      "year": 2020,
+      "rw": {
+        "n": 3209,
+        "earlier": 2215,
+        "same": 994,
+        "later": 0,
+        "valid_earlier": 2104,
+        "conference": 222,
+        "original_dois": 2733,
+        "notice_dois": 2562,
+        "lag": {
+          "n": 2701,
+          "median_days": 668,
+          "median_years": 1.8289,
+          "unknown_flag": 508,
+          "negative_unflagged": 0
+        },
+        "hindawi": 52,
+        "top_publishers": {
+          "Elsevier": 642,
+          "Springer": 256,
+          "Wiley": 179,
+          "Verduci Editore": 162,
+          "Taylor and Francis": 132
+        },
+        "paper_mill": 246,
+        "compromised_review": 76,
+        "misconduct_by_author": 99,
+        "error_in": 454,
+        "hindawi_and_mill": 0
+      },
+      "crossref_journal_articles": 4899032,
+      "openalex_articles": 5785859,
+      "openalex_default": 5779203,
+      "flow_crossref_pct": 0.06550274,
+      "flow_openalex_pct": 0.05546281,
+      "openalex_flagged": 6121,
+      "openalex_stock_pct": 0.10579242,
+      "med_articles": 1335806,
+      "med_retracted": 2635,
+      "med_stock_pct": 0.19725918,
+      "rw_original_year_rows": 4851,
+      "rw_fixed_horizons": {
+        "5": {
+          "rows": 4051,
+          "distinct_original_dois": 3856,
+          "doi_per_crossref_pct": 0.07870943
+        }
+      }
+    },
+    {
+      "year": 2021,
+      "rw": {
+        "n": 3957,
+        "earlier": 2959,
+        "same": 998,
+        "later": 0,
+        "valid_earlier": 2724,
+        "conference": 203,
+        "original_dois": 3706,
+        "notice_dois": 3398,
+        "lag": {
+          "n": 3507,
+          "median_days": 623,
+          "median_years": 1.7057,
+          "unknown_flag": 450,
+          "negative_unflagged": 0
+        },
+        "hindawi": 43,
+        "top_publishers": {
+          "Springer": 608,
+          "Elsevier": 541,
+          "Wiley": 396,
+          "SAGE Publications": 206,
+          "Taylor and Francis": 172
+        },
+        "paper_mill": 814,
+        "compromised_review": 597,
+        "misconduct_by_author": 106,
+        "error_in": 497,
+        "hindawi_and_mill": 0
+      },
+      "crossref_journal_articles": 5289372,
+      "openalex_articles": 5591415,
+      "openalex_default": 5582170,
+      "flow_crossref_pct": 0.07481039,
+      "flow_openalex_pct": 0.07076921,
+      "openalex_flagged": 8950,
+      "openalex_stock_pct": 0.16006682,
+      "med_articles": 1443727,
+      "med_retracted": 3567,
+      "med_stock_pct": 0.24706887,
+      "rw_original_year_rows": 7484,
+      "rw_fixed_horizons": {}
+    },
+    {
+      "year": 2022,
+      "rw": {
+        "n": 5594,
+        "earlier": 4869,
+        "same": 725,
+        "later": 0,
+        "valid_earlier": 4692,
+        "conference": 1332,
+        "original_dois": 5555,
+        "notice_dois": 5383,
+        "lag": {
+          "n": 5314,
+          "median_days": 640.5,
+          "median_years": 1.7536,
+          "unknown_flag": 280,
+          "negative_unflagged": 0
+        },
+        "hindawi": 351,
+        "top_publishers": {
+          "Springer": 932,
+          "IOP Publishing": 913,
+          "Elsevier": 642,
+          "Springer - Nature Publishing Group": 496,
+          "Hindawi": 351
+        },
+        "paper_mill": 934,
+        "compromised_review": 2464,
+        "misconduct_by_author": 156,
+        "error_in": 363,
+        "hindawi_and_mill": 2
+      },
+      "crossref_journal_articles": 5475701,
+      "openalex_articles": 5251380,
+      "openalex_default": 5237434,
+      "flow_crossref_pct": 0.10216044,
+      "flow_openalex_pct": 0.10652438,
+      "openalex_flagged": 13316,
+      "openalex_stock_pct": 0.25357144,
+      "med_articles": 1447803,
+      "med_retracted": 7228,
+      "med_stock_pct": 0.49923919,
+      "rw_original_year_rows": 11405,
+      "rw_fixed_horizons": {}
+    },
+    {
+      "year": 2023,
+      "rw": {
+        "n": 13377,
+        "earlier": 12783,
+        "same": 593,
+        "later": 1,
+        "valid_earlier": 12674,
+        "conference": 265,
+        "original_dois": 13204,
+        "notice_dois": 12698,
+        "lag": {
+          "n": 13223,
+          "median_days": 513,
+          "median_years": 1.4045,
+          "unknown_flag": 153,
+          "negative_unflagged": 1
+        },
+        "hindawi": 9673,
+        "top_publishers": {
+          "Hindawi": 9673,
+          "Elsevier": 726,
+          "SAGE Publications": 334,
+          "Springer": 326,
+          "Taylor and Francis": 315
+        },
+        "paper_mill": 6783,
+        "compromised_review": 2808,
+        "misconduct_by_author": 59,
+        "error_in": 370,
+        "hindawi_and_mill": 6276
+      },
+      "crossref_journal_articles": 5631760,
+      "openalex_articles": 5494654,
+      "openalex_default": 5488487,
+      "flow_crossref_pct": 0.23752788,
+      "flow_openalex_pct": 0.24345482,
+      "openalex_flagged": 5496,
+      "openalex_stock_pct": 0.1000245,
+      "med_articles": 1365496,
+      "med_retracted": 2192,
+      "med_stock_pct": 0.16052775,
+      "rw_original_year_rows": 4056,
+      "rw_fixed_horizons": {}
+    },
+    {
+      "year": 2024,
+      "rw": {
+        "n": 6521,
+        "earlier": 5904,
+        "same": 617,
+        "later": 0,
+        "valid_earlier": 5719,
+        "conference": 48,
+        "original_dois": 6501,
+        "notice_dois": 5664,
+        "lag": {
+          "n": 6298,
+          "median_days": 841.5,
+          "median_years": 2.3039,
+          "unknown_flag": 223,
+          "negative_unflagged": 0
+        },
+        "hindawi": 1116,
+        "top_publishers": {
+          "Hindawi": 1116,
+          "Springer - Nature Publishing Group": 995,
+          "Elsevier": 784,
+          "Wiley": 685,
+          "Springer": 591
+        },
+        "paper_mill": 1804,
+        "compromised_review": 2087,
+        "misconduct_by_author": 50,
+        "error_in": 369,
+        "hindawi_and_mill": 1115
+      },
+      "crossref_journal_articles": 6119155,
+      "openalex_articles": 6063594,
+      "openalex_default": 6058015,
+      "flow_crossref_pct": 0.106567,
+      "flow_openalex_pct": 0.10754348,
+      "openalex_flagged": 4918,
+      "openalex_stock_pct": 0.08110701,
+      "med_articles": 1427403,
+      "med_retracted": 1863,
+      "med_stock_pct": 0.13051675,
+      "rw_original_year_rows": 2771,
+      "rw_fixed_horizons": {}
+    },
+    {
+      "year": 2025,
+      "rw": {
+        "n": 6041,
+        "earlier": 5748,
+        "same": 293,
+        "later": 0,
+        "valid_earlier": 5377,
+        "conference": 1066,
+        "original_dois": 6029,
+        "notice_dois": 4040,
+        "lag": {
+          "n": 5649,
+          "median_days": 701,
+          "median_years": 1.9193,
+          "unknown_flag": 392,
+          "negative_unflagged": 0
+        },
+        "hindawi": 0,
+        "top_publishers": {
+          "IOS Press (bought by Sage November 2023)": 1110,
+          "EDP Sciences": 727,
+          "Springer - Nature Publishing Group": 592,
+          "Wiley": 582,
+          "Elsevier - Cell Press": 527
+        },
+        "paper_mill": 1116,
+        "compromised_review": 2016,
+        "misconduct_by_author": 19,
+        "error_in": 283,
+        "hindawi_and_mill": 0
+      },
+      "crossref_journal_articles": 6719653,
+      "openalex_articles": 6977956,
+      "openalex_default": 6973992,
+      "flow_crossref_pct": 0.08990048,
+      "flow_openalex_pct": 0.08657263,
+      "openalex_flagged": 2883,
+      "openalex_stock_pct": 0.04131582,
+      "med_articles": 1559031,
+      "med_retracted": 985,
+      "med_stock_pct": 0.06318027,
+      "rw_original_year_rows": 831,
+      "rw_fixed_horizons": {}
+    }
+  ],
+  "openalex_fields": [
+    {
+      "field": "Biochemistry, Genetics and Molecular Biology",
+      "articles": 1944285,
+      "flagged": 6748,
+      "pct": 0.34706846
+    },
+    {
+      "field": "Computer Science",
+      "articles": 2385029,
+      "flagged": 7463,
+      "pct": 0.31291024
+    },
+    {
+      "field": "Decision Sciences",
+      "articles": 577203,
+      "flagged": 1525,
+      "pct": 0.26420514
+    },
+    {
+      "field": "Pharmacology, Toxicology and Pharmaceutics",
+      "articles": 326738,
+      "flagged": 578,
+      "pct": 0.17690015
+    },
+    {
+      "field": "Energy",
+      "articles": 800998,
+      "flagged": 1061,
+      "pct": 0.13245976
+    },
+    {
+      "field": "Neuroscience",
+      "articles": 667032,
+      "flagged": 862,
+      "pct": 0.12922918
+    },
+    {
+      "field": "Chemical Engineering",
+      "articles": 321796,
+      "flagged": 390,
+      "pct": 0.12119479
+    },
+    {
+      "field": "Medicine",
+      "articles": 11041468,
+      "flagged": 13003,
+      "pct": 0.11776514
+    },
+    {
+      "field": "Materials Science",
+      "articles": 1968103,
+      "flagged": 2252,
+      "pct": 0.11442491
+    },
+    {
+      "field": "Engineering",
+      "articles": 5872545,
+      "flagged": 6289,
+      "pct": 0.10709156
+    },
+    {
+      "field": "Immunology and Microbiology",
+      "articles": 622087,
+      "flagged": 660,
+      "pct": 0.10609449
+    },
+    {
+      "field": "Chemistry",
+      "articles": 1093140,
+      "flagged": 1135,
+      "pct": 0.10382934
+    },
+    {
+      "field": "Health Professions",
+      "articles": 807439,
+      "flagged": 721,
+      "pct": 0.08929467
+    },
+    {
+      "field": "Environmental Science",
+      "articles": 2403849,
+      "flagged": 1805,
+      "pct": 0.07508791
+    },
+    {
+      "field": "Economics, Econometrics and Finance",
+      "articles": 1637887,
+      "flagged": 1185,
+      "pct": 0.07234931
+    },
+    {
+      "field": "Dentistry",
+      "articles": 497968,
+      "flagged": 332,
+      "pct": 0.06667095
+    },
+    {
+      "field": "Nursing",
+      "articles": 415553,
+      "flagged": 243,
+      "pct": 0.0584763
+    },
+    {
+      "field": "Mathematics",
+      "articles": 954416,
+      "flagged": 558,
+      "pct": 0.05846507
+    },
+    {
+      "field": "Business, Management and Accounting",
+      "articles": 3054422,
+      "flagged": 1621,
+      "pct": 0.0530706
+    },
+    {
+      "field": "Agricultural and Biological Sciences",
+      "articles": 3337995,
+      "flagged": 1667,
+      "pct": 0.04994016
+    },
+    {
+      "field": "Earth and Planetary Sciences",
+      "articles": 969575,
+      "flagged": 415,
+      "pct": 0.04280226
+    },
+    {
+      "field": "Physics and Astronomy",
+      "articles": 1441526,
+      "flagged": 596,
+      "pct": 0.04134507
+    },
+    {
+      "field": "Psychology",
+      "articles": 1807852,
+      "flagged": 671,
+      "pct": 0.03711587
+    },
+    {
+      "field": "Social Sciences",
+      "articles": 11066794,
+      "flagged": 3620,
+      "pct": 0.03271047
+    },
+    {
+      "field": "Veterinary",
+      "articles": 95914,
+      "flagged": 19,
+      "pct": 0.01980941
+    },
+    {
+      "field": "Arts and Humanities",
+      "articles": 4914520,
+      "flagged": 546,
+      "pct": 0.01110994
+    }
+  ],
+  "openalex_journals_2022": [
+    {
+      "journal": "Journal of Healthcare Engineering",
+      "issn_l": "2040-2295",
+      "articles": 1021,
+      "flagged": 563,
+      "pct": 55.14201763
+    },
+    {
+      "journal": "Computational Intelligence and Neuroscience",
+      "issn_l": "1687-5265",
+      "articles": 3222,
+      "flagged": 893,
+      "pct": 27.71570453
+    },
+    {
+      "journal": "Computational and Mathematical Methods in Medicine",
+      "issn_l": "1748-670X",
+      "articles": 1507,
+      "flagged": 824,
+      "pct": 54.67816855
+    },
+    {
+      "journal": "PLoS ONE",
+      "issn_l": "1932-6203",
+      "articles": 14818,
+      "flagged": 144,
+      "pct": 0.97179106
+    },
+    {
+      "journal": "Scientific Reports",
+      "issn_l": "2045-2322",
+      "articles": 21573,
+      "flagged": 45,
+      "pct": 0.20859408
+    }
+  ],
+  "comparisons": [
+    {
+      "year": 2023,
+      "source": "Crossref",
+      "flow_pct": 0.23752788,
+      "ratio_to_3_pct": 0.07917596,
+      "ratio_to_7_pct": 0.03393255
+    },
+    {
+      "year": 2023,
+      "source": "OpenAlex",
+      "flow_pct": 0.24345482,
+      "ratio_to_3_pct": 0.08115161,
+      "ratio_to_7_pct": 0.03477926
+    },
+    {
+      "year": 2024,
+      "source": "Crossref",
+      "flow_pct": 0.106567,
+      "ratio_to_3_pct": 0.03552233,
+      "ratio_to_7_pct": 0.01522386
+    },
+    {
+      "year": 2024,
+      "source": "OpenAlex",
+      "flow_pct": 0.10754348,
+      "ratio_to_3_pct": 0.03584783,
+      "ratio_to_7_pct": 0.01536335
+    },
+    {
+      "year": 2025,
+      "source": "Crossref",
+      "flow_pct": 0.08990048,
+      "ratio_to_3_pct": 0.02996683,
+      "ratio_to_7_pct": 0.01284293
+    },
+    {
+      "year": 2025,
+      "source": "OpenAlex",
+      "flow_pct": 0.08657263,
+      "ratio_to_3_pct": 0.02885754,
+      "ratio_to_7_pct": 0.01236752
+    }
+  ],
+  "queries_http_200": {
+    "ret.json": "https://api.openalex.org/works?filter=type:article,publication_year:2015-2025,is_retracted:true&group_by=publication_year",
+    "fieldret.json": "https://api.openalex.org/works?filter=type:article,publication_year:2015-2025,is_retracted:true&group_by=primary_topic.field.id",
+    "2015.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2015-01-01,until-pub-date:2015-12-31&rows=0",
+    "2016.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2016-01-01,until-pub-date:2016-12-31&rows=0",
+    "2017.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2017-01-01,until-pub-date:2017-12-31&rows=0",
+    "2018.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2018-01-01,until-pub-date:2018-12-31&rows=0",
+    "2019.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2019-01-01,until-pub-date:2019-12-31&rows=0",
+    "2020.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2020-01-01,until-pub-date:2020-12-31&rows=0",
+    "2021.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2021-01-01,until-pub-date:2021-12-31&rows=0",
+    "2022.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2022-01-01,until-pub-date:2022-12-31&rows=0",
+    "2023.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2023-01-01,until-pub-date:2023-12-31&rows=0",
+    "2024.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2024-01-01,until-pub-date:2024-12-31&rows=0",
+    "2025.json": "https://api.crossref.org/works?filter=type:journal-article,from-pub-date:2025-01-01,until-pub-date:2025-12-31&rows=0",
+    "soa0": "https://api.openalex.org/works?search=retraction%20watch%20database%20retractions&filter=publication_year:2024-2026&sort=cited_by_count:desc&per_page=15&select=title,doi,publication_year",
+    "scr0": "https://api.crossref.org/works?query.bibliographic=retraction%20watch%20database%20retractions&filter=from-pub-date:2024-01-01,until-pub-date:2026-12-31&rows=15&select=title,DOI",
+    "soa1": "https://api.openalex.org/works?search=paper%20mill%20retractions&filter=publication_year:2024-2026&sort=cited_by_count:desc&per_page=15&select=title,doi,publication_year",
+    "scr1": "https://api.crossref.org/works?query.bibliographic=paper%20mill%20retractions&filter=from-pub-date:2024-01-01,until-pub-date:2026-12-31&rows=15&select=title,DOI",
+    "soa2": "https://api.openalex.org/works?search=hindawi%20special%20issues%20retractions&filter=publication_year:2024-2026&sort=cited_by_count:desc&per_page=15&select=title,doi,publication_year",
+    "scr2": "https://api.crossref.org/works?query.bibliographic=hindawi%20special%20issues%20retractions&filter=from-pub-date:2024-01-01,until-pub-date:2026-12-31&rows=15&select=title,DOI",
+    "soa3": "https://api.openalex.org/works?search=STM%20retraction%20watch%20crossref&filter=publication_year:2024-2026&sort=cited_by_count:desc&per_page=15&select=title,doi,publication_year",
+    "scr3": "https://api.crossref.org/works?query.bibliographic=STM%20retraction%20watch%20crossref&filter=from-pub-date:2024-01-01,until-pub-date:2026-12-31&rows=15&select=title,DOI",
+    "issn0": "https://api.openalex.org/works?filter=primary_location.source.issn:2040-2295,publication_year:2022,type:article&group_by=is_retracted",
+    "issn1": "https://api.openalex.org/works?filter=primary_location.source.issn:1687-5265,publication_year:2022,type:article&group_by=is_retracted",
+    "issn2": "https://api.openalex.org/works?filter=primary_location.source.issn:1748-670X,publication_year:2022,type:article&group_by=is_retracted",
+    "issn3": "https://api.openalex.org/works?filter=primary_location.source.issn:1932-6203,publication_year:2022,type:article&group_by=is_retracted",
+    "issn4": "https://api.openalex.org/works?filter=primary_location.source.issn:2045-2322,publication_year:2022,type:article&group_by=is_retracted",
+    "o2015": "https://api.openalex.org/works?filter=publication_year:2015,type:article&group_by=is_retracted",
+    "o2020": "https://api.openalex.org/works?filter=publication_year:2020,type:article&group_by=is_retracted",
+    "o2022": "https://api.openalex.org/works?filter=publication_year:2022,type:article&group_by=is_retracted",
+    "o2025": "https://api.openalex.org/works?filter=publication_year:2025,type:article&group_by=is_retracted",
+    "med20150": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2015-01-01%20TO%202015-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20151": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2015-01-01%20TO%202015-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20160": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2016-01-01%20TO%202016-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20161": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2016-01-01%20TO%202016-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20170": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2017-01-01%20TO%202017-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20171": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2017-01-01%20TO%202017-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20180": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2018-01-01%20TO%202018-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20181": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2018-01-01%20TO%202018-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20190": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2019-01-01%20TO%202019-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20191": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2019-01-01%20TO%202019-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20200": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2020-01-01%20TO%202020-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20201": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2020-01-01%20TO%202020-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20210": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2021-01-01%20TO%202021-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20211": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2021-01-01%20TO%202021-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20220": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2022-01-01%20TO%202022-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20221": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2022-01-01%20TO%202022-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20230": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2023-01-01%20TO%202023-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20231": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2023-01-01%20TO%202023-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20240": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2024-01-01%20TO%202024-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20241": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2024-01-01%20TO%202024-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "med20250": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2025-01-01%20TO%202025-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "o2016": "https://api.openalex.org/works?filter=publication_year:2016,type:article&group_by=is_retracted",
+    "o2017": "https://api.openalex.org/works?filter=publication_year:2017,type:article&group_by=is_retracted",
+    "med20251": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=SRC%3AMED%20AND%20FIRST_PDATE%3A%5B2025-01-01%20TO%202025-12-31%5D%20AND%20PUB_TYPE%3A%22Journal%20Article%22%20NOT%20PUB_TYPE%3A%22Retraction%20of%20Publication%22%20AND%20PUB_TYPE%3A%22Retracted%20Publication%22&format=json&pageSize=1&resultType=idlist",
+    "o2018": "https://api.openalex.org/works?filter=publication_year:2018,type:article&group_by=is_retracted",
+    "o2019": "https://api.openalex.org/works?filter=publication_year:2019,type:article&group_by=is_retracted",
+    "o2021": "https://api.openalex.org/works?filter=publication_year:2021,type:article&group_by=is_retracted",
+    "o2023": "https://api.openalex.org/works?filter=publication_year:2023,type:article&group_by=is_retracted",
+    "o2024": "https://api.openalex.org/works?filter=publication_year:2024,type:article&group_by=is_retracted",
+    "publication_yearfalse5": "https://api.openalex.org/works?filter=type:article,publication_year:2015-2025,is_retracted:false&group_by=publication_year",
+    "primary_topic.field.idfalse5": "https://api.openalex.org/works?filter=type:article,publication_year:2015-2025,is_retracted:false&group_by=primary_topic.field.id",
+    "inclpublication_year": "https://api.openalex.org/works?filter=type:article,publication_year:2015-2025&include_pulled=true&group_by=publication_year",
+    "inclprimary_topic.field.id": "https://api.openalex.org/works?filter=type:article,publication_year:2015-2025&include_pulled=true&group_by=primary_topic.field.id",
+    "oa.json": "https://api.openalex.org/works?filter=type:article,publication_year:2015-2025&group_by=publication_year"
+  },
+  "prior_art": [
+    {
+      "title": "How Many Scientists Fabricate and Falsify Research? A Systematic Review and Meta-Analysis of Survey Data",
+      "authors": [
+        "Daniele Fanelli"
+      ],
+      "year": 2009,
+      "journal": "PLoS ONE",
+      "kind": "meta-analysis",
+      "doi": "10.1371/journal.pone.0005738",
+      "crossref_url": "https://api.crossref.org/works/10.1371/journal.pone.0005738",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19478950/",
+      "locator": "Abstract",
+      "sample_n": 21,
+      "denominator": "21 researcher surveys reviewed, 18 pooled, 7 for the self-report estimate.",
+      "finding": "1.97% of respondents reported ever fabricating, falsifying or modifying results (95% CI 0.86 to 4.45%). One respondent can publish many papers."
+    },
+    {
+      "title": "Why and how do journals retract articles? An analysis of Medline retractions 1988–2008",
+      "authors": [
+        "Elizabeth Wager",
+        "Peter Williams"
+      ],
+      "year": 2011,
+      "journal": "Journal of Medical Ethics",
+      "kind": "study",
+      "doi": "10.1136/jme.2010.040964",
+      "crossref_url": "https://api.crossref.org/works/10.1136/jme.2010.040964",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/21486985/",
+      "locator": "Abstract",
+      "sample_n": 312,
+      "denominator": "312 of 870 MEDLINE retractions, all available in 2005 to 2008 and a one-third sample from 1988 to 2004.",
+      "finding": "40% named honest error or failure to replicate, 28% research misconduct, 17% redundancy. The authors reported retractions at 0.02% of indexed articles at the time."
+    },
+    {
+      "title": "Misconduct accounts for the majority of retracted scientific publications",
+      "authors": [
+        "Ferric C. Fang",
+        "R. Grant Steen",
+        "Arturo Casadevall"
+      ],
+      "year": 2012,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "kind": "study",
+      "doi": "10.1073/pnas.1212247109",
+      "crossref_url": "https://api.crossref.org/works/10.1073/pnas.1212247109",
+      "crossref_http": 200,
+      "source": "https://doi.org/10.1073/pnas.1212247109",
+      "locator": "Abstract",
+      "sample_n": 2047,
+      "denominator": "2,047 retracted PubMed biomedical and life science research articles as of 3 May 2012.",
+      "finding": "Review beyond the notices attributed 67.4% to misconduct (43.4% fraud or suspected fraud, 14.2% duplicate publication, 9.8% plagiarism) and 21.3% to error. These categories describe retractions."
+    },
+    {
+      "title": "A Comprehensive Survey of Retracted Articles from the Scholarly Literature",
+      "authors": [
+        "Michael L. Grieneisen",
+        "Minghua Zhang"
+      ],
+      "year": 2012,
+      "journal": "PLoS ONE",
+      "kind": "study",
+      "doi": "10.1371/journal.pone.0044118",
+      "crossref_url": "https://api.crossref.org/works/10.1371/journal.pone.0044118",
+      "crossref_http": 200,
+      "source": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0044118",
+      "locator": "Results, Fig. 3",
+      "sample_n": 4449,
+      "denominator": "4,449 retracted works across 42 sources, 1928 to 2011. Of 4,232 notices obtained, 3,631 gave reasons.",
+      "finding": "Among those 3,631, 47% cited publishing misconduct, 20% research misconduct and 42% questionable data or interpretations. Categories overlap."
+    },
+    {
+      "title": "Why Has the Number of Scientific Retractions Increased?",
+      "authors": [
+        "R. Grant Steen",
+        "Arturo Casadevall",
+        "Ferric C. Fang"
+      ],
+      "year": 2013,
+      "journal": "PLoS ONE",
+      "kind": "study",
+      "doi": "10.1371/journal.pone.0068397",
+      "crossref_url": "https://api.crossref.org/works/10.1371/journal.pone.0068397",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/23861902/",
+      "locator": "Abstract",
+      "sample_n": 2047,
+      "denominator": "2,047 retracted PubMed articles. Publication to notice interval.",
+      "finding": "Mean 32.91 months. The mean fell from 49.82 months for 714 published through 2002 to 23.82 for 1,333 published later. Recent cohorts have less time to accumulate long delays."
+    },
+    {
+      "title": "Why Growing Retractions Are (Mostly) a Good Sign",
+      "authors": [
+        "Daniele Fanelli"
+      ],
+      "year": 2013,
+      "journal": "PLoS Medicine",
+      "kind": "empirical essay",
+      "doi": "10.1371/journal.pmed.1001563",
+      "crossref_url": "https://api.crossref.org/works/10.1371/journal.pmed.1001563",
+      "crossref_http": 200,
+      "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.1001563",
+      "locator": "Data and Figs. 2 and 3",
+      "sample_n": 2294,
+      "denominator": "2,294 title matches for retraction among roughly 304,000 Web of Science correction records.",
+      "finding": "More journals began issuing retractions, while the rate per retracting journal showed no corresponding increase. Expanded oversight can raise counts."
+    },
+    {
+      "title": "Research Misconduct Identified by the US Food and Drug Administration",
+      "authors": [
+        "Charles Seife"
+      ],
+      "year": 2015,
+      "journal": "JAMA Internal Medicine",
+      "kind": "study",
+      "doi": "10.1001/jamainternmed.2014.7774",
+      "crossref_url": "https://api.crossref.org/works/10.1001/jamainternmed.2014.7774",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/25664866/",
+      "locator": "Abstract",
+      "sample_n": 78,
+      "denominator": "78 publications from 57 trials linked to serious FDA inspection findings, 1998 to September 2013.",
+      "finding": "Only 3/78 mentioned the problems. The study found zero subsequent notices acknowledging the key issues. This measures disclosure in selected trials."
+    },
+    {
+      "title": "The Prevalence of Inappropriate Image Duplication in Biomedical Research Publications",
+      "authors": [
+        "Elisabeth M. Bik",
+        "Arturo Casadevall",
+        "Ferric C. Fang"
+      ],
+      "year": 2016,
+      "journal": "mBio",
+      "kind": "study",
+      "doi": "10.1128/mbio.00809-16",
+      "crossref_url": "https://api.crossref.org/works/10.1128/mBio.00809-16",
+      "crossref_http": 200,
+      "source": "https://doi.org/10.1128/mbio.00809-16",
+      "locator": "Abstract",
+      "sample_n": 20621,
+      "denominator": "20,621 papers screened visually in 40 biomedical journals, 1995 to 2014.",
+      "finding": "782 (3.8%) had inappropriate image duplication. Image screening alone cannot establish intent or a need for retraction. See the separate 2026 follow-up."
+    },
+    {
+      "title": "Why articles are retracted: a retrospective cross-sectional study of retraction notices at BioMed Central",
+      "authors": [
+        "Elizabeth C Moylan",
+        "Maria K Kowalczuk"
+      ],
+      "year": 2016,
+      "journal": "BMJ Open",
+      "kind": "study",
+      "doi": "10.1136/bmjopen-2016-012047",
+      "crossref_url": "https://api.crossref.org/works/10.1136/bmjopen-2016-012047",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/27881524/",
+      "locator": "Abstract",
+      "sample_n": 134,
+      "denominator": "134 notices per 190,514 eligible BioMed Central articles in 2000 to 2015, excluding supplements, corrections, retractions and commissioned material.",
+      "finding": "0.07% overall. Authors classified 102/134 as misconduct, 17 as honest error (10 published in error) and 15 as unclear. Median delay 337.5 days."
+    },
+    {
+      "title": "Analysis and Correction of Inappropriate Image Duplication: the Molecular and Cellular Biology Experience",
+      "authors": [
+        "Elisabeth M. Bik",
+        "Ferric C. Fang",
+        "Amy L. Kullas",
+        "Roger J. Davis",
+        "Arturo Casadevall"
+      ],
+      "year": 2018,
+      "journal": "Molecular and Cellular Biology",
+      "kind": "study",
+      "doi": "10.1128/mcb.00309-18",
+      "crossref_url": "https://api.crossref.org/works/10.1128/mcb.00309-18",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30037982/",
+      "locator": "Abstract",
+      "sample_n": 960,
+      "denominator": "960 Molecular and Cellular Biology papers, 2009 to 2016. Of these, 59 had image duplication.",
+      "finding": "The 59 cases led to 41 corrections, 5 retractions (8.47% of flags, 0.52% of screened papers) and 13 without action. Corrections accounted for most outcomes."
+    },
+    {
+      "title": "What a massive database of retracted papers reveals about science publishing's ‘death penalty'",
+      "authors": [
+        "Jeffrey Brainard",
+        "Jia You"
+      ],
+      "year": 2018,
+      "journal": "Science",
+      "kind": "news analysis",
+      "doi": "10.1126/science.aav8384",
+      "crossref_url": "https://api.crossref.org/works/10.1126/science.aav8384",
+      "crossref_http": 200,
+      "source": "https://www.science.org/content/article/what-massive-database-retracted-papers-reveals-about-science-publishing-s-death-penalty",
+      "locator": "Web byline, opening analysis and NSF graphic",
+      "sample_n": null,
+      "denominator": "About 10,500 retracted journal articles analysed from more than 18,000 database entries. Annual scientific output from NSF.",
+      "finding": "About 4 per 10,000 papers (0.04%) at the time. Journals reporting retractions rose from 44 in 1997 to 488 in 2016."
+    },
+    {
+      "title": "Misconduct as the main cause for retraction. A descriptive study of retracted publications and their authors",
+      "authors": [
+        "Isabel Campos-Varela",
+        "Alberto Ruano-Raviña"
+      ],
+      "year": 2019,
+      "journal": "Gaceta Sanitaria",
+      "kind": "study",
+      "doi": "10.1016/j.gaceta.2018.01.009",
+      "crossref_url": "https://api.crossref.org/works/10.1016/j.gaceta.2018.01.009",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/29776690/",
+      "locator": "Abstract",
+      "sample_n": 1082,
+      "denominator": "1,082 retracted PubMed publications in 2013 to 2016. The companion analysis gives 4,384,945 publications.",
+      "finding": "2.5 per 10,000 publications. The authors classified 65.3% of retractions as misconduct. Online in 2018, issue in 2019."
+    },
+    {
+      "title": "Retraction of publications: a study of biomedical journals retracting publications based on impact factor and journal category",
+      "authors": [
+        "Isabel Campos-Varela",
+        "Ramón Villaverde-Castañeda",
+        "Alberto Ruano-Raviña"
+      ],
+      "year": 2020,
+      "journal": "Gaceta Sanitaria",
+      "kind": "study",
+      "doi": "10.1016/j.gaceta.2019.05.008",
+      "crossref_url": "https://api.crossref.org/works/10.1016/j.gaceta.2019.05.008",
+      "crossref_http": 200,
+      "source": "https://gacetasanitaria.org/en-retraction-publications-study-biomedical-journals-articulo-S0213911119301529",
+      "locator": "Results and Table 3",
+      "sample_n": 1082,
+      "denominator": "Same 1,082 retractions in 611 journals among 4,384,945 publications. Online in 2019, issue in 2020.",
+      "finding": "Among retractions, the authors classified 73% in lower impact journals and 61% in higher impact journals as misconduct. This reuses the previous sample."
+    },
+    {
+      "title": "Trends and Characteristics of Retracted Articles in the Biomedical Literature, 1971 to 2020",
+      "authors": [
+        "Mario Gaudino",
+        "N. Bryce Robinson",
+        "Katia Audisio",
+        "Mohamed Rahouma",
+        "Umberto Benedetto",
+        "Paul Kurlansky",
+        "Stephen E. Fremes"
+      ],
+      "year": 2021,
+      "journal": "JAMA Internal Medicine",
+      "kind": "study",
+      "doi": "10.1001/jamainternmed.2021.1807",
+      "crossref_url": "https://api.crossref.org/works/10.1001/jamainternmed.2021.1807",
+      "crossref_http": 200,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8111562/",
+      "locator": "Results and table",
+      "sample_n": 5209,
+      "denominator": "5,209 biomedical articles retracted from January 1971 to August 2020. Annual ratios paired same-year events and publications.",
+      "finding": "3,245/5,209 (62.3%) met the study’s broad misconduct definition. Median delay 1.8 years, 2.4 for misconduct and 1.1 for other causes."
+    },
+    {
+      "title": "Retractions are increasing, but not enough",
+      "authors": [
+        "Ivan Oransky"
+      ],
+      "year": 2022,
+      "journal": "Nature",
+      "kind": "commentary",
+      "doi": "10.1038/d41586-022-02071-6",
+      "crossref_url": "https://api.crossref.org/works/10.1038/d41586-022-02071-6",
+      "crossref_http": 200,
+      "source": "https://www.nature.com/articles/d41586-022-02071-6",
+      "locator": "Commentary",
+      "sample_n": null,
+      "denominator": "Expert synthesis of surveys and case reports. No new sample or measured denominator.",
+      "finding": "Oransky estimated about 1 in 50 papers (2%) could meet a retraction criterion. This is a judgment about eligibility, separate from observed retractions and fraud."
+    },
+    {
+      "title": "Retracted papers originating from paper mills: cross sectional study",
+      "authors": [
+        "Cristina Candal-Pedreira",
+        "Joseph S Ross",
+        "Alberto Ruano-Ravina",
+        "David S Egilman",
+        "Esteve Fernández",
+        "Mónica Pérez-Ríos"
+      ],
+      "year": 2022,
+      "journal": "BMJ",
+      "kind": "study",
+      "doi": "10.1136/bmj-2022-071517",
+      "crossref_url": "https://api.crossref.org/works/10.1136/bmj-2022-071517",
+      "crossref_http": 200,
+      "source": "https://www.bmj.com/content/379/bmj-2022-071517",
+      "locator": "Abstract",
+      "sample_n": 1182,
+      "denominator": "1,182 paper mill retractions in Retraction Watch from 2004 through 26 June 2022. Expressions of concern excluded.",
+      "finding": "In the then-current data, 772/3,544 retractions in 2021 (21.8%) involved mills. Fifteen journals accounted for 812/1,182 (68.7%) across the study."
+    },
+    {
+      "title": "Causes for Retraction in the Biomedical Literature: A Systematic Review of Studies of Retraction Notices",
+      "authors": [
+        "Soo Young Hwang",
+        "Dong Keon Yon",
+        "Seung Won Lee",
+        "Min Seo Kim",
+        "Jong Yeob Kim",
+        "Lee Smith",
+        "Ai Koyanagi",
+        "Marco Solmi",
+        "Andre F Carvalho",
+        "Eunyoung Kim",
+        "Jae Il Shin",
+        "John P A Ioannidis"
+      ],
+      "year": 2023,
+      "journal": "Journal of Korean Medical Science",
+      "kind": "systematic review",
+      "doi": "10.3346/jkms.2023.38.e333",
+      "crossref_url": "https://api.crossref.org/works/10.3346/jkms.2023.38.e333",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37873630/",
+      "locator": "Abstract",
+      "sample_n": 43,
+      "denominator": "43 studies included from 11,181 candidate items. 17 specialty studies contributed to the pooled estimates.",
+      "finding": "Pooled shares among retractions were 60% misconduct (95% CI 53 to 67%), 17% error (12 to 22%) and 9% publication issues (6 to 13%)."
+    },
+    {
+      "title": "More than 10,000 research papers were retracted in 2023, a new record",
+      "authors": [
+        "Richard Van Noorden"
+      ],
+      "year": 2023,
+      "journal": "Nature",
+      "kind": "news analysis",
+      "doi": "10.1038/d41586-023-03974-8",
+      "crossref_url": "https://api.crossref.org/works/10.1038/d41586-023-03974-8",
+      "crossref_http": 200,
+      "source": "https://media.nature.com/original/magazine-assets/d41586-023-03974-8/d41586-023-03974-8.pdf",
+      "locator": "Pages 479 and 480",
+      "sample_n": null,
+      "denominator": "Interim global count on 12 December 2023. The separate rate uses publication cohorts.",
+      "finding": "Over 10,000 retractions in 2023 so far, over 8,000 from Hindawi. The article places the rate above 0.2% in the 2022 publication cohort."
+    },
+    {
+      "title": "Identification of retracted publications and completeness of retraction notices in public health",
+      "authors": [
+        "Caitlin J. Bakker",
+        "Erin E. Reardon",
+        "Sarah Jane Brown",
+        "Nicole Theis-Mahon",
+        "Sara Schroter",
+        "Lex Bouter",
+        "Maurice P. Zeegers"
+      ],
+      "year": 2024,
+      "journal": "Journal of Clinical Epidemiology",
+      "kind": "study",
+      "doi": "10.1016/j.jclinepi.2024.111427",
+      "crossref_url": "https://api.crossref.org/works/10.1016/j.jclinepi.2024.111427",
+      "crossref_http": 200,
+      "source": "https://www.jclinepi.com/article/S0895-4356(24)00182-3/pdf",
+      "locator": "Results and Table 1",
+      "sample_n": 441,
+      "denominator": "441 retracted public health publications represented by 2,841 records from 11 resources.",
+      "finding": "1,413/2,841 records (49.7%) displayed the retraction. Only 21/441 works (4.8%) were marked in every resource carrying them."
+    },
+    {
+      "title": "Citation Contamination by Paper Mill Articles in Systematic Reviews of the Life Sciences",
+      "authors": [
+        "Gengyan Tang",
+        "Hao Cai"
+      ],
+      "year": 2025,
+      "journal": "JAMA Network Open",
+      "kind": "study",
+      "doi": "10.1001/jamanetworkopen.2025.15160",
+      "crossref_url": "https://api.crossref.org/works/10.1001/jamanetworkopen.2025.15160",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40504528/",
+      "locator": "Abstract",
+      "sample_n": 200000,
+      "denominator": "200,000 Web of Science life science systematic reviews from 2013 to 2024, matched to Retraction Watch.",
+      "finding": "299/200,000 (0.15%) incorporated at least one retracted paper mill article. Of 385 citations, 124 (32.2%) occurred after retraction. Incorporation does not establish a changed conclusion."
+    },
+    {
+      "title": "The entities enabling scientific fraud at scale are large, resilient, and growing rapidly",
+      "authors": [
+        "Reese A. K. Richardson",
+        "Spencer S. Hong",
+        "Jennifer A. Byrne",
+        "Thomas Stoeger",
+        "Luís A. Nunes Amaral"
+      ],
+      "year": 2025,
+      "journal": "Proceedings of the National Academy of Sciences",
+      "kind": "study",
+      "doi": "10.1073/pnas.2420092122",
+      "crossref_url": "https://api.crossref.org/works/10.1073/pnas.2420092122",
+      "crossref_http": 200,
+      "source": "https://amaral.northwestern.edu/media/publication_pdfs/richardson-et-al-the-entities.pdf",
+      "locator": "Methods and Fig. 1",
+      "sample_n": 47387,
+      "denominator": "47,387 unique retraction records. One network analysis covered 276,956 PLOS ONE articles, 702 retracted, and 18,329 editors.",
+      "finding": "45 editors flagged by network and publication patterns handled 1.3% of articles and 30.2% of retracted ones. The network shows concentration without determining individual intent."
+    },
+    {
+      "title": "Identifying common patterns in journals that retracted papers from paper mills: a cross-sectional study",
+      "authors": [
+        "Noa Mascato Fontaíña",
+        "Cristina Candal-Pedreira",
+        "Guadalupe García",
+        "Joseph S. Ross",
+        "Alberto Ruano-Ravina",
+        "Lucía Martin-Gisbert"
+      ],
+      "year": 2025,
+      "journal": "Research Integrity and Peer Review",
+      "kind": "study",
+      "doi": "10.1186/s41073-025-00177-9",
+      "crossref_url": "https://api.crossref.org/works/10.1186/s41073-025-00177-9",
+      "crossref_http": 200,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41029804/",
+      "locator": "Abstract",
+      "sample_n": 2051,
+      "denominator": "2,051 paper mill retractions in 142 journals identified in Retraction Watch, January 2020 to December 2022.",
+      "finding": "71 journals had one, 36 had two to nine and 35 had at least ten. Four exceeded 100. Only journals with such retractions were eligible."
+    },
+    {
+      "title": "Authorship Patterns Among Paper Mill-Related Retractions: Evidence from the Retraction Watch Database, 2000–2024",
+      "authors": [
+        "Serhii Nazarovets",
+        "Jaime A. Teixeira da Silva"
+      ],
+      "year": 2026,
+      "journal": "The Serials Librarian",
+      "kind": "study",
+      "doi": "10.1080/0361526x.2026.2738368",
+      "crossref_url": "https://api.crossref.org/works/10.1080/0361526X.2026.2738368",
+      "crossref_http": 200,
+      "source": "https://www.tandfonline.com/doi/full/10.1080/0361526X.2026.2738368",
+      "locator": "Abstract",
+      "sample_n": 11704,
+      "denominator": "11,704 records tagged as paper mill related in Retraction Watch, originally published in 2000 to 2024.",
+      "finding": "81.1% had multiple authors and 18.9% one. Much of the conference pattern came from one venue, limiting generalization."
+    },
+    {
+      "title": "Asking Retraction Watch Twice: Retraction Data Revise Their Own Past",
+      "authors": [
+        "Tanay Pratap Singh"
+      ],
+      "year": 2026,
+      "journal": "MetaArXiv",
+      "kind": "preprint",
+      "doi": "10.31222/osf.io/9wgpy_v2",
+      "crossref_url": "https://api.crossref.org/works/10.31222/osf.io/9wgpy_v2",
+      "crossref_http": 200,
+      "source": "https://osf.io/9wgpy_v2",
+      "locator": "Version 2 abstract",
+      "sample_n": 39,
+      "denominator": "39 Retraction Watch snapshots from 2 September 2024 to 16 October 2026. Fixed event cutoff at end of 2023.",
+      "finding": "Recorded retractions grew 9.1% for the same historical period. Of 4,482 added records, 3,921 were Hindawi. Snapshot revisions can change historical totals."
+    }
+  ],
+  "methods": {
+    "flow": "Count RetractionNature = Retraction by RetractionDate year, all work types, one per Record ID. Divide by Crossref journal-article total-results by publication date or OpenAlex type article by publication year including pulled records. No linkage between year-specific numerator and denominator.",
+    "openalex_stock": "is_retracted true among all type article including pulled by publication_year. Each year checked by grouping on is_retracted. Classification may include notices. Field uses primary_topic.field.id. Journal uses primary_location.source.issn.",
+    "med_stock": "Europe PMC SRC MED, FIRST_PDATE in year, Journal Article, exclude Retraction of Publication. Numerator also requires Retracted Publication.",
+    "rw_fixed_horizons": "Group by OriginalPaperDate year. Exclude unknown date reason and negative intervals. Count events through the fifth or tenth anniversary inclusive (Feb 28 fallback), requiring full calendar coverage through 2025. Count distinct trimmed lowercase original DOI strings matching ^10[.][0-9]{4,9}/[^ ]+$ without whitespace, divide by Crossref annual articles only as a scale proxy. No membership linkage.",
+    "lag": "Days from OriginalPaperDate to RetractionDate excluding Date of Article and/or Notice Unknown and negative intervals, divided by 365.2425 for years. Conditional on recorded retraction.",
+    "reason": "Overlapping semicolon-delimited Reason tags. Exact Paper Mill, Compromised Peer Review, Misconduct by Author, or any tag starting with Error in followed by a space. Publisher strings taken literally.",
+    "scenario": "Ratios are dimensionless fractions of the assumed 3% and 7% levels. Serious total includes fabrication and falsification. Neither ratio estimates sensitivity. Local scenario medians 2.78% and 7.29% in TRIANGULATION_REPORT.md.",
+    "selection": "Targeted landmark review plus four pairs of Crossref and OpenAlex searches for 2024 through 2026, first 15 results each, screened for quantitative relevance. Supplemented by publisher, MEDLINE and citation searches. No completeness claim. Null sample_n indicates a commentary, approximate or interim total.",
+    "verification": "GET the Crossref metadata URL, require HTTP 200 and matching DOI and title. Dates follow journal issues or original web publication. The Science web byline and 2018 dateline supersede missing authors and a 2021 Crossref date. The Nature headline uses a comma in place of its long dash."
+  },
+  "external_sources": {
+    "crossref": "https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/",
+    "openalex": "https://help.openalex.org/data/works/pulled/",
+    "openalex_flags": "https://help.openalex.org/data/works/attributes/",
+    "bik_follow_up": {
+      "url": "https://retractionwatch.com/2026/04/19/elisabeth-bik-scientific-sleuth-image-duplication-mbio-biorxiv-preprint/",
+      "year": 2026,
+      "type": "direct interview",
+      "flagged": 782,
+      "retracted": 177,
+      "corrected": 256,
+      "expression_of_concern": 42,
+      "none_of_three": 307
+    },
+    "hindawi_batch": {
+      "url": "https://chinarxiv.org/items/chinaxiv-202406.00021",
+      "year": 2024,
+      "type": "Journal article, batch figures from ChinaXiv Table 1",
+      "title": "Analysis of batch retraction of papers by Hindawi journals",
+      "journal": "中国科技期刊研究",
+      "volume_issue_pages": "35(9), 1169 to 1177",
+      "journal_url": "https://www.cjstp.cn/EN/10.11946/cjstp.202403080209",
+      "doi": "10.11946/cjstp.202403080209",
+      "registration_agency": "ISTIC",
+      "handle_url": "https://doi.org/api/handles/10.11946/cjstp.202403080209",
+      "handle_http": 200,
+      "authors": [
+        "Gao Menghan",
+        "Guo Chenzi",
+        "Cheng Menxue",
+        "Bai Yuhong",
+        "Xing Xiangyu",
+        "Zhao Tianye",
+        "Lun Zhijun"
+      ],
+      "batch_retractions": 11371,
+      "special_issue_retractions": 11340,
+      "special_issues": 468,
+      "journals": 51
+    },
+    "publisher_comparison": {
+      "url": "https://arxiv.org/pdf/2602.19197",
+      "author": "Jonas Oppenlaender",
+      "year": 2026,
+      "doi": "10.48550/arXiv.2602.19197",
+      "datacite_url": "https://api.datacite.org/dois/10.48550/arXiv.2602.19197",
+      "datacite_http": 200,
+      "doi_landing_http": 200,
+      "type": "arXiv preprint, Table 2",
+      "retractions": 46087,
+      "publishers": 10,
+      "denominator": "Dimensions research articles and proceedings, 1997 to early 2026. Numerator restricted to research types for rates.",
+      "per_10000": {
+        "Hindawi": 320.02,
+        "IEEE": 17.7,
+        "Springer Nature": 9.06,
+        "Elsevier": 3.97
+      }
+    },
+    "stm": "https://stm-assoc.org/stm-integrity-hub-in-action-a-chronicle/",
+    "integration": {
+      "doi": "10.13003/692016",
+      "crossref_url": "https://api.crossref.org/works/10.13003/692016",
+      "crossref_http": 200,
+      "author": "Martyn Rittman",
+      "type": "Crossref API announcement, 2025"
+    }
+  }
+}

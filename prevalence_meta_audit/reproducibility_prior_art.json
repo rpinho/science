@@ -1,0 +1,1780 @@
+{
+  "schema_version": "1.0",
+  "as_of": "2027-01-01",
+  "scope": "Targeted review of 35 publications, including every named project plus SCORE and an interlaboratory chemistry test. This is a bounded selection of major studies and context papers. It cannot enumerate every publication or estimate global prevalence.",
+  "answer": "Rates vary among sampled projects. The evidence does not establish an ordering of mathematics, physics, biology, psychology and social science. Within SCORE the field differences were inconclusive. Protocol, target selection, power and the definition of success all matter.",
+  "methods": [
+    "We searched by author, project, title and outcome using journal sites, PubMed, PMC, institutional copies and project materials. We checked original reports, supplements and notices where relevant. Search terms included Many Labs, direct replication, computational reproducibility, interlaboratory synthesis and SCORE. The specified reading list anchors the selection. No exhaustive database export, screening flow or publication-bias adjustment was performed.",
+    "We counted working papers and their final versions once. The 35 records include a retracted paper for traceability. Its results are excluded from comparisons. Some publications reuse targets, including Many Labs 5 and the Nosek review. No results are pooled across papers.",
+    "Success and failure refer to the indicated endpoint among scored units. Failure is the complement within that denominator. Missing evidence, inapplicable outcomes and a null result have different meanings. N/A means the source supplies no suitable binary outcome. A failed replication alone does not establish an error, its cause or author intent.",
+    "Selection bias risk describes how sampling limits generalization to a field. Low requires broad probability sampling with little attrition. Medium indicates systematic selection with limits. High indicates narrow targets, volunteer choice, major attrition or restricted access. For models and reviews the rating concerns generalizing from chosen inputs. Preregistration limits analysis flexibility but cannot make a selected sample representative.",
+    "Intervals describe success. We use the original 95% intervals for the Open Science Collaboration (OSC), cancer and overall SCORE, marked P. Other count-based intervals are two-sided Wilson score intervals without continuity correction, z = 1.959964. They assume independent units. Shared papers, sites and software packages can make them too narrow. No interval adjusts for selection or multiple comparisons. Rounded source percentages without counts receive no interval.",
+    "Direct replication uses independent observations. Reruns reuse data. Industry screens apply company criteria and surveys record experiences. Additional labels distinguish theory, reviews, predictions, reporting, builds and reuse from these four designs. HTTP 200 verifies a matching identifier and bibliographic record. It cannot verify the underlying observations or private company data."
+  ],
+  "publication_count": 35,
+  "doi_checks": {
+    "total": 38,
+    "crossref": 34,
+    "openalex": 4,
+    "http_200": 38
+  },
+  "related_records": [
+    {
+      "title": "Retraction Note: High replicability of newly discovered social-behavioural findings is achievable",
+      "venue": "Nature Human Behaviour",
+      "year": 2024,
+      "first_author": "Protzko",
+      "doi": "10.1038/s41562-024-01997-3",
+      "endpoint": "https://api.crossref.org/works/10.1038/s41562-024-01997-3",
+      "http_status": 200,
+      "checked_utc": "2027-01-01T18:26:13Z"
+    },
+    {
+      "title": "Estimating the replicability of Brazilian biomedical science",
+      "venue": "Preprint",
+      "year": 2025,
+      "first_author": "Amaral",
+      "doi": "10.1101/2025.04.02.645026",
+      "endpoint": "https://api.crossref.org/works/10.1101/2025.04.02.645026",
+      "http_status": 200,
+      "checked_utc": "2027-01-01T18:26:33Z"
+    },
+    {
+      "title": "Is Economics Research Replicable? Sixty Published Papers from Thirteen Journals Say \"Usually Not\"",
+      "venue": "Finance and Economics Discussion Series",
+      "year": 2015,
+      "first_author": "Chang",
+      "doi": "10.17016/feds.2015.083",
+      "endpoint": "https://api.openalex.org/works/https://doi.org/10.17016/feds.2015.083",
+      "http_status": 200,
+      "checked_utc": "2027-01-01T18:26:21Z"
+    }
+  ],
+  "field_synthesis": {
+    "direct_study_numbers": [
+      1,
+      3,
+      11,
+      12,
+      15,
+      16,
+      17
+    ],
+    "SCORE_study": 15,
+    "chemistry_study": 33,
+    "survey_study": 34,
+    "physics": {
+      "comparable_rate": null,
+      "source": "https://home.cern/cern-experiments-observe-particle-consistent-with-long-sought-higgs-boson/",
+      "reason": "Two independent detectors tested a particle signal, with no defined sample of papers."
+    },
+    "mathematics": {
+      "comparable_rate": null,
+      "source": "https://lean-lang.org/doc/reference/latest/ValidatingProofs/",
+      "reason": "The kernel checks formal proof terms against stated assumptions. Coverage of informal proofs is unknown."
+    }
+  },
+  "studies": [
+    {
+      "id": "Open Science Collaboration 2015",
+      "doi": "10.1126/science.aac4716",
+      "field": "Psychology",
+      "type": "Direct Empirical Replication",
+      "sample": "100 studies in three journals from 2008, 97 classified as positive",
+      "unit": "original positive findings",
+      "finding": "Published behavioral associations tended to weaken on retest. Mean r fell from .403 to .197. Under the same significance rule, 21/42 cognitive and 14/55 social effects recurred. Design and power differed.",
+      "source": "https://www.reed.edu/psychology/scalp/assets/journal-articles/OSC_RP_2015_Science.pdf",
+      "locator": "Table 1, significance testing and Correlates of reproducibility",
+      "number": 1,
+      "selection_bias_risk": "Medium",
+      "selection_rationale": "A defined journal and year frame still depended on which studies teams could undertake.",
+      "failure_definition": "Replication p ≥ .05 or opposite sign. The authors counted four borderline originals as positive and excluded three nulls.",
+      "verification": {
+        "year": 2015,
+        "first_author": "Nosek",
+        "doi": "10.1126/science.aac4716",
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1126/science.aac4716",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:14Z"
+      },
+      "title": "Estimating the reproducibility of psychological science",
+      "venue": "Science",
+      "success_count": 35,
+      "n": 97,
+      "failure_count": 62,
+      "success_rate_pct": 36.08247,
+      "failure_rate_pct": 63.91753,
+      "success_ci95_pct": [
+        26.6,
+        46.2
+      ],
+      "ci_method": "Published",
+      "direct_comparison": true,
+      "subgroups": [
+        {
+          "field": "Cognitive psychology",
+          "success_count": 21,
+          "n": 42,
+          "failure_count": 21,
+          "success_rate_pct": 50.0,
+          "failure_rate_pct": 50.0,
+          "success_ci95_pct": [
+            35.52599,
+            64.47401
+          ],
+          "ci_method": "Wilson"
+        },
+        {
+          "field": "Social psychology",
+          "success_count": 14,
+          "n": 55,
+          "failure_count": 41,
+          "success_rate_pct": 25.45455,
+          "failure_rate_pct": 74.54545,
+          "success_ci95_pct": [
+            15.81211,
+            38.30187
+          ],
+          "ci_method": "Wilson"
+        }
+      ]
+    },
+    {
+      "id": "Klein et al. 2014 (Many Labs 1)",
+      "doi": "10.1027/1864-9335/a000178",
+      "field": "Psychology",
+      "type": "Direct Empirical Replication",
+      "sample": "13 effects, 36 samples, 6,344 participants",
+      "unit": "effects",
+      "finding": "Imagining contact showed weak evidence of reducing prejudice. The predicted shifts in political conservatism after flag cues and in support for the status quo after money cues did not recur.",
+      "source": "https://www.research.unipd.it/bitstream/11577/2688304/1/ManyLabs.2014.SP.fulltext.pdf",
+      "locator": "Abstract, Table 2 and Results",
+      "number": 2,
+      "selection_bias_risk": "High",
+      "selection_rationale": "The team chose brief, simple tasks, including some already known to replicate.",
+      "failure_definition": "Outside the authors’ consistent support category, including one weak result and two unsupported effects. No uniform p cutoff for this classification.",
+      "verification": {
+        "year": 2014,
+        "first_author": "Klein",
+        "doi": "10.1027/1864-9335/a000178",
+        "endpoint": "https://api.crossref.org/works/10.1027/1864-9335/a000178",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:12Z"
+      },
+      "title": "Investigating Variation in Replicability",
+      "venue": "Social Psychology",
+      "success_count": 10,
+      "n": 13,
+      "failure_count": 3,
+      "success_rate_pct": 76.92308,
+      "failure_rate_pct": 23.07692,
+      "success_ci95_pct": [
+        49.74362,
+        91.82047
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Klein et al. 2018 (Many Labs 2)",
+      "doi": "10.1177/2515245918810225",
+      "field": "Psychology",
+      "type": "Direct Empirical Replication",
+      "sample": "28 effects, 125 samples, 15,305 participants across 36 countries and territories",
+      "unit": "effects",
+      "finding": "Most reported effects weakened across the new samples. Median comparable Cohen’s d fell from .60 to .15. For instance, the reported extra influence of disgust sensitivity on judgments of intent for same-sex kissing versus kissing in general shrank from q = .70 to .05.",
+      "source": "https://journals.sagepub.com/doi/full/10.1177/2515245918810225",
+      "locator": "Abstract, disgust sensitivity results and Discussion",
+      "number": 3,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Preregistered, peer-reviewed protocols for deliberately chosen short, simple tasks.",
+      "failure_definition": "Aggregate effect p ≥ .05 or opposite sign. A stricter p < .0001 retained 14/28.",
+      "verification": {
+        "year": 2018,
+        "first_author": "Klein",
+        "doi": "10.1177/2515245918810225",
+        "endpoint": "https://api.crossref.org/works/10.1177/2515245918810225",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:13Z"
+      },
+      "title": "Many Labs 2: Investigating Variation in Replicability Across Samples and Settings",
+      "venue": "Advances in Methods and Practices in Psychological Science",
+      "success_count": 15,
+      "n": 28,
+      "failure_count": 13,
+      "success_rate_pct": 53.57143,
+      "failure_rate_pct": 46.42857,
+      "success_ci95_pct": [
+        35.81269,
+        70.46843
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": true
+    },
+    {
+      "id": "Ebersole et al. 2016 (Many Labs 3)",
+      "doi": "10.1016/j.jesp.2015.10.012",
+      "field": "Psychology",
+      "type": "Direct Empirical Replication",
+      "sample": "10 effects, 20 student pools (2,696 participants) plus 737 online",
+      "unit": "original target effects",
+      "finding": "Conflicting word and color cues still slowed responses. Semester timing did little to explain why most other target effects failed to recur.",
+      "source": "https://existentialpsych.sites.tamu.edu/wp-content/uploads/sites/152/2016/09/Many-Labs-3.pdf",
+      "locator": "Sections 3.2 and 5.1, Discussion",
+      "number": 4,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Tasks were chosen to fit a timed student battery at volunteer sites.",
+      "failure_definition": "Original focal pattern absent in aggregate by the authors’ task-specific tests. Three added main effects cannot substitute for missing interactions.",
+      "verification": {
+        "year": 2016,
+        "first_author": "Ebersole",
+        "doi": "10.1016/j.jesp.2015.10.012",
+        "endpoint": "https://api.crossref.org/works/10.1016/j.jesp.2015.10.012",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:14Z"
+      },
+      "title": "Many Labs 3: Evaluating participant pool quality across the academic semester via replication",
+      "venue": "Journal of Experimental Social Psychology",
+      "success_count": 3,
+      "n": 10,
+      "failure_count": 7,
+      "success_rate_pct": 30.0,
+      "failure_rate_pct": 70.0,
+      "success_ci95_pct": [
+        10.77913,
+        60.32219
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Klein et al. 2022 (Many Labs 4)",
+      "doi": "10.1525/collabra.35271",
+      "field": "Psychology",
+      "type": "Direct Empirical Replication",
+      "sample": "One target, 17 labs, 1,550 participants after initial exclusions",
+      "unit": "target effect",
+      "finding": "Reminders of death were expected to increase preference for pro-American writers. The pooled difference was small and uncertain (Hedges’ g .07, 95% CI −.03 to .17). The effect of author input remained unresolved.",
+      "source": "https://online.ucpress.edu/collabra/article/8/1/35271/168050/Many-Labs-4-Failure-to-Replicate-Mortality",
+      "locator": "Research Question 1, exclusion set 1 and Figure 1",
+      "number": 5,
+      "selection_bias_risk": "High",
+      "selection_rationale": "One classic effect selected to test original-author involvement.",
+      "failure_definition": "Pooled random-effects 95% CI fails to establish a positive shift in preference for pro-American essay authors.",
+      "verification": {
+        "year": 2022,
+        "first_author": "Klein",
+        "doi": "10.1525/collabra.35271",
+        "endpoint": "https://api.crossref.org/works/10.1525/collabra.35271",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:13Z"
+      },
+      "title": "Many Labs 4: Failure to Replicate Mortality Salience Effect With and Without Original Author Involvement",
+      "venue": "Collabra: Psychology",
+      "success_count": 0,
+      "n": 1,
+      "failure_count": 1,
+      "success_rate_pct": 0.0,
+      "failure_rate_pct": 100.0,
+      "success_ci95_pct": [
+        0.0,
+        79.34507
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Ebersole et al. 2020 (Many Labs 5)",
+      "doi": "10.1177/2515245920958687",
+      "field": "Psychology",
+      "type": "Direct Empirical Replication",
+      "sample": "10 Open Science Collaboration targets, two protocols each",
+      "unit": "revised protocols",
+      "finding": "Reviewers proposed changes to improve replication. Two revised protocols met the criterion versus zero using the earlier designs again. The estimated average benefit of revision was near zero.",
+      "source": "https://escholarship.org/content/qt79b094qz/qt79b094qz.pdf",
+      "locator": "Table 3, protocol moderator tests and note 5",
+      "number": 6,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Authors had raised design concerns. Only one of these ten effects had met the earlier replication criterion.",
+      "failure_definition": "Revised protocol meta-analytic p ≥ .05 or opposite sign.",
+      "verification": {
+        "year": 2020,
+        "first_author": "Ebersole",
+        "doi": "10.1177/2515245920958687",
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.1177/2515245920958687",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:15Z"
+      },
+      "title": "Many Labs 5: Testing Pre-Data-Collection Peer Review as an Intervention to Increase Replicability",
+      "venue": "Advances in Methods and Practices in Psychological Science",
+      "success_count": 2,
+      "n": 10,
+      "failure_count": 8,
+      "success_rate_pct": 20.0,
+      "failure_rate_pct": 80.0,
+      "success_ci95_pct": [
+        5.66822,
+        50.98375
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Simons et al. 2014",
+      "doi": "10.1177/1745691614543974",
+      "field": "Psychology",
+      "type": "Methods article",
+      "sample": "Registered Replication Reports format, no study cohort",
+      "unit": "none",
+      "finding": "The format asks how large a reported effect is across laboratories. This introduction describes the design and supplies no series-wide rate.",
+      "source": "https://journals.sagepub.com/doi/full/10.1177/1745691614543974",
+      "locator": "Pages 552 to 555, treatment of meta-analysis",
+      "number": 7,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Selected targets in this publication format cannot represent the discipline.",
+      "failure_definition": "No binary criterion. Independent labs follow a common registered protocol and estimate a pooled effect.",
+      "verification": {
+        "year": 2014,
+        "first_author": "Simons",
+        "doi": "10.1177/1745691614543974",
+        "endpoint": "https://api.crossref.org/works/10.1177/1745691614543974",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:14Z"
+      },
+      "title": "An Introduction to Registered Replication Reports at Perspectives on Psychological Science",
+      "venue": "Perspectives on Psychological Science",
+      "success_count": null,
+      "n": null,
+      "failure_count": null,
+      "success_rate_pct": null,
+      "failure_rate_pct": null,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "direct_comparison": false
+    },
+    {
+      "id": "Protzko et al. 2023 (retracted 2024)",
+      "doi": "10.1038/s41562-023-01749-9",
+      "field": "Behavioral science",
+      "type": "Direct Empirical Replication",
+      "sample": "16 discoveries from four labs, 64 repeat attempts",
+      "unit": "attempts in retracted report",
+      "finding": "The reported 86% was used to argue for high replicability under rigorous practices. The 2024 retraction cited problems with preregistration claims, outcome selection and reporting. This figure cannot establish that preregistration raises replication success.",
+      "source": "https://www.nature.com/articles/s41562-023-01749-9",
+      "locator": "Results and 2024 retraction notice",
+      "status": "retracted",
+      "retraction_url": "https://www.nature.com/articles/s41562-024-01997-3",
+      "retraction_doi": "10.1038/s41562-024-01997-3",
+      "number": 8,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Lab-selected discoveries and repeated attempts per discovery. The paper was retracted.",
+      "failure_definition": "Reported criterion was p ≥ .05 or opposite direction. Excluded from synthesis.",
+      "verification": {
+        "year": 2023,
+        "first_author": "Protzko",
+        "doi": "10.1038/s41562-023-01749-9",
+        "endpoint": "https://api.crossref.org/works/10.1038/s41562-023-01749-9",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:13Z"
+      },
+      "title": "RETRACTED ARTICLE: High replicability of newly discovered social-behavioural findings is achievable",
+      "venue": "Nature Human Behaviour",
+      "success_count": 55,
+      "n": 64,
+      "failure_count": 9,
+      "success_rate_pct": 85.9375,
+      "failure_rate_pct": 14.0625,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "excluded_from_synthesis": true,
+      "direct_comparison": false
+    },
+    {
+      "id": "Youyou et al. 2023",
+      "doi": "10.1073/pnas.2208863120",
+      "field": "Psychology",
+      "type": "Machine learning prediction",
+      "sample": "14,126 papers from six leading journals over 20 years",
+      "unit": "papers scored",
+      "finding": "The model assigned experimental studies lower scores than nonexperimental studies. Its mean score of .42 cannot be read as 42% of papers replicating.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9963456/",
+      "locator": "Results and Figure 1",
+      "number": 9,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Elite journals and dependence on the training set limit transport to other publications.",
+      "failure_definition": "No observed pass or fail for the scored corpus. Scores estimate relative replication likelihood.",
+      "verification": {
+        "year": 2023,
+        "first_author": "Youyou",
+        "doi": "10.1073/pnas.2208863120",
+        "endpoint": "https://api.crossref.org/works/10.1073/pnas.2208863120",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:14Z"
+      },
+      "title": "A discipline-wide investigation of the replicability of Psychology papers over the past two decades",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "success_count": null,
+      "n": null,
+      "failure_count": null,
+      "success_rate_pct": null,
+      "failure_rate_pct": null,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "direct_comparison": false
+    },
+    {
+      "id": "Nosek et al. 2022",
+      "doi": "10.1146/annurev-psych-020821-114157",
+      "field": "Psychology",
+      "type": "Evidence review",
+      "sample": "77 multisite replications within a review of 307 replications",
+      "unit": "multisite replications",
+      "finding": "The multisite subset recovered effects about 53% as large as originally reported. Its 56% significance rate measures a different outcome. The broader review separately discussed the subsequently retracted Protzko work.",
+      "source": "https://www.annualreviews.org/doi/pdf/10.1146/annurev-psych-020821-114157",
+      "locator": "Figure 1 and accompanying text, multisite subset",
+      "number": 10,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Prominent projects include Many Labs and Registered Replication Reports. This review overlaps primary rows.",
+      "failure_definition": "No same-direction p < .05 in the multisite subset. Original nulls and effects unavailable as r excluded in Figure 1.",
+      "verification": {
+        "year": 2022,
+        "first_author": "Nosek",
+        "doi": "10.1146/annurev-psych-020821-114157",
+        "endpoint": "https://api.crossref.org/works/10.1146/annurev-psych-020821-114157",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:14Z"
+      },
+      "title": "Replicability, Robustness, and Reproducibility in Psychological Science",
+      "venue": "Annual Review of Psychology",
+      "success_count": null,
+      "n": 77,
+      "failure_count": null,
+      "success_rate_pct": 56,
+      "failure_rate_pct": 44,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "direct_comparison": false
+    },
+    {
+      "id": "Camerer et al. 2016",
+      "doi": "10.1126/science.aaf0918",
+      "field": "Experimental economics",
+      "type": "Direct Empirical Replication",
+      "sample": "18 laboratory studies from AER and QJE, 2011 to 2014",
+      "unit": "experiments",
+      "finding": "Laboratory interventions changed decisions in the predicted direction often enough to pass in 11 tests. The average replicated effect was 66% of the original.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26940865/",
+      "locator": "Abstract",
+      "number": 11,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Two leading journals and lab experiments only. Plans were public and powered for the original effects.",
+      "failure_definition": "No effect in the original direction significant at the 5% level.",
+      "verification": {
+        "year": 2016,
+        "first_author": "Camerer",
+        "doi": "10.1126/science.aaf0918",
+        "endpoint": "https://api.crossref.org/works/10.1126/science.aaf0918",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:19Z"
+      },
+      "title": "Evaluating replicability of laboratory experiments in economics",
+      "venue": "Science",
+      "success_count": 11,
+      "n": 18,
+      "failure_count": 7,
+      "success_rate_pct": 61.11111,
+      "failure_rate_pct": 38.88889,
+      "success_ci95_pct": [
+        38.61904,
+        79.69475
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": true
+    },
+    {
+      "id": "Camerer et al. 2018",
+      "doi": "10.1038/s41562-018-0399-z",
+      "field": "Social science",
+      "type": "Direct Empirical Replication",
+      "sample": "21 experiments in Nature and Science, 2010 to 2015",
+      "unit": "experiments",
+      "finding": "Even after allowing more data for initially inconclusive results, eight behavioral contrasts missed the criterion. Effects averaged about half their published size.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/31346273/",
+      "locator": "Abstract and full text pp. 637 to 639, two-stage design",
+      "full_text_url": "https://pure.eur.nl/ws/files/37359856/Camerer_et_al._2018_Evaluating_the_replicability_of_social_science_experiments_in_Nature_and_Science_between_2010_and_2015.pdf",
+      "number": 12,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Flagship journals, accessible samples and one focal significant comparison per paper.",
+      "failure_definition": "No same-direction two-sided p < .05 at stage one or, if continued, after pooling both stages.",
+      "verification": {
+        "year": 2018,
+        "first_author": "Camerer",
+        "doi": "10.1038/s41562-018-0399-z",
+        "endpoint": "https://api.crossref.org/works/10.1038/s41562-018-0399-z",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:19Z"
+      },
+      "title": "Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015",
+      "venue": "Nature Human Behaviour",
+      "success_count": 13,
+      "n": 21,
+      "failure_count": 8,
+      "success_rate_pct": 61.90476,
+      "failure_rate_pct": 38.09524,
+      "success_ci95_pct": [
+        40.87865,
+        79.24899
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": true
+    },
+    {
+      "id": "Chang & Li 2015/2022",
+      "doi": "10.1561/104.00000053",
+      "field": "Macroeconomics",
+      "type": "Computational Code/Data Rerun",
+      "sample": "67 papers in 13 journals, excluding 6 confidential and 2 lacking software",
+      "unit": "eligible papers",
+      "finding": "A spending multiplier above one could count as agreeing with a published value of two. Even with this tolerance, only 22 papers passed unaided and seven more with help.",
+      "source": "https://www.federalreserve.gov/econresdata/feds/2015/files/2015083pap.pdf",
+      "locator": "Abstract, pp. 7 to 8 and Table 4 of working paper. Journal abstract confirms 29/59.",
+      "earlier_doi": "10.17016/FEDS.2015.083",
+      "number": 13,
+      "selection_bias_risk": "High",
+      "selection_rationale": "US GDP studies only. Access and software exclusions change the denominator.",
+      "failure_definition": "Unable to recover key qualitative GDP results from supplied files after limited edits and author help, including missing files.",
+      "verification": {
+        "year": 2022,
+        "first_author": "C. Chang",
+        "doi": "10.1561/104.00000053",
+        "endpoint": "https://api.crossref.org/works/10.1561/104.00000053",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:20Z"
+      },
+      "title": "Is Economics Research Replicable? Sixty Published Papers From Thirteen Journals Say “Often Not”",
+      "venue": "Critical Finance Review",
+      "success_count": 29,
+      "n": 59,
+      "failure_count": 30,
+      "success_rate_pct": 49.15254,
+      "failure_rate_pct": 50.84746,
+      "success_ci95_pct": [
+        36.84384,
+        61.56486
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Brodeur et al. 2024/2026 (I4R)",
+      "doi": "10.1038/s41586-026-10251-x",
+      "field": "Economics and political science",
+      "type": "Computational Code/Data Rerun",
+      "sample": "110 articles in the full project, 79 economics and 31 political science",
+      "unit": "scored papers",
+      "finding": "Most selected results could be regenerated from analysis or raw data. The figure reports 60.71% at level 5 plus 25.00% at level 10. In separate robustness checks, 72% of significant estimates retained significance and sign. The graph implies 72/84 under equal paper weights. It does not establish 94/110.",
+      "source": "https://meta-analysis.cz/reproducibility/reproducibility.pdf",
+      "locator": "Sections 4 and 11.8 and Extended Data Fig. 1, reconstructed counts",
+      "earlier_version_url": "https://www.iza.org/en/publications/dp/16912/mass-reproducibility-and-replicability-a-new-hope",
+      "figure_url": "https://www.nature.com/articles/s41586-026-10251-x/figures/5",
+      "figure_percentages": [
+        0,
+        0,
+        3.57,
+        3.57,
+        60.71,
+        2.38,
+        0,
+        1.19,
+        3.57,
+        25
+      ],
+      "count_provenance": "Assuming unweighted integer scores, 84 is the unique denominator up to 110 matching all bars to two decimals. Levels 5 and 10 imply 51 + 21 passes. The other 26 articles are outside this calculation.",
+      "number": 14,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Leading journals required sharing. Most teams chose their paper and many packages had editorial checks.",
+      "failure_definition": "Score outside levels 5 and 10. Incomplete materials, execution failure or inconsistent results. Path and dependency repairs permitted.",
+      "verification": {
+        "year": 2026,
+        "first_author": "Brodeur",
+        "doi": "10.1038/s41586-026-10251-x",
+        "endpoint": "https://api.crossref.org/works/10.1038/s41586-026-10251-x",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:19Z"
+      },
+      "title": "Reproducibility and robustness of economics and political science research",
+      "venue": "Nature",
+      "success_count": 72,
+      "n": 84,
+      "failure_count": 12,
+      "success_rate_pct": 85.71429,
+      "failure_rate_pct": 14.28571,
+      "success_ci95_pct": [
+        76.6699,
+        91.63498
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Tyner et al. 2026 (SCORE)",
+      "doi": "10.1038/s41586-025-10078-y",
+      "field": "Social and behavioral sciences",
+      "type": "Direct Empirical Replication",
+      "sample": "274 positive claims in 164 papers from 54 journals, 2009 to 2018",
+      "unit": "distinct claims",
+      "finding": "Only about half the reported relationships recurred. Giving papers equal weight yielded 49.3% (95% CI 43.8 to 54.7). Median paper-level correlation fell from .25 to .10 among comparable estimates.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13456834/",
+      "locator": "Abstract, Outcomes by statistical significance and Tables 1 to 4",
+      "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41586-025-10078-y/MediaObjects/41586_2025_10078_MOESM1_ESM.pdf",
+      "number": 15,
+      "selection_bias_risk": "Medium",
+      "selection_rationale": "Random sampling within selected journals, then nonrandom matching to teams. Only 164 of 1,500 eligible papers were completed.",
+      "failure_definition": "No p < .05 in the original pattern in new or independent secondary data.",
+      "verification": {
+        "year": 2026,
+        "first_author": "Tyner",
+        "doi": "10.1038/s41586-025-10078-y",
+        "endpoint": "https://api.crossref.org/works/10.1038/s41586-025-10078-y",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:20Z"
+      },
+      "title": "Investigating the replicability of the social and behavioural sciences",
+      "venue": "Nature",
+      "success_count": 151,
+      "n": 274,
+      "failure_count": 123,
+      "success_rate_pct": 55.10949,
+      "failure_rate_pct": 44.89051,
+      "success_ci95_pct": [
+        49.2,
+        60.9
+      ],
+      "ci_method": "Published",
+      "direct_comparison": true,
+      "by_field": [
+        {
+          "field": "Business",
+          "success_count": 17,
+          "n": 36,
+          "failure_count": 19,
+          "success_rate_pct": 47.22222,
+          "failure_rate_pct": 52.77778,
+          "success_ci95_pct": [
+            31.98604,
+            62.99406
+          ],
+          "ci_method": "Wilson",
+          "new_data": {
+            "success_count": 15,
+            "n": 33,
+            "failure_count": 18,
+            "success_rate_pct": 45.45455,
+            "failure_rate_pct": 54.54545,
+            "success_ci95_pct": [
+              29.84294,
+              62.01406
+            ],
+            "ci_method": "Wilson"
+          },
+          "independent_secondary_data": {
+            "success_count": 2,
+            "n": 3,
+            "failure_count": 1,
+            "success_rate_pct": 66.66667,
+            "failure_rate_pct": 33.33333,
+            "success_ci95_pct": [
+              20.76596,
+              93.85081
+            ],
+            "ci_method": "Wilson"
+          },
+          "papers": 36,
+          "paper_weighted_pct": 47.2
+        },
+        {
+          "field": "Economics and finance",
+          "success_count": 18,
+          "n": 38,
+          "failure_count": 20,
+          "success_rate_pct": 47.36842,
+          "failure_rate_pct": 52.63158,
+          "success_ci95_pct": [
+            32.47902,
+            62.74103
+          ],
+          "ci_method": "Wilson",
+          "new_data": {
+            "success_count": 13,
+            "n": 18,
+            "failure_count": 5,
+            "success_rate_pct": 72.22222,
+            "failure_rate_pct": 27.77778,
+            "success_ci95_pct": [
+              49.12734,
+              87.50025
+            ],
+            "ci_method": "Wilson"
+          },
+          "independent_secondary_data": {
+            "success_count": 5,
+            "n": 20,
+            "failure_count": 15,
+            "success_rate_pct": 25.0,
+            "failure_rate_pct": 75.0,
+            "success_ci95_pct": [
+              11.18617,
+              46.87009
+            ],
+            "ci_method": "Wilson"
+          },
+          "papers": 24,
+          "paper_weighted_pct": 42.5
+        },
+        {
+          "field": "Education",
+          "success_count": 20,
+          "n": 28,
+          "failure_count": 8,
+          "success_rate_pct": 71.42857,
+          "failure_rate_pct": 28.57143,
+          "success_ci95_pct": [
+            52.94071,
+            84.746
+          ],
+          "ci_method": "Wilson",
+          "new_data": {
+            "success_count": 1,
+            "n": 1,
+            "failure_count": 0,
+            "success_rate_pct": 100.0,
+            "failure_rate_pct": 0.0,
+            "success_ci95_pct": [
+              20.65493,
+              100.0
+            ],
+            "ci_method": "Wilson"
+          },
+          "independent_secondary_data": {
+            "success_count": 19,
+            "n": 27,
+            "failure_count": 8,
+            "success_rate_pct": 70.37037,
+            "failure_rate_pct": 29.62963,
+            "success_ci95_pct": [
+              51.51932,
+              84.14696
+            ],
+            "ci_method": "Wilson"
+          },
+          "papers": 13,
+          "paper_weighted_pct": 63.1
+        },
+        {
+          "field": "Political science",
+          "success_count": 30,
+          "n": 45,
+          "failure_count": 15,
+          "success_rate_pct": 66.66667,
+          "failure_rate_pct": 33.33333,
+          "success_ci95_pct": [
+            52.07049,
+            78.64113
+          ],
+          "ci_method": "Wilson",
+          "new_data": {
+            "success_count": 1,
+            "n": 5,
+            "failure_count": 4,
+            "success_rate_pct": 20.0,
+            "failure_rate_pct": 80.0,
+            "success_ci95_pct": [
+              3.62241,
+              62.44654
+            ],
+            "ci_method": "Wilson"
+          },
+          "independent_secondary_data": {
+            "success_count": 29,
+            "n": 40,
+            "failure_count": 11,
+            "success_rate_pct": 72.5,
+            "failure_rate_pct": 27.5,
+            "success_ci95_pct": [
+              57.16504,
+              83.89198
+            ],
+            "ci_method": "Wilson"
+          },
+          "papers": 15,
+          "paper_weighted_pct": 52.0
+        },
+        {
+          "field": "Psychology and health",
+          "success_count": 51,
+          "n": 94,
+          "failure_count": 43,
+          "success_rate_pct": 54.25532,
+          "failure_rate_pct": 45.74468,
+          "success_ci95_pct": [
+            44.21545,
+            63.96105
+          ],
+          "ci_method": "Wilson",
+          "new_data": {
+            "success_count": 39,
+            "n": 70,
+            "failure_count": 31,
+            "success_rate_pct": 55.71429,
+            "failure_rate_pct": 44.28571,
+            "success_ci95_pct": [
+              44.08355,
+              66.75047
+            ],
+            "ci_method": "Wilson"
+          },
+          "independent_secondary_data": {
+            "success_count": 12,
+            "n": 24,
+            "failure_count": 12,
+            "success_rate_pct": 50.0,
+            "failure_rate_pct": 50.0,
+            "success_ci95_pct": [
+              31.42743,
+              68.57257
+            ],
+            "ci_method": "Wilson"
+          },
+          "papers": 58,
+          "paper_weighted_pct": 49.0
+        },
+        {
+          "field": "Sociology and criminology",
+          "success_count": 15,
+          "n": 33,
+          "failure_count": 18,
+          "success_rate_pct": 45.45455,
+          "failure_rate_pct": 54.54545,
+          "success_ci95_pct": [
+            29.84294,
+            62.01406
+          ],
+          "ci_method": "Wilson",
+          "new_data": {
+            "success_count": 1,
+            "n": 1,
+            "failure_count": 0,
+            "success_rate_pct": 100.0,
+            "failure_rate_pct": 0.0,
+            "success_ci95_pct": [
+              20.65493,
+              100.0
+            ],
+            "ci_method": "Wilson"
+          },
+          "independent_secondary_data": {
+            "success_count": 14,
+            "n": 32,
+            "failure_count": 18,
+            "success_rate_pct": 43.75,
+            "failure_rate_pct": 56.25,
+            "success_ci95_pct": [
+              28.16533,
+              60.67441
+            ],
+            "ci_method": "Wilson"
+          },
+          "papers": 18,
+          "paper_weighted_pct": 51.1
+        }
+      ],
+      "paper_weighted": {
+        "papers": 164,
+        "success_rate_pct": 49.3,
+        "published_ci95_pct": [
+          43.8,
+          54.7
+        ],
+        "discipline_test_p": 0.76,
+        "claim_discipline_test_p": 0.13
+      }
+    },
+    {
+      "id": "Errington et al. 2021",
+      "doi": "10.7554/eLife.71601",
+      "field": "Preclinical cancer biology",
+      "type": "Direct Empirical Replication",
+      "sample": "53 papers targeted, 23 completed in part or whole, 50 experiments, 158 effects. Of 112 with original significance tests, 97 were interpreted as positive.",
+      "unit": "original positive numerical effects with tests",
+      "finding": "Of 97 reported biological effects, 42 recurred significantly in the same direction, 48 were inconclusive and 7 significant in reverse. The authors give a 95% CI of 25% to 62%. Including agreement on null results changes the count to 53/112.",
+      "source": "https://cdn.elifesciences.org/articles/71601/elife-71601-v3.pdf",
+      "locator": "Table 1 and Evaluating replications against a null hypothesis, pp. 4 to 5",
+      "number": 16,
+      "selection_bias_risk": "High",
+      "selection_rationale": "High-impact papers, substantial feasibility losses and multiple effects per paper.",
+      "failure_definition": "Replication p ≥ 0.05 or significant in the opposite direction. Original positivity follows the authors’ interpretation.",
+      "verification": {
+        "year": 2021,
+        "first_author": "Errington",
+        "doi": "10.7554/elife.71601",
+        "endpoint": "https://api.crossref.org/works/10.7554/elife.71601",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:16Z"
+      },
+      "title": "Investigating the replicability of preclinical cancer biology",
+      "venue": "eLife",
+      "success_count": 42,
+      "n": 97,
+      "failure_count": 55,
+      "success_rate_pct": 43.29897,
+      "failure_rate_pct": 56.70103,
+      "success_ci95_pct": [
+        25,
+        62
+      ],
+      "ci_method": "Published",
+      "direct_comparison": true
+    },
+    {
+      "id": "Brazilian Reproducibility Initiative 2026",
+      "doi": "10.7554/eLife.111001",
+      "field": "Brazilian biomedical research",
+      "type": "Direct Empirical Replication",
+      "sample": "60 experiments planned, 56 attempted in 143 runs. Primary analysis covered 45 experiments, with 90 individual runs scored separately.",
+      "unit": "experiments with pooled replication results",
+      "finding": "For cell viability, gene expression and rodent anxiety, 41 of 45 pooled effects were smaller. Data and eligibility rechecks changed 9/47 in the 2025 bioRxiv report to 9/45 in the 2026 eLife reviewed preprint. Scoring runs individually gave 17/90.",
+      "source": "https://elifesciences.org/reviewed-preprints/111001",
+      "locator": "Reviewed preprint v1, Data analysis and validation, Tables 1 and 3",
+      "status": "reviewed preprint v1",
+      "earlier_doi": "10.1101/2025.04.02.645026",
+      "number": 17,
+      "selection_bias_risk": "Medium",
+      "selection_rationale": "Random article sampling followed by significance, assay, cost, lab availability and validation filters. Higher variability reduced power.",
+      "failure_definition": "The fixed-effect meta-analysis of repeat runs per experiment had p ≥ 0.05 or the wrong sign.",
+      "verification": {
+        "year": 2026,
+        "first_author": "The Brazilian Reproducibility Initiative",
+        "doi": "10.7554/elife.111001",
+        "endpoint": "https://api.crossref.org/works/10.7554/elife.111001",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:38Z"
+      },
+      "title": "Estimating the replicability of Brazilian biomedical science",
+      "venue": "eLife reviewed preprint",
+      "success_count": 9,
+      "n": 45,
+      "failure_count": 36,
+      "success_rate_pct": 20.0,
+      "failure_rate_pct": 80.0,
+      "success_ci95_pct": [
+        10.89613,
+        33.82297
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": true
+    },
+    {
+      "id": "Begley and Ellis 2012",
+      "doi": "10.1038/483531a",
+      "field": "Preclinical oncology at Amgen",
+      "type": "Proprietary Industry Screen",
+      "sample": "53 landmark papers selected over a decade",
+      "unit": "papers",
+      "finding": "These papers proposed new cancer targets or therapeutic uses. Six cleared the internal validation standard. Failure to advance a project leaves open whether the original effect holds in a narrower setting.",
+      "source": "https://www.nature.com/articles/483531a",
+      "locator": "Reproducibility of research findings and accompanying text",
+      "number": 18,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Deliberate selection for novelty and commercial relevance. Individual protocols and results were unavailable for independent checking.",
+      "failure_definition": "Amgen could not confirm the key finding robustly enough for drug development, sometimes testing additional models. No uniform statistical cutoff was disclosed.",
+      "verification": {
+        "year": 2012,
+        "first_author": "Begley",
+        "doi": "10.1038/483531a",
+        "endpoint": "https://api.crossref.org/works/10.1038/483531a",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:15Z"
+      },
+      "title": "Raise standards for preclinical cancer research",
+      "venue": "Nature",
+      "success_count": 6,
+      "n": 53,
+      "failure_count": 47,
+      "success_rate_pct": 11.32075,
+      "failure_rate_pct": 88.67925,
+      "success_ci95_pct": [
+        5.29303,
+        22.57652
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Prinz et al. 2011",
+      "doi": "10.1038/nrd3439-c1",
+      "field": "Drug target validation at Bayer",
+      "type": "Proprietary Industry Screen",
+      "sample": "23 lab heads described 67 projects, including 47 in oncology. Figure 1d contrasts 57 projects with clear outcomes.",
+      "unit": "fully concordant or inconsistent projects only",
+      "finding": "Published evidence suggested viable drug targets. Across all 67 projects, 14 agreed fully with internal results (21%, described as roughly 20% to 25%) and 43 showed inconsistencies. Partial support and inapplicable comparisons preclude a binary failure rate for all projects.",
+      "source": "https://www.nature.com/articles/nrd3439-c1",
+      "locator": "Figure 1c and 1d, counts summed by row in 1d",
+      "number": 19,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Company-selected projects and retrospective internal reports, often using adapted models.",
+      "failure_definition": "For this conditional comparison, an inconsistency in Bayer’s validation work. Exclude the 10 partially concordant or inapplicable cases from both sides.",
+      "verification": {
+        "year": 2011,
+        "first_author": "Prinz",
+        "doi": "10.1038/nrd3439-c1",
+        "endpoint": "https://api.crossref.org/works/10.1038/nrd3439-c1",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:15Z"
+      },
+      "title": "Believe it or not: how much can we rely on published data on potential drug targets?",
+      "venue": "Nature Reviews Drug Discovery",
+      "success_count": 14,
+      "n": 57,
+      "failure_count": 43,
+      "success_rate_pct": 24.5614,
+      "failure_rate_pct": 75.4386,
+      "success_ci95_pct": [
+        15.23284,
+        37.1023
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Freedman et al. 2015",
+      "doi": "10.1371/journal.pbio.1002165",
+      "field": "US preclinical research spending",
+      "type": "Economic model",
+      "sample": "2012 US spending baseline and four categories of potential error",
+      "unit": "modeled annual spending",
+      "finding": "Applying 50% to an estimated $56.4 billion annual preclinical budget yields about $28 billion per year associated with irreproducible work. The model cannot establish the amount recoverable or the proportion of individual experiments that fail.",
+      "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002165",
+      "locator": "Figure 2 and Economic Impact of Irreproducibility",
+      "number": 20,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Few heterogeneous inputs, including extrapolation from clinical research. Risk refers to the evidence used as model inputs.",
+      "failure_definition": "No trial-level outcome. The cost calculation assumes 50% irreproducibility across design, reagents, protocols and analysis or reporting.",
+      "verification": {
+        "year": 2015,
+        "first_author": "Freedman",
+        "doi": "10.1371/journal.pbio.1002165",
+        "endpoint": "https://api.crossref.org/works/10.1371/journal.pbio.1002165",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:15Z"
+      },
+      "title": "The Economics of Reproducibility in Preclinical Research",
+      "venue": "PLOS Biology",
+      "success_count": null,
+      "n": null,
+      "failure_count": null,
+      "success_rate_pct": null,
+      "failure_rate_pct": null,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "direct_comparison": false
+    },
+    {
+      "id": "Ioannidis 2005 (JAMA)",
+      "doi": "10.1001/jama.294.2.218",
+      "field": "Clinical interventions",
+      "type": "Comparative clinical evidence review",
+      "sample": "49 highly cited studies, 45 claiming efficacy, 34 with eligible follow-up evidence",
+      "unit": "efficacy claims with follow-up",
+      "finding": "Of 45 reported treatment or prevention benefits, later studies supported 20, contradicted 7 and qualified or reduced 7. Eleven remained largely unchallenged. Counting confirmed benefits across all 45 gives 44%, with 11 still unresolved.",
+      "source": "https://jamanetwork.com/journals/jama/fullarticle/201218",
+      "locator": "Methods, study classification, and abstract Results",
+      "number": 21,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Over 1,000 citations in selected high-impact journals and a second filter for available follow-up.",
+      "failure_definition": "Later research found no efficacy, at most half the original relative risk reduction, short-lived benefit or limited applicability. This combines contradiction and attenuation.",
+      "verification": {
+        "year": 2005,
+        "first_author": "Ioannidis",
+        "doi": "10.1001/jama.294.2.218",
+        "endpoint": "https://api.crossref.org/works/10.1001/jama.294.2.218",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:16Z"
+      },
+      "title": "Contradicted and Initially Stronger Effects in Highly Cited Clinical Research",
+      "venue": "JAMA",
+      "success_count": 20,
+      "n": 34,
+      "failure_count": 14,
+      "success_rate_pct": 58.82353,
+      "failure_rate_pct": 41.17647,
+      "success_ci95_pct": [
+        42.22159,
+        73.63403
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Ioannidis 2005 (PLOS Medicine)",
+      "doi": "10.1371/journal.pmed.0020124",
+      "field": "Statistical theory across fields",
+      "type": "Theoretical model",
+      "sample": "Hypothetical research settings, no empirical sample",
+      "unit": "modeled positive predictive value",
+      "finding": "A significant result need not identify a real relationship. Low prior odds, weak power or bias can push modeled positive predictive value below half. The paper provides no measured cross-field failure fraction.",
+      "source": "https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0020124",
+      "locator": "Tables 1 to 4, model and illustrative examples",
+      "number": 22,
+      "selection_bias_risk": "High",
+      "selection_rationale": "High risk if illustrative assumptions are generalized to the literature. Sampling bias itself is inapplicable.",
+      "failure_definition": "A declared finding corresponds to a false relationship in the model. There is no repeat experiment.",
+      "verification": {
+        "year": 2005,
+        "first_author": "Ioannidis",
+        "doi": "10.1371/journal.pmed.0020124",
+        "endpoint": "https://api.crossref.org/works/10.1371/journal.pmed.0020124",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:17Z"
+      },
+      "title": "Why Most Published Research Findings Are False",
+      "venue": "PLoS Medicine",
+      "success_count": null,
+      "n": null,
+      "failure_count": null,
+      "success_rate_pct": null,
+      "failure_rate_pct": null,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "direct_comparison": false
+    },
+    {
+      "id": "Collberg & Proebsting 2016",
+      "doi": "10.1145/2812803",
+      "field": "Computer systems",
+      "type": "Software build audit",
+      "sample": "601 papers from 13 ACM venues, 402 eligible after hardware, code and contact exclusions",
+      "unit": "papers with code-based results",
+      "finding": "Only 130 codebases built in 30 minutes. Allowing more time raised that to 194. A build does not establish that a system achieves its reported performance.",
+      "source": "https://www-dyliss.irisa.fr/files/2023/09/Repeatability_Computer_Science_Research.pdf",
+      "locator": "Authors’ companion technical report, section 4 and Table 2, total row",
+      "number": 23,
+      "selection_bias_risk": "Medium",
+      "selection_rationale": "Selected practical venues. Excluded special hardware and repeat contacts.",
+      "failure_definition": "Investigators could not obtain and build the code even with extra effort (weak repeatability B). Author assurances alone did not count.",
+      "verification": {
+        "year": 2016,
+        "first_author": "Collberg",
+        "doi": "10.1145/2812803",
+        "endpoint": "https://api.crossref.org/works/10.1145/2812803",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:17Z"
+      },
+      "title": "Repeatability in computer systems research",
+      "venue": "Communications of the ACM",
+      "success_count": 194,
+      "n": 402,
+      "failure_count": 208,
+      "success_rate_pct": 48.25871,
+      "failure_rate_pct": 51.74129,
+      "success_ci95_pct": [
+        43.41359,
+        53.13678
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Gundersen & Kjensmo 2018",
+      "doi": "10.1609/aaai.v32i1.11503",
+      "field": "Artificial intelligence",
+      "type": "Reporting audit",
+      "sample": "400 papers across four AAAI and IJCAI meetings, 325 empirical",
+      "unit": "empirical papers assessed for full documentation",
+      "finding": "No paper met a full checklist. Papers documented 24% to 26% of items on average across the three scales. Nobody tested whether the algorithms would work again.",
+      "source": "https://cdn.aaai.org/ojs/11503/11503-13-15031-1-2-20201228.pdf",
+      "locator": "Tables 1 and 2 and discussion of binary RX scores",
+      "number": 24,
+      "selection_bias_risk": "Medium",
+      "selection_rationale": "Two conferences, four editions and 50 nonrandom selections.",
+      "failure_definition": "None of the three strict reporting tests (R1, R2, R3) passed. Each requires all items in its scope, including every method item.",
+      "verification": {
+        "year": 2018,
+        "first_author": "Gundersen",
+        "doi": "10.1609/aaai.v32i1.11503",
+        "endpoint": "https://api.crossref.org/works/10.1609/aaai.v32i1.11503",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:17Z"
+      },
+      "title": "State of the Art: Reproducibility in Artificial Intelligence",
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "success_count": 0,
+      "n": 325,
+      "failure_count": 325,
+      "success_rate_pct": 0.0,
+      "failure_rate_pct": 100.0,
+      "success_ci95_pct": [
+        0.0,
+        1.16818
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Pineau et al. 2021",
+      "doi": "10.48550/arxiv.2003.12206",
+      "field": "Machine learning",
+      "type": "Program evaluation",
+      "sample": "6,743 NeurIPS 2019 submissions, 173 papers chosen by challenge participants and 84 reports reviewed",
+      "unit": "challenge reports",
+      "finding": "Authors reported code with 74.4% of camera-ready papers. This measures sharing. The challenge did not yield a conference-wide rerun rate. The DOI identifies the preprint. The journal source is JMLR 22(164).",
+      "source": "https://www.jmlr.org/papers/volume22/20-303/20-303.pdf",
+      "locator": "Tables 1 and 2 and section 4",
+      "doi_scope": "arXiv preprint, matched to the JMLR paper by OpenAlex",
+      "number": 25,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Volunteers chose papers and only a subset led to reviewed reports.",
+      "failure_definition": "No uniform pass criterion. Teams evaluated different combinations of methods, results and claims.",
+      "verification": {
+        "year": 2021,
+        "first_author": "Pineau",
+        "doi": "10.48550/arxiv.2003.12206",
+        "endpoint": "https://api.openalex.org/works/https://doi.org/10.48550/arxiv.2003.12206",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:17Z"
+      },
+      "title": "Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program)",
+      "venue": "Journal of Machine Learning Research",
+      "success_count": null,
+      "n": null,
+      "failure_count": null,
+      "success_rate_pct": null,
+      "failure_rate_pct": null,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "direct_comparison": false
+    },
+    {
+      "id": "Stodden et al. 2018",
+      "doi": "10.1073/pnas.1708290115",
+      "field": "Multidisciplinary computational science",
+      "type": "Computational Code/Data Rerun",
+      "sample": "204 Science papers, 89 with materials, 56 feasible, 22 randomly chosen for attempts",
+      "unit": "attempted papers",
+      "finding": "The only unsuccessful attempt lacked usable extraction tools. Factoring in access and feasibility, authors estimated 26% of the full sample could be reproduced (bootstrap 95% CI 20% to 32%).",
+      "source": "https://stodden.net/papers/EJP2018.pdf",
+      "locator": "Reproducing Published Results, Replication and Evaluation Methods and Discussion",
+      "number": 26,
+      "selection_bias_risk": "High",
+      "selection_rationale": "The initial draw was random, but attempts required artifacts and a favorable feasibility review.",
+      "failure_definition": "Unable to reconstruct computational findings with available materials, allowing code writing and reasonable parameter guesses. Resource limits alone did not count.",
+      "verification": {
+        "year": 2018,
+        "first_author": "Stodden",
+        "doi": "10.1073/pnas.1708290115",
+        "endpoint": "https://api.crossref.org/works/10.1073/pnas.1708290115",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:17Z"
+      },
+      "title": "An empirical analysis of journal policy effectiveness for computational reproducibility",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "success_count": 21,
+      "n": 22,
+      "failure_count": 1,
+      "success_rate_pct": 95.45455,
+      "failure_rate_pct": 4.54545,
+      "success_ci95_pct": [
+        78.20195,
+        99.19306
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false,
+      "estimated_full_sample": {
+        "n": 204,
+        "estimated_pct": 26,
+        "bootstrap_ci95_pct": [
+          20,
+          32
+        ]
+      }
+    },
+    {
+      "id": "Hardwicke et al. 2018",
+      "doi": "10.1098/rsos.180448",
+      "field": "Cognitive psychology",
+      "type": "Computational Code/Data Rerun",
+      "sample": "35 Cognition articles with reusable data, 1,324 target values",
+      "unit": "articles",
+      "finding": "Only 11 articles met the criterion unaided. Author help resolved another 11. The 64 unresolved values gave no clear indication of serious changes to conclusions.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124055/",
+      "locator": "Study 2, classification of article-level outcomes and results",
+      "number": 27,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Random within the reusable data subset, targeting straightforward analyses.",
+      "failure_definition": "Any target with at least 10% numerical error, a significance decision reversal at 0.05 or insufficient information after outreach.",
+      "verification": {
+        "year": 2018,
+        "first_author": "Hardwicke",
+        "doi": "10.1098/rsos.180448",
+        "endpoint": "https://api.crossref.org/works/10.1098/rsos.180448",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:17Z"
+      },
+      "title": "Data availability, reusability, and analytic reproducibility: evaluating the impact of a mandatory open data policy at the journal Cognition",
+      "venue": "Royal Society Open Science",
+      "success_count": 22,
+      "n": 35,
+      "failure_count": 13,
+      "success_rate_pct": 62.85714,
+      "failure_rate_pct": 37.14286,
+      "success_ci95_pct": [
+        46.33694,
+        76.83418
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Hardwicke et al. 2021",
+      "doi": "10.1098/rsos.201494",
+      "field": "Psychology",
+      "type": "Computational Code/Data Rerun",
+      "sample": "25 Psychological Science articles with open data badges, 789 values",
+      "unit": "articles",
+      "finding": "Nine articles passed unaided and six more after clarification. The remaining 37 major discrepancies did not appear to change conclusions. Royal Society Open Science published this audit.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7890505/",
+      "locator": "Methods, Table 1 and abstract",
+      "number": 28,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Only badged articles with previously screened reusable data qualified.",
+      "failure_definition": "After outreach, any numerical error of at least 10% under Methods, a decision reversal at the study threshold (default 0.05) or missing information.",
+      "verification": {
+        "year": 2021,
+        "first_author": "Hardwicke",
+        "doi": "10.1098/rsos.201494",
+        "endpoint": "https://api.crossref.org/works/10.1098/rsos.201494",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:18Z"
+      },
+      "title": "Analytic reproducibility in articles receiving open data badges at the journal Psychological Science : an observational study",
+      "venue": "Royal Society Open Science",
+      "success_count": 15,
+      "n": 25,
+      "failure_count": 10,
+      "success_rate_pct": 60.0,
+      "failure_rate_pct": 40.0,
+      "success_ci95_pct": [
+        40.73946,
+        76.5967
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Trisovic et al. 2022",
+      "doi": "10.1038/s41597-022-01143-6",
+      "field": "Data science and political science",
+      "type": "Computational Code/Data Rerun",
+      "sample": "9,078 R files across 2,109 Harvard Dataverse packages, 3,830 scored before cleaning",
+      "unit": "scored original R files",
+      "finding": "The results table gives 952 successes and 2,878 errors before cleaning and 1,472 successes in 3,695 scored files after cleaning. These imply 75% and 60% errors versus 74% and 56% in the abstract. In the American Journal of Political Science subset, 61.7% of 316 files ran after cleaning. Execution alone cannot confirm numerical results.",
+      "source": "https://www.nature.com/articles/s41597-022-01143-6",
+      "locator": "RQ 4, combined runs after Table 1 and Fig. 10b",
+      "number": 29,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Public deposits only. Files cluster within packages, and timeouts remove many cases.",
+      "failure_definition": "An error in all three R versions. One success sufficed. Unresolved timeouts and unscored files were excluded.",
+      "verification": {
+        "year": 2022,
+        "first_author": "Trisovic",
+        "doi": "10.1038/s41597-022-01143-6",
+        "endpoint": "https://api.crossref.org/works/10.1038/s41597-022-01143-6",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:19Z"
+      },
+      "title": "A large-scale study on research code quality and execution",
+      "venue": "Scientific Data",
+      "success_count": 952,
+      "n": 3830,
+      "failure_count": 2878,
+      "success_rate_pct": 24.8564,
+      "failure_rate_pct": 75.1436,
+      "success_ci95_pct": [
+        23.51333,
+        26.24985
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false,
+      "cleaned": {
+        "success_count": 1472,
+        "n": 3695,
+        "failure_count": 2223,
+        "success_rate_pct": 39.83762,
+        "failure_rate_pct": 60.16238,
+        "success_ci95_pct": [
+          38.27044,
+          41.42591
+        ],
+        "ci_method": "Wilson"
+      }
+    },
+    {
+      "id": "Obels et al. 2020",
+      "doi": "10.1177/2515245920918872",
+      "field": "Psychology",
+      "type": "Computational Code/Data Rerun",
+      "sample": "62 eligible Registered Reports from 2014 to 2018, 36 sharing both data and code",
+      "unit": "reports sharing both inputs",
+      "finding": "Scripts ran in 31 cases, but only 21 yielded the main reported results. A working script alone did not ensure the published numbers could be recovered.",
+      "source": "https://www.imprs-life.mpg.de/318287/1_2020_analysis-of-open-data.pdf",
+      "locator": "Abstract, Fig. 1 and Results, pp. 232 to 233",
+      "number": 30,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Single-team Registered Reports with shared inputs. Coders judged which tests were central.",
+      "failure_definition": "Could not recover the main statistics and tests with at most minor script changes such as paths and libraries. The test allowed missing figures.",
+      "verification": {
+        "year": 2020,
+        "first_author": "Obels",
+        "doi": "10.1177/2515245920918872",
+        "endpoint": "https://api.crossref.org/works/10.1177/2515245920918872",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:19Z"
+      },
+      "title": "Analysis of Open Data and Computational Reproducibility in Registered Reports in Psychology",
+      "venue": "Advances in Methods and Practices in Psychological Science",
+      "success_count": 21,
+      "n": 36,
+      "failure_count": 15,
+      "success_rate_pct": 58.33333,
+      "failure_rate_pct": 41.66667,
+      "success_ci95_pct": [
+        42.20025,
+        72.85944
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Roche et al. 2015",
+      "doi": "10.1371/journal.pbio.1002295",
+      "field": "Ecology and evolution",
+      "type": "Data reusability audit",
+      "sample": "100 nonmolecular datasets from seven journals archived in Dryad in 2012 and 2013",
+      "unit": "datasets",
+      "finding": "Archiving made files available but only 36 datasets avoided the reuse barriers. Separately, 56 were incomplete. No ecological effect was retested.",
+      "source": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002295",
+      "locator": "Table 1 and Fig. 2A and 2B",
+      "number": 31,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Only public deposits from journals with strong archiving policies.",
+      "failure_definition": "Archiving choices partly or fully prevented reuse through missing metadata, processed values or unsuitable formats.",
+      "verification": {
+        "year": 2015,
+        "first_author": "Roche",
+        "doi": "10.1371/journal.pbio.1002295",
+        "endpoint": "https://api.crossref.org/works/10.1371/journal.pbio.1002295",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:18Z"
+      },
+      "title": "Public Data Archiving in Ecology and Evolution: How Well Are We Doing?",
+      "venue": "PLOS Biology",
+      "success_count": 36,
+      "n": 100,
+      "failure_count": 64,
+      "success_rate_pct": 36.0,
+      "failure_rate_pct": 64.0,
+      "success_ci95_pct": [
+        27.27122,
+        45.7646
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Ioannidis et al. 2009",
+      "doi": "10.1038/ng.295",
+      "field": "Genomics and biostatistics",
+      "type": "Computational Code/Data Rerun",
+      "sample": "18 Nature Genetics papers from 2005 and 2006, first eligible differential expression table or figure per paper",
+      "unit": "target analyses",
+      "finding": "Two gene expression comparisons matched closely, six showed discrepancies and ten could not be reproduced, often because data were unavailable. Missing data leave the biological claim unresolved.",
+      "source": "https://www.nature.com/articles/ng.295",
+      "locator": "Methods, Table 3 and Fig. 1",
+      "number": 32,
+      "selection_bias_risk": "Medium",
+      "selection_rationale": "Systematic target choice in one journal and one technology.",
+      "failure_definition": "Strict category required reproduction in principle with at most minor differences by analyst judgment. Partial matches and unavailable analyses failed that threshold.",
+      "verification": {
+        "year": 2009,
+        "first_author": "Ioannidis",
+        "doi": "10.1038/ng.295",
+        "endpoint": "https://api.crossref.org/works/10.1038/ng.295",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:18Z"
+      },
+      "title": "Repeatability of published microarray gene expression analyses",
+      "venue": "Nature Genetics",
+      "success_count": 2,
+      "n": 18,
+      "failure_count": 16,
+      "success_rate_pct": 11.11111,
+      "failure_rate_pct": 88.88889,
+      "success_ci95_pct": [
+        3.10195,
+        32.79977
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false
+    },
+    {
+      "id": "Boström et al. 2024 (online 2023)",
+      "doi": "10.1002/adma.202304832",
+      "field": "Materials chemistry",
+      "type": "Direct Empirical Replication",
+      "sample": "10 research groups each tried two published protocols",
+      "unit": "PCN-222 syntheses",
+      "finding": "The recipes were expected to yield specific porous solids. One group obtained pure PCN-222. For PCN-224, three groups obtained the pure linker-disordered form dPCN-224. Mixtures can contain some target material.",
+      "source": "https://onlinelibrary.wiley.com/doi/full/10.1002/adma.202304832",
+      "locator": "Summary graphic and discussion of phase purity",
+      "number": 33,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Two deliberately challenging related materials, with the same groups testing both.",
+      "failure_definition": "The PCN-222 protocol did not yield phase-pure PCN-222 by structural characterization. The second target is separate.",
+      "verification": {
+        "year": 2024,
+        "first_author": "Boström",
+        "doi": "10.1002/adma.202304832",
+        "endpoint": "https://api.crossref.org/works/10.1002/adma.202304832",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:27:50Z"
+      },
+      "title": "How Reproducible is the Synthesis of Zr–Porphyrin Metal–Organic Frameworks? An Interlaboratory Study",
+      "venue": "Advanced Materials",
+      "success_count": 1,
+      "n": 10,
+      "failure_count": 9,
+      "success_rate_pct": 10.0,
+      "failure_rate_pct": 90.0,
+      "success_ci95_pct": [
+        1.78762,
+        40.415
+      ],
+      "ci_method": "Wilson",
+      "direct_comparison": false,
+      "secondary_endpoint": {
+        "field": "Phase-pure disordered dPCN-224",
+        "success_count": 3,
+        "n": 10,
+        "failure_count": 7,
+        "success_rate_pct": 30.0,
+        "failure_rate_pct": 70.0,
+        "success_ci95_pct": [
+          10.77913,
+          60.32219
+        ],
+        "ci_method": "Wilson"
+      }
+    },
+    {
+      "id": "Baker 2016",
+      "doi": "10.1038/533452a",
+      "field": "Cross-field",
+      "type": "Scientist Survey",
+      "sample": "1,576 completed online questionnaires",
+      "unit": "respondents",
+      "finding": "1,137 of 1,576 recalled at least one failed attempt with someone else’s experiment. For their own work, 877 did. One person could experience many successes as well.",
+      "source": "https://www.nature.com/articles/533452a",
+      "locator": "Survey graphic and Nature raw data, Figshare file 5304313",
+      "data_url": "https://figshare.com/articles/dataset/Nature_Reproducibility_survey/3394951",
+      "number": 34,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Voluntary Nature survey. Recall, career length and exposure to attempts vary.",
+      "failure_definition": "Ever tried and failed to reproduce someone else’s experiment. No count of attempts or successful repeats.",
+      "verification": {
+        "year": 2016,
+        "first_author": "Baker",
+        "doi": "10.1038/533452a",
+        "endpoint": "https://api.crossref.org/works/10.1038/533452a",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:19Z"
+      },
+      "title": "1,500 scientists lift the lid on reproducibility",
+      "venue": "Nature",
+      "success_count": null,
+      "n": 1576,
+      "failure_count": null,
+      "success_rate_pct": null,
+      "failure_rate_pct": null,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "rate_note": "No attempt-level rates. Separate respondent counts are in other_experiment_by_field and own_experiment.",
+      "direct_comparison": false,
+      "own_experiment": {
+        "field": "All respondents",
+        "yes": 877,
+        "no": 629,
+        "cannot_recall": 70,
+        "n": 1576,
+        "yes_pct": 55.64721,
+        "yes_ci95_pct": [
+          53.18368,
+          58.08327
+        ]
+      },
+      "other_experiment_by_field": [
+        {
+          "field": "Astronomy and planetary science",
+          "yes": 3,
+          "no": 3,
+          "cannot_recall": 0,
+          "n": 6,
+          "yes_pct": 50.0,
+          "yes_ci95_pct": [
+            18.76163,
+            81.23837
+          ]
+        },
+        {
+          "field": "Biology",
+          "yes": 542,
+          "no": 142,
+          "cannot_recall": 19,
+          "n": 703,
+          "yes_pct": 77.09815,
+          "yes_ci95_pct": [
+            73.84965,
+            80.05212
+          ]
+        },
+        {
+          "field": "Chemistry",
+          "yes": 92,
+          "no": 10,
+          "cannot_recall": 4,
+          "n": 106,
+          "yes_pct": 86.79245,
+          "yes_ci95_pct": [
+            79.04464,
+            91.96679
+          ]
+        },
+        {
+          "field": "Earth and Environmental Science",
+          "yes": 61,
+          "no": 33,
+          "cannot_recall": 1,
+          "n": 95,
+          "yes_pct": 64.21053,
+          "yes_ci95_pct": [
+            54.19151,
+            73.12496
+          ]
+        },
+        {
+          "field": "Engineering",
+          "yes": 54,
+          "no": 10,
+          "cannot_recall": 2,
+          "n": 66,
+          "yes_pct": 81.81818,
+          "yes_ci95_pct": [
+            70.85481,
+            89.28139
+          ]
+        },
+        {
+          "field": "Materials Science",
+          "yes": 55,
+          "no": 18,
+          "cannot_recall": 0,
+          "n": 73,
+          "yes_pct": 75.34247,
+          "yes_ci95_pct": [
+            64.35555,
+            83.79554
+          ]
+        },
+        {
+          "field": "Medicine",
+          "yes": 136,
+          "no": 62,
+          "cannot_recall": 5,
+          "n": 203,
+          "yes_pct": 66.99507,
+          "yes_ci95_pct": [
+            60.26341,
+            73.09547
+          ]
+        },
+        {
+          "field": "Other",
+          "yes": 144,
+          "no": 77,
+          "cannot_recall": 12,
+          "n": 233,
+          "yes_pct": 61.80258,
+          "yes_ci95_pct": [
+            55.42034,
+            67.80195
+          ]
+        },
+        {
+          "field": "Physics",
+          "yes": 50,
+          "no": 34,
+          "cannot_recall": 7,
+          "n": 91,
+          "yes_pct": 54.94505,
+          "yes_ci95_pct": [
+            44.72929,
+            64.76023
+          ]
+        },
+        {
+          "field": "All respondents",
+          "yes": 1137,
+          "no": 389,
+          "cannot_recall": 50,
+          "n": 1576,
+          "yes_pct": 72.14467,
+          "yes_ci95_pct": [
+            69.87963,
+            74.30202
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Fanelli 2018",
+      "doi": "10.1073/pnas.1708272114",
+      "field": "Cross-field",
+      "type": "Evidence review",
+      "sample": "Opinion and synthesis across multiple bodies of evidence",
+      "unit": "none",
+      "finding": "The view that research reliability has broadly worsened over time requires trend evidence. The reviewed indicators did not establish a general decline.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5856498/",
+      "locator": "Opening argument and conclusions",
+      "number": 35,
+      "selection_bias_risk": "High",
+      "selection_rationale": "Narrative choice of heterogeneous literature and indirect indicators.",
+      "failure_definition": "No new trial or binary decision rule.",
+      "verification": {
+        "year": 2018,
+        "first_author": "Fanelli",
+        "doi": "10.1073/pnas.1708272114",
+        "endpoint": "https://api.crossref.org/works/10.1073/pnas.1708272114",
+        "http_status": 200,
+        "checked_utc": "2027-01-01T18:26:20Z"
+      },
+      "title": "Is science really facing a reproducibility crisis, and do we need it to?",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "success_count": null,
+      "n": null,
+      "failure_count": null,
+      "success_rate_pct": null,
+      "failure_rate_pct": null,
+      "success_ci95_pct": null,
+      "ci_method": null,
+      "direct_comparison": false
+    }
+  ]
+}

@@ -1,0 +1,2064 @@
+{
+  "schema_version": "1.0",
+  "as_of_utc": "2027-01-01",
+  "doi_metadata_accept": "application/vnd.citationstyles.csl+json",
+  "scope": "Targeted literature review and public case verification. No population sampling of X or of oncology papers.",
+  "ledger": {
+    "updated_utc": "2027-01-01T14:06:15Z",
+    "projects": 52,
+    "role_by_id": {
+      "bik_mbio_2016": "Categories II and III enter the model. Both overall and category rates are in descriptive analysis.",
+      "melissa_duped": "Descriptive event yield and model commentary only.",
+      "imagetwin_genai_2026": "Descriptive AI image use, outside the model calculation.",
+      "acuna_2018_pmc_images": "Descriptive panel extrapolation.",
+      "strangemodels": "Descriptive index snapshot.",
+      "proofig_ai": "Tool profile."
+    }
+  },
+  "sources": {
+    "bik": {
+      "doi": "10.1128/mBio.00809-16",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1128/mBio.00809-16",
+      "doi_landing_http": 403,
+      "crossref_url": "https://api.crossref.org/works/10.1128/mBio.00809-16",
+      "crossref_http": 200,
+      "title": "The Prevalence of Inappropriate Image Duplication in Biomedical Research Publications",
+      "access": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4941872/",
+        "http": 200,
+        "type": "full text"
+      }
+    },
+    "mcb": {
+      "doi": "10.1128/MCB.00309-18",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1128/MCB.00309-18",
+      "doi_landing_http": 403,
+      "crossref_url": "https://api.crossref.org/works/10.1128/MCB.00309-18",
+      "crossref_http": 200,
+      "title": "Analysis and Correction of Inappropriate Image Duplication: the Molecular and Cellular Biology Experience",
+      "access": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6168979/",
+        "http": 200,
+        "type": "full text"
+      }
+    },
+    "asm": {
+      "doi": "10.1128/mbio.01990-25",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1128/mbio.01990-25",
+      "doi_landing_http": 403,
+      "crossref_url": "https://api.crossref.org/works/10.1128/mbio.01990-25",
+      "crossref_http": 200,
+      "title": "ASM incorporates Imagetwin to address image duplication and preserve scientific accuracy",
+      "access": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12505991/",
+        "http": 200,
+        "type": "full text"
+      }
+    },
+    "acuna": {
+      "doi": "10.1101/269415",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1101/269415",
+      "doi_landing_http": 200,
+      "crossref_url": "https://api.crossref.org/works/10.1101/269415",
+      "crossref_http": 200,
+      "title": "Bioscience-scale automated detection of figure element reuse",
+      "access": {
+        "url": "https://www.biorxiv.org/content/10.1101/269415v3.full",
+        "http": 200,
+        "type": "full text"
+      }
+    },
+    "david": {
+      "doi": "10.1101/2023.09.03.556099",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1101/2023.09.03.556099",
+      "doi_landing_http": 200,
+      "crossref_url": "https://api.crossref.org/works/10.1101/2023.09.03.556099",
+      "crossref_http": 200,
+      "title": "A Quantitative Study of Inappropriate Image Duplication in the Journal Toxicology Reports",
+      "access": {
+        "url": "https://www.biorxiv.org/content/10.1101/2023.09.03.556099v2.full",
+        "http": 200,
+        "type": "full text"
+      }
+    },
+    "byrne": {
+      "doi": "10.1007/s11192-016-2209-6",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1007/s11192-016-2209-6",
+      "doi_landing_http": 200,
+      "crossref_url": "https://api.crossref.org/works/10.1007/s11192-016-2209-6",
+      "crossref_http": 200,
+      "title": "Striking similarities between publications from China describing single gene knockdown experiments in human cancer cell lines",
+      "access": {
+        "url": "https://membres-lig.imag.fr/labbe/Publi/ByrneLabbe2016.pdf",
+        "http": 200,
+        "type": "full text"
+      }
+    },
+    "card": {
+      "doi": "10.1016/j.cjca.2026.07.375",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1016/j.cjca.2026.07.375",
+      "doi_landing_http": 200,
+      "crossref_url": "https://api.crossref.org/works/10.1016/j.cjca.2026.07.375",
+      "crossref_http": 200,
+      "title": "Problematic Articles in Preclinical Literature on Microvascular Injury After Acute Myocardial Infarction",
+      "access": {
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1016/j.cjca.2026.07.375%22&format=json&resultType=core",
+        "http": 200,
+        "type": "Europe PMC indexed author abstract"
+      }
+    },
+    "christ": {
+      "doi": "10.1002/1873-3468.13201",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1002/1873-3468.13201",
+      "doi_landing_http": 403,
+      "crossref_url": "https://api.crossref.org/works/10.1002/1873-3468.13201",
+      "crossref_http": 200,
+      "title": "Systematic fabrication of scientific images revealed",
+      "access": {
+        "url": "https://api.crossref.org/works/10.1002/1873-3468.13201",
+        "http": 200,
+        "type": "Publisher abstract deposited with Crossref"
+      }
+    },
+    "raw": {
+      "doi": "10.1002/1873-3468.14143",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1002/1873-3468.14143",
+      "doi_landing_http": 403,
+      "crossref_url": "https://api.crossref.org/works/10.1002/1873-3468.14143",
+      "crossref_http": 200,
+      "title": "The raw truth about paper mills",
+      "access": {
+        "url": "https://api.crossref.org/works/10.1002/1873-3468.14143",
+        "http": 200,
+        "type": "Publisher abstract deposited with Crossref"
+      }
+    },
+    "thorp": {
+      "doi": "10.1126/science.adv4633",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.1126/science.adv4633",
+      "doi_landing_http": 403,
+      "crossref_url": "https://api.crossref.org/works/10.1126/science.adv4633",
+      "crossref_http": 200,
+      "title": "Steady going in 2025",
+      "access": {
+        "url": "https://api.crossref.org/works/10.1126/science.adv4633",
+        "http": 200,
+        "type": "Crossref metadata only. Counts from indexed Science editorial excerpt."
+      }
+    },
+    "err": {
+      "doi": "10.3727/096504017X14811155525280",
+      "doi_metadata_http": 200,
+      "doi_url": "https://doi.org/10.3727/096504017X14811155525280",
+      "doi_landing_http": 200,
+      "crossref_url": "https://api.crossref.org/works/10.3727/096504017X14811155525280",
+      "crossref_http": 200,
+      "title": "ERRATUM",
+      "access": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7840779/",
+        "http": 200,
+        "type": "full text"
+      }
+    },
+    "pro": {
+      "url": "https://www.proofig.com/news/ars-technica-reports-cutting-edge-ai-innovations-halt-image-manipulation-in-science-including-insights-from-proofig-ai/",
+      "http": 200
+    },
+    "pro26": {
+      "url": "https://www.proofig.com/news/aries-systems-and-proofig-ai-partner-to-automate-image-integrity-checks-in-the-editorial-workflow/",
+      "http": 200
+    },
+    "im.pdf": {
+      "url": "https://imagetwin.ai/wp-content/uploads/2026/12/imagetwin-white-paper-ai-generated-scientific-figures.pdf",
+      "http": 200
+    },
+    "qij": {
+      "url": "https://api.crossref.org/journals/1353-3452/works?filter=from-pub-date:2017-01-01,until-pub-date:2017-12-31&query.author=Qi&rows=5",
+      "http": 200
+    },
+    "qi": {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH:Qi%20AND%20JOURNAL:%22Sci%20Eng%20Ethics%22%20AND%20PUB_YEAR:2017&format=json",
+      "http": 200
+    },
+    "sm": {
+      "url": "https://strangemodels.com/cancer/",
+      "http": 200
+    },
+    "au": {
+      "url": "https://audit.science/rpc/findings.list?issue_types=cross_paper_image_reuse&page_size=100",
+      "http": 200
+    },
+    "rw": {
+      "url": "https://retractionwatch.com/2026/04/19/elisabeth-bik-scientific-sleuth-image-duplication-mbio-biorxiv-preprint/",
+      "http": 200
+    },
+    "duped": {
+      "url": "https://rtrd.dev/duped/",
+      "http": 200
+    },
+    "index": {
+      "url": "https://strangemodels.com/index/methods.html",
+      "http": 200
+    },
+    "atlas": {
+      "url": "https://strangemodels.com/index/atlas.json",
+      "http": 200
+    }
+  },
+  "studies": {
+    "bik": {
+      "scope": "Within-paper photographic duplication, 40 journals, Western blot search, 1995 to 2014",
+      "papers": {
+        "numerator": 782,
+        "denominator": 20621,
+        "percent": 3.79225,
+        "wilson95_percent": [
+          3.54,
+          4.06
+        ]
+      },
+      "simple": {
+        "numerator": 230,
+        "denominator": 20621,
+        "percent": 1.11537
+      },
+      "repositioned": {
+        "numerator": 356,
+        "denominator": 20621,
+        "percent": 1.7264
+      },
+      "altered": {
+        "numerator": 196,
+        "denominator": 20621,
+        "percent": 0.95049
+      },
+      "repositioned_or_altered": {
+        "numerator": 552,
+        "denominator": 20621,
+        "percent": 2.67688,
+        "wilson95_percent": [
+          2.47,
+          2.91
+        ]
+      },
+      "no_detected_duplication": 19839
+    },
+    "mcb": {
+      "scope": "Published photographic papers, 120 per year, 2009 to 2016",
+      "papers": {
+        "numerator": 59,
+        "denominator": 960,
+        "percent": 6.14583,
+        "wilson95_percent": [
+          4.79,
+          7.85
+        ]
+      },
+      "corrections": 41,
+      "retractions": 5,
+      "no_action": 13
+    },
+    "rw": {
+      "scope": "Bik interview, April 19, 2026. Follow-up of the same 782 flagged papers.",
+      "notices": {
+        "numerator": 475,
+        "denominator": 782,
+        "percent": 60.74169
+      },
+      "corrections": 256,
+      "retractions": 177,
+      "expressions_of_concern": 42,
+      "no_known_notice": 307
+    },
+    "acuna": {
+      "scope": "bioRxiv v3, PMC Open Access, early 2015. Mixed reuse locations, restricted cross-paper comparisons.",
+      "papers": 760036,
+      "images": 2628959,
+      "matches_reviewed_by_all_three": 1055,
+      "estimated_percent_at_least_one_suspicious": 1.47,
+      "estimated_percent_unanimous_highest_concern": 0.59,
+      "cross_article_share_of_suspicious_matches_percent": 26.7,
+      "cross_article_share_of_highest_concern_matches_percent": 43.1
+    },
+    "david": {
+      "scope": "Toxicology Reports, preprint v2, within and between papers combined",
+      "unique_articles": 1540,
+      "eligible_papers": {
+        "numerator": 115,
+        "denominator": 715,
+        "percent": 16.08392,
+        "wilson95_percent": [
+          13.57,
+          18.96
+        ]
+      },
+      "manual": 63,
+      "additional_imagetwin": 41,
+      "previous_pubpeer": 11
+    },
+    "card": {
+      "scope": "Preclinical myocardial microvascular injury, duplication or manipulation combined",
+      "image_concerns": {
+        "numerator": 46,
+        "denominator": 201,
+        "percent": 22.88557
+      },
+      "other_data_concerns": 11
+    },
+    "duped": {
+      "scope": "Dynamic project, rounded inventory. Event counts, no distinct paper rate.",
+      "papers_approx": 1200000,
+      "figures_approx": 8300000,
+      "events": 3677,
+      "within_events": 3649,
+      "cross_events": 28,
+      "events_per_1000_papers": 3.0642,
+      "cross_events_per_million_papers": 23.33,
+      "distinct_affected_papers": null
+    },
+    "index": {
+      "scope": "Strange Models oncology. Nonrandom searches, historical results retained.",
+      "initial_report": {
+        "numerator": 866,
+        "denominator": 99013,
+        "percent": 0.87463
+      },
+      "inventory_articles": 942606,
+      "inventory_figures": 4684380,
+      "ledger_listing": 2672,
+      "live_listing": 2650,
+      "comparisons": 1500,
+      "version": "cd1d720380b145"
+    },
+    "im.pdf": {
+      "scope": "Vendor screen, AI creation or editing, August to November 2026. Excluded from duplication rates.",
+      "flagged_papers": {
+        "numerator": 16023,
+        "denominator": 268157,
+        "percent": 5.97523
+      },
+      "flagged_figures": {
+        "numerator": 29395,
+        "denominator": 1311033,
+        "percent": 2.24213
+      },
+      "historical_control_figures": 101592,
+      "historical_control_papers": 24872,
+      "control_flags": 0
+    },
+    "byrne": {
+      "similar_gene_knockdown_papers": 48,
+      "duplication_rate": null
+    },
+    "christ": {
+      "submissions_sharing_blot_backgrounds": 12,
+      "duplication_rate": null
+    }
+  },
+  "prepublication": {
+    "mcb": {
+      "stage": "Accepted, two months in 2013",
+      "broad_image_flags": {
+        "numerator": 12,
+        "denominator": 83,
+        "percent": 14.45783
+      },
+      "revised_figures": 11,
+      "explained": 1
+    },
+    "asm": {
+      "stage": "After acceptance, 15 journals, March 2023 to March 2024",
+      "any_concern_screened": {
+        "numerator": 410,
+        "denominator": 2627,
+        "percent": 15.60716
+      },
+      "duplication_screened": {
+        "numerator": 248,
+        "denominator": 2627,
+        "percent": 9.44043
+      },
+      "duplication_all_accepted": {
+        "numerator": 248,
+        "denominator": 6416,
+        "percent": 3.86534
+      },
+      "duplicate_share_from_earlier_articles_percent_approx": 5.3,
+      "splicing": 125,
+      "uneven_enhancement": 37,
+      "acceptance_revoked": {
+        "numerator": 6,
+        "denominator": 2627,
+        "percent": 0.2284
+      }
+    },
+    "pro": {
+      "stage": "AACR accepted manuscripts, January 2021 to May 2022, vendor account",
+      "potential_duplication": {
+        "numerator": 208,
+        "denominator": 1367,
+        "percent": 15.2158
+      },
+      "withdrawn": {
+        "numerator": 4,
+        "denominator": 1367,
+        "percent": 0.29261
+      }
+    },
+    "thorp": {
+      "stage": "Science family peer review, 2024, editorial report",
+      "requests_for_explanation": 23,
+      "denominator_strictly_greater_than": 2000,
+      "percent_strictly_below": 1.15
+    }
+  },
+  "pooled_cross_paper_prevalence": null,
+  "intent_rate": null,
+  "exclusions": [
+    "No matching Qi 2017 Science and Engineering Ethics image study located via qi and qij.",
+    "Vendor marketing ranges, AI-use rates and raw match counts excluded from prevalence estimates."
+  ],
+  "inventory": {
+    "source": "au",
+    "records": 34,
+    "distinct_unordered_pairs": 32,
+    "distinct_papers": 64,
+    "scope": "Linkage check only. No validation of all underlying claims.",
+    "pairs": [
+      {
+        "pmcids": [
+          "PMC5314629",
+          "PMC5405470"
+        ],
+        "finding_ids": [
+          2191
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC7381747",
+          "PMC7481213"
+        ],
+        "finding_ids": [
+          2944
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC5504657",
+          "PMC5716366"
+        ],
+        "finding_ids": [
+          1147,
+          1146
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC3851855",
+          "PMC3998010"
+        ],
+        "finding_ids": [
+          3247
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4322803",
+          "PMC4626681"
+        ],
+        "finding_ids": [
+          2351
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC7053330",
+          "PMC7106599"
+        ],
+        "finding_ids": [
+          2786
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4711019",
+          "PMC4732840"
+        ],
+        "finding_ids": [
+          2349
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC3978564",
+          "PMC5833401"
+        ],
+        "finding_ids": [
+          2279
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC5077974",
+          "PMC6489624"
+        ],
+        "finding_ids": [
+          2283
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC6278553",
+          "PMC6409413"
+        ],
+        "finding_ids": [
+          2195
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4864275",
+          "PMC5097976"
+        ],
+        "finding_ids": [
+          2189
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC6468170",
+          "PMC7072626"
+        ],
+        "finding_ids": [
+          8603
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4196159",
+          "PMC4899014"
+        ],
+        "finding_ids": [
+          2289
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC10589970",
+          "PMC11950572"
+        ],
+        "finding_ids": [
+          5268
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC6281640",
+          "PMC6997171"
+        ],
+        "finding_ids": [
+          693
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4522960",
+          "PMC4611729"
+        ],
+        "finding_ids": [
+          2193
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC6435535",
+          "PMC6865000"
+        ],
+        "finding_ids": [
+          757,
+          758
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC8735879",
+          "PMC8890522"
+        ],
+        "finding_ids": [
+          7317
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC5361675",
+          "PMC5626923"
+        ],
+        "finding_ids": [
+          2284
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC6117363",
+          "PMC7442791"
+        ],
+        "finding_ids": [
+          7547
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4694850",
+          "PMC5008302"
+        ],
+        "finding_ids": [
+          5057
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4859961",
+          "PMC5880519"
+        ],
+        "finding_ids": [
+          2785
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC6590603",
+          "PMC7373100"
+        ],
+        "finding_ids": [
+          3130
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC6688135",
+          "PMC7205794"
+        ],
+        "finding_ids": [
+          6010
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4745744",
+          "PMC5431445"
+        ],
+        "finding_ids": [
+          6008
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC5833797",
+          "PMC6141540"
+        ],
+        "finding_ids": [
+          5267
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC4489611",
+          "PMC4742173"
+        ],
+        "finding_ids": [
+          2784
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC6145328",
+          "PMC6280546"
+        ],
+        "finding_ids": [
+          3129
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC5833349",
+          "PMC5906621"
+        ],
+        "finding_ids": [
+          3128
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC10249301",
+          "PMC10409682"
+        ],
+        "finding_ids": [
+          694
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC7729016",
+          "PMC8958009"
+        ],
+        "finding_ids": [
+          260
+        ]
+      },
+      {
+        "pmcids": [
+          "PMC7360968",
+          "PMC9217934"
+        ],
+        "finding_ids": [
+          7653
+        ]
+      }
+    ]
+  },
+  "case_method": "OpenCV 5.1.0. Read PMC JPEGs as grayscale. Locate candidate matches with SIFT at 2x, descriptor ratio below 0.77 and local affine RANSAC at 2.5 original pixels. Test reflection for the ovarian and breast comparison. Review regions against captions. Matrices map source pixel centers to target coordinates from the original JPEGs. Warp the target to source dimensions with INTER_LINEAR and WARP_INVERSE_MAP. For source_box_xyxy use zero-based [left, top, right, bottom] with right and bottom excluded. Pearson r compares source with aligned target. shift8_r moves the target crop eight pixels to the right on that aligned grid. Regions selected for overlap, no probability interpretation.",
+  "cases": [
+    {
+      "id": 1,
+      "subject": "Twenty tumors, two gene experiments",
+      "claim": "The lung paper presents CMT-167 tumors after changing TRIM28 and giving anti-PD-1. The liver paper presents Hepa1-6 tumors after changing RNF2 with the same class of therapy.",
+      "reality": "All four rows of five specimens align, including the small bottom row and shadows. One photograph cannot document two independent responses. The growth curves require their own data.",
+      "discovery": {
+        "post": "https://x.com/MushtaqBilalPhD/status/2138972698202292267",
+        "posted": "Fri Jan 01 12:16:46 +0000 2027",
+        "views_snapshot": 16575,
+        "scope": "case",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/MushtaqBilalPhD/status/2138972698202292267",
+          "http": 200
+        },
+        "comparison": "https://audit.science/finding/5268"
+      },
+      "papers": [
+        {
+          "doi": "10.1186/s13046-023-02862-3",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1186/s13046-023-02862-3",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1186/s13046-023-02862-3",
+          "crossref_http": 200,
+          "title": "E3 ligase TRIM28 promotes anti-PD-1 resistance in non-small cell lung cancer by enhancing the recruitment of myeloid-derived suppressor cells",
+          "pmcid": "PMC10589970",
+          "journal": "Journal of experimental & clinical cancer research : CR",
+          "first_published": "2023-10-21",
+          "panel": "2B",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10589970/#Fig2",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/415d/10589970/39b4debf898b/13046_2023_2862_Fig5_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "760d2dd333af02e5b8e1ece5e702b6ea664d07e7742c70a682715b19db216edc",
+          "width_height_px": [
+            744,
+            1084
+          ]
+        },
+        {
+          "doi": "10.1007/s00262-025-04002-6",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1007/s00262-025-04002-6",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1007/s00262-025-04002-6",
+          "crossref_http": 200,
+          "title": "RNF2 induces myeloid-derived suppressor cells chemotaxis and promotes hepatocellular carcinoma progression through the TRAF2-NF-κB signaling axis",
+          "pmcid": "PMC11950572",
+          "journal": "Cancer immunology, immunotherapy : CII",
+          "first_published": "2025-03-27",
+          "panel": "6B",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11950572/#Fig6",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5ca9/11950572/54b683885dae/262_2025_4002_Fig6_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "36fe66cbff01f75cbd2cf7420b7c4d51d3b045f15992a62c09db5aaaea626401",
+          "width_height_px": [
+            677,
+            728
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC10589970",
+          "target": "PMC11950572",
+          "source_box_xyxy": [
+            183,
+            210,
+            484,
+            404
+          ],
+          "source_to_target": [
+            [
+              0.65944006,
+              0.00708501,
+              347.87279474
+            ],
+            [
+              -0.00319431,
+              0.61737094,
+              -113.4007351
+            ]
+          ],
+          "grayscale_r": 0.9889,
+          "shift8_r": 0.5058
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "subject": "One invasion field in five papers",
+      "claim": "The labels describe miR-148a treatment in liver cells, a bile duct control, baseline liver cells, an ovarian control and TGF-β1 treatment in liver cells.",
+      "reality": "The same cell clusters and gaps recur, with the ovarian field rotated 180°. The clip shows five papers but only three cancer types. These fields cannot demonstrate five separate observations.",
+      "discovery": {
+        "post": "https://x.com/strangemodels/status/2134150099408224705",
+        "posted": "Sat Dec 19 04:53:28 +0000 2026",
+        "views_snapshot": 111498,
+        "scope": "case",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/strangemodels/status/2134150099408224705",
+          "http": 200
+        },
+        "frames_seconds": [
+          0,
+          2.5,
+          5,
+          7.5,
+          10
+        ]
+      },
+      "papers": [
+        {
+          "doi": "10.3892/etm.2014.2137",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.3892/etm.2014.2137",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.3892/etm.2014.2137",
+          "crossref_http": 200,
+          "title": "microRNA-148a inhibits hepatocellular carcinoma cell invasion by targeting sphingosine-1-phosphate receptor 1",
+          "pmcid": "PMC4280928",
+          "journal": "Experimental and therapeutic medicine",
+          "first_published": "2014-12-16",
+          "panel": "4",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4280928/#f4-etm-09-02-0579",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6201/4280928/874ce3e253ee/ETM-09-02-0579-g03.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "bae89d85377ace0d96aeeee9dcc200e3cf543a838ebbf9397a2f54b6fcd6b77c",
+          "width_height_px": [
+            716,
+            440
+          ]
+        },
+        {
+          "doi": "10.18632/oncotarget.4862",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.18632/oncotarget.4862",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.18632/oncotarget.4862",
+          "crossref_http": 200,
+          "title": "SALL4 is a novel therapeutic target in intrahepatic cholangiocarcinoma",
+          "pmcid": "PMC4694999",
+          "journal": "Oncotarget",
+          "first_published": "2015-09-01",
+          "panel": "6",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4694999/#F6",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/5c9d/4694999/fe1b9fd2bc05/oncotarget-06-27416-g006.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "69ad3a21eeb10d3a0f579219f42b3253e930d3db120799ae68dc64b5676a4b9a",
+          "width_height_px": [
+            600,
+            408
+          ]
+        },
+        {
+          "doi": "10.14348/molcells.2016.2161",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.14348/molcells.2016.2161",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.14348/molcells.2016.2161",
+          "crossref_http": 200,
+          "title": "miR-101 Inhibiting Cell Proliferation, Migration and Invasion in Hepatocellular Carcinoma through Downregulating Girdin",
+          "pmcid": "PMC4757808",
+          "journal": "Molecules and cells",
+          "first_published": "2016-01-07",
+          "panel": "3B",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4757808/#f3-molce-39-2-96",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/2736/4757808/4008b5e1f39b/molce-39-2-96f3.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "729708fd3ea9bfc3106b5feab0baa70340ed5f47015801a1e20d4fe7ced0a2dc",
+          "width_height_px": [
+            686,
+            485
+          ]
+        },
+        {
+          "doi": "10.3727/096504016X14685034103275",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.3727/096504016X14685034103275",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.3727/096504016X14685034103275",
+          "crossref_http": 200,
+          "title": "Suppressive Role of MicroRNA-148a in Cell Proliferation and Invasion in Ovarian Cancer Through Targeting Transforming Growth Factor-β-Induced 2",
+          "pmcid": "PMC7838687",
+          "journal": "Oncology research",
+          "first_published": "2016-01-01",
+          "panel": "3A",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7838687/#fig3",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/bb9c/7838687/89f428c76879/OR-24-353-g003.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "3d85fba151b7452beedbf2118fd50ef64eb795178d926cb3a7c4adf2d61b0b1a",
+          "width_height_px": [
+            784,
+            792
+          ]
+        },
+        {
+          "doi": "10.3727/096504017X14938093512742",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.3727/096504017X14938093512742",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.3727/096504017X14938093512742",
+          "crossref_http": 200,
+          "title": "Inhibition of ERK1/2 Signaling Impairs the Promoting Effects of TGF-β1 on Hepatocellular Carcinoma Cell Invasion and Epithelial‐Mesenchymal Transition",
+          "pmcid": "PMC7841251",
+          "journal": "Oncology research",
+          "first_published": "2017-05-11",
+          "panel": "4C",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841251/#fig4",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7d1b/7841251/44569f56676e/OR-25-1607-g004.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "f52afa42d1fe289a9d2fcb680521dbfa537606df852db11bae0c0dceadb82148",
+          "width_height_px": [
+            740,
+            688
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC4280928",
+          "target": "PMC4694999",
+          "source_box_xyxy": [
+            237,
+            24,
+            381,
+            134
+          ],
+          "source_to_target": [
+            [
+              1.17008832,
+              -0.00031903,
+              -240.4562383
+            ],
+            [
+              -0.00014653,
+              1.16795098,
+              -2.12966683
+            ]
+          ],
+          "grayscale_r": 0.9914,
+          "shift8_r": 0.0589
+        },
+        {
+          "source": "PMC4280928",
+          "target": "PMC4757808",
+          "source_box_xyxy": [
+            237,
+            24,
+            378,
+            137
+          ],
+          "source_to_target": [
+            [
+              0.66251161,
+              -0.00043685,
+              -108.58525879
+            ],
+            [
+              -0.00015644,
+              0.66370926,
+              341.02699618
+            ]
+          ],
+          "grayscale_r": 0.9731,
+          "shift8_r": 0.1256
+        },
+        {
+          "source": "PMC4280928",
+          "target": "PMC7838687",
+          "source_box_xyxy": [
+            239,
+            32,
+            382,
+            118
+          ],
+          "source_to_target": [
+            [
+              -0.6654945,
+              0.0004331,
+              296.26998589
+            ],
+            [
+              -6.397e-05,
+              -0.6654455,
+              132.14152478
+            ]
+          ],
+          "grayscale_r": 0.9545,
+          "shift8_r": 0.0829
+        },
+        {
+          "source": "PMC4280928",
+          "target": "PMC7841251",
+          "source_box_xyxy": [
+            237,
+            33,
+            382,
+            139
+          ],
+          "source_to_target": [
+            [
+              0.85682226,
+              0.00012523,
+              -33.74474681
+            ],
+            [
+              0.00011547,
+              0.85543381,
+              276.82699378
+            ]
+          ],
+          "grayscale_r": 0.9844,
+          "shift8_r": 0.1684
+        }
+      ],
+      "notice": "err corrects equal contribution only. No replacement of Figure 3A in that notice."
+    },
+    {
+      "id": 3,
+      "subject": "Liver and pancreatic signaling",
+      "claim": "Both studies show how reducing NEDD4 affects signaling, one in liver cancer and one in pancreatic cancer.",
+      "reality": "Fluorescent nuclei align across the grids. The shared images cannot independently confirm the response in both tissues. The 45 tiles include separate channels and merges.",
+      "discovery": {
+        "post": "https://x.com/strangemodels/status/2134514419207967006",
+        "posted": "Sun Dec 20 05:01:09 +0000 2026",
+        "views_snapshot": 18687,
+        "scope": "case",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/strangemodels/status/2134514419207967006",
+          "http": 200
+        },
+        "comparison": "https://strangemodels.com/index/#S41"
+      },
+      "papers": [
+        {
+          "doi": "10.3892/ol.2017.6532",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.3892/ol.2017.6532",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.3892/ol.2017.6532",
+          "crossref_http": 200,
+          "title": "NEDD4 promotes cell growth and migration via PTEN/PI3K/AKT signaling in hepatocellular carcinoma",
+          "pmcid": "PMC5588169",
+          "journal": "Oncology letters",
+          "first_published": "2017-07-07",
+          "panel": "3",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5588169/#f3-ol-0-0-6532",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/aece/5588169/002a15c2e153/ol-14-03-2649-g02.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "f1b9859a2bb18082527557f1616817d56f2966b3603210637ca55916387c73a1",
+          "width_height_px": [
+            677,
+            1041
+          ]
+        },
+        {
+          "doi": "10.18632/oncotarget.15446",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.18632/oncotarget.15446",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.18632/oncotarget.15446",
+          "crossref_http": 200,
+          "title": "The E3 ubiquitin ligase NEDD4 is translationally upregulated and facilitates pancreatic cancer",
+          "pmcid": "PMC5386762",
+          "journal": "Oncotarget",
+          "first_published": "2017-03-01",
+          "panel": "2",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5386762/#F2",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/9aa0/5386762/b24e23c2f083/oncotarget-08-20288-g002.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "f894a3dbb20bd6bb19ea351ce92def9bdc0cdc82febab82b2853e53a8675a272",
+          "width_height_px": [
+            650,
+            1017
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC5588169",
+          "target": "PMC5386762",
+          "source_box_xyxy": [
+            113,
+            26,
+            285,
+            312
+          ],
+          "source_to_target": [
+            [
+              0.98304699,
+              1.994e-05,
+              -11.62461753
+            ],
+            [
+              -6.97e-05,
+              0.98340872,
+              -3.31984345
+            ]
+          ],
+          "grayscale_r": 0.8608,
+          "shift8_r": 0.3582
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "subject": "Bone, colorectal and lung cell movement",
+      "claim": "The panels illustrate movement of bone cancer cells, colorectal cells after vitamin D receptor interference and lung cells under a microRNA intervention.",
+      "reality": "A common stained field appears in all three, with a half-turn in the colorectal panel. The labels cannot establish three independent assays.",
+      "discovery": {
+        "post": "https://x.com/strangemodels/status/2133679421316104519",
+        "posted": "Thu Dec 17 21:43:10 +0000 2026",
+        "views_snapshot": 4242,
+        "scope": "case",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/strangemodels/status/2133679421316104519",
+          "http": 200
+        },
+        "comparison": "https://strangemodels.com/index/#R113"
+      },
+      "papers": [
+        {
+          "doi": "10.3390/cells9010087",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.3390/cells9010087",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.3390/cells9010087",
+          "crossref_http": 200,
+          "title": "Metabolism of Reactive Oxygen Species in Osteosarcoma and Potential Treatment Applications",
+          "pmcid": "PMC7017125",
+          "journal": "Cells",
+          "first_published": "2019-12-30",
+          "panel": "8A",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7017125/#cells-09-00087-f008",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/de02/7017125/ffec856f99c6/cells-09-00087-g008.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "b41bc6e5554af3ce271c944856774158500f83e67f45f3a9934c76c6095cbf09",
+          "width_height_px": [
+            745,
+            709
+          ]
+        },
+        {
+          "doi": "10.1186/s12885-023-10690-z",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1186/s12885-023-10690-z",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1186/s12885-023-10690-z",
+          "crossref_http": 200,
+          "title": "Vitamin D receptor prevents tumour development by regulating the Wnt/β-catenin signalling pathway in human colorectal cancer",
+          "pmcid": "PMC10091620",
+          "journal": "BMC cancer",
+          "first_published": "2023-04-12",
+          "panel": "2D",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10091620/#Fig2",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/98ea/10091620/93347f995b8e/12885_2023_10690_Fig2_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "3fa128e0df773a3e796e1482170d9e189c6106181a0c11ea67b3bed9cd876f7e",
+          "width_height_px": [
+            708,
+            448
+          ]
+        },
+        {
+          "doi": "10.3892/ol.2019.11102",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.3892/ol.2019.11102",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.3892/ol.2019.11102",
+          "crossref_http": 200,
+          "title": "miR‑512‑5p suppresses the progression of non‑small cell lung cancer by targeting β‑catenin",
+          "pmcid": "PMC6923952",
+          "journal": "Oncology letters",
+          "first_published": "2019-11-14",
+          "panel": "4C",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6923952/#f4-ol-0-0-11102",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/34d5/6923952/350fbb4f9af4/ol-19-01-0415-g03.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "78dcbfaaebe1706817c658a08062ad50ec2a6fa9fbd0d89a8d305b6f655519c9",
+          "width_height_px": [
+            677,
+            615
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC7017125",
+          "target": "PMC10091620",
+          "source_box_xyxy": [
+            37,
+            41,
+            215,
+            176
+          ],
+          "source_to_target": [
+            [
+              -1.24930621,
+              -9.249e-05,
+              274.74999911
+            ],
+            [
+              -0.00010152,
+              -1.24605,
+              476.9135061
+            ]
+          ],
+          "grayscale_r": 0.9299,
+          "shift8_r": 0.0246
+        },
+        {
+          "source": "PMC7017125",
+          "target": "PMC6923952",
+          "source_box_xyxy": [
+            37,
+            42,
+            196,
+            141
+          ],
+          "source_to_target": [
+            [
+              1.16491356,
+              0.00033609,
+              186.80754689
+            ],
+            [
+              -6.403e-05,
+              1.22437318,
+              427.69459887
+            ]
+          ],
+          "grayscale_r": 0.9186,
+          "shift8_r": 0.0284
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "subject": "Mouse prostate and human stomach",
+      "claim": "The first colony assay tests NSD2 silencing in mouse prostate cells. The second tests circular RNA knockdown in human gastric cells.",
+      "reality": "The colony pattern inside a dish aligns. The image cannot establish growth in both species.",
+      "discovery": {
+        "post": "https://x.com/strangemodels/status/2133785933040222534",
+        "posted": "Fri Dec 18 04:46:24 +0000 2026",
+        "views_snapshot": 1487,
+        "scope": "case",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/strangemodels/status/2133785933040222534",
+          "http": 200
+        },
+        "comparison": "https://strangemodels.com/index/#R129"
+      },
+      "papers": [
+        {
+          "doi": "10.1038/s41467-018-07511-4",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1038/s41467-018-07511-4",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41467-018-07511-4",
+          "crossref_http": 200,
+          "title": "NSD2 is a conserved driver of metastatic prostate cancer progression",
+          "pmcid": "PMC6281610",
+          "journal": "Nature communications",
+          "first_published": "2018-12-05",
+          "panel": "5d",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6281610/#Fig5",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6f74/6281610/7b1fed02dcb4/41467_2018_7511_Fig5_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "a57ab0ac728dba1ed7360a8ebd0437ae7e7578316097b799fff6fd7b9f17fbf1",
+          "width_height_px": [
+            767,
+            1272
+          ]
+        },
+        {
+          "doi": "10.1080/21655979.2021.1960769",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1080/21655979.2021.1960769",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.1080/21655979.2021.1960769",
+          "crossref_http": 200,
+          "title": "Upregulated circRNA_102231 promotes gastric cancer progression and its clinical significance",
+          "pmcid": "PMC8806414",
+          "journal": "Bioengineered",
+          "first_published": "2021-12-01",
+          "panel": "2c",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806414/#f0002",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/77b1/8806414/26db98326d95/KBIE_A_1960769_F0002_OC.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "79097a862da2283988fdc2e54a4c514621834039452141524d7ddf9219fd0e73",
+          "width_height_px": [
+            800,
+            810
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC6281610",
+          "target": "PMC8806414",
+          "source_box_xyxy": [
+            246,
+            716,
+            357,
+            823
+          ],
+          "source_to_target": [
+            [
+              1.15729375,
+              0.0001818,
+              334.64007829
+            ],
+            [
+              0.00073687,
+              1.15797217,
+              -777.98641386
+            ]
+          ],
+          "grayscale_r": 0.9891,
+          "shift8_r": 0.5035
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "subject": "Ovarian migration and breast invasion",
+      "claim": "One paper shows ovarian cell movement after reducing RASAL2. The other shows breast cell invasion after miR-136 treatment.",
+      "reality": "Two fields align after reflection and scaling. The ovarian control aligns with the breast intervention, so the images cannot independently establish the treatment contrast.",
+      "discovery": {
+        "post": "https://x.com/MushtaqBilalPhD/status/2138972729181372780",
+        "posted": "Fri Jan 01 12:16:53 +0000 2027",
+        "views_snapshot": 745,
+        "scope": "case",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/MushtaqBilalPhD/status/2138972729181372780",
+          "http": 200
+        },
+        "comparison": "https://audit.science/finding/2289"
+      },
+      "papers": [
+        {
+          "doi": "10.18632/oncotarget.2244",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.18632/oncotarget.2244",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.18632/oncotarget.2244",
+          "crossref_http": 200,
+          "title": "RASAL2 down-regulation in ovarian cancer promotes epithelial-mesenchymal transition and metastasis",
+          "pmcid": "PMC4196159",
+          "journal": "Oncotarget",
+          "first_published": "2014-08-01",
+          "panel": "2E",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4196159/#F2",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c574/4196159/2b17feb10488/oncotarget-05-6734-g002.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "0e604f828bdc4aac9c1e27b85b13df99d280dd33f240ef15487c7e36ec1d553a",
+          "width_height_px": [
+            786,
+            725
+          ]
+        },
+        {
+          "doi": "10.3892/or.2016.4767",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.3892/or.2016.4767",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.3892/or.2016.4767",
+          "crossref_http": 200,
+          "title": "miR-136 suppresses tumor invasion and metastasis by targeting RASAL2 in triple-negative breast cancer",
+          "pmcid": "PMC4899014",
+          "journal": "Oncology reports",
+          "first_published": "2016-04-25",
+          "panel": "2C",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4899014/#f2-or-36-01-0065",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/57a1/4899014/eba06eca8a0a/OR-36-01-0065-g01.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "9e43c109064420d8269f6378986f6b3eda7f9d96bcbbb53a5a5ad04184d2625b",
+          "width_height_px": [
+            582,
+            1581
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC4196159",
+          "target": "PMC4899014",
+          "source_box_xyxy": [
+            387,
+            390,
+            459,
+            426
+          ],
+          "source_to_target": [
+            [
+              -1.92818879,
+              -0.00144466,
+              1272.84087481
+            ],
+            [
+              -0.00105988,
+              1.77406466,
+              795.05046267
+            ]
+          ],
+          "grayscale_r": 0.957,
+          "shift8_r": 0.0311
+        },
+        {
+          "source": "PMC4196159",
+          "target": "PMC4899014",
+          "source_box_xyxy": [
+            549,
+            400,
+            620,
+            435
+          ],
+          "source_to_target": [
+            [
+              -1.92816507,
+              0.00179736,
+              1405.6775711
+            ],
+            [
+              0.00073374,
+              1.77714735,
+              784.32407259
+            ]
+          ],
+          "grayscale_r": 0.9586,
+          "shift8_r": 0.0054
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "subject": "Brain and liver tumor staining",
+      "claim": "The liver study shows Ki67 staining for a vector control. The glioma study shows staining after miR-204-5p treatment.",
+      "reality": "The nuclei and gaps coincide. The same field cannot independently show baseline liver proliferation and treated brain tumor proliferation.",
+      "discovery": {
+        "post": "https://x.com/MushtaqBilalPhD/status/2138972745249825257",
+        "posted": "Fri Jan 01 12:16:57 +0000 2027",
+        "views_snapshot": 487,
+        "scope": "case",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/MushtaqBilalPhD/status/2138972745249825257",
+          "http": 200
+        },
+        "comparison": "https://audit.science/finding/2784"
+      },
+      "papers": [
+        {
+          "doi": "10.18632/oncotarget.4740",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.18632/oncotarget.4740",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.18632/oncotarget.4740",
+          "crossref_http": 200,
+          "title": "miR-25 promotes hepatocellular carcinoma cell growth, migration and invasion by inhibiting RhoGDI1",
+          "pmcid": "PMC4742173",
+          "journal": "Oncotarget",
+          "first_published": "2015-11-01",
+          "panel": "6D",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4742173/#F6",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f937/4742173/6c635f28f3f5/oncotarget-06-36231-g006.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "0fb3184ab392a1df88b133dc55b88b338c1242f5c544a411692ba537d5a88d20",
+          "width_height_px": [
+            550,
+            807
+          ]
+        },
+        {
+          "doi": "10.1371/journal.pone.0132399",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1371/journal.pone.0132399",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1371/journal.pone.0132399",
+          "crossref_http": 200,
+          "title": "Decreased Expression of MiRNA-204-5p Contributes to Glioma Progression and Promotes Glioma Cell Growth, Migration and Invasion",
+          "pmcid": "PMC4489611",
+          "journal": "PloS one",
+          "first_published": "2015-07-02",
+          "panel": "6C",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4489611/#pone.0132399.g006",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8863/4489611/d05b7761ce2e/pone.0132399.g006.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "c46d42e30635587e54d51bbd24a203ae19f60cc65ffbfc85cf664e7d7412a197",
+          "width_height_px": [
+            798,
+            724
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC4742173",
+          "target": "PMC4489611",
+          "source_box_xyxy": [
+            72,
+            556,
+            139,
+            628
+          ],
+          "source_to_target": [
+            [
+              1.77117152,
+              -0.00116486,
+              116.22207903
+            ],
+            [
+              -0.00111298,
+              1.87272129,
+              -462.07057786
+            ]
+          ],
+          "grayscale_r": 0.9746,
+          "shift8_r": -0.0062
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "subject": "Oral and lung colony assays",
+      "claim": "The two eight-well layouts test PDIA3P in oral cells and LINC00858 in lung cells.",
+      "reality": "Rotating and scaling individual wells aligns colony clusters. Three well interiors were checked quantitatively here. The shared patterns cannot independently establish two gene effects.",
+      "discovery": {
+        "post": "https://x.com/MushtaqBilalPhD/status/2138972761645269165",
+        "posted": "Fri Jan 01 12:17:01 +0000 2027",
+        "views_snapshot": 433,
+        "scope": "case",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/MushtaqBilalPhD/status/2138972761645269165",
+          "http": 200
+        },
+        "comparison": "https://audit.science/finding/2284"
+      },
+      "papers": [
+        {
+          "doi": "10.1016/j.omtn.2017.08.015",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1016/j.omtn.2017.08.015",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1016/j.omtn.2017.08.015",
+          "crossref_http": 200,
+          "title": "The lncRNA PDIA3P Interacts with miR-185-5p to Modulate Oral Squamous Cell Carcinoma Progression by Targeting Cyclin D2",
+          "pmcid": "PMC5626923",
+          "journal": "Molecular therapy. Nucleic acids",
+          "first_published": "2017-09-21",
+          "panel": "2F",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5626923/#fig2",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/385a/5626923/f05eada7095e/gr2.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "b4995ba1befb3974e0f53461a1368676689e0aa75ffacc875d7f2557b8fe3f54",
+          "width_height_px": [
+            724,
+            1016
+          ]
+        },
+        {
+          "doi": "10.18632/aging.101171",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.18632/aging.101171",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.18632/aging.101171",
+          "crossref_http": 200,
+          "title": "Long intergenic non-protein coding RNA 00858 functions as a competing endogenous RNA for miR-422a to facilitate the cell growth in non-small cell lung cancer",
+          "pmcid": "PMC5361675",
+          "journal": "Aging",
+          "first_published": "2017-02-01",
+          "panel": "2E",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5361675/#F2",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6b0e/5361675/d640072ecc20/aging-09-475-g002.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "8ab5d867ceb907b50713ad52494589fd37c9c7b254eefcddc4e1a65b00caca46",
+          "width_height_px": [
+            707,
+            851
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC5626923",
+          "target": "PMC5361675",
+          "source_box_xyxy": [
+            664,
+            640,
+            714,
+            693
+          ],
+          "source_to_target": [
+            [
+              0.75390183,
+              1.16360646,
+              -729.32988289
+            ],
+            [
+              -1.1821813,
+              0.76824921,
+              953.06727059
+            ]
+          ],
+          "grayscale_r": 0.9534,
+          "shift8_r": 0.1653
+        },
+        {
+          "source": "PMC5626923",
+          "target": "PMC5361675",
+          "source_box_xyxy": [
+            660,
+            564,
+            716,
+            620
+          ],
+          "source_to_target": [
+            [
+              0.73287881,
+              1.17251411,
+              -636.58124923
+            ],
+            [
+              -1.17825579,
+              0.73556116,
+              1148.13225758
+            ]
+          ],
+          "grayscale_r": 0.9329,
+          "shift8_r": 0.2169
+        },
+        {
+          "source": "PMC5626923",
+          "target": "PMC5361675",
+          "source_box_xyxy": [
+            584,
+            567,
+            647,
+            611
+          ],
+          "source_to_target": [
+            [
+              0.84589151,
+              1.01054179,
+              -841.31556881
+            ],
+            [
+              -0.9316744,
+              0.77924803,
+              764.25915089
+            ]
+          ],
+          "grayscale_r": 0.9558,
+          "shift8_r": -0.0084
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "subject": "Lung and ovarian invasion",
+      "claim": "A lung experiment shows H23 cells exposed to vesicles from hypoxia-conditioned cells. An ovarian experiment shows COC1 cells in the medium group.",
+      "reality": "The stained cell pattern aligns despite a change of scale. A common field cannot identify the invading cells as both lines.",
+      "discovery": {
+        "post": "https://x.com/strangemodels/status/2133399116675711424",
+        "posted": "Thu Dec 17 03:09:20 +0000 2026",
+        "views_snapshot": 2250,
+        "scope": "linked collection",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/strangemodels/status/2133399116675711424",
+          "http": 200
+        },
+        "comparison": "https://strangemodels.com/index/#R137"
+      },
+      "papers": [
+        {
+          "doi": "10.1186/s13046-019-1027-0",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1186/s13046-019-1027-0",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1186/s13046-019-1027-0",
+          "crossref_http": 200,
+          "title": "Extracellular vesicles secreted by hypoxia pre-challenged mesenchymal stem cells promote non-small cell lung cancer cell growth and mobility as well as macrophage M2 polarization via miR-21-5p delivery",
+          "pmcid": "PMC6367822",
+          "journal": "Journal of experimental & clinical cancer research : CR",
+          "first_published": "2019-02-08",
+          "panel": "1i",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6367822/#Fig1",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6eeb/6367822/48574f975c34/13046_2019_1027_Fig1_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "752975cd5044409cf3b55531f0866f758f0a34b5b5bff14cfc7b18a30fbef290",
+          "width_height_px": [
+            778,
+            833
+          ]
+        },
+        {
+          "doi": "10.3892/ol.2022.13278",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.3892/ol.2022.13278",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.3892/ol.2022.13278",
+          "crossref_http": 200,
+          "title": "Excessive activation of IL‑33/ST2 in cancer‑associated fibroblasts promotes invasion and metastasis in ovarian cancer",
+          "pmcid": "PMC8987947",
+          "journal": "Oncology letters",
+          "first_published": "2022-03-17",
+          "panel": "5A",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8987947/#f5-ol-0-0-13278",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4004/8987947/dde5bc381c30/ol-23-05-13278-g04.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "b7ce85c4d037340c771115de1661c8adeb4bf2f9f3d0292fe3a487feab1f2cfb",
+          "width_height_px": [
+            677,
+            862
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC6367822",
+          "target": "PMC8987947",
+          "source_box_xyxy": [
+            690,
+            540,
+            753,
+            605
+          ],
+          "source_to_target": [
+            [
+              2.33486456,
+              0.0011876,
+              -1404.46600086
+            ],
+            [
+              -0.00042987,
+              2.34003376,
+              -1231.11274265
+            ]
+          ],
+          "grayscale_r": 0.972,
+          "shift8_r": -0.02
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "subject": "Pancreatic and bile duct tumor grids",
+      "claim": "The first study shows tumor growth after changing CLK1 in pancreatic cancer models. The second compares drug groups for intrahepatic bile duct cancer.",
+      "reality": "The blue-background specimen grid aligns. It cannot independently document the genetic and drug comparisons.",
+      "discovery": {
+        "post": "https://x.com/strangemodels/status/2137066120070992287",
+        "posted": "Sun Dec 27 06:00:42 +0000 2026",
+        "views_snapshot": 1813,
+        "scope": "linked collection",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/strangemodels/status/2137066120070992287",
+          "http": 200
+        },
+        "comparison": "https://strangemodels.com/index/#Q00705"
+      },
+      "papers": [
+        {
+          "doi": "10.1186/s13045-021-01072-8",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1186/s13045-021-01072-8",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1186/s13045-021-01072-8",
+          "crossref_http": 200,
+          "title": "CLK1/SRSF5 pathway induces aberrant exon skipping of METTL14 and Cyclin L2 and promotes growth and metastasis of pancreatic cancer",
+          "pmcid": "PMC8045197",
+          "journal": "Journal of hematology & oncology",
+          "first_published": "2021-04-13",
+          "panel": "2l",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8045197/#Fig2",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/03f7/8045197/33a1026f6c1d/13045_2021_1072_Fig2_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "e9a92fd4a7df5fedacd13de12080f0944c1714aec6683a95734a05291cc806dd",
+          "width_height_px": [
+            691,
+            992
+          ]
+        },
+        {
+          "doi": "10.1002/advs.202306174",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1002/advs.202306174",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.1002/advs.202306174",
+          "crossref_http": 200,
+          "title": "Escherichia coli ‐Induced cGLIS3‐Mediated Stress Granules Activate the NF‐κB Pathway to Promote Intrahepatic Cholangiocarcinoma Progression",
+          "pmcid": "PMC11040339",
+          "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+          "first_published": "2024-02-17",
+          "panel": "8E",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040339/#advs7642-fig-0008",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/c31f/11040339/b1c8514901c3/ADVS-11-2306174-g004.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "1f350c2c2b2f79fd211ff828e02d317c688c8768eab4ee2a42b7ccf87d638782",
+          "width_height_px": [
+            710,
+            980
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC8045197",
+          "target": "PMC11040339",
+          "source_box_xyxy": [
+            123,
+            588,
+            274,
+            743
+          ],
+          "source_to_target": [
+            [
+              0.614781,
+              -6.334e-05,
+              51.1164237
+            ],
+            [
+              -0.00028315,
+              0.61577401,
+              159.63078733
+            ]
+          ],
+          "grayscale_r": 0.989,
+          "shift8_r": 0.468
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "subject": "Two gastric cell interventions",
+      "claim": "Both papers use AGS cells. One labels the invasion field as an empty-vector control and the other as AGAP2-AS1 knockdown.",
+      "reality": "The same purple cell arrangement appears in both. Sharing a cell line does not explain the incompatible treatment labels.",
+      "discovery": {
+        "post": "https://x.com/MushtaqBilalPhD/status/2138972786010046494",
+        "posted": "Fri Jan 01 12:17:07 +0000 2027",
+        "views_snapshot": 939,
+        "scope": "linked collection",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/MushtaqBilalPhD/status/2138972786010046494",
+          "http": 200
+        },
+        "comparison": "https://audit.science/finding/2191"
+      },
+      "papers": [
+        {
+          "doi": "10.1186/s12943-017-0651-6",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1186/s12943-017-0651-6",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1186/s12943-017-0651-6",
+          "crossref_http": 200,
+          "title": "Over-expressed long noncoding RNA HOXA11-AS promotes cell cycle progression and metastasis in gastric cancer",
+          "pmcid": "PMC5405470",
+          "journal": "Molecular cancer",
+          "first_published": "2017-04-26",
+          "panel": "2e",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5405470/#Fig2",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/b50a/5405470/dff954a65fd9/12943_2017_651_Fig2_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "8687fc2295b1b8df4a4429bb005d4ddd0dace295934a1ac41f4b05990adc4cf9",
+          "width_height_px": [
+            778,
+            630
+          ]
+        },
+        {
+          "doi": "10.1186/s13045-017-0420-4",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1186/s13045-017-0420-4",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1186/s13045-017-0420-4",
+          "crossref_http": 200,
+          "title": "Long noncoding AGAP2-AS1 is activated by SP1 and promotes cell proliferation and invasion in gastric cancer",
+          "pmcid": "PMC5314629",
+          "journal": "Journal of hematology & oncology",
+          "first_published": "2017-02-16",
+          "panel": "5b",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314629/#Fig5",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/f9c7/5314629/bfa901eb1cd9/13045_2017_420_Fig5_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "9b59173fc1f33df57b0d86e4cda5cf5168364fd0e8ed71abf5f09adc1b0651f7",
+          "width_height_px": [
+            778,
+            589
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC5405470",
+          "target": "PMC5314629",
+          "source_box_xyxy": [
+            83,
+            541,
+            135,
+            614
+          ],
+          "source_to_target": [
+            [
+              0.9160794,
+              0.00056067,
+              429.70840013
+            ],
+            [
+              0.00080322,
+              0.91792044,
+              -384.40249219
+            ]
+          ],
+          "grayscale_r": 0.9409,
+          "shift8_r": 0.0603
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "subject": "Stomach cell genetics and liver drug response",
+      "claim": "One invasion field shows gastric cells after NKX6.3 depletion. The other shows Huh-7 liver cells exposed to lenvatinib.",
+      "reality": "A portion of the cell field overlaps. That area cannot independently support both the genetic and drug comparisons.",
+      "discovery": {
+        "post": "https://x.com/strangemodels/status/2137066120070992287",
+        "posted": "Sun Dec 27 06:00:42 +0000 2026",
+        "views_snapshot": 1813,
+        "scope": "linked collection",
+        "mirror": {
+          "url": "https://api.fxtwitter.com/strangemodels/status/2137066120070992287",
+          "http": 200
+        },
+        "comparison": "https://strangemodels.com/index/#R167"
+      },
+      "papers": [
+        {
+          "doi": "10.1038/s41598-018-35733-5",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1038/s41598-018-35733-5",
+          "doi_landing_http": 200,
+          "crossref_url": "https://api.crossref.org/works/10.1038/s41598-018-35733-5",
+          "crossref_http": 200,
+          "title": "Multiple genetic mutations caused by NKX6.3 depletion contribute to gastric tumorigenesis",
+          "pmcid": "PMC6279800",
+          "journal": "Scientific reports",
+          "first_published": "2018-12-04",
+          "panel": "4E",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6279800/#Fig4",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/6ea7/6279800/8c58c21f2f27/41598_2018_35733_Fig4_HTML.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "200c01b351a44f6ff1bb56e050efddcc27c664f561b7da965571e394180c8b5d",
+          "width_height_px": [
+            760,
+            656
+          ]
+        },
+        {
+          "doi": "10.1002/cac2.12414",
+          "doi_metadata_http": 200,
+          "doi_url": "https://doi.org/10.1002/cac2.12414",
+          "doi_landing_http": 403,
+          "crossref_url": "https://api.crossref.org/works/10.1002/cac2.12414",
+          "crossref_http": 200,
+          "title": "Cancer‐associated fibroblast‐derived secreted phosphoprotein 1 contributes to resistance of hepatocellular carcinoma to sorafenib and lenvatinib",
+          "pmcid": "PMC10091107",
+          "journal": "Cancer communications (London, England)",
+          "first_published": "2023-03-14",
+          "panel": "3C",
+          "figure": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10091107/#cac212414-fig-0003",
+          "article_http": 200,
+          "jpeg": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/7ae8/10091107/b5cc64d217d9/CAC2-43-455-g005.jpg",
+          "jpeg_http": 200,
+          "jpeg_sha256": "1d692e7d8f3386ce191f27209bfa3040ae2a68d8d9502bd4b572002d97bcf589",
+          "width_height_px": [
+            560,
+            580
+          ]
+        }
+      ],
+      "registrations": [
+        {
+          "source": "PMC6279800",
+          "target": "PMC10091107",
+          "source_box_xyxy": [
+            161,
+            535,
+            220,
+            587
+          ],
+          "source_to_target": [
+            [
+              1.00273441,
+              -0.00064193,
+              174.06174718
+            ],
+            [
+              0.00035293,
+              1.00435355,
+              -310.47157141
+            ]
+          ],
+          "grayscale_r": 0.9663,
+          "shift8_r": 0.0035
+        }
+      ]
+    }
+  ]
+}
