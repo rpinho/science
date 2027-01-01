@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0.0",
-  "generated_utc": "2027-01-01T14:05:03Z",
+  "generated_utc": "2027-01-01T17:33:55Z",
   "conflict_disclosure": "Compiled by Ricardo Pinho, who operates one of the included audit projects. None of our own numbers is used in the 3-number summary.",
   "ecosystem_scope": {
     "total_entries": 52,
@@ -63,30 +63,33 @@
     }
   },
   "rpinho_science_live": {
-    "updated_utc": "2027-01-01T03:10:24Z",
+    "updated_utc": "2027-01-01T14:06:15Z",
     "unique_archived_pmc_oa_articles_reswept": 68206,
     "ongoing_wave_raw_files_screened": 47163,
     "published_audit_studies_total": 34,
     "unique_science_audit_zenodo_dois": 33,
-    "dual_refereed_major_plus": 266,
+    "dual_refereed_major_plus": 268,
     "dual_refereed_fatal": 61,
-    "dual_refereed_major": 205,
+    "dual_refereed_major": 207,
+    "active_contacted": 252,
+    "active_substantive_replies": 91,
     "active_ledger_author_status": {
-      "confirmed": 27,
-      "under_investigation": 40,
-      "explained_benign": 2,
-      "disputed": 3,
-      "contacted_pending": 178,
+      "confirmed": 40,
+      "under_investigation": 44,
+      "explained_benign": 3,
+      "disputed": 4,
+      "contacted_pending": 161,
       "verified_not_yet_contacted": 16
     },
     "author_reply_outcomes_all_time": {
-      "confirmed_total": 42,
-      "confirmed_peer_reviewed_journals": 27,
+      "confirmed_total": 55,
+      "confirmed_peer_reviewed_journals": 40,
+      "distinct_journals": 21,
       "confirmed_arxiv_preprints": 15,
-      "investigating": 45,
-      "explained_benign": 2,
-      "disputed": 3,
-      "total_substantive_replies": 92
+      "investigating": 49,
+      "explained_benign": 3,
+      "disputed": 4,
+      "total_substantive_replies": 111
     }
   },
   "supplementary_rpinho_notes": {
@@ -411,7 +414,7 @@
       "ci_method": "wilson_score_sampling_only",
       "source": "Science Audit (scienceaudit.ai, 48-Journal Random Sample 2026)",
       "domain": "OA papers with released data files (48 journals, 2018-2026)",
-      "denominator_note": "37,642 randomly sampled papers with data files (subset of 5,212 above)",
+      "denominator_note": "Two AI systems flagged 5,212 of 37,642 open-access papers with data files across 48 journals. They rated 1,373 serious (3.65% of the sample). Those ratings were not individually verified by humans.",
       "metric": "Papers with serious dual-AI data-file flags (1,373/37,642)",
       "stats": {
         "k": 1373,
@@ -481,16 +484,16 @@
       "source_id": "rpinho_science",
       "error_class": "Source Data & Multi-Modal Scans",
       "unit_of_analysis": "mixed_articles_and_raw_files",
-      "denominator_scope": "Mixed tally: 68,206 unique archived PMC articles + 47,163 ongoing raw files",
-      "verification_stage": "Dual blind AI referees (Opus 5.6 + GPT-6.3 Astra); 42 all-time author confirmations",
-      "demonstrated_claim_impact": "61 Fatal + 204 Major in active ledger (2 benign, 3 disputed)",
-      "intent_evidence": "Unknown (predominantly reporting/coding/table errors)",
+      "denominator_scope": "68,206 archived PMC OA articles + 47,163 ongoing raw files",
+      "verification_stage": "Dual blind AI referees (Opus 5.6 + GPT-6.3 Astra). 55 papers with written author confirmation all-time",
+      "demonstrated_claim_impact": "268 active tracked records (61 Fatal + 207 Major). 252 contacted, 91 active substantive replies (40 confirmed, 44 investigating, 3 benign, 4 disputed)",
+      "intent_evidence": "Unknown",
       "estimate_type": "mixed_unit_pipeline_yield",
       "ci_method": "omitted_mixed_article_file_denominator",
-      "source": "rpinho/science (Author's Own Project, Snapshot 2026-12-31)",
+      "source": "rpinho/science (Author's Own Project, Snapshot 2027-01-01)",
       "domain": "PMC OA trials, disease waves, journals & supplements",
-      "denominator_note": "68,206 unique archived PMC articles + 47,163 ongoing raw files = 115,369 mixed records (not deduplicated to unique papers); all-time replies: 42 confirmed [27 journals + 15 arXiv], 45 investigating, 2 benign, 3 disputed",
-      "metric": "AI-dual-refereed Fatal ledger entries (61 Fatal; 266 Major+Fatal across mixed archive/file tally)",
+      "denominator_note": "115,369 mixed records, without paper-level deduplication. 111 all-time substantive replies, 55 confirmed (40 journal articles across 21 journals + 15 arXiv preprints), 49 investigating, 3 benign, 4 disputed",
+      "metric": "Fatal ledger entries per mixed archive/file tally (61/115,369)",
       "stats": {
         "k": 61,
         "n": 115369,
@@ -500,7 +503,7 @@
         "ci_hi_pct": null
       },
       "primary_url": "https://github.com/rpinho/science/blob/main/LEDGER.md",
-      "snapshot_date": "2026-12-31"
+      "snapshot_date": "2027-01-01"
     },
     {
       "id": "bik_2016_any",
@@ -613,7 +616,7 @@
       "unit_of_analysis": "dupes_over_papers",
       "denominator_scope": "Multi-disease OA biomedical corpus (rounded 1.2M papers / 8.3M figures)",
       "verification_stage": "Multi-model verified (234 corrected/flagged/retracted)",
-      "demonstrated_claim_impact": "Verified image duplications (dupe-level count; upper bound on unique papers)",
+      "demonstrated_claim_impact": "Verified duplication events. The count of distinct affected papers is unknown.",
       "intent_evidence": "Unknown",
       "estimate_type": "dupe_density_yield",
       "ci_method": "omitted_dupe_level_and_rounded_n",
@@ -826,7 +829,7 @@
       "error_class": "2. Clinical Trials (Published vs Pre-Pub Submitted)",
       "observed_range": "1.64% (Carlisle 2017 published baseline anomaly) vs 8.17% (Carlisle 2021 all 526 submitted) / 26.1% (Carlisle 2021 153 raw-IPD submitted)",
       "verification_stage": "Statistical screening (Carlisle 2017) vs direct editorial inspection of raw patient spreadsheets before publication (Carlisle 2021)",
-      "demonstrated_claim_impact": "Shows how strongly data access changes detection: raw IPD exposed 10x+ more severe problems than summary tables alone, in submitted manuscripts"
+      "demonstrated_claim_impact": "Carlisle classified 40/153 submissions with patient records (26.1%) and 3/373 without (0.8%) as unreliable. Selection differences prevent isolating the effect of data access."
     },
     {
       "error_class": "3. Source Data, Spreadsheets & Multi-Modal Scans",

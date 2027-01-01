@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Render two v4 2x Retina warm cream-paper editorial charts (pal256 PNGs) directly
-from prevalence_summary.json and detectives_ledger.json.
+Render the 100-paper hero and two v4 2x Retina warm cream-paper editorial charts (pal256 PNGs) directly
+from the published scenario and prevalence_summary.json.
 
 Court-adjudicated v4 edition:
 - Zero ">99% clean" zones, zero synthetic global ranges, zero "exact Wilson".
@@ -86,6 +86,105 @@ def render_html_to_pal256(
     for p in (tmp_html, tmp_raw, tmp_pal):
         if p.exists():
             p.unlink()
+
+
+def build_hero() -> tuple[str, int, int]:
+    """Draw the 100-paper scenario at 1200 x 900 CSS pixels before 2x capture."""
+    # Whole tiles keep the two serious categories at seven in total.
+    categories = [
+        ("fraud", 3, "2.8%", "Deliberate Fraud",
+         "Faked data, altered images, or paper mills.",
+         "95% MC sensitivity: 1.7%–4.2%"),
+        ("bug", 4, "4.5%", "Serious Honest Bugs",
+         "Coding bugs, shifted spreadsheets, broken stats.",
+         "95% MC: 2.1%–7.8% · Together: 5.3%–10.4% (~7 serious in 100)"),
+        ("norep", 43, "", "Don't Replicate (Not Fraud)",
+         "Small samples, noisy biology, cherry-picking, chance.",
+         "Including the 7 serious cases, ~50 in 100 don’t replicate."),
+        ("rep", 50, "", "Replicate",
+         "These findings hold up across independent labs.",
+         "Results vary by field and by what the new study checks."),
+    ]
+    tiles, cards = [], []
+    for key, count, estimate, title, description, note in categories:
+        tiles.extend([f'<div class="tile {key}"></div>'] * count)
+        pct = f' <small>({estimate})</small>' if estimate else ""
+        cards.append(f"""
+        <article class="{key}">
+          <div class="swatch"></div>
+          <div>
+            <h2>~{count} in 100{pct}: <span>{title}</span></h2>
+            <p>{description}</p>
+            <em>{note}</em>
+          </div>
+        </article>""")
+
+    doc = """<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<style>
+* { box-sizing:border-box; margin:0 }
+body { width:1200px; height:900px; background:#fbf7f0; color:#161412;
+       font:15px -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+       padding:36px 48px 26px; -webkit-font-smoothing:antialiased }
+header { height:150px }
+.kicker { font-size:13px; font-weight:700; letter-spacing:1.4px; color:#b42318 }
+h1 { font:700 50px/1.1 Georgia, serif; letter-spacing:0; margin:8px 0 10px }
+.subtitle { font-size:19px; font-weight:500; color:#44403c }
+main { display:grid; grid-template-columns:490px 1fr; gap:52px; height:596px }
+.badge { display:inline-block; border:1.5px solid; border-radius:20px; color:#991b1b;
+         background:#fffdf9; padding:6px 16px; font-weight:700; line-height:19px }
+.grid, article, aside { background:#f4efe6; border:1.5px solid #e2d9c8 }
+.grid { height:490px; margin-top:12px; display:grid; grid-template:repeat(10,1fr) / repeat(10,1fr);
+        gap:7px; border-radius:15px; padding:16px }
+.fraud { --color:#b42318; --ink:#b42318 }
+.bug { --color:#d96b06; --ink:#b45309 }
+.norep { --color:#8b9bb2; --ink:#475569 }
+.rep { --color:#d6ebe0; --ink:#1e6b47 }
+.tile, .swatch { background:var(--color); border-radius:5px }
+.tile.rep, .rep .swatch { border:1.5px solid #2a7d56 }
+.tile:first-child { position:relative }
+.tile:first-child::before { content:""; position:absolute; width:30%; height:30%;
+  background:#fffdf9; border-right:1.5px solid; border-bottom:1.5px solid }
+.tile:first-child::after { content:""; position:absolute; left:4px; bottom:73%; width:8px;
+  height:41px; background:linear-gradient(#b42318,#b42318) center top / 2px 38px no-repeat,
+  radial-gradient(circle at 50% 90%,#b42318 3.5px,transparent 4px) }
+figcaption, footer { display:flex; justify-content:space-between; color:#57534e; font-size:13.5px }
+figcaption { margin-top:12px }
+strong { color:#161412 }
+section { display:grid; grid-auto-rows:110px; gap:16.5px; padding-top:13.5px; align-content:start }
+article { display:flex; gap:14px; padding:19px 18px 15px 22px; position:relative;
+          border-radius:13px; background:linear-gradient(to right,var(--color) 6px,#f4efe6 6px) }
+article.rep { background:linear-gradient(to right,#2a7d56 6px,#f4efe6 6px) }
+.swatch { width:22px; height:22px; margin-top:2px }
+h2 { font-size:21px; font-weight:800; line-height:25px; letter-spacing:0 }
+small { color:#44403c; font-weight:600 }
+h2 span { color:var(--ink) }
+article p { color:#292524; margin:5px 0 4px; line-height:19px }
+em { font-size:13.5px; color:#57534e }
+aside { border-radius:10px; font-size:15px; line-height:40px; text-align:center }
+footer { margin-top:29px; align-items:center }
+footer b { font-size:15px; color:#44403c }
+</style>
+<header>
+  <div class="kicker">OPEN-SCIENCE META-AUDIT · SENSITIVITY-ADJUSTED PREVALENCE TRIANGULATION</div>
+  <h1>Imagine 100 Published Science Papers</h1>
+  <div class="subtitle">Triangulated from 18 published references &amp; 52 tracked audit projects (intent &amp; overlap modeled)</div>
+</header>
+<main>
+  <figure>
+    <div class="badge">2025 retraction flow: ~0.09 per 100 new papers (1 in 1,100)</div>
+    <div class="grid">""" + "".join(tiles) + """</div>
+    <figcaption><span><strong>1 square = 1 paper</strong> (100 total)</span><span>Top 50: fail to hold up · Bottom 50: replicate</span></figcaption>
+  </figure>
+  <section>""" + "".join(cards) + """</section>
+</main>
+<aside>Only <strong>8.9%</strong> of 2.75M open-access PMC papers carry a data-sharing statement · 2025 retraction flow: <strong>0.09% (1 in 1,100)</strong></aside>
+<footer>
+  <span>Full 52-source ledger, triangulation model &amp; field-by-field audit: github.com/rpinho/science/tree/main/prevalence_meta_audit</span>
+  <b>@rpinho_sci</b>
+</footer>
+</html>"""
+    return doc, 1200, 900
 
 
 def build_chart1(summary: dict) -> tuple[str, int, int]:
@@ -385,7 +484,7 @@ svg {{ display: block; }}
     return doc, W, H
 
 
-def build_chart2(ledger: dict) -> tuple[str, int, int]:
+def build_chart2(live: dict) -> tuple[str, int, int]:
     # Strictly alphabetical within each of the 4 pillars; zero vanity X reach metrics;
     # zero self-promotion optics (rpinho/science sits alphabetically in Group B).
     sec_a = sorted([
@@ -399,6 +498,10 @@ def build_chart2(ledger: dict) -> tuple[str, int, int]:
         ("Sergei Kosakovsky Pond (Temple)", "Generator Share Analysis", "Blacklight 500 dataset", "NumPy share of detected hits: 1.8% (2014-22) -> 76.4% (2026)"),
     ], key=lambda r: r[0].lower())
 
+    project_counts = (
+        f"{live['dual_refereed_fatal']} Fatal / {live['dual_refereed_major']} Major tracked, "
+        f"{live['author_reply_outcomes_all_time']['confirmed_total']} confirmed all-time"
+    )
     sec_b = sorted([
         ("anomalies.io", "Open Anomaly Catalog", "Public searchable DB", "8,780 anomalies (4,332 images, 4,160 stats, 288 data)"),
         ("Audit Science (Marcus Buffett)", "Multi-Modal Rust CV", "2.11M selective PMC", "4,737 novel high/crit papers (5,595 findings); 41 retracted"),
@@ -409,8 +512,8 @@ def build_chart2(ledger: dict) -> tuple[str, int, int]:
         ("ImageTwin (Dec 2026 White Paper)", "AI Use & Image Dupes", "268,157 PMC (Aug-Nov)", "16,023 papers / 29,395 GenAI figs (5.98%; ~5.0% undiscl.)"),
         ("Paper Broadside (stlin256)", "AI/ML Eval Registry", "219 public cases", "Reproducible ML/robotics benchmark & table audit registry"),
         ("PublicPaper (Ben Silone)", "Multi-Model Consensus", "5.01M idx / 257 full", "829/11,082 items (7.5%); 176/257 confirmed subset (68.5%)"),
-        ("Ricardo Pinho (rpinho/science)", "Deterministic XML/Excel", "68.2k art. + 47.2k files", "61 Fatal / 204 Major (AI-refereed); 42 confirmed, 2 benign, 3 disp."),
-        ("Science Audit (Jack Yuan)", "Random Data-File Scan", "37,642 OA (48 journals)", "13.85% dual-AI (3.65% serious); 185 confirmed; 78 retr./EoC"),
+        ("Ricardo Pinho (rpinho/science)", "Deterministic XML/Excel", "68.2k art. + 47.2k files", project_counts),
+        ("Science Audit (Jack Yuan)", "Random Data-File Scan", "37,642 OA (48 journals)", "3.65% AI-rated serious, 185 confirmed, 78 notices in separate cohort"),
         ("Simmons AI Audits (Josh C. Simmons)", "High-Cited AI Audit", "1,000 psych/soc/hum", "298/1,000 AI-flagged (30/30 spot-checked; 6/30 Tier 3)"),
         ("strangemodels (@strangemodels)", "Cross-Paper Image Reuse", "942.6k art. / 4.68M figs", "2,672 listed papers (author warns not misconduct prevalence)"),
     ], key=lambda r: r[0].lower())
@@ -473,7 +576,7 @@ def build_chart2(ledger: dict) -> tuple[str, int, int]:
     svg.append(
         '<text x="52" y="122" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" '
         'font-size="16.5" fill="#59554b">'
-        '51 external sources plus rpinho/science, grouped by method and ordered alphabetically. Snapshot Jan 1, 2027 (01:48 UTC).</text>'
+        '51 external sources (Jan 1, 2027 at 01:48 UTC) plus rpinho/science (14:06 UTC), grouped by method and ordered alphabetically.</text>'
     )
     svg.append(f'<line x1="52" y1="142" x2="{W-52}" y2="142" stroke="#E5DFD3" stroke-width="1.5"/>')
 
@@ -529,7 +632,7 @@ def build_chart2(ledger: dict) -> tuple[str, int, int]:
     svg.append(
         f'<text x="68" y="{strip_y + 26}" font-family="-apple-system, Helvetica Neue, Arial, sans-serif" '
         f'font-size="13.5" fill="#1c1c28"><tspan font-weight="700" fill="#3B5B78">Conflict disclosure: </tspan>'
-        f'Compiled by Ricardo Pinho, who operates one of the included audit projects. None of our own numbers is used in the 3-number summary.</text>'
+        f'Ricardo Pinho runs rpinho/science. Its counts are excluded from the retraction flow, image duplication and p-value summary.</text>'
     )
 
     svg.append(
@@ -557,23 +660,33 @@ svg {{ display: block; }}
 def main() -> None:
     parser = argparse.ArgumentParser(description="Render v4 global prevalence editorial charts.")
     parser.add_argument("--copy-to", type=Path, default=None, help="Optional extra output directory")
+    parser.add_argument("--hero-only", action="store_true", help="Render just the 100-paper card")
     args = parser.parse_args()
 
+    hero = FIG_DIR / "hero_100_papers_v4_pal256.png"
+    doc, w, h = build_hero()
+    render_html_to_pal256(doc, hero, w, h)
+    print(f"Rendered {hero.name}: {hero.stat().st_size:,} bytes")
+    if args.hero_only:
+        if args.copy_to:
+            args.copy_to.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(hero, args.copy_to)
+        return
+
     summary = json.loads((HERE / "prevalence_summary.json").read_text(encoding="utf-8"))
-    ledger = json.loads((HERE / "detectives_ledger.json").read_text(encoding="utf-8"))
 
     c1 = FIG_DIR / "chart1_prevalence_by_class_v4_pal256.png"
     c2 = FIG_DIR / "chart2_detectives_matrix_v4_pal256.png"
 
     doc1, w1, h1 = build_chart1(summary)
-    doc2, w2, h2 = build_chart2(ledger)
+    doc2, w2, h2 = build_chart2(summary["rpinho_science_live"])
 
     render_html_to_pal256(doc1, c1, w1, h1)
     render_html_to_pal256(doc2, c2, w2, h2)
 
     if args.copy_to:
         args.copy_to.mkdir(parents=True, exist_ok=True)
-        for src in (c1, c2):
+        for src in (hero, c1, c2):
             dst = args.copy_to / src.name
             shutil.copy2(src, dst)
             print(f"Rendered {src.name}: {src.stat().st_size:,} bytes -> {dst}")

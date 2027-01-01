@@ -94,7 +94,7 @@
     "all_stream_priors": {
       "fanelli_2009": "Beta(mean=1.97%, sd=0.90%) [published 95% CI 0.86%-4.45%] * underreport Tri(1.1, mode=1.5, 2.5) * paper_scale Tri(0.55, mode=0.75, 1.00)",
       "gopalakrishna_2022": "Beta(mean=8.30%, sd=1.05%) [published 95% CI 6.2%-10.3%] * paper_scale Tri(0.30, mode=0.45, 0.70)",
-      "fda_bimo_oai_falsification": "Beta(14.5, 630.5) [~2% of 644] * Beta(22.5, 35.5) [22/57 OAI falsification, Seife 2015] / sens Tri(0.50, mode=0.70, 0.90)",
+      "fda_bimo_oai_falsification": "Beta(14.5, 630.5) [~2% of 644 FY2013 site inspections, modeled as 14/644] * Beta(22.5, 35.5) [22/57 trials cited for falsification or false information in a separate sample, Seife 2015] / sens Tri(0.50, mode=0.70, 0.90)",
       "bik_2016_cat23": "[(Beta(552.5, 20069.5) - FP Tri(0.05%, 0.15%, 0.30%)) / (sens Tri(30%, 50%, 75%) - FP)] * intent Tri(50%, 70%, 85%)",
       "scienceaudit_inverted": "Conditional open-data inversion of Beta(1373.5, 36269.5) with FP Tri(0.1%, 0.3%, 0.8%), sens Tri(35%, 55%, 80%), P(open) Tri(7%, 14%, 25%), OR_open Tri(0.40, 0.75, 1.15)",
       "statcheck_gross": "Beta(2150.5, 14545.5) * scope_blend Tri(0.55, mode=0.78, 1.00) * substantive_impact Tri(0.50, mode=0.70, 0.90)",
@@ -111,10 +111,10 @@
         "anchors": [
           "Retraction Watch / Crossref 2025 retraction flow ratio: 0.090% (6,041 retractions / 6.72M new articles; retractions mostly concern older papers)",
           "rpinho/science dual-refereed Fatal yield: 0.053% (61 / 115,369 mixed articles and raw files)",
-          "Audit Science novel high/critical yield: 0.225% (4,737 / 2,108,351 flagged papers)",
-          "DUPED verified image-duplication yield: 0.306% (3,677 / 1.20M papers)"
+          "Audit Science novel high/critical yield: 0.225% (4,737 / 2,108,351 scanned papers)",
+          "DUPED verified image-duplication yield: 0.306% (3,677 duplication events per approximately 1.2 million papers)"
         ],
-        "interpretation": "Observed surface indicators spanning ~0.05%-0.31% across different units, eligibility criteria, and verification standards. Strictly under-counts true prevalence due to closed data, single-mode detector limits, and low disclosure."
+        "interpretation": "Selected measures of what individual checks found. They cannot bound the share of all papers with serious problems."
       },
       "2_deliberate_fraud_ffp_estimate": {
         "triangulated_consensus": {
@@ -332,7 +332,7 @@
           "Prinz 2011 (Bayer): ~65% inconsistent across 67 projects",
           "Begley & Ellis 2012 (Amgen): 88.7% not confirmed (47/53)"
         ],
-        "interpretation": "Empirical non-reproducibility benchmark (illustrative ceiling) combining fraud, honest bugs, QRPs, underpowered designs, publication bias, and chance. Note: this is an illustrative benchmark, not a strict mathematical upper bound, because a defective paper can still report a true effect that replicates."
+        "interpretation": "Empirical non-reproducibility benchmark (illustrative ceiling) combining fraud, honest bugs, questionable research practices, underpowered designs, publication bias, and chance. Note: this is an illustrative benchmark, not a strict mathematical upper bound, because a defective paper can still report a true effect that replicates."
       }
     },
     "inversion_summary_ref": {

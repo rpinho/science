@@ -72,6 +72,14 @@ def load_rpinho_science_live() -> dict[str, Any]:
     tally = data["aggregate_tally"]
     outcomes = tally["author_reply_outcomes_all_time"]
     active_status = tally["author_status_breakdown"]
+    contacted = (
+        tally["dual_refereed_major_plus_active_ledger_papers"]
+        - active_status["verified_not_yet_contacted"]
+    )
+    journals = {
+        paper["journal"] for paper in data["confirmed_author_corrections"]
+        if paper["publication_type"] == "peer_reviewed_journal"
+    }
 
     return {
         "updated_utc": data["updated_utc"],
@@ -90,6 +98,8 @@ def load_rpinho_science_live() -> dict[str, Any]:
         ),
         "dual_refereed_fatal": int(tally["dual_refereed_fatal_count"]),
         "dual_refereed_major": int(tally["dual_refereed_major_count"]),
+        "active_contacted": contacted,
+        "active_substantive_replies": contacted - active_status["contacted_pending"],
         "active_ledger_author_status": {
             "confirmed": int(active_status["confirmed"]),
             "under_investigation": int(active_status["under_investigation"]),
@@ -105,6 +115,7 @@ def load_rpinho_science_live() -> dict[str, Any]:
             "confirmed_peer_reviewed_journals": int(
                 tally["author_confirmed_peer_reviewed_journals"]
             ),
+            "distinct_journals": len(journals),
             "confirmed_arxiv_preprints": int(tally["author_confirmed_arxiv_preprints"]),
             "investigating": int(outcomes["investigating"]),
             "explained_benign": int(outcomes["explained_benign"]),
@@ -152,6 +163,10 @@ def build_prevalence_estimates(live_rpinho: dict[str, Any]) -> list[dict[str, An
         live_rpinho["unique_archived_pmc_oa_articles_reswept"]
         + live_rpinho["ongoing_wave_raw_files_screened"]
     )
+
+    replies = live_rpinho["author_reply_outcomes_all_time"]
+    active = live_rpinho["active_ledger_author_status"]
+    snapshot = live_rpinho["updated_utc"][:10]
 
     entries: list[dict[str, Any]] = [
         # --- 1. Published Statistical, Arithmetic & Text Audits ---
@@ -379,7 +394,7 @@ def build_prevalence_estimates(live_rpinho: dict[str, Any]) -> list[dict[str, An
             "ci_method": "wilson_score_sampling_only",
             "source": "Science Audit (scienceaudit.ai, 48-Journal Random Sample 2026)",
             "domain": "OA papers with released data files (48 journals, 2018-2026)",
-            "denominator_note": "37,642 randomly sampled papers with data files (subset of 5,212 above)",
+            "denominator_note": "Two AI systems flagged 5,212 of 37,642 open-access papers with data files across 48 journals. They rated 1,373 serious (3.65% of the sample). Those ratings were not individually verified by humans.",
             "metric": "Papers with serious dual-AI data-file flags (1,373/37,642)",
             "stats": wilson_score_ci(1373, 37642, include_ci=True),
             "primary_url": "https://scienceaudit.ai/breakdown",
@@ -428,30 +443,44 @@ def build_prevalence_estimates(live_rpinho: dict[str, Any]) -> list[dict[str, An
             "source_id": "rpinho_science",
             "error_class": "Source Data & Multi-Modal Scans",
             "unit_of_analysis": "mixed_articles_and_raw_files",
-            "denominator_scope": "Mixed tally: 68,206 unique archived PMC articles + 47,163 ongoing raw files",
-            "verification_stage": "Dual blind AI referees (Opus 5.6 + GPT-6.3 Astra); 42 all-time author confirmations",
-            "demonstrated_claim_impact": "61 Fatal + 204 Major in active ledger (2 benign, 3 disputed)",
-            "intent_evidence": "Unknown (predominantly reporting/coding/table errors)",
+            "denominator_scope": (
+                f"{live_rpinho['unique_archived_pmc_oa_articles_reswept']:,} archived PMC OA articles "
+                f"+ {live_rpinho['ongoing_wave_raw_files_screened']:,} ongoing raw files"
+            ),
+            "verification_stage": (
+                "Dual blind AI referees (Opus 5.6 + GPT-6.3 Astra). "
+                f"{replies['confirmed_total']} papers with written author confirmation all-time"
+            ),
+            "demonstrated_claim_impact": (
+                f"{live_rpinho['dual_refereed_major_plus']} active tracked records "
+                f"({live_rpinho['dual_refereed_fatal']} Fatal + {live_rpinho['dual_refereed_major']} Major). "
+                f"{live_rpinho['active_contacted']} contacted, "
+                f"{live_rpinho['active_substantive_replies']} active substantive replies "
+                f"({active['confirmed']} confirmed, {active['under_investigation']} investigating, "
+                f"{active['explained_benign']} benign, {active['disputed']} disputed)"
+            ),
+            "intent_evidence": "Unknown",
             "estimate_type": "mixed_unit_pipeline_yield",
             "ci_method": "omitted_mixed_article_file_denominator",
-            "source": "rpinho/science (Author's Own Project, Snapshot 2026-12-31)",
+            "source": f"rpinho/science (Author's Own Project, Snapshot {snapshot})",
             "domain": "PMC OA trials, disease waves, journals & supplements",
             "denominator_note": (
-                f"68,206 unique archived PMC articles + 47,163 ongoing raw files = {rpinho_total_mixed:,} mixed records "
-                f"(not deduplicated to unique papers); all-time replies: 42 confirmed [27 journals + 15 arXiv], "
-                f"45 investigating, 2 benign, 3 disputed"
+                f"{rpinho_total_mixed:,} mixed records, without paper-level deduplication. "
+                f"{replies['total_substantive_replies']} all-time substantive replies, "
+                f"{replies['confirmed_total']} confirmed "
+                f"({replies['confirmed_peer_reviewed_journals']} journal articles across "
+                f"{replies['distinct_journals']} journals + {replies['confirmed_arxiv_preprints']} arXiv preprints), "
+                f"{replies['investigating']} investigating, {replies['explained_benign']} benign, "
+                f"{replies['disputed']} disputed"
             ),
-            "metric": (
-                f"AI-dual-refereed Fatal ledger entries ({live_rpinho['dual_refereed_fatal']} Fatal; "
-                f"{live_rpinho['dual_refereed_major_plus']} Major+Fatal across mixed archive/file tally)"
-            ),
+            "metric": f"Fatal ledger entries per mixed archive/file tally ({live_rpinho['dual_refereed_fatal']}/{rpinho_total_mixed:,})",
             "stats": wilson_score_ci(
                 live_rpinho["dual_refereed_fatal"],
                 rpinho_total_mixed,
                 include_ci=False,
             ),
             "primary_url": "https://github.com/rpinho/science/blob/main/LEDGER.md",
-            "snapshot_date": "2026-12-31",
+            "snapshot_date": snapshot,
         },
         # --- 4. Image Duplication, Reagents & AI Use / Disclosure ---
         {
@@ -537,7 +566,7 @@ def build_prevalence_estimates(live_rpinho: dict[str, Any]) -> list[dict[str, An
             "unit_of_analysis": "dupes_over_papers",
             "denominator_scope": "Multi-disease OA biomedical corpus (rounded 1.2M papers / 8.3M figures)",
             "verification_stage": "Multi-model verified (234 corrected/flagged/retracted)",
-            "demonstrated_claim_impact": "Verified image duplications (dupe-level count; upper bound on unique papers)",
+            "demonstrated_claim_impact": "Verified duplication events. The count of distinct affected papers is unknown.",
             "intent_evidence": "Unknown",
             "estimate_type": "dupe_density_yield",
             "ci_method": "omitted_dupe_level_and_rounded_n",
@@ -703,7 +732,7 @@ def build_evidence_map_by_class() -> list[dict[str, str]]:
             "error_class": "2. Clinical Trials (Published vs Pre-Pub Submitted)",
             "observed_range": "1.64% (Carlisle 2017 published baseline anomaly) vs 8.17% (Carlisle 2021 all 526 submitted) / 26.1% (Carlisle 2021 153 raw-IPD submitted)",
             "verification_stage": "Statistical screening (Carlisle 2017) vs direct editorial inspection of raw patient spreadsheets before publication (Carlisle 2021)",
-            "demonstrated_claim_impact": "Shows how strongly data access changes detection: raw IPD exposed 10x+ more severe problems than summary tables alone, in submitted manuscripts",
+            "demonstrated_claim_impact": "Carlisle classified 40/153 submissions with patient records (26.1%) and 3/373 without (0.8%) as unreliable. Selection differences prevent isolating the effect of data access.",
         },
         {
             "error_class": "3. Source Data, Spreadsheets & Multi-Modal Scans",

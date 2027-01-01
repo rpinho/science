@@ -29,7 +29,7 @@
 
 Imagine checking only papers whose data files you can open. Some problems escape the check. Some clean files trigger false alarms. The inaccessible papers might also have a different rate of problems. **Bias inversion** means working backward from the alarms through each of those filters.
 
-[Science Audit’s random sample](https://scienceaudit.ai/breakdown) covered open-access papers with data files in **48 journals**. Its automated checks flagged **1,373 of 37,642 (3.65%)** as serious. The [archived model and input ledger][audit] use those flags as the starting signal. After allowing for false alarms and missed cases, the median rises to **5.80%** among accessible papers. Allowing different risks in closed papers gives **7.31%** overall.
+[Science Audit’s random sample](https://scienceaudit.ai/breakdown) covered open-access papers with data files in **48 journals**. Two AI systems flagged 5,212 of 37,642 papers and rated **1,373 (3.65%)** serious. Humans did not individually verify those ratings. Anomalies prompt a check. They do not establish intent. The [archived model and input ledger][audit] use those flags as the starting signal. After allowing for false alarms and missed cases, the median rises to **5.80%** (95% sensitivity range **4.28%–8.37%**) among accessible papers. Allowing different risks in closed papers gives **7.31%** overall (95% sensitivity range **4.74%–12.02%**). The four-source serious-error model samples this scanner input separately (median **7.30%**) and gives a combined median of **7.29%**.
 
 | Question | Median total per real defect caught by one open-data scanner | Implied misses per catch |
 | - | - | - |

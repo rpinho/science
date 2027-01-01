@@ -1,8 +1,8 @@
 {
   "schema_version": "4.0.0",
-  "updated_utc": "2027-01-01T02:20:00Z",
+  "updated_utc": "2027-01-01T14:06:15Z",
   "conflict_disclosure": "Compiled by Ricardo Pinho, who operates one of the included audit projects (rpinho/science). None of our own numbers is used in the 3-number summary.",
-  "methodology_note": "Directory of 52 projects, investigators, and datasets (51 external sources plus rpinho/science as 1 entry) across 4 methodological pillars. Separates 19 numeric-denominator systematic scans (valid_for_base_rate: true, though cohort scope, eligibility, and review completeness vary widely) from 33 targeted, crowdsourced, commercial, or non-denominator sources. Dynamic dashboards reflect snapshots verified on 2027-01-01 01:48 UTC.",
+  "methodology_note": "Directory of 52 projects, investigators, and datasets (51 external sources plus rpinho/science as 1 entry) across 4 methodological pillars. The analysis uses 19 entries (valid_for_base_rate: true) and lists 33 other sources for context. Scope, eligibility and review completeness vary. Dynamic dashboards reflect snapshots verified on 2027-01-01 01:48 UTC.",
   "sections": {
     "A": "RNG / Seeded Synthetic Data Wave (12)",
     "B": "Systematic AI Scanners & Open Platforms (14)",
@@ -262,7 +262,7 @@
       "error_classes": ["Image / Blot Duplication"],
       "corpus_denominator": 1200000,
       "denominator_description": "1,200,000 papers (8,300,000 figures) scanned (rounded corpus size; snapshot 2027-01-01)",
-      "headline_rate": "3,677 verified image dupes across 1.20M papers / 8.3M figures (3,649 within-paper, 28 cross-paper; dupe-level count, upper bound on unique affected papers)",
+      "headline_rate": "3,677 verified image dupes across 1.20M papers / 8.3M figures (3,649 within-paper, 28 cross-paper; duplication events, distinct affected paper count unknown)",
       "confirmation_metrics": "234 corrected/flagged/retracted; 436 marked warrants more eyes; multi-model verification pipeline"
     },
     {
@@ -352,6 +352,7 @@
     },
     {
       "id": "rpinho_science",
+      "snapshot_utc": "2027-01-01T14:06:15Z",
       "section": "B",
       "name": "Ricardo Pinho (rpinho/science)",
       "handles": ["@rpinho_sci"],
@@ -364,8 +365,8 @@
       "error_classes": ["Clinical Trial Integrity & Tables", "Statistical / NHST & CI", "Spreadsheet / Source-Data", "ML / Code Leakage & Bugs"],
       "corpus_denominator": 68206,
       "denominator_description": "68,206 unique archived PMC OA articles reswept + 47,163 ongoing wave raw files screened (mixed archive/file tally; not yet a single deduplicated paper-level denominator)",
-      "headline_rate": "Active ledger: 61 AI-dual-refereed Fatal + 204 Major (265 total; includes 2 explained benign and 3 disputed); separate RCT arithmetic check: 21.19% projected (scaled validation 95% CI 18.93%-22.96% across 15,363 checkable of 31,545 scanned)",
-      "confirmation_metrics": "All-time substantive author replies (92 total): 42 confirmed (27 peer-reviewed journals + 15 arXiv preprints), 45 investigating, 2 explained benign, 3 disputed; active 265-paper ledger: 27 confirmed, 40 investigating, 2 benign, 3 disputed, 178 contacted pending, 15 not yet contacted; dual blind AI referees (Claude Opus 5.6 + GPT-6.3 Astra)"
+      "headline_rate": "Jan 1, 2027 at 14:06 UTC. 268 active tracked records (61 Fatal + 207 Major). Separate RCT arithmetic check of trial tables, 21.19% projected (scaled validation 95% CI 18.93%-22.96% across 15,363 checkable of 31,545 scanned)",
+      "confirmation_metrics": "252 contacted, 91 active substantive replies (40 confirmed, 44 investigating, 3 benign, 4 disputed), 161 pending and 16 queued. 111 all-time substantive replies (55 confirmed, 49 investigating, 3 benign, 4 disputed). The 55 papers with written author confirmation include 40 journal articles across 21 journals and 15 arXiv preprints (6 Fatal, 37 Major, 12 Minor). Dual blind AI referees (Claude Opus 5.6 + GPT-6.3 Astra)"
     },
     {
       "id": "simmons_llm_audits",

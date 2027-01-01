@@ -1,6 +1,6 @@
 # [The Global Science Audit (2026-2027)](https://rpinho.github.io/science/)
 
-**[Explore https://rpinho.github.io/science/](https://rpinho.github.io/science/)** | [`prevalence_meta_audit/`](prevalence_meta_audit/) | **[Anonymous Dropbox](https://rpinho.github.io/science/#tips)**
+**[Explore https://rpinho.github.io/science/](https://rpinho.github.io/science/)** | [`prevalence_meta_audit/`](prevalence_meta_audit/) | **[Submit a Tip](https://rpinho.github.io/science/#tips)**
 
 [![Zenodo v1.0 DOI 10.5281/zenodo.25867554](https://zenodo.org/badge/DOI/10.5281/zenodo.25867554.svg)](https://doi.org/10.5281/zenodo.25867554) [Zenodo v1.0 · `10.5281/zenodo.25867554`](https://doi.org/10.5281/zenodo.25867554)
 
@@ -16,12 +16,12 @@ Updated `2027-01-01T14:06:15Z` | [Full ledger](LEDGER.md) | [Machine-readable da
 | Published clinical and disease audits | **18** across all repositories. The 15 hosted here report a combined 165 papers with verified errors. Study populations may overlap. |
 | Published audits | **35 studies / 34 unique Zenodo version DOIs** including the prevalence meta-audit (28 studies here and 7 in companion repositories) |
 | JSON study index | **34 studies / 33 unique Zenodo DOIs** (27 here and 7 in companion repositories) |
-| Active peer-reviewed ledger | **268** dual-refereed papers (61 Fatal and 207 Major) |
-| Written author confirmations | **55** papers (40 peer-reviewed journal articles and 15 arXiv preprints). Authors confirmed 17 before Dec 29 and 38 from Dec 29 through Jan 1. |
+| Active peer-reviewed ledger | **268** active tracked records (61 Fatal and 207 Major). Of 252 contacted, 91 gave substantive replies (40 confirmed, 44 investigating, 3 benign, 4 disputed). |
+| Written author confirmations | **55** papers (40 peer-reviewed journal articles across 21 journals and 15 arXiv preprints). Severity breakdown is 6 Fatal, 37 Major and 12 Minor. Authors confirmed 17 before Dec 29 and 38 from Dec 29 through Jan 1. |
 | All-time substantive replies | **111** (55 confirmed, 49 under investigation, 3 explained as benign, 4 disputed) |
 | Historical X launch threads | **25** from `@rpinho_sci` (Dec 9 to 31, 2026) |
 
-> **Over 99% of scanned papers pass the deterministic checks.** Two AI referees (Claude Opus 5.6 and GPT-6.3 Astra) independently check flagged findings against primary sources. We invite authors to respond privately and report what the evidence shows without inferring intent.
+> In the [v2 resweep](rct_v2_retroactive_resweep_2026/README.md#key-findings), **13,129 articles triggered at least one raw flag**. Review found **11 additional Major discrepancies and 0 unanimous new Fatal reversals**. Two AI referees (Claude Opus 5.6 and GPT-6.3 Astra) independently check flagged findings against primary sources. We invite authors to respond privately and report what the evidence shows without inferring intent.
 
 ### Author-confirmed findings
 
@@ -55,7 +55,7 @@ All **18 deterministic detector families** in [`rpinho/rstack`](https://github.c
 
 | Study / Module | Scope | Key Output | Zenodo DOI |
 |---|---|---|---|
-| [`rct_v2_retroactive_resweep_2026`](rct_v2_retroactive_resweep_2026/README.md) | Retroactive `v2` deterministic scanner resweep across `68,206` unique archived PMC Open Access articles from 15 prior corpora | `2,885` `v2`-delta flagged articles (`2,166` previously `v1`-clean); `0` unanimous new Fatal reversals and `11` verified new Major discrepancies | [`10.5281/zenodo.25793266`](https://doi.org/10.5281/zenodo.25793266) |
+| [`rct_v2_retroactive_resweep_2026`](rct_v2_retroactive_resweep_2026/README.md) | Retroactive `v2` resweep of `58,880` XML files from an archive of `68,206` unique PMC Open Access articles across 15 prior corpora | `2,885` `v2`-delta flagged articles (`2,166` previously `v1`-clean); `0` unanimous new Fatal reversals and `11` verified new Major discrepancies | [`10.5281/zenodo.25793266`](https://doi.org/10.5281/zenodo.25793266) |
 | [`rct_audit_calibration_2026`](rct_audit_calibration_2026/README.md) | Archive of `2,203` XMLs, `N = 100` synthetic XML mutation injection-recovery (`50` mutated + `50` untouched controls) and `N = 50` blind unflagged archive audit | Unified `v1` (`60.0%` recall, `100.0%` precision) vs `v2` (`92.0%` recall, `97.9%` precision); `0/50` (`0.0%`) Fatal FOP across both labs | [`10.5281/zenodo.25792394`](https://doi.org/10.5281/zenodo.25792394) |
 | [`journal_forensics_2026`](journal_forensics_2026/README.md) | `10,581` full-text 2024-2026 PMC OA articles across 5 flagship journals (`11,405` NHST statistics recalculated) | `24` court-verified error papers (`5` irreconcilable significance reversals, `16` impossible stat typos, `3` impossible % tables; `0/24` PubPeer/Crossref) | [`10.5281/zenodo.25730882`](https://doi.org/10.5281/zenodo.25730882) |
 | [`oncology_rct_audit_2026`](oncology_rct_audit_2026/README.md) | `5,478` PMC OA oncology clinical trials & meta-analyses (2016-2026) | `8` verified error papers (`2` Fatal row-level significance-reversing, `6` Major; `0` prior Crossref/PubPeer) | [`10.5281/zenodo.25775399`](https://doi.org/10.5281/zenodo.25775399) |
@@ -157,7 +157,7 @@ Release `v2.0.0` adds two newly completed, cross-model blind-refereed studies ex
 
 ## Reconciled Findings Across Six Datasets (v1 Baseline)
 
-Across the three unfiltered corpus probability audits, 27% to 57% of papers trigger an automated or initial flag, 10% to 21% hold a verified discrepancy, and **0.5% to 2.5%** have a discrepancy touching primary evidence for a headline claim (Tier 3). Targeted or pre-filtered sleuth sets concentrate primary-claim hits (40% to 100% among selected cases), though their screening denominators are missing or tiny (`<0.05%` in RNG screens).
+Across the two probability-sampled audits, 27% to 31% of papers triggered an initial flag, 10% to 21% had a verified discrepancy, and **0.5% to 2.5%** had a discrepancy touching primary evidence for a headline claim (Tier 3). The Simmons audit separately examined 100 highly cited open-access papers selected by citation count. Targeted or pre-filtered sleuth sets concentrate primary-claim hits (40% to 100% among selected cases), though their screening denominators are missing or tiny (`<0.05%` in RNG screens).
 
 | Dataset | Frame / Sample | Raw Flags | Verified Errors | Tier 1 (Cosmetic / Table 1) | Tier 2 (Secondary / Control) | Tier 3 (Primary Evidence) | Tier U (Unclear) | Corpus Primary Share |
 |---|---|---:|---:|---:|---:|---:|---:|---|
