@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0.0",
+  "compiled_utc": "2027-01-01T12:30:00Z",
+  "purpose": "Verified peer-reviewed tangential meta-science literature establishing empirical floors, fraud/error anchors, closed-data blind spots, and non-reproducibility ceilings for the prevalence meta-audit.",
+  "pillars": {
+    "pillar_1_non_reproducibility_ceilings": {
+      "label": "Empirical Non-Reproducibility Ceilings (Upper Reference Frame)",
+      "interpretation": "Non-reproducibility is a strict empirical upper bound on the sum of deliberate fraud, honest computational/experimental errors, questionable research practices (QRPs), low statistical power, publication bias, and sampling chance. True fraud and serious error rates must lie strictly below these ceilings.",
+      "studies": [
+        {
+          "id": "osc_2015_science",
+          "citation": "Open Science Collaboration (2015). Estimating the reproducibility of psychological science. Science, 349(6251), aac4716.",
+          "doi": "10.1126/science.aac4716",
+          "domain": "Psychology (3 major journals, 2008)",
+          "design": "High-powered direct replications of 100 studies (97 originally significant at p < 0.05)",
+          "k_replicated": 35,
+          "n_evaluable": 97,
+          "replication_rate_pct": 36.08,
+          "non_reproducibility_rate_pct": 63.92,
+          "secondary_metrics": {
+            "subjective_replication_k": 39,
+            "subjective_replication_n": 100,
+            "subjective_non_reproducibility_pct": 61.0,
+            "original_significant_pct": 97.0,
+            "mean_effect_size_ratio": 0.5
+          },
+          "notes": "35/97 (36.1%) of originally significant studies achieved p < 0.05 in replication; 39/100 (39.0%) subjectively judged replicated; mean replication effect size was half the original."
+        },
+        {
+          "id": "camerer_2018_nhb",
+          "citation": "Camerer, C. F., Dreber, A., Holzmeister, F., Ho, T.-H., Huber, J., Johannesson, M., ... & Nosek, B. A. (2018). Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour, 2(9), 637-644.",
+          "doi": "10.1038/s41562-018-0399-z",
+          "domain": "Social sciences (Nature & Science, 2010-2015)",
+          "design": "High-powered direct replications of 21 systematically selected experiments",
+          "k_replicated": 13,
+          "n_evaluable": 21,
+          "replication_rate_pct": 61.90,
+          "non_reproducibility_rate_pct": 38.10,
+          "secondary_metrics": {
+            "mean_effect_size_ratio": 0.5
+          },
+          "notes": "13/21 (61.9%) found a significant effect in the same direction (38.1% failed); average replication effect size was ~50% of the original."
+        },
+        {
+          "id": "errington_2021_elife_results",
+          "citation": "Errington, T. M., Mathur, M., Soderberg, C. K., Denis, A., Perfito, N., Iorns, E., & Nosek, B. A. (2021). Investigating the replicability of preclinical cancer biology. eLife, 10, e71601.",
+          "doi": "10.7554/eLife.71601",
+          "domain": "Preclinical cancer biology (high-impact papers, 2010-2012)",
+          "design": "Registered Report replications of 50 completed experiments across 23 papers (158 effects total; 112 evaluable across 5 binary criteria)",
+          "k_replicated": 51,
+          "n_evaluable": 112,
+          "replication_rate_pct": 45.54,
+          "non_reproducibility_rate_pct": 54.46,
+          "secondary_metrics": {
+            "positive_effects_replicated_k": 39,
+            "positive_effects_replicated_n": 97,
+            "positive_effects_non_repro_pct": 59.79,
+            "null_effects_replicated_k": 12,
+            "null_effects_replicated_n": 15,
+            "median_effect_size_reduction_pct": 85.0,
+            "replication_smaller_than_original_pct": 92.0
+          },
+          "notes": "Overall 51/112 (45.5%, reported as 46%) succeeded on >=3 of 5 criteria (54.5% failed); for positive effects, only 39/97 (40.2%) replicated (59.8% failed). Median effect size was 85% smaller."
+        },
+        {
+          "id": "errington_2021_elife_barriers",
+          "citation": "Errington, T. M., Denis, A., Perfito, N., Iorns, E., & Nosek, B. A. (2021). Challenges for assessing replicability in preclinical cancer biology. eLife, 10, e67995.",
+          "doi": "10.7554/eLife.67995",
+          "domain": "Preclinical cancer biology (53 planned high-impact papers, 193 planned experiments)",
+          "design": "Process audit of barriers to attempting independent replication",
+          "k_completed_experiments": 50,
+          "n_planned_experiments": 193,
+          "completion_rate_pct": 25.91,
+          "unattemptable_or_incomplete_pct": 74.09,
+          "secondary_metrics": {
+            "papers_completed": 23,
+            "papers_planned": 53,
+            "public_data_available_k": 4,
+            "public_data_available_n": 193,
+            "public_data_available_pct": 2.07,
+            "authors_failed_to_provide_data_pct": 68.0,
+            "sufficient_protocol_detail_k": 0,
+            "sufficient_protocol_detail_n": 193,
+            "authors_unhelpful_or_unresponsive_pct": 32.0
+          },
+          "notes": "0/193 experiments had sufficient published protocol detail to replicate without author help; only 4/193 (2.1%) had publicly accessible data for effect sizes; only 50/193 (25.9%) experiments across 23/53 papers could be completed."
+        },
+        {
+          "id": "begley_ellis_2012_nature",
+          "citation": "Begley, C. G., & Ellis, L. M. (2012). Drug development: Raise standards for preclinical cancer research. Nature, 483(7391), 531-533.",
+          "doi": "10.1038/483531a",
+          "domain": "Industrial preclinical oncology (Amgen internal validation)",
+          "design": "Internal pharmaceutical replication of 53 landmark basic cancer studies",
+          "k_replicated": 6,
+          "n_evaluable": 53,
+          "replication_rate_pct": 11.32,
+          "non_reproducibility_rate_pct": 88.68,
+          "notes": "Only 6/53 (11.3%) landmark findings confirmed in-house at Amgen (88.7% failed). Caveat: non-public study list and proprietary assays; serves as an extreme industrial ceiling."
+        },
+        {
+          "id": "prinz_2011_nrdd",
+          "citation": "Prinz, F., Schlange, T., & Asadullah, K. (2011). Believe it or not: how much can we rely on published data on potential drug targets? Nature Reviews Drug Discovery, 10(9), 712.",
+          "doi": "10.1038/nrd3439-c1",
+          "domain": "Industrial drug target validation (Bayer HealthCare: oncology, women's health, cardiovascular)",
+          "design": "Internal validation of 67 published target-validation projects",
+          "k_replicated_approx": 15,
+          "n_evaluable": 67,
+          "replication_rate_range_pct": [20.0, 25.0],
+          "non_reproducibility_rate_pct": 65.0,
+          "notes": "Published data completely in line with in-house findings in ~20-25% of 67 projects; ~65% showed major inconsistencies leading to termination or delay."
+        },
+        {
+          "id": "hardwicke_2018_rsos",
+          "citation": "Hardwicke, T. E., Mathur, M. B., MacDonald, K., Nilsonne, G., Banks, G. C., Kidwell, M. C., ... & Frank, M. C. (2018). Data availability, reusability, and analytic reproducibility: evaluating the impact of a mandatory open data policy at the journal Cognition. Royal Society Open Science, 5(8), 180448.",
+          "doi": "10.1098/rsos.180448",
+          "domain": "Cognitive psychology (Cognition, mandatory open-data policy)",
+          "design": "Computational/analytic reproducibility check of 1,324 target values across 35 articles with reusable open data",
+          "k_reproduced_without_help": 11,
+          "k_reproduced_with_help": 22,
+          "k_not_reproduced_even_with_help": 13,
+          "n_evaluable": 35,
+          "non_reproducibility_without_help_pct": 68.57,
+          "non_reproducibility_even_with_help_pct": 37.14,
+          "secondary_metrics": {
+            "target_values_total": 1324,
+            "target_values_failed_10pct_margin": 64
+          },
+          "notes": "Even among open-data papers, 24/35 (68.6%) could not be reproduced without author help, and 13/35 (37.1%) still had >=1 value non-reproducible even with author assistance (though core qualitative conclusions rarely flipped)."
+        },
+        {
+          "id": "hardwicke_2021_rsos",
+          "citation": "Hardwicke, T. E., Bohn, M., MacDonald, K., Hembacher, E., Nuijten, M. B., Peloquin, B. N., ... & Frank, M. C. (2021). Analytic reproducibility in articles receiving open data badges at the journal Psychological Science: an observational study. Royal Society Open Science, 8(1), 201494.",
+          "doi": "10.1098/rsos.201494",
+          "domain": "Psychology (Psychological Science, Open Data Badge articles, 2014-2015)",
+          "design": "Computational/analytic reproducibility check of 25 Open Data Badge articles",
+          "k_reproduced_without_help": 9,
+          "k_major_discrepancy_without_help": 16,
+          "n_evaluable": 25,
+          "reproduced_without_help_pct": 36.0,
+          "major_discrepancy_without_help_pct": 64.0,
+          "notes": "16/25 (64.0%) had >=1 major numerical discrepancy (>10%) without author help; only 9/25 (36.0%) reproduced cleanly without author involvement."
+        },
+        {
+          "id": "baker_2016_nature",
+          "citation": "Baker, M. (2016). 1,500 scientists lift the lid on reproducibility. Nature, 533(7604), 452-454.",
+          "doi": "10.1038/533452a",
+          "domain": "Multi-discipline international researcher survey",
+          "design": "Nature reader survey (N = 1,576 researchers)",
+          "n_respondents": 1576,
+          "failed_to_reproduce_others_pct": 70.0,
+          "failed_to_reproduce_own_pct": 50.0,
+          "agree_significant_crisis_pct": 52.0,
+          "agree_slight_crisis_pct": 38.0,
+          "notes": "Over 70% failed to reproduce another scientist's experiment; over 50% failed to reproduce their own; 52% agreed there is a significant reproducibility crisis (plus 38% slight crisis)."
+        }
+      ]
+    },
+    "pillar_2_self_report_surveys": {
+      "label": "Self-Report & Anonymous Misconduct / QRP Surveys (Fraud vs. QRP Anchor)",
+      "interpretation": "Anonymous surveys measure researcher-level prevalence (fraction of scientists committing FFP or QRPs, not fraction of papers). Because social desirability biases self-admissions downward, self-reported FFP rates act as conservative lower-to-central anchors on deliberate misconduct.",
+      "studies": [
+        {
+          "id": "fanelli_2009_plosone",
+          "citation": "Fanelli, D. (2009). How Many Scientists Fabricate and Falsify Research? A Systematic Review and Meta-Analysis of Survey Data. PLOS ONE, 4(5), e5738.",
+          "doi": "10.1371/journal.pone.0005738",
+          "domain": "Multi-discipline (21 surveys reviewed, 18 in meta-analysis)",
+          "unit_of_analysis": "researcher",
+          "self_admitted_ffp_pct": 1.97,
+          "observed_colleagues_ffp_pct": 14.12,
+          "self_admitted_qrp_pct": 33.7,
+          "notes": "Pooled weighted average: 1.97% of scientists admitted fabricating, falsifying, or modifying data at least once; 14.12% reported observing a colleague doing so; 33.7% admitted other QRPs."
+        },
+        {
+          "id": "gopalakrishna_2022_plosone",
+          "citation": "Gopalakrishna, G., ter Riet, G., Vink, G., Stoop, I., Wicherts, J. M., & Bouter, L. M. (2022). Prevalence of questionable research practices, research misconduct and their potential explanatory factors: A survey among academic researchers in The Netherlands. PLOS ONE, 17(2), e0263023.",
+          "doi": "10.1371/journal.pone.0263023",
+          "domain": "All academic disciplines in The Netherlands (NSRI, 3-year window)",
+          "unit_of_analysis": "researcher",
+          "n_respondents": 6813,
+          "self_admitted_fabrication_pct": 4.3,
+          "self_admitted_falsification_pct": 4.2,
+          "self_admitted_any_ffp_overall_pct": 8.3,
+          "self_admitted_any_ffp_life_medical_pct": 10.4,
+          "frequent_qrp_pct": 51.3,
+          "notes": "Randomized response technique used to reduce social desirability bias. 4.3% fabrication, 4.2% falsification, 8.3% either FFP overall (10.4% in life and medical sciences), 51.3% frequent QRP in past 3 years."
+        },
+        {
+          "id": "john_loewenstein_prelec_2012",
+          "citation": "John, L. K., Loewenstein, G., & Prelec, D. (2012). Measuring the Prevalence of Questionable Research Practices With Incentives for Truth Telling. Psychological Science, 23(5), 524-532.",
+          "doi": "10.1177/0956797611430953",
+          "domain": "Academic psychologists (US)",
+          "unit_of_analysis": "researcher",
+          "n_respondents": 2155,
+          "self_admitted_falsifying_control_pct": 0.6,
+          "self_admitted_falsifying_bts_pct": 1.7,
+          "estimated_true_falsifying_pct": 9.4,
+          "notes": "Used Bayesian Truth Serum (BTS) truth-telling incentives. Falsifying data self-admission rose from 0.6% (control) to 1.7% (BTS), with geometric-mean prevalence estimate reaching 9.4%."
+        },
+        {
+          "id": "martinson_2005_nature",
+          "citation": "Martinson, B. C., Anderson, M. S., & de Vries, R. (2005). Scientists behaving badly. Nature, 435(7043), 737-738.",
+          "doi": "10.1038/435737a",
+          "domain": "NIH-funded US early- and mid-career scientists (3-year window)",
+          "unit_of_analysis": "researcher",
+          "n_respondents": 3247,
+          "self_admitted_falsifying_pct": 0.3,
+          "self_admitted_top10_misbehavior_pct": 33.0,
+          "notes": "0.3% admitted falsifying or cooking research data in the previous 3 years; 33% admitted at least one of the top 10 serious misbehaviors (e.g., dropping data points on gut feeling, changing design/results under funder pressure)."
+        }
+      ]
+    },
+    "pillar_3_error_vs_fraud_and_regulatory": {
+      "label": "Error vs. Fraud Attribution & Regulatory Inspections",
+      "interpretation": "Separates deliberate misconduct from honest error using retracted-article adjudication, on-site regulatory audits (FDA BIMO), and image-forensics intent proxies.",
+      "studies": [
+        {
+          "id": "fang_steen_casadevall_2012_pnas",
+          "citation": "Fang, F. C., Steen, R. G., & Casadevall, A. (2012). Misconduct accounts for the majority of retracted scientific publications. PNAS, 109(42), 17028-17033.",
+          "doi": "10.1073/pnas.1212247109",
+          "domain": "Biomedical and life-science PubMed retractions (through May 2012)",
+          "n_retracted": 2047,
+          "misconduct_total_pct": 67.4,
+          "fraud_or_suspected_fraud_pct": 43.4,
+          "duplicate_publication_pct": 14.2,
+          "plagiarism_pct": 9.8,
+          "honest_error_pct": 21.3,
+          "other_or_unknown_pct": 11.3,
+          "notes": "Among 2,047 retracted biomedical papers, 67.4% were due to misconduct (43.4% fraud/suspected fraud) vs 21.3% honest error. Crucial caveat: retraction ascertainment is heavily skewed toward fraud because honest errors often receive errata/corrigenda or go uncorrected."
+        },
+        {
+          "id": "seife_2015_jama_im",
+          "citation": "Seife, C. (2015). Research Misconduct Identified by the US Food and Drug Administration: Out of Sight, Out of Mind, Out of the Peer-Reviewed Literature. JAMA Internal Medicine, 175(4), 567-577.",
+          "doi": "10.1001/jamainternmed.2014.7774",
+          "domain": "FDA BIMO clinical trial site inspections (1998-2013; FY2013 baseline)",
+          "fy2013_oai_k": 14,
+          "fy2013_inspections_n": 644,
+          "fy2013_oai_rate_pct": 2.17,
+          "oai_linked_trials": 57,
+          "oai_linked_publications": 78,
+          "publications_mentioning_violation_k": 3,
+          "publications_mentioning_violation_pct": 3.85,
+          "notes": "Roughly 2% (~14/644 in FY2013) of FDA clinical site inspections receive Official Action Indicated (OAI) for serious violations/falsification. Yet only 3/78 (3.8%) resulting peer-reviewed papers ever mentioned the FDA findings, proving massive under-reporting into the literature."
+        },
+        {
+          "id": "bik_2016_mbio",
+          "citation": "Bik, E. M., Casadevall, A., & Fang, F. C. (2016). The prevalence of inappropriate image duplication in biomedical research publications. mBio, 7(3), e00809-16.",
+          "doi": "10.1128/mBio.00809-16",
+          "domain": "Biomedical journals with photographic/blot figures (40 journals, 1995-2014)",
+          "n_screened": 20621,
+          "total_duplication_k": 782,
+          "total_duplication_pct": 3.79,
+          "cat1_simple_duplication_k": 230,
+          "cat1_simple_duplication_pct": 1.12,
+          "cat2_repositioning_k": 356,
+          "cat3_alteration_k": 196,
+          "cat2_plus_cat3_k": 552,
+          "cat2_plus_cat3_pct": 2.68,
+          "notes": "Cat I (1.12%, simple duplication) is frequently compatible with honest assembly error; Cat II+III (2.68%, repositioning/splicing/cloning) is substantially more likely to reflect deliberate manipulation, though intent is not proven by image inspection alone."
+        }
+      ]
+    },
+    "pillar_4_open_data_blind_spot": {
+      "label": "Open-Data / Code Availability & Selection-Bias Denominators (Quantifying the Blind Spot)",
+      "interpretation": "Automated computational audits can only inspect papers that actually share raw data or code. These large-scale denominators prove that 80%-99% of biomedical papers are opaque to raw-data/code forensics.",
+      "studies": [
+        {
+          "id": "serghiou_2021_plosbio",
+          "citation": "Serghiou, S., Contopoulos-Ioannidis, D. G., Boyack, K. W., Riedel, N., Wallach, J. D., & Ioannidis, J. P. A. (2021). Assessment of transparency indicators across the biomedical literature: How open is open? PLOS Biology, 19(3), e3001107.",
+          "doi": "10.1371/journal.pbio.3001107",
+          "domain": "Entire PubMed Central Open Access corpus (1959-2020)",
+          "n_articles": 2751420,
+          "data_sharing_k": 243783,
+          "data_sharing_pct": 8.86,
+          "code_sharing_k": 33405,
+          "code_sharing_pct": 1.21,
+          "protocol_registration_k": 70469,
+          "protocol_registration_pct": 2.56,
+          "coi_disclosure_pct": 68.6,
+          "funding_disclosure_pct": 67.5,
+          "notes": "Across 2.75M PMC OA papers, only 8.9% shared data and 1.2% shared code (leaving a ~91% raw-data blind spot and ~99% code blind spot across the historical corpus; recent cohorts reach ~15-20% data sharing)."
+        },
+        {
+          "id": "gabelica_2022_jce",
+          "citation": "Gabelica, M., Bojcic, R., & Puljak, L. (2022). Many researchers were not compliant with their published data sharing statement: a mixed-methods study. Journal of Clinical Epidemiology, 150, 33-41.",
+          "doi": "10.1016/j.jclinepi.2022.05.019",
+          "domain": "BioMed Central OA journals with 'available upon reasonable request' statements",
+          "n_requested": 1792,
+          "k_shared": 123,
+          "k_failed_or_declined": 1669,
+          "shared_pct": 6.86,
+          "failed_or_declined_pct": 93.14,
+          "notes": "Even when authors explicitly promised data availability upon request, 93.1% (1,669/1,792) failed to respond or declined to share; only 6.86% (123/1,792) provided usable data."
+        }
+      ]
+    }
+  }
+}
