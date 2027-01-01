@@ -137,7 +137,7 @@ a:hover { opacity: 0.82; }
   color: var(--ink-muted);
   font-size: 0.88rem;
   font-weight: 500;
-  padding: 0.38rem 0.7rem;
+  padding: 0.38rem 0.45rem;
   border-radius: 6px;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
@@ -525,6 +525,24 @@ a:hover { opacity: 0.82; }
   margin: 0 0 2rem;
 }
 
+.ripple {
+  display: grid;
+  grid-template-columns: 1fr 2.5fr;
+  gap: 1.5rem;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2.25rem;
+  background: var(--bg);
+  border-left: 4px solid var(--link);
+  font-size: 0.95rem;
+}
+.ripple h3 {
+  margin: 0;
+  font: 500 1.5rem/1.15 var(--font-serif);
+}
+.ripple p { margin: 0; }
+.ripple p + p { margin-top: 0.55rem; }
+.ripple .section-kicker { color: var(--link); margin-bottom: 0.35rem; }
+
 /* Real-World Consequences Grid (Editorial rule-separated, not card soup) */
 .stat-ledger {
   display: grid;
@@ -686,6 +704,31 @@ table.data-table {
 .data-table tbody tr:last-child td { border-bottom: none; }
 .data-table tbody tr:hover { background: color-mix(in srgb, var(--bg-band) 55%, transparent); }
 
+/* Category comparisons */
+#categories { scroll-margin-top: 4rem; }
+#categories-title { max-width: none; text-wrap: balance; }
+.category-table { table-layout: fixed; }
+.category-table th { white-space: normal; }
+.category-table th:first-child { width: 21%; }
+.category-table th:nth-child(3) { width: 30%; }
+.category-table tbody th {
+  background: transparent;
+  color: var(--ink);
+  font: 600 1.08rem/1.25 var(--font-serif);
+  vertical-align: top;
+  border-color: var(--rule);
+}
+.category-table tbody tr:last-child th { border-bottom: none; }
+.category-table small {
+  display: block;
+  margin-top: 0.35rem;
+  font: 400 0.83rem/1.4 var(--font-sans);
+  color: var(--ink-muted);
+}
+.category-table p { margin: 0; }
+.category-table p + p { margin-top: 0.4rem; }
+.category-table td:first-of-type strong { color: var(--rep); }
+
 .badge {
   display: inline-block;
   font-size: 0.76rem;
@@ -827,6 +870,16 @@ table.data-table {
   color: var(--ink-muted);
 }
 
+@media (max-width: 1179px) {
+  .brand-sub { display: none; }
+}
+
+@media (max-width: 1040px) {
+  .nav-links { order: 1; width: 100%; justify-content: center; }
+  .masthead-inner { row-gap: 0.35rem; }
+  #categories { scroll-margin-top: 6rem; }
+}
+
 @media (max-width: 960px) {
   .grid-detail .waffle-stage { grid-row: 1; }
   .hero-grid, .grid-detail, .two-col, .dossier-grid {
@@ -852,9 +905,37 @@ table.data-table {
   }
 }
 
+@media (max-width: 840px) {
+  .ripple { grid-template-columns: 1fr; gap: 0.75rem; padding: 1rem; }
+  #categories .table-wrap::before { content: none; }
+  .category-table thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .category-table, .category-table tbody, .category-table tr,
+  .category-table tbody th, .category-table td { display: block; }
+  .category-table tbody th:first-child {
+    width: 100%;
+    font-size: 1.18rem;
+    background: var(--bg-band);
+  }
+  .category-table td { border: none; padding: 0.65rem 0.85rem 0; }
+  .category-table td:last-child { padding-bottom: 1rem; }
+  .category-table td::before {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ink-muted);
+  }
+  .category-table td:nth-child(2)::before { content: "Rate and scope"; }
+  .category-table td:nth-child(3)::before { content: "Counts and sources"; }
+  .category-table td:nth-child(4)::before { content: "Interpretation"; }
+}
+
+@media (max-width: 640px) {
+  .nav-links { display: none; }
+  #categories { scroll-margin-top: 4rem; }
+}
+
 @media (max-width: 560px) {
   .masthead-inner { padding: 0.65rem 1rem; flex-wrap: nowrap; }
-  .brand-sub { display: none; }
   .container { padding: 0 1rem; }
   .bucket-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem; }
   .bucket-btn { padding: 0.7rem 0.75rem; }
@@ -866,7 +947,6 @@ table.data-table {
   .masthead-inner { gap: 0.35rem; }
   .brand-mark { font-size: 1rem; }
   .stat-ledger { grid-template-columns: 1fr; }
-  .nav-links { display: none; }
   .table-wrap::before {
     content: "Swipe across the table to see all columns.";
     display: block;
@@ -892,8 +972,9 @@ table.data-table {
       <a class="nav-link active" href="#overview">Overview</a>
       <a class="nav-link" href="#real-world">Real-World Impact</a>
       <a class="nav-link" href="#by-field">By Field</a>
+      <a class="nav-link" href="#categories">Categories</a>
       <a class="nav-link" href="#ledgers">Ledgers</a>
-      <a class="nav-link" href="#appendix">Technical Appendix</a>
+      <a class="nav-link" href="#appendix">Appendix</a>
     </nav>
     <div style="display:flex;align-items:center;gap:8px;flex-shrink:0;">
       <a href="#tips" class="theme-btn" style="text-decoration:none;border-color:var(--accent-crimson, #B91C1C);color:var(--accent-crimson, #B91C1C);font-weight:700;">Submit a Tip</a>
@@ -944,7 +1025,7 @@ table.data-table {
             </button>
             <button type="button" class="bucket-btn" data-bucket="norep">
               <span class="bucket-num">~53%</span>
-              <span class="bucket-name">Fail direct replication<span class="bucket-sub">9 landmark projects (+ DARPA SCORE 45%) · varies by field</span></span>
+              <span class="bucket-name">Fail direct replication<span class="bucket-sub">9 landmark projects including DARPA SCORE (45%) · varies by field</span></span>
               <span class="range">38%–67% CI</span>
             </button>
             <button type="button" class="bucket-btn" data-bucket="collab">
@@ -972,7 +1053,7 @@ table.data-table {
           </div>
           <p>People and lab conditions vary across experiments. Mathematicians can check a proof step by step. Physicists can compare independent detectors. Neither approach gives a comparable field rate.</p>
           <p class="hero-note">The four-project model includes a data reanalysis. These nine projects use independent evidence. Brazil is a reviewed preprint.</p>
-          <a href="https://github.com/rpinho/science/blob/main/prevalence_meta_audit/REPLICATION_DEEP_AUDIT.md">Read the replication audit</a> · <a href="#by-field">Compare methods</a>
+          <a href="https://github.com/rpinho/science/blob/main/prevalence_meta_audit/REPLICATION_DEEP_AUDIT.md">Read the replication audit</a> · <a href="#by-field">Compare methods</a> · <a href="#categories">Errors by category</a>
         </div>
       </div>
       <details class="grid-disclosure" id="grid-disclosure">
@@ -1089,6 +1170,17 @@ table.data-table {
         </div>
       </div>
 
+      <aside class="ripple" aria-labelledby="ripple-title">
+        <div>
+          <p class="section-kicker">Downstream Ripple Effect</p>
+          <h3 id="ripple-title">Clinical Guidelines &amp; Zombie Citations</h3>
+        </div>
+        <div>
+          <p>The <a href="https://asturiasproject.com/">Asturias Project</a> identified <strong>31 medical guidelines and expert statements</strong> that cited at least one flagged paper. Topics included heart bypass surgery, kidney disease, pancreatitis, liver lesions, foot ulcers and vitamin D.</p>
+          <p>In 2026, the project counted <strong>87 new papers per day</strong> citing flagged studies. Even after formal retraction, some <a href="https://doi.org/10.1016/j.jclinepi.2022.06.015">clinical guidelines and systematic reviews</a> used randomized trials as evidence without warning readers. One trial still received <a href="https://doi.org/10.1007/s11192-020-03631-1">positive citations 11 years after retraction</a>.</p>
+        </div>
+      </aside>
+
       <h3 style="font-family:var(--font-serif); font-size:1.3rem; font-weight:500; margin:0 0 0.85rem;">Canonical Cases: From Published Claim to Courtroom &amp; Withdrawal</h3>
       <div class="dossier-grid">
         <details class="dossier" open>
@@ -1203,6 +1295,95 @@ table.data-table {
 
       <div class="callout-note">
         <strong>Reading this table correctly:</strong> Higher documented error counts in Psychology or Medicine reflect <em>audit density</em>, not necessarily higher underlying corruption. In 2.75M PMC open-access articles, only 8.86% contained detected data-sharing statements and 1.21% code-sharing statements (Serghiou 2021). In a separate study, 123 of 1,792 authors (6.86%) shared data on request (Gabelica 2022).
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="section" aria-labelledby="categories-title">
+    <div class="container">
+      <p class="section-kicker">Seven ways to check a finding</p>
+      <h2 class="section-title" id="categories-title">Errors by Category: Every Viral Failure Mode in Proportion</h2>
+      <p class="section-intro">The samples differ and the categories overlap. Read each rate with its source. Adding the percentages would double-count some papers.</p>
+
+      <div class="table-wrap">
+        <table class="data-table category-table tnum" aria-labelledby="categories-title">
+          <thead>
+            <tr>
+              <th scope="col">Error Category</th>
+              <th scope="col">Typical Rate / Scope</th>
+              <th scope="col">Verified Counter / Source</th>
+              <th scope="col">Usually Fraud or Honest Bug?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Copied / Altered Images<small>Western blots, tumor photos, microscopy</small></th>
+              <td>
+                <p><strong>3.79%</strong> of screened biomedical papers had duplicates (<strong>2.68%</strong> altered or repositioned, <strong>1.12%</strong> simple).</p>
+                <p><strong>15.61%</strong> raised image concerns in ASM’s prepublication checks.</p>
+              </td>
+              <td>
+                <p><a href="https://doi.org/10.1128/mBio.00809-16">Bik 2016</a> found 782 / 20,621. <a href="https://doi.org/10.1128/mbio.01990-25">ASM</a> flagged 410 / 2,627 manuscripts.</p>
+                <p><a href="https://rtrd.dev/duped/">DUPED</a> logged 3,677 events in ~1.2M papers. Of <a href="https://github.com/rpinho/science/blob/main/prevalence_meta_audit/IMAGE_DUPLICATION_MEGA_AUDIT.md#how-to-check-the-evidence">19 replayed image alignments</a>, 17 had <span style="white-space:nowrap">r = 0.919–0.989</span>. The others scored 0.861 and 0.991.</p>
+              </td>
+              <td>About a third were simple copies, consistent with a paste error. The rest merit closer review. In <a href="https://github.com/rpinho/science/blob/main/prevalence_meta_audit/IMAGE_DUPLICATION_MEGA_AUDIT.md#twenty-tumors">two cancer studies</a>, one tumor photo could not support both experiments independently.</td>
+            </tr>
+            <tr>
+              <th scope="row">Statistical &amp; p-Value Mismatches<small>statcheck, GRIM, SPRITE</small></th>
+              <td>
+                <p><strong>49.6%</strong> of testable psychology papers had a mismatch. <strong>12.9%</strong> had one that changed statistical significance.</p>
+                <p>Across 48 open-access journals, AI flagged <strong>13.8%</strong> and rated <strong>3.65%</strong> serious.</p>
+              </td>
+              <td>
+                <p><a href="https://doi.org/10.3758/s13428-015-0664-2">Nuijten 2016</a> found mismatches in 8,273 papers. In 2,150 / 16,695, a result crossed the 0.05 threshold.</p>
+                <p><a href="https://scienceaudit.ai/breakdown">scienceaudit.ai</a> flagged 5,212 / 37,642 papers with data files, including 1,373 rated serious by AI.</p>
+              </td>
+              <td>Typos and calculation errors can change whether a test counts as significant. The paper’s main conclusion may still hold. Reviewers did not individually verify the AI ratings.</td>
+            </tr>
+            <tr>
+              <th scope="row">Random Number Generator (RNG) &amp; Baseline Anomalies</th>
+              <td>
+                <p><strong>1.6%</strong> of unretracted randomized trials had unusual baseline data.</p>
+                <p><strong>26%</strong> of submitted trials with individual patient data were judged unreliable as a whole.</p>
+              </td>
+              <td>
+                <p>Carlisle found 82 / 5,015 <a href="https://doi.org/10.1111/anae.13938">published trials (2017)</a> and 40 / 153 <a href="https://doi.org/10.1111/anae.15263">submissions (2021)</a>.</p>
+                <p><a href="https://metascienceobservatory.org/scaling-forensic-metascience/findings">Metascience Observatory</a> published <a href="https://gerryburde.com/articles/ai-science-audits-12804-questioned-papers-retraction-pipelines">125 new PMC flags</a> on Dec 24. The <a href="https://github.com/rpinho/science/blob/main/prevalence_meta_audit/DETECTIVES_LEDGER.md">Jan 1 ledger</a> lists 564 published RNGdetect findings.</p>
+              </td>
+              <td>An exact match to a generator’s output is strong evidence that values were simulated. Unusual starting values alone tell us much less. Both warrant checking the original records.</td>
+            </tr>
+            <tr>
+              <th scope="row">Code Bugs, Data Leakage &amp; Spreadsheet Mix-Ups</th>
+              <td>The <a href="https://github.com/rpinho/science/blob/main/prevalence_meta_audit/TRIANGULATION_REPORT.md">model</a> estimates serious honest errors in <strong>~4.5%</strong> of papers (95% sensitivity interval <strong>2.1%–7.8%</strong>). This includes errors beyond code and data handling.</td>
+              <td>
+                <p>The <a href="#ledgers">rpinho/science ledger</a> records written confirmation for 55 papers across all error types (40 journal articles and 15 preprints).</p>
+                <p>In the active ledger, 40 / 91 substantive replies (~44%) confirmed an error.</p>
+              </td>
+              <td>Examples include copied table entries and test data leakage. One model seemed to predict coronary events accurately. <a href="https://github.com/rpinho/science/blob/main/LEDGER.md#table-2-author-confirmed-corrections">Running SMOTE before splitting the data</a> meant the test was no longer independent.</td>
+            </tr>
+            <tr>
+              <th scope="row">Paper Mills &amp; Organized Citation Rings</th>
+              <td>
+                <p><strong>~1.5%–2%</strong> of 2022 papers worldwide <a href="https://doi.org/10.1038/d41586-023-03464-x">resembled paper mill products</a>.</p>
+                <p>Hindawi accounted for <strong>72.3%</strong> of 2023 retractions (9,673 records).</p>
+              </td>
+              <td><a href="https://github.com/rpinho/science/blob/main/prevalence_meta_audit/RETRACTIONS_PRIOR_ART_AUDIT.md">Retraction Watch / Crossref</a> recorded a peak of 13,377 retractions in 2023 (0.24% of that year’s new article count) and 6,041 in 2025 (0.09%). Most concerned older papers.</td>
+              <td>Paper mills sell fabricated work. Similar wording can also occur in legitimate papers. Retraction counts cover many causes and cannot measure the size of citation rings.</td>
+            </tr>
+            <tr>
+              <th scope="row">Undisclosed Clinical-Trial / FDA Violations</th>
+              <td><strong>~2%</strong> of 644 FDA site inspections in fiscal 2013 found violations serious enough to warrant official action.</td>
+              <td>In a separate sample of 57 trials with serious findings, <a href="https://doi.org/10.1001/jamainternmed.2014.7774">Seife 2015</a> found that 75 of 78 publications omitted those findings.</td>
+              <td>A serious reporting failure. Readers assessing the trials’ results could not see the regulator’s concerns in the papers.</td>
+            </tr>
+            <tr>
+              <th scope="row">Non-Replication<small>A failed test alone cannot establish fraud.</small></th>
+              <td><strong>52.7%</strong> failed direct replication (95% CI <strong>38%–67%</strong>). Results varied substantially across projects (I² = 76%).</td>
+              <td>The <a href="https://github.com/rpinho/science/blob/main/prevalence_meta_audit/REPLICATION_DEEP_AUDIT.md">9 projects</a> included <a href="https://doi.org/10.1038/s41586-025-10078-y">DARPA SCORE</a>, where 123 / 274 claims (44.9%) failed. Mathematics and physics fell outside the sample.</td>
+              <td>Small samples, random variation and selective analysis such as p-hacking can make an initial effect look stronger than it appears in a new test.</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
@@ -1879,7 +2060,7 @@ table.data-table {
 
   /* --- 6. Active Nav Link on Scroll --- */
   const navLinks = Array.from(document.querySelectorAll(".nav-link"));
-  const sections = ["overview", "real-world", "by-field", "ledgers", "appendix", "tips"]
+  const sections = ["overview", "real-world", "by-field", "categories", "ledgers", "appendix", "tips"]
     .map(function(id) { return document.getElementById(id); })
     .filter(Boolean);
 
