@@ -1,39 +1,46 @@
-![rpinho/science: Open-Science Replication, Clinical Trial & Literature Audits](assets/social_preview.png)
+# [The Global Science Audit (2026-2027)](https://rpinho.github.io/science/)
 
-# science: Open-Science Audit Scorecard, Live Ledger & Replication Hub
+**[Explore https://rpinho.github.io/science/](https://rpinho.github.io/science/)** | [`prevalence_meta_audit/`](prevalence_meta_audit/) | **[Anonymous Dropbox](https://rpinho.github.io/science/#tips)**
 
-**Start Here:** [**Full Scorecard & Human-Readable Ledger (`LEDGER.md`)**](LEDGER.md) | [**Machine-Readable JSON Database (`audit_ledger.json`)**](audit_ledger.json) | [**Full 265-Paper Detail Table (`AUDIT_LEDGER.md`)**](AUDIT_LEDGER.md)  
-**For AI Agents:** [`AGENTS.md`](AGENTS.md) | [`CLAUDE.md`](CLAUDE.md) | **18 MIT-Licensed `$0` Detectors:** [`rpinho/rstack/skills/literature-audit-factory`](https://github.com/rpinho/rstack/tree/main/skills/literature-audit-factory)
+[![Zenodo v1.0 DOI 10.5281/zenodo.25867554](https://zenodo.org/badge/DOI/10.5281/zenodo.25867554.svg)](https://doi.org/10.5281/zenodo.25867554) [Zenodo v1.0 · `10.5281/zenodo.25867554`](https://doi.org/10.5281/zenodo.25867554)
 
-> **Pro-Science Base Rate:** Across `115,369+` full-text articles, clinical-trial XMLs, and supplementary workbooks screened (plus `~1,000,000` PubMed Central records in our text-reuse screen), **over 99% of scanned papers pass every deterministic check cleanly**. Science works. When automated checks catch a real math, spreadsheet, or code bug, two independent AI labs (`Claude Opus 5.6` and `GPT-6.3 Astra`) verify it blind against primary sources before we email authors privately. Authors overwhelmingly welcome concrete bug reports and move quickly to fix the record. Every entry measures mathematical and code reproducibility, never author intent.
+In 2025, [Retraction Watch recorded **6,041 retractions**](prevalence_meta_audit/detectives_ledger.json), a count verified by Oransky. Crossref recorded **6,719,628 new journal articles**. The annual ratio was **0.090% (~1 in 1,100)**. Most notices concerned older papers, so this ratio cannot tell us how many 2025 papers will eventually be retracted.
 
 ## Live Open-Science Audit Scorecard
 
-| Scorecard Metric | Verified Count |
-|---|---:|
-| **Total Full-Text Papers & Workbooks Screened** | **`115,369+`** (`68,206` unified `v2` resweep + `47,163` active-wave files; plus `~1,000,000` PMC text-reuse screen) |
-| **Published Audit Studies & Zenodo DOIs** | **`34` studies** / **`33` unique Zenodo DOIs** (`27` in `rpinho/science` + `7` companion hubs) |
-| **Historical `@rpinho_sci` X Launch Threads** | **`25` root threads** (Dec 9 - Dec 31, 2026) |
-| **Peer-Reviewed Dual-Refereed `Major` / `Fatal` Findings** | **`265`** (`61` Fatal / `204` Major) |
-| **Author-Confirmed Papers (All-Time Written Confirmation)** | **`42` confirmed** (`27` peer-reviewed journals + `15` arXiv preprints; `17` Historical Pre-Dec 29 + `25` Dec 29-31 Wave; `+ 45` investigating, `2` explained benign, `3` disputed; zero author emails published) |
-| **Pro-Science Base Rate & Verification Standard** | **>99% clean** | Dual cross-lab blind refereeing + **ERROR (`error.reviews`)** taxonomy |
+Updated `2027-01-01T14:06:15Z` | [Full ledger](LEDGER.md) | [Machine-readable data](audit_ledger.json) | [268-paper detail table](AUDIT_LEDGER.md) | [Agent instructions](AGENTS.md) | [Claude instructions](CLAUDE.md)
 
-### Recent Author-Confirmed Highlights (Plain-English Claim -> Reality)
+| Measure | Count |
+|---|---|
+| Screening volume | **115,369** items across the `v2` resweep (68,206 archived PMC articles) and 70 active waves (47,163 files). A separate text-reuse screen covered about 1 million records. |
+| Published clinical and disease audits | **18** across all repositories. The 15 hosted here report a combined 165 papers with verified errors. Study populations may overlap. |
+| Published audits | **35 studies / 34 unique Zenodo version DOIs** including the prevalence meta-audit (28 studies here and 7 in companion repositories) |
+| JSON study index | **34 studies / 33 unique Zenodo DOIs** (27 here and 7 in companion repositories) |
+| Active peer-reviewed ledger | **268** dual-refereed papers (61 Fatal and 207 Major) |
+| Written author confirmations | **55** papers (40 peer-reviewed journal articles and 15 arXiv preprints). Authors confirmed 17 before Dec 29 and 38 from Dec 29 through Jan 1. |
+| All-time substantive replies | **111** (55 confirmed, 49 under investigation, 3 explained as benign, 4 disputed) |
+| Historical X launch threads | **25** from `@rpinho_sci` (Dec 9 to 31, 2026) |
 
-All **42 all-time author-confirmed papers** (`27` peer-reviewed journal papers + `15` arXiv preprints, broken down into `17` Historical Pre-Dec 29 + `25` Dec 29-31 Wave) are listed in [**Table 2 of `LEDGER.md`**](LEDGER.md#table-2-all-time-confirmed-author-corrections-42-papers-27-peer-reviewed-journals--15-arxiv-preprints) and structured in [`audit_ledger.json`](audit_ledger.json). Representative examples:
+> **Over 99% of scanned papers pass the deterministic checks.** Two AI referees (Claude Opus 5.6 and GPT-6.3 Astra) independently check flagged findings against primary sources. We invite authors to respond privately and report what the evidence shows without inferring intent.
 
-- ***BMC Medicine* (2025, `10.1186/s12916-025-03969-4`):** Claimed gut-bacteria patterns in smokers predicted obesity and fatty liver across 220 siblings (`4` headline links at `p < 0.001`). **Reality:** Impossible error bars in Table 1; when the authors reran the model properly, `3` of `4` headline links vanished into noise. Formal correction being submitted.
-- ***Nature* (2026, `10.1038/s41586-026-10366-1`):** Reported separate 21-row statistical comparison tables across two panels. **Reality:** `19/21` ten-decimal p-values were duplicated with two transcription errors that flipped significance. Authors confirmed and are contacting *Nature* for a correction.
-- ***Nature Communications* (2024, `10.1038/s41467-023-44614-z`, 207 cites):** Claimed a brain-inspired neural network beat rival models on speech benchmarks. **Reality:** Released code picked winning checkpoints by peeking at final test-set accuracy instead of validation accuracy; confirmed in writing by the authors.
-- ***BMC Bioinformatics* (2024, `10.1186/s12859-024-05748-z`):** Claimed near-perfect peptide toxicity prediction across `6,623` sequences. **Reality:** Pre-split SMOTE oversampling leaked test data; the author reran a leak-free fold-by-fold evaluation and confirmed published scores were inflated.
-- ***Nucleic Acids Research* (2025, `10.1093/nar/gkaf431`):** Released an open-source single-cell ML tool (`SCIG`). **Reality:** The public code silently dropped all cells except the last 5, overwrote p-values in a loop, and refit its scaler on test data; authors confirmed and scheduled fixes and re-benchmarking.
-- ***OTA International* (2026, `10.1097/oi9.0000000000000519`) & *Scientific Reports* (2026, `10.1038/s41598-026-47779-x`):** Clinical trials whose abstracts reversed death counts (`1 vs 3` vs `3 vs 1` in Table 3) or transposed a drug's standard deviation with its mean; both author teams confirmed the reporting errors and committed to journal corrections.
+### Author-confirmed findings
 
-*Only author-confirmed cases are highlighted publicly while unconfirmed flags remain under private review.*
+[Table 2 of the ledger](LEDGER.md#table-2-author-confirmed-corrections) pairs each of the 55 claims with what changed after review.
 
-### MIT-Licensed Open-Source Detectors (`rpinho/rstack`)
+| Paper | Published claim | What changed |
+|---|---|---|
+| [Nature Communications (2026)](https://doi.org/10.1038/s41467-026-76209-9) | Two protein levels were significantly related in 17 patients with liver cancer and diabetes. | Using consistent measurements across figures made the link statistically inconclusive (p changed from 0.0435 to 0.0841). |
+| [BMC Medicine (2025)](https://doi.org/10.1186/s12916-025-03969-4) | A comparison of 220 siblings linked gut bacteria in smokers to obesity and fatty liver risk. | After the authors corrected the regression, 3 of the 4 headline links lost statistical significance. |
+| [Nature (2026)](https://doi.org/10.1038/s41586-026-10366-1) | A plant study reported separate 21-row comparisons for two experimental panels. | The panels shared 19 of 21 p-values to ten decimal places. Two transcription errors changed which findings were significant. |
+| [Nature Communications (2024)](https://doi.org/10.1038/s41467-023-44614-z) | A brain-inspired model beat competing neural networks on speech and sequence benchmarks. | The code used final test scores to select the winning models, so the scores no longer measured performance on unseen data. |
+| [BMC Bioinformatics (2024)](https://doi.org/10.1186/s12859-024-05748-z) | A classifier predicted peptide toxicity with near-perfect accuracy across 6,623 sequences. | The authors repeated the evaluation with training and test data kept separate and confirmed that the published scores were inflated. |
+| [Nucleic Acids Research (2025)](https://doi.org/10.1093/nar/gkaf431) | SCIG identified genes that distinguish cell types in human and mouse datasets. | The code kept only the last 5 cells, overwrote p-values and used test data to rescale inputs. The authors are preparing fixes and new benchmarks. |
+| [OTA International (2026)](https://doi.org/10.1097/oi9.0000000000000519) | An orthopedic trial abstract reported 1 death in the intervention group and 3 in standard care. | Table 3 reversed those counts. The authors confirmed errors in Tables 3 and 4 and are seeking corrections. |
+| [Scientific Reports (2026)](https://doi.org/10.1038/s41598-026-47779-x) | A surgical trial abstract reported that pregabalin reduced the 6-hour pain score to 2.16. | The reported 2.16 was the standard deviation. The mean was 2.64. |
 
-All **18 deterministic `$0` detector families** run offline on pure Python 3.10+ standard library (zero external dependencies) in [`rpinho/rstack/tree/main/skills/literature-audit-factory`](https://github.com/rpinho/rstack/tree/main/skills/literature-audit-factory):
+## MIT-Licensed Open-Source Detectors (`rpinho/rstack`)
+
+All **18 deterministic detector families** in [`rpinho/rstack`](https://github.com/rpinho/rstack/tree/main/skills/literature-audit-factory) use the Python 3.10+ standard library and cost `$0` to run.
 
 - **XML & Clinical-Trial Arithmetic (`screen_paper.py`):** impossible CIs, Statcheck p-value recomputation, table %/sum arithmetic, 2x2 Fisher/chi2 flips, mean/SD t-test flips, 3+ arm ANOVA flips, duplicated columns/rows, GRIM, and exploratory Carlisle baseline checks.
 - **Supplementary Spreadsheet Forensics (`screen_supplements.py`):** within/cross-sheet digit-swap blocks, exact duplicate blocks, constant additive-offset copies, order-independent shuffled/transposed blocks, and IEEE-754 `float32` / ADC quantization diagnostics.
@@ -42,12 +49,14 @@ All **18 deterministic `$0` detector families** run offline on pure Python 3.10+
 - **Registry, CONSORT, Spin & Paper-Mill (`screen_design.py`, `screen_papermill.py`):** ClinicalTrials.gov v2 outcome switching (`--ctgov`), subgroup spin, CONSORT attrition imbalance, unadjusted multiplicity, tortured phrases, and consortium-guarded citation cliques.
 - **ORCID Portfolio & Calibration (`fetch_author_portfolio.py`, `eval_recall_precision.py`):** ORCID-disambiguated OpenAlex/EPMC fetcher and built-in `--self-test` precision-recall harness.
 
-## Clinical-Trial & Open-Science Audit Index (Dec 2026)
+## Clinical, journal and empirical audits
+
+[Table 1](LEDGER.md#table-1-published-audits) lists all 35 studies. The selection below covers 18 studies in this repository. The [Pyramid releases](#the-conclusion-impact-pyramid), [companion audits](#companion-audits) and [prevalence meta-audit](prevalence_meta_audit/) complete the index.
 
 | Study / Module | Scope | Key Output | Zenodo DOI |
 |---|---|---|---|
 | [`rct_v2_retroactive_resweep_2026`](rct_v2_retroactive_resweep_2026/README.md) | Retroactive `v2` deterministic scanner resweep across `68,206` unique archived PMC Open Access articles from 15 prior corpora | `2,885` `v2`-delta flagged articles (`2,166` previously `v1`-clean); `0` unanimous new Fatal reversals and `11` verified new Major discrepancies | [`10.5281/zenodo.25793266`](https://doi.org/10.5281/zenodo.25793266) |
-| [`rct_audit_calibration_2026`](rct_audit_calibration_2026/README.md) | `N = 100` synthetic XML mutation injection-recovery (`50` mutated + `50` untouched controls) and `N = 50` blind unflagged archive audit | Unified `v1` (`60.0%` recall, `100.0%` precision) vs `v2` (`92.0%` recall, `97.9%` precision); `0/50` (`0.0%`) Fatal FOP across both labs | [`10.5281/zenodo.25792394`](https://doi.org/10.5281/zenodo.25792394) |
+| [`rct_audit_calibration_2026`](rct_audit_calibration_2026/README.md) | Archive of `2,203` XMLs, `N = 100` synthetic XML mutation injection-recovery (`50` mutated + `50` untouched controls) and `N = 50` blind unflagged archive audit | Unified `v1` (`60.0%` recall, `100.0%` precision) vs `v2` (`92.0%` recall, `97.9%` precision); `0/50` (`0.0%`) Fatal FOP across both labs | [`10.5281/zenodo.25792394`](https://doi.org/10.5281/zenodo.25792394) |
 | [`journal_forensics_2026`](journal_forensics_2026/README.md) | `10,581` full-text 2024-2026 PMC OA articles across 5 flagship journals (`11,405` NHST statistics recalculated) | `24` court-verified error papers (`5` irreconcilable significance reversals, `16` impossible stat typos, `3` impossible % tables; `0/24` PubPeer/Crossref) | [`10.5281/zenodo.25730882`](https://doi.org/10.5281/zenodo.25730882) |
 | [`oncology_rct_audit_2026`](oncology_rct_audit_2026/README.md) | `5,478` PMC OA oncology clinical trials & meta-analyses (2016-2026) | `8` verified error papers (`2` Fatal row-level significance-reversing, `6` Major; `0` prior Crossref/PubPeer) | [`10.5281/zenodo.25775399`](https://doi.org/10.5281/zenodo.25775399) |
 | [`pediatrics_fertility_rct_audit_2026`](pediatrics_fertility_rct_audit_2026/README.md) | `5,351` PMC OA pediatrics, fertility & obstetrics papers (`14,949` tables + `600` CT.gov pairs) | `10` verified error papers (`3` Fatal primary/abstract, `7` Major) | [`10.5281/zenodo.25776407`](https://doi.org/10.5281/zenodo.25776407) |
@@ -65,8 +74,6 @@ All **18 deterministic `$0` detector families** run offline on pure Python 3.10+
 | [`homelessness_interventions_audit_2026`](homelessness_interventions_audit_2026/README.md) | `408` US CoCs (2007-2025 HUD PIT/HIC) + `5` flagship RCTs (`6,037` randomized units) | Non-partisan 3-Model Court `ACCEPT` econometric and primary-RCT effectiveness synthesis | [`10.5281/zenodo.25722760`](https://doi.org/10.5281/zenodo.25722760) |
 | [`x_algorithm_empirical_audit_2026`](x_algorithm_empirical_audit_2026/README.md) | Open-source ranking code audit + within-author fixed-effects study of `14,838` timeline posts (`6,484` mature roots, `140` creators) | Quantifies signal vs noise across self-reply threads, native video, `<3h` spacing dip, paired visual replies (`1.59x`), and viral folklore | [`10.5281/zenodo.25761595`](https://doi.org/10.5281/zenodo.25761595) |
 
-*See [`LEDGER.md`](LEDGER.md), [`AUDIT_LEDGER.md`](AUDIT_LEDGER.md), and [`audit_ledger.json`](audit_ledger.json) for the full 34-study / 33-DOI Zenodo archive index, all 25 historical X launch threads, all 42 all-time author-confirmed Claim -> Reality corrections (27 peer-reviewed journals + 15 arXiv preprints), and the 265-paper peer-reviewed dual-refereed `Major`/`Fatal` ledger with live `author_status` tracking.*
-
 ## The Conclusion-Impact Pyramid
 
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312212.svg)](https://doi.org/10.5281/zenodo.25312212)
@@ -78,10 +85,7 @@ All **18 deterministic `$0` detector families** run offline on pure Python 3.10+
 [![License: CC BY 4.0](https://img.shields.io/badge/Docs%20%26%20Data-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![License: MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](LICENSE)
 
-**Repository:** <https://github.com/rpinho/science>\
-**Zenodo Concept DOI (all versions):** <https://doi.org/10.5281/zenodo.25312212>  
-**Zenodo v4.0.0 DOI:** <https://doi.org/10.5281/zenodo.25336936> (v3.0.0: <https://doi.org/10.5281/zenodo.25330577>; v2.0.0: <https://doi.org/10.5281/zenodo.25313693>; v1.0.0: <https://doi.org/10.5281/zenodo.25312213>)  
-**Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599))
+[Repository](https://github.com/rpinho/science) | Earlier releases [v3](https://doi.org/10.5281/zenodo.25330577) · [v2](https://doi.org/10.5281/zenodo.25313693) · [v1](https://doi.org/10.5281/zenodo.25312213)
 
 This is unrefereed open-science work directed by me and executed with AI agents (Claude and Codex), followed by two cross-model blind AI referee audits reported verbatim in [`referee_reports/`](referee_reports/). It is not peer-reviewed. A Tier 3 rating means a verified discrepancy touches the primary evidence for a headline claim; it does not mean the claim is false or that misconduct occurred.
 
@@ -160,7 +164,7 @@ Across the three unfiltered corpus probability audits, 27% to 57% of papers trig
 | **Clinical Trials** (2024-2026 PMC OA) | `15,363` checkable (`92` TRUE of `118`) | `27.18%` | `21.19%` | `73.91%` (`68`) | `22.83%` (`21`) | `2.17%` (`2`)* | `1.09%` (`1`) | **`0.46%–0.69%`** |
 | ***Nature* Portfolio Source Data** (v2 holdout) | `994` scannable (`82` confirmed; HT-wt) | `31.29%` | `10.02%` | `6.0%` (`6`) | `64.7%` (`50`) | `25.2%` (`22`) | `4.0%` (`4`) | **`2.53%`** (`1.72%–3.70%`) |
 | **Simmons Research/008** (100 top-cited OA) | `100` papers (`20` papers / `29` findings) | `57.0%` | `20.0%` | `55%` (`11`) | `30%` (`6`) | `10%` (`2`)* | `5%` (`1`) | **`~1–2%`** (`1–2/100 + 1 U`) |
-| **`@melissa` Alzheimer's Case Series** (spot-check) | `4` of `12` pairs reproduced (no N) | n/a | `4/4` (`12/12` initial) | `0%` | `50%` (`2/4`)* | `50%` (`2/4`)* | `0%` | n/a (`2/4` spot-checked) |
+| **Public Alzheimer's Case Series** (spot-check) | `4` of `12` pairs reproduced (no N) | n/a | `4/4` (`12/12` initial) | `0%` | `50%` (`2/4`)* | `50%` (`2/4`)* | `0%` | n/a (`2/4` spot-checked) |
 | **Audit Science (`audit.science` p.1)** (Dec 16) | `20` top-ranked outcome-filter cases | n/a | `20/20` | `0%` (`0`)* | `55%` (`11`) | `45%` (`9`; `8–9/20`)* | `0%` | n/a (`40%–45%` of p.1) |
 | **Blacklight / Elton RNG Cases** | `3` tier-rated named cases | `<0.05%` | `93/93, 150/150, 200/200` | `0%` | `0%` | `100%` (`3/3`) | `0%` | **`<0.05%`** (`1M–8M` screened) |
 
@@ -171,7 +175,7 @@ Key takeaways from each tier and cohort:
 - **Clinical Trials (`N = 15,363` checkable of `31,545`):** Initial adjudication ([`RCT_CONCLUSION_IMPACT_REPORT.md`](reports/RCT_CONCLUSION_IMPACT_REPORT.md)) found `68/20/3/1` (`0.69%` Tier 3, fixed-frame Wilson 95% CI `0.24%–1.96%`). Claude's blind referee check ([`REFEREE_PYRAMID_CLAUDE.md`](referee_reports/REFEREE_PYRAMID_CLAUDE.md)) agreed on `12/12` random Tier 1/2 cases and `2/3` Tier 3 cases, and reclassified one case (`B09`) to Tier 2 because the paper's adjusted ANCOVA reproduced from the correct counts (`9, 95% CI -34 to 52`). That gives `68/21/2/1`, or **`0.46%`** (fixed-frame Wilson `0.13%–1.62%`; Clopper-Pearson `0.06%–1.63%`, ~71 papers), presented as **`0.46%–0.69%`** depending on that call. Two printed-row `p = 0.05` threshold flips held up, though neither was caused by the sampled arithmetic slip itself.
 - ***Nature* Portfolio Source Data (`N = 994`, `82` confirmed):** `75.6%` (`235/311`) of scanner-flagged papers were benign or explained on audit, leaving `10.02%` HT prevalence (`7.69%–12.54%` bootstrap CI). Tier 3 covers `22/82` papers (`25.2%` HT share; **`2.53%`** corpus prevalence, Wilson `1.72%–3.70%`, bootstrap `1.51%–3.67%`). **Zero** of the 82 papers showed a demonstrated conclusion reversal (`18` Tier 3 claims weakened, `3` undermined, `1` unaffected). Dual blind same-model raters agreed on `78/82` (`95.1%`, Cohen's kappa `0.913`), and Codex's independent blind review of `25` packets ([`REFEREE_PYRAMID_CODEX.md`](referee_reports/REFEREE_PYRAMID_CODEX.md)) matched `22/25` and reproduced `2.53%` exactly (`2.43%–2.63%` across single swaps).
 - **Simmons Research/008 (`N = 100` OA papers):** All `29` findings across `20/100` papers held core verification (`23` exact, `3` weak citations, `2` overstated framing, `1` partly unverified). Note that a "30%" figure circulated online corresponds to Simmons's separate `1,000`-paper psychology audit (`Research/009`, `298/1,000 = 29.8%`, where `7/7` spot-checks held: `2` T1, `4` T2, `0` T3, `1` TU). Excluding the weak/partly unverified findings leaves `25` across `19` papers. Codex's blind review flagged `#10` as a second Tier 3 case alongside `#2` (`#1` remains Tier U), giving `11` T1 / `6` T2 / `2` T3 / `1` TU (`1–2` Tier 3 per 100).
-- **`@melissa` Alzheimer's Case Series (`12` pairs across `8` cases):** Claude's re-check confirmed `12/12` image pairs against original PMC figures (`NUANCED_AUDIT_SIMMONS_MELISSA.md`) and noted that unrelated western blot strips already score raw correlation `~0.8–0.9`. Codex's blind spot-check (`4/4` reproduced) rejected an all-Tier-2 grading because pairs `3_1` and `2_2` sit on quantified endpoints specifically claimed in those abstracts (`2/4` spot-checked Tier 3).
+- **Public Alzheimer's Case Series (`12` pairs across `8` cases):** Claude's re-check confirmed `12/12` image pairs against original PMC figures (`NUANCED_AUDIT_SIMMONS_MELISSA.md`) and noted that unrelated western blot strips already score raw correlation `~0.8–0.9`. Codex's blind spot-check (`4/4` reproduced) rejected an all-Tier-2 grading because pairs `3_1` and `2_2` sit on quantified endpoints specifically claimed in those abstracts (`2/4` spot-checked Tier 3).
 - **Audit Science Page 1 (`n = 20`, Dec 16 evening snapshot):** Codex confirmed `20/20` core discrepancies directly against PMC JATS XML and publisher deposits (`8` Tier 3 initially). Claude's blind check confirmed `10/10` spot-checked discrepancies and shifted `4051` (`T1 -> T2`) and `3944` (`T2 -> T3` borderline), yielding **`8–9/20 (40%–45%)`** Tier 3. In the same report, the Metascience Observatory copy-paste screen's `4,677/6,484` (`72.13%`) rate is an AI-triage dismissal share (`0/4,677` dismissals human-checked; the `9` human reviews combine `5` pilot papers and `4` AI-escalated papers).
 - **Blacklight / Elton RNG Cases:** Public lists cover `<50` per `100,000` (`500` of `>1,000,000` screened on Blacklight) and `5.11` per `100,000` (`407` of `7,965,839` screened on Observatory). Exact generator reproductions held for Shiiba et al. Fig. 5k (`93/93`, Tier 3), Wang et al. / Baker *Nature* Fig. 2d (`150/150` in the 10-degree block and `441/450` across three blocks, Tier 3 for originally printed size calibration while directional size-angle ordering persists after removing all 3 RNG blocks, Spearman `rho = -0.954`), Lin & Tan Table 1 (`200/200`, Tier 3 for Table 1 traceability and abstract age meta-regression), plus Hoijman et al. Fig. 2h (`78/78`, untiered numeric reproduction).
 
@@ -181,7 +185,7 @@ Full referee reports sit unchanged in [`referee_reports/`](referee_reports/) alo
 
 1. **Clinical Trials Tier 3 revised from `3/92` confirmed (`0.69%` corpus projection) to `2–3/92` confirmed (`0.46%–0.69%` corpus projection):** Claude's blind check (`REFEREE_PYRAMID_CLAUDE.md`) showed case `B09`'s adjusted ANCOVA reproduced from correct counts, moving it from Tier 3 to Tier 2 and replacing zero-bounded rare-tier bootstrap CIs with fixed-frame Wilson (`0.13%–1.62%`) and Clopper-Pearson (`0.06%–1.63%`) intervals.
 2. **Simmons Tier 3 revised from `1` to `1–2` of `100` (and `0 false positives` framing dropped):** Codex's referee check (`REFEREE_PYRAMID_CODEX.md`) promoted finding `#10` (river systems claimed significant in abstract vs `p = 0.148/0.517`) to Tier 3 alongside `#2`, and rejected a blanket "0 false positives" claim given `3` weak citations and `1` partly unverified print check.
-3. **`@melissa` spot-check revised from `0/8` Tier 3 to `2/4` spot-checked Tier 3:** Codex's referee check found pairs `3_1` and `2_2` affect quantified endpoints claimed in abstracts (`p-IkB/GAPDH`, `p-GSK-3beta`, `NEP`).
+3. **Alzheimer’s image spot-check revised from `0/8` Tier 3 to `2/4` spot-checked Tier 3:** Codex's referee check found pairs `3_1` and `2_2` affect quantified endpoints claimed in abstracts (`p-IkB/GAPDH`, `p-GSK-3beta`, `NEP`).
 4. **Audit Science page 1 revised from `8/20` (`40%`) to `8–9/20` (`40%–45%`) Tier 3:** Claude's blind check moved `4051` up to Tier 2 and `3944` up to borderline Tier 3, and confirmed Baker's `441/450` across all three blocks (`13`, `10`, and `8` degrees).
 
 ## Parent Studies and Privacy Boundaries
@@ -191,19 +195,19 @@ This synthesis builds on two released parent audits (neither private paper cohor
 - **Clinical Trials Arithmetic Audit (2024-2026 PMC OA):** [rpinho/rct-arithmetic-consistency-audit-2026](https://github.com/rpinho/rct-arithmetic-consistency-audit-2026) ([`doi:10.5281/zenodo.25244664`](https://doi.org/10.5281/zenodo.25244664))
 - ***Nature* Portfolio Source Data Census (`v2` Holdout):** [rpinho/science-bench](https://github.com/rpinho/science-bench) ([`doi:10.5281/zenodo.25309614`](https://doi.org/10.5281/zenodo.25309614))
 
-**Zero paper-identifying cohort metadata are shipped.** No DOIs, PMCIDs, PMIDs, NCT IDs, titles, author names, sponsor names, or workbook filenames from the *Nature* Portfolio, Clinical Trials, Arm B *BMJ*/*Lancet*, Oncology & Alzheimer's/dementia, or ClinicalTrials.gov vs. Published Paper cohorts appear anywhere in this repository (verified in [`arm_b_medical_pyramid/results/privacy_scan.json`](arm_b_medical_pyramid/results/privacy_scan.json), [`oncology_alzheimers_pyramid/results/privacy_scan.json`](oncology_alzheimers_pyramid/results/privacy_scan.json), and [`ctgov_pharma_vs_academic/results/privacy_scan.json`](ctgov_pharma_vs_academic/results/privacy_scan.json); a few opaque anonymous internal review labels such as `B09`, `P093`, and `P102` appear in aggregate audit notes with no mapping to any paper, trial, or sponsor). External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, `results/auditsc_rng_summary.json`, and `expanded_thirdparty_audits/` refer strictly to publicly published third-party audit ledgers and named public case studies.
+**The Pyramid releases protect the private cohorts.** No DOIs, PMCIDs, PMIDs, NCT IDs, titles, author names, sponsor names, or workbook filenames from the *Nature* Portfolio, Clinical Trials, Arm B *BMJ*/*Lancet*, Oncology & Alzheimer's/dementia, or ClinicalTrials.gov vs. Published Paper cohorts appear in those aggregate releases (verified in [`arm_b_medical_pyramid/results/privacy_scan.json`](arm_b_medical_pyramid/results/privacy_scan.json), [`oncology_alzheimers_pyramid/results/privacy_scan.json`](oncology_alzheimers_pyramid/results/privacy_scan.json), and [`ctgov_pharma_vs_academic/results/privacy_scan.json`](ctgov_pharma_vs_academic/results/privacy_scan.json); a few opaque anonymous internal review labels such as `B09`, `P093`, and `P102` appear in aggregate audit notes with no mapping to any paper, trial, or sponsor). External DOIs, PMCIDs, and URLs in `reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`, `reports/NUANCED_AUDIT_AUDITSC_RNG.md`, `results/simmons_melissa_summary.json`, `results/auditsc_rng_summary.json`, and `expanded_thirdparty_audits/` refer strictly to publicly published third-party audit ledgers and named public case studies.
 
 ## Repository Contents
 
+- [Prevalence meta-audit](prevalence_meta_audit/) includes the [52-project directory](prevalence_meta_audit/DETECTIVES_LEDGER.md), [triangulation report](prevalence_meta_audit/TRIANGULATION_REPORT.md) and [2025 flow ratio](prevalence_meta_audit/prevalence_summary.json).
 - [`mycoplasma_cell_culture_census/`](mycoplasma_cell_culture_census/) contains the **v7.0.0** census, protocol, aggregate results, figures, privacy scan, source code and referee reports.
-
 - [`science_pnas_cell_elife_plos_pyramid/`](science_pnas_cell_elife_plos_pyramid/) contains the **v5.0.0** spreadsheet source-data audit, aggregate results, privacy receipt, publication figure, and two rounds of AI referee review.
 - [`RUBRIC.md`](RUBRIC.md): Frozen four-tier consequence rubric (`TIER_1`, `TIER_2`, `TIER_3`, `TIER_U`) and tie-break rules.
 - [`reports/CONCLUSION_IMPACT_REPORT.md`](reports/CONCLUSION_IMPACT_REPORT.md): *Nature* Portfolio 82-paper impact report (maps to [`results/nature_impact_summary.json`](results/nature_impact_summary.json)).
 - [`reports/RCT_CONCLUSION_IMPACT_REPORT.md`](reports/RCT_CONCLUSION_IMPACT_REPORT.md): Clinical Trials 92-paper impact report (maps to [`results/rct_impact_summary.json`](results/rct_impact_summary.json)).
-- [`reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`](reports/NUANCED_AUDIT_SIMMONS_MELISSA.md): Independent verification of Simmons (`Research/008`, `Research/009` spot-check) and `@melissa` (maps to [`results/simmons_melissa_summary.json`](results/simmons_melissa_summary.json)).
+- [`reports/NUANCED_AUDIT_SIMMONS_MELISSA.md`](reports/NUANCED_AUDIT_SIMMONS_MELISSA.md): Independent verification of Simmons (`Research/008`, `Research/009` spot-check) and the Alzheimer’s image series (maps to [`results/simmons_melissa_summary.json`](results/simmons_melissa_summary.json)).
 - [`reports/NUANCED_AUDIT_AUDITSC_RNG.md`](reports/NUANCED_AUDIT_AUDITSC_RNG.md): Independent verification of Audit Science page 1, Blacklight/Elton RNG cases, and Observatory screens (maps to [`results/auditsc_rng_summary.json`](results/auditsc_rng_summary.json)).
-- [`referee_reports/REFEREE_PYRAMID_CODEX.md`](referee_reports/REFEREE_PYRAMID_CODEX.md): Independent Codex blind referee report on *Nature* Portfolio, Simmons, and `@melissa`.
+- [`referee_reports/REFEREE_PYRAMID_CODEX.md`](referee_reports/REFEREE_PYRAMID_CODEX.md): Independent Codex blind referee report on *Nature* Portfolio, Simmons, and the Alzheimer’s image series.
 - [`referee_reports/REFEREE_PYRAMID_CLAUDE.md`](referee_reports/REFEREE_PYRAMID_CLAUDE.md): Independent Claude blind referee report on Clinical Trials, Audit Science, Blacklight/Baker, and Observatory.
 - [`arm_b_medical_pyramid/`](arm_b_medical_pyramid/): **v2** Arm B *BMJ*/*Lancet* OA conclusion-impact study (`ARM_B_CONCLUSION_IMPACT.md`, frozen rubric, freeze manifest, Codex referee report, Claude response, aggregate `results/summary.json`, and `results/privacy_scan.json`).
 - [`expanded_thirdparty_audits/`](expanded_thirdparty_audits/): **v2** expanded `n = 30` random-sample audits of Blacklight Science RNG (`n = 30/500`) and Simmons Research/009 Psychology (`n = 30/298`) (`EXPANDED_THIRDPARTY_IMPACT.md`, Claude referee report, Codex response, and `results/summary.json`).
@@ -228,13 +232,21 @@ uv run --no-project --with matplotlib python code/build_fig6.py
 
 The *Nature* Portfolio estimator [`code/compute_impact.py`](code/compute_impact.py) takes `<v2_study_dir> <impact_study_dir>` and writes aggregate Horvitz-Thompson tables when run against the private `v2` adjudication archive and per-paper ratings (not redistributed).
 
-## Indexed Meta-Science & Scientific Integrity Audits
+## Companion audits
 
-| Repo | What it is | Status / DOI |
+| Study | Scope | Zenodo DOI |
 |---|---|---|
-| [carlisle-rct-audit-2026](https://github.com/rpinho/carlisle-rct-audit-2026) | Pre-registered aggregate-only baseline-randomization audit of 5,613 2024-2026 PMC Open Access RCTs (5-round blind refereed). | Blind-refereed |
-| [pmc-text-reuse-2026](https://github.com/rpinho/pmc-text-reuse-2026) | Exploratory pre-registered screen: verbatim text overlap without a detected shared author or citation in ~1M PubMed Central records (2016-2026), by field. AI-assisted; refereed by a clean-room AI model. | Zenodo [`10.5281/zenodo.25139739`](https://doi.org/10.5281/zenodo.25139739) |
-| [agent-science-rng-self-audit](https://github.com/rpinho/agent-science-rng-self-audit) | Self-audit of random-number use in AI-agent-run open-science releases: code audit, seed re-runs, and a seed-signature scan. | Zenodo [`10.5281/zenodo.25127585`](https://doi.org/10.5281/zenodo.25127585) |
+| [Biomedical RCT Statistical Forensics Census (4,612 Trials, 2022-2026)](https://github.com/rpinho/biology/blob/main/rct_forensics_census_2026/README.md) | open-access biomedical RCTs (2022-2026) | [`10.5281/zenodo.25703687`](https://doi.org/10.5281/zenodo.25703687) |
+| [Carlisle Baseline-Randomization Audit of 5,613 PMC Open-Access RCTs](https://github.com/rpinho/carlisle-rct-audit-2026/blob/main/README.md) | 2024-2026 PMC Open Access RCTs (aggregate-only, 5-round blind refereed) | [`10.5281/zenodo.25672401`](https://doi.org/10.5281/zenodo.25672401) |
+| [Claude Conjectures Leaderboard: 100 Independent Raw-Data Verifications](https://github.com/rpinho/claude-conjectures/blob/main/README.md) | biology/genomics conjectures tested against raw public sequencing data | [`10.5281/zenodo.25462059`](https://doi.org/10.5281/zenodo.25462059) |
+| [Nature Portfolio Source Data Census (v2 Holdout, 6,098 Excel Files)](https://github.com/rpinho/science-bench/blob/main/README.md) | 994 Nature Portfolio papers (6,098 public Excel source-data files) | [`10.5281/zenodo.25309614`](https://doi.org/10.5281/zenodo.25309614) |
+| [RCT Arithmetic Consistency Audit (31,545 Trials, 2024-2026 PMC OA)](https://github.com/rpinho/rct-arithmetic-consistency-audit-2026/blob/main/README.md) | 2024-2026 PMC Open Access randomized trials (15,363 checkable) | [`10.5281/zenodo.25244664`](https://doi.org/10.5281/zenodo.25244664) |
+| [PubMed Central Verbatim Text-Reuse Screen (~1M Records, 2016-2026)](https://github.com/rpinho/pmc-text-reuse-2026/blob/main/README.md) | PubMed Central records (2016-2026) | [`10.5281/zenodo.25139739`](https://doi.org/10.5281/zenodo.25139739) |
+| [AI-Agent Open-Science RNG Self-Audit (17 Repositories)](https://github.com/rpinho/agent-science-rng-self-audit/blob/main/README.md) | open-science repositories audited for RNG hygiene | [`10.5281/zenodo.25127585`](https://doi.org/10.5281/zenodo.25127585) |
+
+### Research software
+
+The Jan 1, 2027 snapshot of the [research software tracker](https://github.com/rpinho/fixing-research-software#pull-requests) lists **342 PRs across 83 repositories** (168 merged, 108 open, 66 closed without merging). These are separate from paper confirmations. Of **5 Biomni PRs**, [#372](https://github.com/snap-stanford/Biomni/pull/372) and [#373](https://github.com/snap-stanford/Biomni/pull/373) merged. [#376](https://github.com/snap-stanford/Biomni/pull/376), [#377](https://github.com/snap-stanford/Biomni/pull/377) and [#378](https://github.com/snap-stanford/Biomni/pull/378) remain open.
 
 ## AI Assistance and Licenses
 
