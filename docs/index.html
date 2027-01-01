@@ -218,6 +218,7 @@ a:hover { opacity: 0.82; }
 .bucket-btn[data-bucket="bug"] { --tone: var(--bug); }
 .bucket-btn[data-bucket="serious"] { --tone: var(--link); }
 .bucket-btn[data-bucket="minor"] { --tone: #6b7280; }
+.bucket-btn[data-bucket="collab"] { --tone: #15803d; }
 .bucket-btn[data-bucket="norep"] { --tone: var(--norep); }
 .bucket-num { font: 500 1.85rem/1 var(--font-serif); letter-spacing: -.04em; }
 .bucket-name { font-weight: 600; font-size: 0.98rem; }
@@ -907,8 +908,13 @@ table.data-table {
             </button>
             <button type="button" class="bucket-btn" data-bucket="norep">
               <span class="bucket-num">~53%</span>
-              <span class="bucket-name">Fail direct replication<span class="bucket-sub">9 landmark projects · varies sharply by field (I²=76%)</span></span>
+              <span class="bucket-name">Fail direct replication<span class="bucket-sub">9 landmark projects (+ DARPA SCORE 45%) · varies by field</span></span>
               <span class="range">38%–67% CI<span class="whisker" aria-hidden="true" style="--lo:38.2%;--mid:52.65%;--hi:66.68%"></span></span>
+            </button>
+            <button type="button" class="bucket-btn" data-bucket="collab">
+              <span class="bucket-num">~35%</span>
+              <span class="bucket-name">Authors reply constructively<span class="bucket-sub">When emailed politely with receipts · ~44% of replies confirm the error (rpinho/science 36.1% &amp; scienceaudit.ai 34.9%)</span></span>
+              <span class="range">~44% confirm<span class="bucket-sub">1,442 papers emailed</span></span>
             </button>
           </div>
           <p class="hero-note">Dots mark medians. The 95% ranges show model sensitivity for defects (0–12% scale) and simulation results for replication (0–100% scale). Most retractions concern older papers.</p>
