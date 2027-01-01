@@ -192,9 +192,48 @@ a:hover { opacity: 0.82; }
   align-items: start;
 }
 .bucket-controls { display: grid; gap: 0.5rem; }
+.serious-group {
+  background: color-mix(in srgb, var(--fraud) 4%, var(--surface));
+  border: 1.5px solid color-mix(in srgb, var(--fraud) 32%, var(--rule));
+  border-radius: 10px;
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+  box-shadow: 0 2px 10px rgba(28, 25, 23, 0.05);
+}
+.serious-group-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4rem;
+  padding: 0 0.2rem 0.6rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--fraud);
+}
+.serious-group-header .sum-badge {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  color: var(--ink);
+}
+.serious-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.serious-pair .bucket-btn {
+  padding: 1.05rem 1.05rem;
+}
+.serious-pair .bucket-num {
+  font-size: 2.55rem;
+}
 .bucket-controls {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   gap: 0.75rem;
 }
 .bucket-btn {
@@ -874,46 +913,44 @@ table.data-table {
       <p class="hero-lede">When a finding fails to replicate, sampling variation or changes in procedure may explain why. Failure alone cannot establish fraud.</p>
       <div class="hero-grid">
         <div>
-          <div class="bucket-controls tnum" role="group" aria-label="Explore estimates in the 100-paper grid">
-            <button type="button" class="bucket-btn" data-bucket="fraud">
-              <span class="bucket-num">~3%</span>
-              <span class="bucket-name">Deliberate fraud<span class="bucket-sub">Modeled fabrication or falsification</span></span>
-              <span class="range">1.7%–4.2%<span class="whisker" aria-hidden="true" style="--lo:14.42%;--mid:23.17%;--hi:34.75%"></span></span>
-            </button>
-            <button type="button" class="bucket-btn" data-bucket="bug">
-              <span class="bucket-num">~4%</span>
-              <span class="bucket-name">Serious honest bugs<span class="bucket-sub">Estimated by subtraction · median 4.51%</span></span>
-              <span class="range">2.1%–7.8%<span class="whisker" aria-hidden="true" style="--lo:17.5%;--mid:37.58%;--hi:64.83%"></span></span>
-            </button>
-            <button type="button" class="bucket-btn" data-bucket="serious">
-              <span class="bucket-num">~7%</span>
-              <span class="bucket-name">Serious defects in total<span class="bucket-sub">Includes both estimates above</span></span>
-              <span class="range">5.3%–10.4%<span class="whisker" aria-hidden="true" style="--lo:44.42%;--mid:60.75%;--hi:86.75%"></span></span>
-            </button>
+          <div class="serious-group" role="group" aria-label="Serious defects in published science">
+            <div class="serious-group-header">
+              <span>Serious defects in total</span>
+              <span class="sum-badge tnum">~7% combined (5.3%–10.4%)</span>
+            </div>
+            <div class="serious-pair tnum">
+              <button type="button" class="bucket-btn" data-bucket="fraud">
+                <span class="bucket-num">~3%</span>
+                <span class="bucket-name">Deliberate fraud<span class="bucket-sub">Modeled fabrication or falsification</span></span>
+                <span class="range">1.7%–4.2%</span>
+              </button>
+              <button type="button" class="bucket-btn" data-bucket="bug">
+                <span class="bucket-num">~4%</span>
+                <span class="bucket-name">Serious honest bugs<span class="bucket-sub">Estimated by subtraction · median 4.51%</span></span>
+                <span class="range">2.1%–7.8%</span>
+              </button>
+            </div>
+          </div>
+          <div class="bucket-controls tnum" role="group" aria-label="Context metrics in published science">
             <button type="button" class="bucket-btn" data-bucket="minor">
               <span class="bucket-num">14%–50%</span>
               <span class="bucket-name">Minor / non-serious errors<span class="bucket-sub">Typos, rounding &amp; p-value slips that don’t flip results (scienceaudit.ai 13.8% to statcheck 49.6%)</span></span>
-              <span class="range">14%–50%<span class="whisker" aria-hidden="true" style="--lo:13.8%;--mid:31.7%;--hi:49.6%"></span></span>
+              <span class="range">14%–50%</span>
             </button>
             <button type="button" class="bucket-btn" data-bucket="retract">
               <span class="bucket-num">~0.09%</span>
               <span class="bucket-name">Retracted per year<span class="bucket-sub">2025 ratio (1 in 1,112) · 2023 Hindawi peak was 0.24%</span></span>
-              <span class="range">6,041 / 6.72M<span class="bucket-sub">Observed 2025 ratio</span></span>
+              <span class="range">6,041 / 6.72M</span>
             </button>
             <button type="button" class="bucket-btn" data-bucket="norep">
               <span class="bucket-num">~53%</span>
               <span class="bucket-name">Fail direct replication<span class="bucket-sub">9 landmark projects (+ DARPA SCORE 45%) · varies by field</span></span>
-              <span class="range">38%–67% CI<span class="whisker" aria-hidden="true" style="--lo:38.2%;--mid:52.65%;--hi:66.68%"></span></span>
+              <span class="range">38%–67% CI</span>
             </button>
             <button type="button" class="bucket-btn" data-bucket="collab">
               <span class="bucket-num">~35%</span>
               <span class="bucket-name">Authors reply constructively<span class="bucket-sub">When emailed politely with receipts · ~44% of replies confirm the error (rpinho/science 36.1% &amp; scienceaudit.ai 34.9%)</span></span>
-              <span class="range">~44% confirm<span class="bucket-sub">1,442 papers emailed</span></span>
-            </button>
-            <button type="button" class="bucket-btn" data-bucket="fda">
-              <span class="bucket-num">~2%</span>
-              <span class="bucket-name">FDA trial sites cited<span class="bucket-sub">Serious on-site violations (644 FY13 inspections); in 57 cited trials, 75 of 78 papers never disclosed it</span></span>
-              <span class="range">75/78 silent<span class="bucket-sub">Seife 2015 · JAMA Int Med</span></span>
+              <span class="range">~44% confirm · 1,442 emailed</span>
             </button>
           </div>
           <p class="hero-note">Dots mark medians. The 95% ranges show model sensitivity for defects (0–12% scale) and simulation results for replication (0–100% scale). Most retractions concern older papers.</p>
