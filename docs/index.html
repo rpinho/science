@@ -224,6 +224,7 @@ a:hover { opacity: 0.82; }
 .bucket-btn[data-bucket="serious"] { --tone: var(--link); }
 .bucket-btn[data-bucket="minor"] { --tone: #6b7280; }
 .bucket-btn[data-bucket="collab"] { --tone: #15803d; }
+.bucket-btn[data-bucket="fda"] { --tone: #9a3412; }
 .bucket-btn[data-bucket="norep"] { --tone: var(--norep); }
 .bucket-num { font: 600 2.05rem/1.05 var(--font-serif); letter-spacing: -.03em; color: var(--tone); }
 .bucket-name { font-weight: 600; font-size: 0.94rem; }
@@ -896,8 +897,8 @@ table.data-table {
             </button>
             <button type="button" class="bucket-btn" data-bucket="retract">
               <span class="bucket-num">~0.09%</span>
-              <span class="bucket-name">Retracted per year<span class="bucket-sub">2025 retractions per new article</span></span>
-              <span class="range">1 in 1,100<span class="bucket-sub">Observed ratio</span></span>
+              <span class="bucket-name">Retracted per year<span class="bucket-sub">2025 ratio (1 in 1,112) · 2023 Hindawi peak was 0.24%</span></span>
+              <span class="range">6,041 / 6.72M<span class="bucket-sub">Observed 2025 ratio</span></span>
             </button>
             <button type="button" class="bucket-btn" data-bucket="norep">
               <span class="bucket-num">~53%</span>
@@ -908,6 +909,11 @@ table.data-table {
               <span class="bucket-num">~35%</span>
               <span class="bucket-name">Authors reply constructively<span class="bucket-sub">When emailed politely with receipts · ~44% of replies confirm the error (rpinho/science 36.1% &amp; scienceaudit.ai 34.9%)</span></span>
               <span class="range">~44% confirm<span class="bucket-sub">1,442 papers emailed</span></span>
+            </button>
+            <button type="button" class="bucket-btn" data-bucket="fda">
+              <span class="bucket-num">~2%</span>
+              <span class="bucket-name">FDA trial sites cited<span class="bucket-sub">Serious on-site violations (644 FY13 inspections); in 57 cited trials, 75 of 78 papers never disclosed it</span></span>
+              <span class="range">75/78 silent<span class="bucket-sub">Seife 2015 · JAMA Int Med</span></span>
             </button>
           </div>
           <p class="hero-note">Dots mark medians. The 95% ranges show model sensitivity for defects (0–12% scale) and simulation results for replication (0–100% scale). Most retractions concern older papers.</p>
