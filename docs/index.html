@@ -875,6 +875,7 @@ table.data-table {
       <a class="nav-link" href="#by-field">By Field</a>
       <a class="nav-link" href="#ledgers">Ledgers</a>
       <a class="nav-link" href="#appendix">Technical Appendix</a>
+      <a class="nav-link" href="#tips" style="color:var(--accent-crimson, #B91C1C);font-weight:700;">Submit a Tip</a>
     </nav>
     <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">
       <span id="theme-icon">&#9788;</span> <span id="theme-label">Light</span>
@@ -891,6 +892,9 @@ table.data-table {
           <h1 class="hero-title">How Much of Published Science Is Broken?</h1>
           <p class="hero-lede">
             Out of 100 published science papers, our evidence-informed model illustrates about 3 with deliberate fraud, 4 with a serious honest mistake, and roughly 0.09 retractions dated per 100 new articles (1 in 1,100) in 2025.
+          </p>
+          <p style="margin:-10px 0 18px 0;font-size:0.9rem;color:var(--ink-muted, #57534E);">
+            Spot a broken paper or dataset? <a href="#tips" style="color:var(--accent-crimson, #B91C1C);font-weight:600;text-decoration:underline;">Send an anonymous tip</a> (<a href="mailto:scienceaudittips@gmail.com" style="font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">scienceaudittips@gmail.com</a>)
           </p>
 
           <div class="bucket-controls" role="group" aria-label="Filter 100 papers by category">
@@ -959,7 +963,7 @@ table.data-table {
       <!-- Live Tracker KPI Strip -->
       <div class="kpi-strip" aria-label="Live meta-audit tracker summary">
         <div class="kpi-item">
-          <div class="kpi-val tnum" id="kpi-confirmed">42</div>
+          <div class="kpi-val tnum" id="kpi-confirmed">55</div>
           <div class="kpi-label">Confirmed Author Replies</div>
           <div class="kpi-sub">40 peer-reviewed journals + 15 arXiv in public ledger (111 substantive replies)</div>
         </div>
@@ -1775,7 +1779,7 @@ table.data-table {
 
   /* --- 6. Active Nav Link on Scroll --- */
   const navLinks = Array.from(document.querySelectorAll(".nav-link"));
-  const sections = ["overview", "real-world", "by-field", "ledgers", "appendix"]
+  const sections = ["overview", "real-world", "by-field", "ledgers", "appendix", "tips"]
     .map(function(id) { return document.getElementById(id); })
     .filter(Boolean);
 
