@@ -227,9 +227,9 @@
       "top_tweet_likes": 11402,
       "error_classes": ["Spreadsheet / Source-Data", "Statistical / NHST & CI", "Image / Blot Duplication"],
       "corpus_denominator": 37642,
-      "denominator_description": "37,642 randomly sampled OA papers with released data files across 48 journals (2018-2026)",
-      "headline_rate": "13.85% (5,212/37,642) dual-AI reproduced flags (1,373 serious = 3.65%, 1,978 moderate, 1,861 minor); 29,460 site-wide aggregated",
-      "confirmation_metrics": "185 written author confirmations (415 replies of 1,191 emailed); 78 retracted or Expression of Concern in separate 30-day cohort"
+      "denominator_description": "Random sample (2018-2026). The 37,642 sample covers open-access papers with data files across 48 journals, not a rate for all of science.",
+      "headline_rate": "Two AI systems flagged 5,212/37,642 papers (13.85%), including 1,978 rated moderate and 1,861 rated minor. \"Serious\" (1,373/37,642 = 3.65%) is an AI rating reproduced by a second AI, not individually human-reviewed. The broader 29,460 count includes papers flagged by others, not only scienceaudit.ai.",
+      "confirmation_metrics": "As of Jan 1, 2027, scienceaudit.ai had emailed 1,190 authors and received 415 replies (34.9%). Of the authors who replied, 185 confirmed an error (44.6% of replies), 201 said an error was possible or were still checking, and 29 said something else. There is no reliable disputed count yet. In a separate 30-day cohort, 78 papers were retracted or received an Expression of Concern."
     },
     {
       "id": "audit_science_marcus_buffett",
