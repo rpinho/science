@@ -1,6 +1,6 @@
 {
   "schema_version": "4.0.0",
-  "generated_utc": "2027-01-01T02:20:44Z",
+  "generated_utc": "2027-01-01T14:05:03Z",
   "conflict_disclosure": "Compiled by Ricardo Pinho, who operates one of the included audit projects. None of our own numbers is used in the 3-number summary.",
   "ecosystem_scope": {
     "total_entries": 52,
@@ -17,9 +17,9 @@
     "headline": "How often do published papers have problems? It depends on what you check.",
     "numbers": [
       {
-        "label": "1 in 400 (0.25%)",
-        "what": "Retraction notices relative to annual new articles",
-        "detail": "Crossref 2025: 16,775 notices vs 6.72M new articles (administrative flow ratio, mostly older papers; not a binomial cohort rate)."
+        "label": "1 in 1,100 (0.090%)",
+        "what": "Retractions dated 2025 relative to annual new articles",
+        "detail": "Retraction Watch / Crossref 2025: 6,041 retractions vs 6.72M new articles (administrative flow ratio, mostly older papers; not a binomial cohort rate)."
       },
       {
         "label": "1 in 26 (3.8%)",
@@ -63,21 +63,21 @@
     }
   },
   "rpinho_science_live": {
-    "updated_utc": "2026-12-31T23:26:34Z",
+    "updated_utc": "2027-01-01T03:10:24Z",
     "unique_archived_pmc_oa_articles_reswept": 68206,
     "ongoing_wave_raw_files_screened": 47163,
     "published_audit_studies_total": 34,
     "unique_science_audit_zenodo_dois": 33,
-    "dual_refereed_major_plus": 265,
+    "dual_refereed_major_plus": 266,
     "dual_refereed_fatal": 61,
-    "dual_refereed_major": 204,
+    "dual_refereed_major": 205,
     "active_ledger_author_status": {
       "confirmed": 27,
       "under_investigation": 40,
       "explained_benign": 2,
       "disputed": 3,
       "contacted_pending": 178,
-      "verified_not_yet_contacted": 15
+      "verified_not_yet_contacted": 16
     },
     "author_reply_outcomes_all_time": {
       "confirmed_total": 42,
@@ -490,7 +490,7 @@
       "source": "rpinho/science (Author's Own Project, Snapshot 2026-12-31)",
       "domain": "PMC OA trials, disease waves, journals & supplements",
       "denominator_note": "68,206 unique archived PMC articles + 47,163 ongoing raw files = 115,369 mixed records (not deduplicated to unique papers); all-time replies: 42 confirmed [27 journals + 15 arXiv], 45 investigating, 2 benign, 3 disputed",
-      "metric": "AI-dual-refereed Fatal ledger entries (61 Fatal; 265 Major+Fatal across mixed archive/file tally)",
+      "metric": "AI-dual-refereed Fatal ledger entries (61 Fatal; 266 Major+Fatal across mixed archive/file tally)",
       "stats": {
         "k": 61,
         "n": 115369,
@@ -799,19 +799,19 @@
       "intent_evidence": "Mixed (error, duplication, misconduct, peer-review manipulation)",
       "estimate_type": "administrative_flow_ratio",
       "ci_method": "omitted_flow_ratio_different_cohorts",
-      "source": "Crossref / Retraction Watch (2025 Annual Flow Ratio)",
+      "source": "Retraction Watch / Crossref (2025 Annual Flow Ratio)",
       "domain": "Global scholarly journal articles indexed in Crossref (2025)",
-      "denominator_note": "16,775 retraction notices issued in 2025 vs 6,719,494 new articles published in 2025 (most notices concern older papers)",
-      "metric": "Annual retraction-notice flow ratio (~1 in 400; 16,775 / 6,719,494)",
+      "denominator_note": "6,041 Retraction Watch retractions dated 2025 vs 6,719,628 Crossref journal articles published in 2025 (most retractions concern older papers; total RW retractions = 69,635; 2023 = 13,377, 2024 = 6,521, 2025 = 6,041)",
+      "metric": "Annual retraction flow ratio (~1 in 1,100; 6,041 / 6,719,628)",
       "stats": {
-        "k": 16775,
-        "n": 6719494,
-        "rate": 0.002496,
-        "pct": 0.2496,
+        "k": 6041,
+        "n": 6719628,
+        "rate": 0.000899,
+        "pct": 0.0899,
         "ci_lo_pct": null,
         "ci_hi_pct": null
       },
-      "primary_url": "https://api.crossref.org/works?filter=update-type:retraction",
+      "primary_url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
       "snapshot_date": "2027-01-01"
     }
   ],
@@ -848,7 +848,7 @@
     },
     {
       "error_class": "6. Seeded Synthetic Data (PRNG) & Administrative Retractions",
-      "observed_range": "0.0059% (Observatory 564/9.49M PMC) / <0.05% (Blacklight 500/>1M) / 0.250% (Crossref 2025 retraction flow ratio: 16,775/6.72M)",
+      "observed_range": "0.0059% (Observatory 564/9.49M PMC) / <0.05% (Blacklight 500/>1M) / 0.090% (Retraction Watch / Crossref 2025 retraction flow ratio: 6,041/6.72M)",
       "verification_stage": "Deterministic seed replay (PRNG) and formal publisher retraction notices (Crossref/Retraction Watch)",
       "demonstrated_claim_impact": "Narrow PRNG checks only catch specific seeds in accessible files; retraction flow ratio tracks formal editorial actions across older cohorts"
     }

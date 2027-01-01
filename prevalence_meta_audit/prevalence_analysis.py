@@ -675,12 +675,12 @@ def build_prevalence_estimates(live_rpinho: dict[str, Any]) -> list[dict[str, An
             "intent_evidence": "Mixed (error, duplication, misconduct, peer-review manipulation)",
             "estimate_type": "administrative_flow_ratio",
             "ci_method": "omitted_flow_ratio_different_cohorts",
-            "source": "Crossref / Retraction Watch (2025 Annual Flow Ratio)",
+            "source": "Retraction Watch / Crossref (2025 Annual Flow Ratio)",
             "domain": "Global scholarly journal articles indexed in Crossref (2025)",
-            "denominator_note": "16,775 retraction notices issued in 2025 vs 6,719,494 new articles published in 2025 (most notices concern older papers)",
-            "metric": "Annual retraction-notice flow ratio (~1 in 400; 16,775 / 6,719,494)",
-            "stats": wilson_score_ci(16775, 6719494, include_ci=False),
-            "primary_url": "https://api.crossref.org/works?filter=update-type:retraction",
+            "denominator_note": "6,041 Retraction Watch retractions dated 2025 vs 6,719,628 Crossref journal articles published in 2025 (most retractions concern older papers; total RW retractions = 69,635; 2023 = 13,377, 2024 = 6,521, 2025 = 6,041)",
+            "metric": "Annual retraction flow ratio (~1 in 1,100; 6,041 / 6,719,628)",
+            "stats": wilson_score_ci(6041, 6719628, include_ci=False),
+            "primary_url": "https://gitlab.com/crossref/retraction-watch-data/-/raw/main/retraction_watch.csv",
             "snapshot_date": "2027-01-01",
         },
     ]
@@ -725,7 +725,7 @@ def build_evidence_map_by_class() -> list[dict[str, str]]:
         },
         {
             "error_class": "6. Seeded Synthetic Data (PRNG) & Administrative Retractions",
-            "observed_range": "0.0059% (Observatory 564/9.49M PMC) / <0.05% (Blacklight 500/>1M) / 0.250% (Crossref 2025 retraction flow ratio: 16,775/6.72M)",
+            "observed_range": "0.0059% (Observatory 564/9.49M PMC) / <0.05% (Blacklight 500/>1M) / 0.090% (Retraction Watch / Crossref 2025 retraction flow ratio: 6,041/6.72M)",
             "verification_stage": "Deterministic seed replay (PRNG) and formal publisher retraction notices (Crossref/Retraction Watch)",
             "demonstrated_claim_impact": "Narrow PRNG checks only catch specific seeds in accessible files; retraction flow ratio tracks formal editorial actions across older cohorts",
         },
@@ -793,9 +793,9 @@ def main() -> None:
             "headline": "How often do published papers have problems? It depends on what you check.",
             "numbers": [
                 {
-                    "label": "1 in 400 (0.25%)",
-                    "what": "Retraction notices relative to annual new articles",
-                    "detail": "Crossref 2025: 16,775 notices vs 6.72M new articles (administrative flow ratio, mostly older papers; not a binomial cohort rate).",
+                    "label": "1 in 1,100 (0.090%)",
+                    "what": "Retractions dated 2025 relative to annual new articles",
+                    "detail": "Retraction Watch / Crossref 2025: 6,041 retractions vs 6.72M new articles (administrative flow ratio, mostly older papers; not a binomial cohort rate).",
                 },
                 {
                     "label": "1 in 26 (3.8%)",

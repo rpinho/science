@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_utc": "2026-12-31T23:26:34Z",
+  "updated_utc": "2027-01-01T14:06:15Z",
   "repository": "https://github.com/rpinho/science",
   "concept_doi": "10.5281/zenodo.25312212",
   "author": {
@@ -54,35 +54,35 @@
     "ongoing_wave_raw_files_screened": 47163,
     "ongoing_screening_waves_completed": 70,
     "published_corpus_verified_error_papers": 165,
-    "dual_refereed_major_plus_active_ledger_papers": 265,
+    "dual_refereed_major_plus_active_ledger_papers": 268,
     "dual_refereed_fatal_count": 61,
-    "dual_refereed_major_count": 204,
+    "dual_refereed_major_count": 207,
     "author_status_breakdown": {
-      "confirmed": 27,
-      "under_investigation": 40,
-      "explained_benign": 2,
-      "disputed": 3,
-      "contacted_pending": 178,
-      "verified_not_yet_contacted": 15
+      "confirmed": 40,
+      "under_investigation": 44,
+      "disputed": 4,
+      "explained_benign": 3,
+      "contacted_pending": 161,
+      "verified_not_yet_contacted": 16
     },
     "referee_standard": "Independent dual cross-lab blind refereeing (Claude Opus 5.6 + GPT-6.3 Astra), Crossref/PubPeer prior-art check, open-ended right-of-reply outreach (no deadlines)",
     "published_audit_studies_total": 34,
     "unique_science_audit_zenodo_dois": 33,
     "science_audit_x_threads": 25,
-    "author_confirmed_papers": 42,
+    "author_confirmed_papers": 55,
     "pro_science_base_rate_note": ">99% of scanned papers pass all deterministic checks cleanly; science works, and authors overwhelmingly welcome private, concrete bug reports.",
-    "author_confirmed_peer_reviewed_journals": 27,
+    "author_confirmed_peer_reviewed_journals": 40,
     "author_confirmed_arxiv_preprints": 15,
     "author_confirmed_breakdown_by_wave": {
       "historical_pre_dec29": 17,
-      "overnight_55k_wave_dec29_31": 25
+      "overnight_55k_wave_dec29_31": 38
     },
     "author_reply_outcomes_all_time": {
-      "confirmed": 42,
-      "investigating": 45,
-      "explained_benign": 2,
-      "disputed": 3,
-      "total_substantive_replies": 92
+      "confirmed": 55,
+      "investigating": 49,
+      "explained_benign": 3,
+      "disputed": 4,
+      "total_substantive_replies": 111
     }
   },
   "published_studies": [
@@ -548,6 +548,15 @@
   ],
   "verified_major_plus_ledger": [
     {
+      "doi": "10.1038/s41598-025-03666-5",
+      "pmcid": "PMC12120027",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "severity": "Fatal",
+      "short_finding": "Pre-split SMOTE.fit_resample(X, y) before train_test_split in spliting_scaling() (lines 61-68) and process_dataset_for_cnn() (lines 519-522); roc_auc_score computed on hard...",
+      "author_status": "confirmed"
+    },
+    {
       "doi": "10.1038/s41598-025-26259-8",
       "pmcid": "PMC12657926",
       "journal": "Scientific Reports",
@@ -620,6 +629,51 @@
       "author_status": "confirmed"
     },
     {
+      "doi": "10.1038/s41467-026-73899-z",
+      "pmcid": "PMC13396357",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "41467_2026_73899_MOESM5_ESM.xlsx; Figure S19!C3:D562 (-0.3V = 5/6 * -0.2V) & I3:J562 (-0.9V == -0.8V) (0 formulas)",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41467-026-74678-6",
+      "pmcid": "PMC13443889",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "In rho(x)_Suppl.Fig4a, two distinct laser intensities (28.5 vs 27.0 mW/cm2) match verbatim on 12/35 interface rows (R57:R91) while all 23/23 differing rows shift by exact...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41467-026-76209-9",
+      "pmcid": "PMC13562552",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Five directional tenths-digit alterations (+/-0.1 or +/-0.2 preserving all 7 remaining decimal digits verbatim) on 8-decimal Rel. GLUT1 protein levels in Extended Data Fig....",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41467-026-76362-1",
+      "pmcid": "PMC13530266",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "In Fig. S8 PXRD, HOF-FJU-201-Single crystals (counts/2383) and HOF-FJU-201-Nanoparticles (counts/2783) share 916/952 exact integer detector counts (96.2%, constant normalized...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41467-026-76427-1",
+      "pmcid": "PMC13542126",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "41467_2026_76427_MOESM5_ESM.xlsx; FigS5!D3:D19 vs FigS5!H3:H19 (0 formulas in FigS5)",
+      "author_status": "confirmed"
+    },
+    {
       "doi": "10.1038/s41467-026-76589-y",
       "pmcid": "-",
       "journal": "Nature Communications",
@@ -656,6 +710,33 @@
       "author_status": "confirmed"
     },
     {
+      "doi": "10.1038/s41467-026-77704-9",
+      "pmcid": "PMC13672345",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "In Figure 6a (20-layer Pd(111) MD MSD trajectories, 1,000 timesteps, 0 formulas): (1) Layer 7 (H5:H1004) is 1,000/1,000 verbatim identical to Layer 6 (G5:G1004) to 16...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41467-026-78658-8",
+      "pmcid": "PMC13752301",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "41467_2026_78658_MOESM11_ESM.xlsx; Fig.S18!A2:B74 (0 h) vs G2:H74 (12 h)",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s41586-025-09069-w",
+      "pmcid": "PMC12267056",
+      "journal": "Nature",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "41586_2025_9069_MOESM15_ESM.xlsx (ED 7E-H): K277A 6-replicate block (P28:U33) duplicates K117A (M18:O23, 18/18 verbatim) and R276A (J28:L33, 16/18 verbatim + 2 exact tenths shifts); author confirmed Prism-to-Excel copy-paste error and will contact Nature.",
+      "author_status": "confirmed"
+    },
+    {
       "doi": "10.1038/s41586-026-10366-1",
       "pmcid": "PMC13216066",
       "journal": "Nature",
@@ -680,6 +761,24 @@
       "year": 2026,
       "severity": "Major",
       "short_finding": "Abstract and Results text misreport 6-hour NRS pain as '2.16 vs. 2.64 (p = 0.047)' (transposing Pregabalin's SD 2.16 and Mean 2.64 from Table 2 instead of 2.64 (2.16) vs...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s42003-026-09697-6",
+      "pmcid": "PMC12996399",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "42003_2026_9697_MOESM3_ESM.xlsx (Figure S1): LaCl3 1.5 uM block (C76:E95, 60 measurements across n=20 larvae) is 60/60 verbatim identical to LaCl3 0.15 uM (C56:E75) to 5 decimals; author confirmed copy-paste error and will file correction.",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.1038/s42003-026-10043-z",
+      "pmcid": "PMC13443737",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "42003_2026_10043_MOESM2_ESM.xlsx; RTPCR Analysis and statistics!D37:D48 (VCAM-1) vs K37:K48 (iNOS); Figure 5c!R4:R14",
       "author_status": "confirmed"
     },
     {
@@ -764,12 +863,30 @@
       "author_status": "confirmed"
     },
     {
+      "doi": "10.1186/s13073-025-01584-9",
+      "pmcid": "PMC12729056",
+      "journal": "Genome Medicine",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "External-cohort epoch cherry-picking (hard-coded i==5973 over 10,000 epochs evaluating SKCM144/60/30 every epoch in PathHDNN/train_PathHDNN.py L89-185), asymmetric hard-label...",
+      "author_status": "confirmed"
+    },
+    {
       "doi": "10.1371/journal.pbio.3004044",
       "pmcid": "PMC13667815",
       "journal": "PLOS Biology",
       "year": 2026,
       "severity": "Major",
       "short_finding": "All 24/24 food-consumption measurements (to 3 decimals) and 12/12 Preference Indices for the surgically cannulated, dLS ACSF-infused control cohort in Fig. 5G (n=12) are 100%...",
+      "author_status": "confirmed"
+    },
+    {
+      "doi": "10.3389/fphys.2025.1628450",
+      "pmcid": "PMC12310588",
+      "journal": "Frontiers in Physiology",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Code.R calls caret::confusionMatrix without positive='1', defaulting to '0' (non-AKI, 96.4% of cohort), swapping Sensitivity and Specificity in Table 3 (reporting Sensitivity...",
       "author_status": "confirmed"
     },
     {
@@ -899,6 +1016,15 @@
       "author_status": "under_investigation"
     },
     {
+      "doi": "10.1038/s41467-026-76426-2",
+      "pmcid": "PMC13547340",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "In Fig. 3d EIS, Au@Pt L-VC-10L is a mathematical chimera: Z' (L4:L53) is 50/50 verbatim identical to Au@Pt L-VC-3L (H4:H53) while Z'' (M4:M53) is 50/50 round(0.931 * E, 3) of...",
+      "author_status": "under_investigation"
+    },
+    {
       "doi": "10.1038/s41467-026-77826-0",
       "pmcid": "PMC13677747",
       "journal": "Nature Communications",
@@ -950,6 +1076,15 @@
       "year": 2025,
       "severity": "Major",
       "short_finding": "Verified directly in public GitHub notebooks (cchen-bit/Depression-Driving-and-ML): Final_Descriptive_20250111.ipynb Cell 27 passes 3,329 unaggregated person-months directly...",
+      "author_status": "under_investigation"
+    },
+    {
+      "doi": "10.1038/s42003-026-10311-y",
+      "pmcid": "PMC13478280",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "42003_2026_10311_MOESM3_ESM.xlsx; Fig3!C9,C14,I4,I7 vs Fig6!C9,C16,L4,L7",
       "author_status": "under_investigation"
     },
     {
@@ -1052,12 +1187,30 @@
       "author_status": "under_investigation"
     },
     {
-      "doi": "10.1186/s13073-025-01584-9",
-      "pmcid": "PMC12729056",
-      "journal": "Genome Medicine",
-      "year": 2025,
+      "doi": "10.1249/mss.0000000000004035",
+      "pmcid": "PMC13561104",
+      "journal": "Med Sci Sports Exerc",
+      "year": 2026,
       "severity": "Major",
-      "short_finding": "External-cohort epoch cherry-picking (hard-coded i==5973 over 10,000 epochs evaluating SKCM144/60/30 every epoch in PathHDNN/train_PathHDNN.py L89-185), asymmetric hard-label...",
+      "short_finding": "Systematic substitution of variance-homogeneity (Levene) F/p for independent t-test p-values across Tables 2-4: flips headline Abstract/Conclusion Apgar 5 (9.91+/-0.34 vs...",
+      "author_status": "under_investigation"
+    },
+    {
+      "doi": "10.12669/pjms.42.11.16915",
+      "pmcid": "PMC13835396",
+      "journal": "Pakistan Journal of Medical Sciences",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Mathematically impossible within-group change SDs for n=15 integer scales (Group B RCPM change 1.41 +/- 0.09 vs min possible SD ~0.51; Group B GMFM-D change 4.33 +/- 0.48 vs...",
+      "author_status": "under_investigation"
+    },
+    {
+      "doi": "10.1371/journal.pbio.3003649",
+      "pmcid": "PMC13537684",
+      "journal": "PLOS Biology",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "1G ok2586 vs 2F double mutant share 7/9 exact 6-dec values + 2 exact +/-0.1 shifts; 1G yq270 vs 2F pck-1(ok098) share 9/9 trailing digit strings with leading digits...",
       "author_status": "under_investigation"
     },
     {
@@ -1178,6 +1331,24 @@
       "author_status": "disputed"
     },
     {
+      "doi": "10.1016/j.xcrm.2026.102805",
+      "pmcid": "PMC13293950",
+      "journal": "Cell Reports Medicine",
+      "year": 2026,
+      "severity": "Major",
+      "short_finding": "Pre-split Borderline-SMOTE1 oversampling on the entire dataset prior to train_test_split (modeling/Model.py lines 234-254) + upstream full-dataset feature selection (lines...",
+      "author_status": "disputed"
+    },
+    {
+      "doi": "10.1038/s41467-025-64471-2",
+      "pmcid": "PMC12552636",
+      "journal": "Nat Commun",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "The cited code release reports the best test-fold accuracy across epochs as 5-fold cross-validation performance without disclosure in the paper, which biases the HoloBrain...",
+      "author_status": "explained_benign"
+    },
+    {
       "doi": "10.1038/s41746-025-01766-0",
       "pmcid": "PMC12152188",
       "journal": "npj Digital Medicine",
@@ -1211,15 +1382,6 @@
       "year": 2024,
       "severity": "Fatal",
       "short_finding": "FPR + Specificity != 100% in both training (8.2% + 89.7% = 97.9%) and testing (14.7% + 84.2% = 98.9%).; Impossible training F1-score: Precision = 94.8% and Recall = 96.2%...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41598-025-03666-5",
-      "pmcid": "PMC12120027",
-      "journal": "Scientific Reports",
-      "year": 2025,
-      "severity": "Fatal",
-      "short_finding": "Pre-split SMOTE.fit_resample(X, y) before train_test_split in spliting_scaling() (lines 61-68) and process_dataset_for_cnn() (lines 519-522); roc_auc_score computed on hard...",
       "author_status": "contacted_pending"
     },
     {
@@ -1664,15 +1826,6 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1016/j.xcrm.2026.102805",
-      "pmcid": "PMC13293950",
-      "journal": "Cell Reports Medicine",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Pre-split Borderline-SMOTE1 oversampling on the entire dataset prior to train_test_split (modeling/Model.py lines 234-254) + upstream full-dataset feature selection (lines...",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.1038/s41380-023-02032-z",
       "pmcid": "PMC10611577",
       "journal": "Molecular Psychiatry",
@@ -1691,39 +1844,12 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41467-025-64471-2",
-      "pmcid": "PMC12552636",
-      "journal": "Nat Commun",
-      "year": 2025,
-      "severity": "Major",
-      "short_finding": "The cited code release reports the best test-fold accuracy across epochs as 5-fold cross-validation performance without disclosure in the paper, which biases the HoloBrain...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41467-026-73899-z",
-      "pmcid": "PMC13396357",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "41467_2026_73899_MOESM5_ESM.xlsx; Figure S19!C3:D562 (-0.3V = 5/6 * -0.2V) & I3:J562 (-0.9V == -0.8V) (0 formulas)",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.1038/s41467-026-74410-4",
       "pmcid": "PMC13407894",
       "journal": "Nature Communications",
       "year": 2026,
       "severity": "Major",
       "short_finding": "41467_2026_74410_MOESM5_ESM.xlsx; Supplementary Fig. 38!L2:M7 vs Supplementary Fig. 41!X3:Y8 (0 formulas)",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41467-026-74678-6",
-      "pmcid": "PMC13443889",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "In rho(x)_Suppl.Fig4a, two distinct laser intensities (28.5 vs 27.0 mW/cm2) match verbatim on 12/35 interface rows (R57:R91) while all 23/23 differing rows shift by exact...",
       "author_status": "contacted_pending"
     },
     {
@@ -1781,48 +1907,12 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41467-026-76209-9",
-      "pmcid": "PMC13562552",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Five directional tenths-digit alterations (+/-0.1 or +/-0.2 preserving all 7 remaining decimal digits verbatim) on 8-decimal Rel. GLUT1 protein levels in Extended Data Fig....",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41467-026-76362-1",
-      "pmcid": "PMC13530266",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "In Fig. S8 PXRD, HOF-FJU-201-Single crystals (counts/2383) and HOF-FJU-201-Nanoparticles (counts/2783) share 916/952 exact integer detector counts (96.2%, constant normalized...",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.1038/s41467-026-76382-x",
       "pmcid": "PMC13639083",
       "journal": "Nature Communications",
       "year": 2026,
       "severity": "Major",
       "short_finding": "41467_2026_76382_MOESM4_ESM.xlsx; Supplementary Figure 5A!B2294:B2395 vs 5B!B539:B554 and 5D!B2:B67",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41467-026-76426-2",
-      "pmcid": "PMC13547340",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "In Fig. 3d EIS, Au@Pt L-VC-10L is a mathematical chimera: Z' (L4:L53) is 50/50 verbatim identical to Au@Pt L-VC-3L (H4:H53) while Z'' (M4:M53) is 50/50 round(0.931 * E, 3) of...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41467-026-76427-1",
-      "pmcid": "PMC13542126",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "41467_2026_76427_MOESM5_ESM.xlsx; FigS5!D3:D19 vs FigS5!H3:H19 (0 formulas in FigS5)",
       "author_status": "contacted_pending"
     },
     {
@@ -1862,30 +1952,12 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s41467-026-77704-9",
-      "pmcid": "PMC13672345",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "In Figure 6a (20-layer Pd(111) MD MSD trajectories, 1,000 timesteps, 0 formulas): (1) Layer 7 (H5:H1004) is 1,000/1,000 verbatim identical to Layer 6 (G5:G1004) to 16...",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.1038/s41467-026-78307-0",
       "pmcid": "PMC13873930",
       "journal": "Nature Communications",
       "year": 2026,
       "severity": "Major",
       "short_finding": "16 h Raw XPS spectrum (211 points) = 8 h Raw + exact 10000 (residual 3.64e-12, identical detector noise); all 4 deconvolved curves (600 points) at 16 h and 24 h = 8 h + exact...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s41467-026-78658-8",
-      "pmcid": "PMC13752301",
-      "journal": "Nature Communications",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "41467_2026_78658_MOESM11_ESM.xlsx; Fig.S18!A2:B74 (0 h) vs G2:H74 (12 h)",
       "author_status": "contacted_pending"
     },
     {
@@ -2024,30 +2096,12 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1038/s42003-026-10043-z",
-      "pmcid": "PMC13443737",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "42003_2026_10043_MOESM2_ESM.xlsx; RTPCR Analysis and statistics!D37:D48 (VCAM-1) vs K37:K48 (iNOS); Figure 5c!R4:R14",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.1038/s42003-026-10305-w",
       "pmcid": "PMC13522566",
       "journal": "Communications Biology",
       "year": 2026,
       "severity": "Major",
       "short_finding": "Fig. 7H FRAP curves contain repeated 7- to 13-point contiguous 6-decimal blocks (+0.020000 edits at X78/X79/X82) AND exact 1-row-shifted linear transforms across independent...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1038/s42003-026-10311-y",
-      "pmcid": "PMC13478280",
-      "journal": "Communications Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "42003_2026_10311_MOESM3_ESM.xlsx; Fig3!C9,C14,I4,I7 vs Fig6!C9,C16,L4,L7",
       "author_status": "contacted_pending"
     },
     {
@@ -2411,24 +2465,6 @@
       "author_status": "contacted_pending"
     },
     {
-      "doi": "10.1249/mss.0000000000004035",
-      "pmcid": "PMC13561104",
-      "journal": "Med Sci Sports Exerc",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Systematic substitution of variance-homogeneity (Levene) F/p for independent t-test p-values across Tables 2-4: flips headline Abstract/Conclusion Apgar 5 (9.91+/-0.34 vs...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.12669/pjms.42.11.16915",
-      "pmcid": "PMC13835396",
-      "journal": "Pakistan Journal of Medical Sciences",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "Mathematically impossible within-group change SDs for n=15 integer scales (Group B RCPM change 1.41 +/- 0.09 vs min possible SD ~0.51; Group B GMFM-D change 4.33 +/- 0.48 vs...",
-      "author_status": "contacted_pending"
-    },
-    {
       "doi": "10.1371/journal.pbio.3003313",
       "pmcid": "PMC12324684",
       "journal": "PLOS Biology",
@@ -2453,15 +2489,6 @@
       "year": 2025,
       "severity": "Major",
       "short_finding": "Cross-panel and cross-condition reuse of 6-decimal lysosome size measurements with selective integer-only reductions preserving all 6 decimal digits verbatim: in Fig 2C...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.1371/journal.pbio.3003649",
-      "pmcid": "PMC13537684",
-      "journal": "PLOS Biology",
-      "year": 2026,
-      "severity": "Major",
-      "short_finding": "1G ok2586 vs 2F double mutant share 7/9 exact 6-dec values + 2 exact +/-0.1 shifts; 1G yq270 vs 2F pck-1(ok098) share 9/9 trailing digit strings with leading digits...",
       "author_status": "contacted_pending"
     },
     {
@@ -2606,15 +2633,6 @@
       "year": 2026,
       "severity": "Major",
       "short_finding": "Train/test split contradiction: Abstract states 30% test set (n=120), Methods and Table 4 state 80%/20% (n=320/n=80), while all 20 Table 4 Training metrics and 20 Test...",
-      "author_status": "contacted_pending"
-    },
-    {
-      "doi": "10.3389/fphys.2025.1628450",
-      "pmcid": "PMC12310588",
-      "journal": "Frontiers in Physiology",
-      "year": 2025,
-      "severity": "Major",
-      "short_finding": "Code.R calls caret::confusionMatrix without positive='1', defaulting to '0' (non-AKI, 96.4% of cohort), swapping Sensitivity and Specificity in Table 3 (reporting Sensitivity...",
       "author_status": "contacted_pending"
     },
     {
@@ -2821,7 +2839,7 @@
       "journal": "International Journal of Methods in Psychiatric Research",
       "year": 2026,
       "severity": "Major",
-      "short_finding": "In Table 4 (4 latent profiles, n=[11, 9, 18, 13], N=51), 10 of 10 other continuous variables reproduce exact Welch's ANOVA closely, but EMA Defeat (reverse-coded: 4.5\u00b10.2...",
+      "short_finding": "In Table 4 (4 latent profiles, n=[11, 9, 18, 13], N=51), 10 of 10 other continuous variables reproduce exact Welch's ANOVA closely, but EMA Defeat (reverse-coded: 4.5±0.2...",
       "author_status": "verified_not_yet_contacted"
     },
     {
@@ -2875,7 +2893,7 @@
       "journal": "Journal of the International Society of Sports Nutrition",
       "year": 2026,
       "severity": "Major",
-      "short_finding": "Table 1 (n=10 vs n=10) claims all baseline characteristics have p > 0.05, but Energy expenditure (3118.02\u00b1118.47 vs 3254.83\u00b1139.49) yields exact Student/Welch p =...",
+      "short_finding": "Table 1 (n=10 vs n=10) claims all baseline characteristics have p > 0.05, but Energy expenditure (3118.02±118.47 vs 3254.83±139.49) yields exact Student/Welch p =...",
       "author_status": "verified_not_yet_contacted"
     },
     {
@@ -2920,7 +2938,16 @@
       "journal": "Circulation Reports",
       "year": 2026,
       "severity": "Major",
-      "short_finding": "Two verified discrepancies: (1) Table 1 Gait speed (1.2\u00b10.2 [n=125], 1.2\u00b10.3 [n=315], 0.8\u00b10.3 [n=119]) prints P = 0.278 versus exact ANOVA F(2, 556) = 95.03, p = 3.15e-36...",
+      "short_finding": "Two verified discrepancies: (1) Table 1 Gait speed (1.2±0.2 [n=125], 1.2±0.3 [n=315], 0.8±0.3 [n=119]) prints P = 0.278 versus exact ANOVA F(2, 556) = 95.03, p = 3.15e-36...",
+      "author_status": "verified_not_yet_contacted"
+    },
+    {
+      "doi": "10.18632/aging.206235",
+      "pmcid": "PMC12074816",
+      "journal": "Aging (Albany NY)",
+      "year": 2025,
+      "severity": "Major",
+      "short_finding": "Supplementary Table 9 shows means of 72.500, 90.000 and 87.188 in these 8 women. Changes were 17.500 and 14.688. Averaging changes equally across 10 mg, placebo and 5 mg gives 6.765000 and 8.071333, matching the caption within rounding. These contrasts cannot establish dose-specific significance. Primary visceral fat F(2,85)=0.060 gives p=0.941804. Of 125 randomized, 114 completed and 89 contribut",
       "author_status": "verified_not_yet_contacted"
     },
     {
@@ -3285,6 +3312,188 @@
       "rank": 25
     },
     {
+      "doi": "10.3389/fphys.2025.1628450",
+      "pmcid": "PMC12310588",
+      "journal": "Frontiers in Physiology",
+      "year": 2025,
+      "severity": "Major",
+      "claim": "Clinical prediction model for acute kidney injury (AKI) after cardiac surgery reported high sensitivity and strong net clinical benefit across risk thresholds in Tables 3 and 4.",
+      "reality": "The R script omitted positive='1' in caret::confusionMatrix(), silently treating non-AKI (96.4% of patients) as the positive class and swapping sensitivity with specificity. When fixed, actual AKI sensitivity at the 0.50 threshold drops to 2.94% (full model) and 0.00% (preoperative model), and Table 4 net benefit assumed an unrealistic 30% prevalence instead of the observed 3.64%.",
+      "author_response": "Confirmed in writing; reran confusionMatrix with AKI as positive class, recalculated unstandardized DCA at 3.64% prevalence, reran post-split MICE imputation, and contacting Frontiers in Physiology to file a formal correction.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 26
+    },
+    {
+      "doi": "10.1038/s41467-026-76209-9",
+      "pmcid": "PMC13562552",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Liver cancer study reported a statistically significant positive correlation (p = 0.0435) between LAP1 and GLUT1 protein levels across 17 diabetic HCC patients in Extended Data Fig. 3e.",
+      "reality": "Five of the 17 GLUT1 values in Extended Data Fig. 3e differed by +/-0.1 or +/-0.2 from the identical 8-decimal GLUT1 values used in Fig. 1b and Extended Data Figs. 3f-g, and panels 3i-3j had mislabeled column headings. Using the consistent GLUT1 values flips the correlation to non-significant (r = 0.4310, p = 0.0841).",
+      "author_response": "Confirmed in writing that inconsistent ImageJ quantification values were used in Fig. 3e (confirming r = 0.4310, p = 0.0841) and that Figs. 3i-j headings were mislabeled; contacting Nature Communications editorial office for correction.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 27
+    },
+    {
+      "doi": "10.1038/s41598-025-03666-5",
+      "pmcid": "PMC12120027",
+      "journal": "Scientific Reports",
+      "year": 2025,
+      "severity": "Fatal",
+      "claim": "Machine learning models using propensity scores accurately predicted acute coronary syndrome (ACS) in type 2 diabetes patients from electronic medical records.",
+      "reality": "The released training pipeline ran SMOTE synthetic oversampling on the entire dataset before train/test splitting, leaking synthetic test-case neighbors into training, and computed AUROC inconsistently across binary and continuous outputs.",
+      "author_response": "Confirmed in writing that SMOTE was applied before train-test splitting (acknowledging optimistic predictive performance) and that outdated preliminary code lines were inadvertently retained in the public repository; updating repository.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 28
+    },
+    {
+      "doi": "10.1038/s41586-025-09069-w",
+      "pmcid": "PMC12267056",
+      "journal": "Nature",
+      "year": 2025,
+      "severity": "Major",
+      "claim": "Biochemistry study in Nature reported six independent replicate measurements for the K277A mutant of human SLC35B1 in Extended Data Fig. 7e-h source data.",
+      "reality": "All 18 cells of the first three K277A replicates duplicated K117A verbatim to 6 decimals, and 16 of 18 cells of the last three replicates duplicated R276A (with 2 exact tenths shifts).",
+      "author_response": "Confirmed in writing as a Prism-to-Excel copy-paste error making the supplied K277A source data incorrect; will verify upon return from travel and contact Nature to correct.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 29
+    },
+    {
+      "doi": "10.1038/s41467-026-74678-6",
+      "pmcid": "PMC13443889",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "2D surface-melting study reported independent experimental particle-density and bond-order profiles across distinct laser intensities in Fig. 2g and Supplementary Fig. 4a-b.",
+      "reality": "Consecutive rows from the 28.5 mW/cm2 dataset were accidentally copy-pasted into the 27.0 mW/cm2 column in Supplementary Fig. 4a, and Supplementary Fig. 4b blended Fig. 2a measurements with AI-estimated outputs.",
+      "author_response": "Confirmed in writing both the copy-paste error in Supplementary Fig. 4a and the AI-averaged Psi6 values in Supplementary Fig. 4b; contacting Nature Communications to replace both with corrected raw data.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 30
+    },
+    {
+      "doi": "10.1038/s41467-026-78658-8",
+      "pmcid": "PMC13752301",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "3D-printed soft-robotics hydrogel study reported independent 0 h and 12 h cyclic tensile stress-strain curves in Supplementary Fig. 18 showing expected mechanical degradation over time.",
+      "reality": "All 73 strain points at 12 h were verbatim copies of the 0 h curve, and all 73 stress points were an exact 3/23 (1.95/14.95) constant scalar multiple of 0 h because the 0 h raw file was mistakenly reprocessed with a misentered 14.95 mm2 cross-sectional area instead of 1.95 mm2.",
+      "author_response": "Confirmed in writing; traced the error to reusing 0 h raw data with a 14.95 vs 1.95 mm2 area typo, corrected both Figs. S18 and S19, shared raw exports, and contacting Nature Communications for a formal correction.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 31
+    },
+    {
+      "doi": "10.1038/s42003-026-10043-z",
+      "pmcid": "PMC13443737",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Immunoliposome inflammation study reported separate RT-qPCR expression profiles for VCAM-1 and iNOS genes in Figure 5c.",
+      "reality": "Nine of 12 raw Ct values in the VCAM-1 block were accidentally copy-pasted from the iNOS dataset (propagating into published Figure 5c fold-changes), and the authors' re-audit also uncovered an additional TAP-2 Ct error and IL-10 mislabeling.",
+      "author_response": "Confirmed in writing as a manual spreadsheet transfer error; recalculated VCAM-1 and TAP-2 analyses, shared corrected dataset, and submitting formal correction to Communications Biology.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 32
+    },
+    {
+      "doi": "10.1186/s13073-025-01584-9",
+      "pmcid": "PMC12729056",
+      "journal": "Genome Medicine",
+      "year": 2025,
+      "severity": "Major",
+      "claim": "PathHDNN deep neural network outperformed Random Forest and SVM baselines for predicting cancer immunotherapy response across external cohorts.",
+      "reality": "The published comparative benchmark passed hard binary 0/1 class predictions (predict()) instead of continuous probability/decision scores into ROC/AUROC calculations for Random Forest and SVM, systematically depressing both baselines, while the public repo also retained an outdated script with a hard-coded epoch and test-set scaling.",
+      "author_response": "Confirmed in writing that binary predictions were inadvertently used for published RF and SVM AUROC values; recalculated using predict_proba/decision_function and updated the public GitHub repository.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 33
+    },
+    {
+      "doi": "10.1038/s41467-026-76362-1",
+      "pmcid": "PMC13530266",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Photocatalysis study reported separate PXRD diffraction scans for single crystals vs. nanoparticles in Supplementary Fig. 8 and Fig. S15b.",
+      "reality": "Over 96% (916/952) of integer detector counts matched identically between the single-crystal and nanoparticle scans because the first author mixed up the nanoparticle PXRD trace across Figs. S8 and S15b.",
+      "author_response": "Confirmed in writing that the first author mixed up the PXRD data; attached corrected Figs. S8 and S15b plus source data and already working with Nature Communications editorial office to publish the correction.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 34
+    },
+    {
+      "doi": "10.1038/s41467-026-73899-z",
+      "pmcid": "PMC13396357",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "CO-to-ethanol electrosynthesis study reported ten distinct in situ Raman spectra across applied voltages (-0.1 V to -1.0 V) in Supplementary Fig. 19.",
+      "reality": "All 560/560 rows of the -0.3 V spectrum equaled exactly 5/6 of the -0.2 V spectrum, and all 560/560 rows of the -0.9 V spectrum were verbatim duplicates of the -0.8 V spectrum.",
+      "author_response": "Confirmed in writing; authors have already contacted the Nature Communications editorial office and the correction process is underway.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 35
+    },
+    {
+      "doi": "10.1038/s41467-026-77704-9",
+      "pmcid": "PMC13672345",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Surface-physics study reported 20 independent atomic-layer molecular dynamics mean-squared-displacement trajectories across 1,000 timesteps in Figure 6a.",
+      "reality": "All 1,000 values of Layer 7 duplicated Layer 6 verbatim to 16 significant digits, and Layer 20 equaled Layer 1 plus an exact +0.0002 constant offset across all 1,000 timesteps (with shifted row blocks).",
+      "author_response": "Confirmed in writing; authors have already contacted Nature Communications to request a correction and update the online source data.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 36
+    },
+    {
+      "doi": "10.1038/s41467-026-76427-1",
+      "pmcid": "PMC13542126",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Plasmonic catalysis study reported independent nitrogen desorption isotherms for pristine In2O3 vs. defective D-In2O3-2 in Supplementary Fig. 5.",
+      "reality": "All 16 consecutive desorption volume points in D-In2O3-2 differed from pristine In2O3 by an exact +4.000 cm3/g integer offset to all three decimal places (+6.000 on row 3).",
+      "author_response": "Confirmed in writing after checking original experimental records that an error occurred while compiling the pristine In2O3 dataset in Supplementary Fig. 5a; shared raw BET Excel and Origin files.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 37
+    },
+    {
+      "doi": "10.1038/s42003-026-09697-6",
+      "pmcid": "PMC12996399",
+      "journal": "Communications Biology",
+      "year": 2026,
+      "severity": "Major",
+      "claim": "Zebrafish toxicology study reported separate larval measurements for 0.15 uM vs. 1.5 uM lanthanum chloride exposure groups (n = 20 larvae each) in Supplementary Fig. S1.",
+      "reality": "All 60/60 five-decimal measurements in the 1.5 uM exposure block were verbatim duplicates of the 0.15 uM block.",
+      "author_response": "Confirmed in writing as an inadvertent copy-and-paste error during data compilation; retrieving original lab records and contacting Communications Biology for a formal source-data correction.",
+      "author_status": "confirmed",
+      "wave": "Overnight 55k Wave (Dec 29-Jan 1)",
+      "publication_type": "peer_reviewed_journal",
+      "rank": 38
+    },
+    {
       "doi": "10.1038/s42255-021-00407-6",
       "pmcid": "PMC8150983",
       "journal": "Nature Metabolism",
@@ -3296,7 +3505,7 @@
       "reality": "All 10 fasting C-peptide values in the Acute COVID-19 column were copy-pasted identically into the Type 2 Diabetes column. Authors confirmed, audited the full figure, caught a second copy-paste error in Figure 3i themselves, and shared signed correction letters and corrected source data.",
       "author_response": "Confirmed in writing; caught a second copy-paste error in Fig. 3i during self-audit and prepared formal Author Correction with amended figures.",
       "author_status": "confirmed",
-      "rank": 26
+      "rank": 39
     },
     {
       "doi": "10.1002/advs.202507718",
@@ -3310,7 +3519,7 @@
       "reality": "All 9 mouse-labeled runs contained human reads and all 9 human-labeled runs contained mouse reads (18/18 raw SRA files swapped; processed tables unaffected). Authors double-checked, confirmed the GEO submission swap, and contacted NCBI GEO to correct the raw-file assignments.",
       "author_response": "Confirmed in writing that the sample-assignment swap occurred during GEO submission; contacted NCBI GEO to correct the deposit.",
       "author_status": "confirmed",
-      "rank": 27
+      "rank": 40
     },
     {
       "doi": "arXiv:2611.34474",
@@ -3324,7 +3533,7 @@
       "reality": "Von Neumann's trace inequality requires absolute values (|lambda_X| + |lambda_Y| + |lambda_Z|); negative eigenvalues broke the printed bound. Authors reproduced our counterexample and corrected the proposition, proof, SI, Methods, and main text.",
       "author_response": "Confirmed in writing; reproduced counterexample and corrected proposition, proof, SI, Methods, and main text.",
       "author_status": "confirmed",
-      "rank": 28
+      "rank": 41
     },
     {
       "doi": "arXiv:2611.34683",
@@ -3338,7 +3547,7 @@
       "reality": "A rank-preserving linear permutation over F_2 yields TVD = 0 instead of 0.75. Authors verified our counterexample directly and corrected the theorem statement in v2 to require a rank drop.",
       "author_response": "Confirmed in writing; verified counterexample directly and revised Section 2.1 in v2.",
       "author_status": "confirmed",
-      "rank": 29
+      "rank": 42
     },
     {
       "doi": "arXiv:2611.34593",
@@ -3352,7 +3561,7 @@
       "reality": "Eq. (A5) had extra imaginary factors and wrong phase angles relative to Eqs. (A3)-(A4), and Fig. 4's caption misprinted the frequency (should be 0.296 THz). Authors confirmed both with colleagues and revised the arXiv manuscript.",
       "author_response": "Confirmed both errors in writing with colleagues; revising manuscript for arXiv update.",
       "author_status": "confirmed",
-      "rank": 30
+      "rank": 43
     },
     {
       "doi": "arXiv:2611.34060",
@@ -3366,7 +3575,7 @@
       "reality": "The Eq. (4) charges only commute under periodic boundary conditions, not open boundaries. Authors confirmed the mistake and are fixing Eq. (4) in the next revision (numerics unaffected).",
       "author_response": "Confirmed in writing; correcting Eq. (4) in the next manuscript revision.",
       "author_status": "confirmed",
-      "rank": 31
+      "rank": 44
     },
     {
       "doi": "arXiv:2611.34554",
@@ -3380,7 +3589,7 @@
       "reality": "Rigid translation only holds for linear phase profiles (not general nonlinear pinhole geometry). Author confirmed the wording error and committed to revising future versions.",
       "author_response": "Confirmed in writing; updating wording in future versions of the manuscript.",
       "author_status": "confirmed",
-      "rank": 32
+      "rank": 45
     },
     {
       "doi": "arXiv:2611.34607",
@@ -3394,7 +3603,7 @@
       "reality": "Tip and tilt shift the intensity PSF spatially (by 2 pixels in our test case). Author confirmed the slip and is modifying the text.",
       "author_response": "Confirmed in writing; modifying the text on p. 12.",
       "author_status": "confirmed",
-      "rank": 33
+      "rank": 46
     },
     {
       "doi": "arXiv:2611.34059",
@@ -3408,7 +3617,7 @@
       "reality": "Consistent with the shear direction in Eq. (3), the first-order difference requires a minus sign. Author confirmed and will correct it in the journal version under review.",
       "author_response": "Confirmed in writing; correcting sign in the journal manuscript under review.",
       "author_status": "confirmed",
-      "rank": 34
+      "rank": 47
     },
     {
       "doi": "arXiv:2611.34853",
@@ -3422,7 +3631,7 @@
       "reality": "The Theta(-q) term diverges without |q|, and the phase sign in Eqs. (4.13)-(4.14) was inverted. Authors confirmed the sign issues and will correct them in the revision.",
       "author_response": "Confirmed in writing; correcting sign issues in the next revision.",
       "author_status": "confirmed",
-      "rank": 35
+      "rank": 48
     },
     {
       "doi": "arXiv:2611.34291",
@@ -3436,7 +3645,7 @@
       "reality": "Near r = 0, exp(-r^2/2) approaches 1 rather than 0. Authors ran our verification script, confirmed the error, and committed to correcting the text and auditing budget accounting.",
       "author_response": "Confirmed in writing after running verification script; correcting explanation after Eq. (53).",
       "author_status": "confirmed",
-      "rank": 36
+      "rank": 49
     },
     {
       "doi": "arXiv:2611.34483",
@@ -3450,7 +3659,7 @@
       "reality": "The Eq. (62) line contained a confirmed typo and the Eq. (45) bound can be tightened with p = q/(1+q). Authors confirmed and are fixing both in the next arXiv update.",
       "author_response": "Confirmed typo in Eq. (62) and tighter bound in writing; fixing both in next arXiv update.",
       "author_status": "confirmed",
-      "rank": 37
+      "rank": 50
     },
     {
       "doi": "arXiv:2611.34260",
@@ -3464,7 +3673,7 @@
       "reality": "The definition in Eq. (5.16) requires anticommutator brackets {eta, zeta}, without which zeta = eta collapses to 0. Author confirmed and sent back the revised paper.",
       "author_response": "Confirmed in writing and shared the revised manuscript.",
       "author_status": "confirmed",
-      "rank": 38
+      "rank": 51
     },
     {
       "doi": "arXiv:2611.34225",
@@ -3478,7 +3687,7 @@
       "reality": "Table I misprinted the QAH band-basis matrix and Eq. (8) printed u* twice instead of u x u*. Author checked notes and confirmed both typos.",
       "author_response": "Confirmed both typos in writing against original derivation notes.",
       "author_status": "confirmed",
-      "rank": 39
+      "rank": 52
     },
     {
       "doi": "arXiv:2611.34900",
@@ -3492,7 +3701,7 @@
       "reality": "Sign flips in Bloch spinors change the overlap sign unless the dipole gauge convention is specified. Authors agreed the statement is inaccurate/insufficient and will edit the next version.",
       "author_response": "Confirmed in writing that the gauge-invariance statement is inaccurate and insufficient; editing next version.",
       "author_status": "confirmed",
-      "rank": 40
+      "rank": 53
     },
     {
       "doi": "arXiv:2611.34433",
@@ -3506,7 +3715,7 @@
       "reality": "Table 1 and Table S1 angles show only D5 has masses below 0.005 (D6 minimum mass is 0.023). Author confirmed and corrected Section 1.3.",
       "author_response": "Confirmed in writing and corrected the wording in Section 1.3.",
       "author_status": "confirmed",
-      "rank": 41
+      "rank": 54
     },
     {
       "doi": "arXiv:2611.39094",
@@ -3520,7 +3729,7 @@
       "reality": "Explicit rank-3 to rank-5 wheel and whirl counterexamples show the index must be d + 1. Author confirmed it is a misprint that violates Remark 2.6 when d = 2.",
       "author_response": "Confirmed misprint in writing (replacing d with d + 1).",
       "author_status": "confirmed",
-      "rank": 42
+      "rank": 55
     }
   ],
   "x_launch_threads": [

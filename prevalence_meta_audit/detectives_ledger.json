@@ -600,9 +600,9 @@
       "top_tweet_views": 33491,
       "top_tweet_likes": 78,
       "error_classes": ["Formal Retractions (Administrative)"],
-      "corpus_denominator": 6719494,
-      "denominator_description": "6,719,494 Crossref journal-articles published in 2025 vs 16,775 retraction notices issued in 2025 (notices mostly concern older papers; different cohorts)",
-      "headline_rate": "0.250% annual flow ratio (16,775 notices / 6.72M new articles in 2025; ~1 in 400); 83,436 cumulative Crossref retractions",
+      "corpus_denominator": 6719628,
+      "denominator_description": "6,719,628 Crossref journal-articles published in 2025 vs 6,041 Retraction Watch retractions dated 2025 (notices mostly concern older papers; different cohorts)",
+      "headline_rate": "0.090% annual flow ratio (6,041 retractions / 6.72M new articles in 2025; ~1 in 1,100); 69,635 cumulative Retraction Watch retractions (2023: 13,377; 2024: 6,521; 2025: 6,041)",
       "confirmation_metrics": "100% formal publisher retraction notices; flow ratio rather than cohort proportion"
     },
     {
