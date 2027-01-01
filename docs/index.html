@@ -217,6 +217,7 @@ a:hover { opacity: 0.82; }
 .bucket-btn[data-bucket="fraud"] { --tone: var(--fraud); }
 .bucket-btn[data-bucket="bug"] { --tone: var(--bug); }
 .bucket-btn[data-bucket="serious"] { --tone: var(--link); }
+.bucket-btn[data-bucket="minor"] { --tone: #6b7280; }
 .bucket-btn[data-bucket="norep"] { --tone: var(--norep); }
 .bucket-num { font: 500 1.85rem/1 var(--font-serif); letter-spacing: -.04em; }
 .bucket-name { font-weight: 600; font-size: 0.98rem; }
@@ -894,15 +895,20 @@ table.data-table {
               <span class="bucket-name">Serious defects in total<span class="bucket-sub">Includes both estimates above</span></span>
               <span class="range">5.3%–10.4%<span class="whisker" aria-hidden="true" style="--lo:44.42%;--mid:60.75%;--hi:86.75%"></span></span>
             </button>
+            <button type="button" class="bucket-btn" data-bucket="minor">
+              <span class="bucket-num">14%–50%</span>
+              <span class="bucket-name">Minor / non-serious errors<span class="bucket-sub">Typos, rounding &amp; p-value slips that don’t flip results (scienceaudit.ai 13.8% to statcheck 49.6%)</span></span>
+              <span class="range">14%–50%<span class="whisker" aria-hidden="true" style="--lo:13.8%;--mid:31.7%;--hi:49.6%"></span></span>
+            </button>
             <button type="button" class="bucket-btn" data-bucket="retract">
               <span class="bucket-num">~0.09%</span>
               <span class="bucket-name">Retracted per year<span class="bucket-sub">2025 retractions per new article</span></span>
               <span class="range">1 in 1,100<span class="bucket-sub">Observed ratio</span></span>
             </button>
             <button type="button" class="bucket-btn" data-bucket="norep">
-              <span class="bucket-num">~50%</span>
-              <span class="bucket-name">Don’t replicate or reproduce<span class="bucket-sub">Four projects · varies by field and test</span></span>
-              <span class="range">24%–70%<span class="whisker" aria-hidden="true" style="--lo:23.69%;--mid:50.31%;--hi:70.04%"></span></span>
+              <span class="bucket-num">~53%</span>
+              <span class="bucket-name">Fail direct replication<span class="bucket-sub">9 landmark projects · varies sharply by field (I²=76%)</span></span>
+              <span class="range">38%–67% CI<span class="whisker" aria-hidden="true" style="--lo:38.2%;--mid:52.65%;--hi:66.68%"></span></span>
             </button>
           </div>
           <p class="hero-note">Dots mark medians. The 95% ranges show model sensitivity for defects (0–12% scale) and simulation results for replication (0–100% scale). Most retractions concern older papers.</p>
