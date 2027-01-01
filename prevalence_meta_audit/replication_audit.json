@@ -1,0 +1,1402 @@
+{
+  "as_of": "2027-01-01",
+  "method": "Logit DL, modified KH t CI, t(k-2) PI",
+  "estimand": "Back-transformed mean log odds of replication in selected projects",
+  "legacy_non_reproduction": {
+    "anchors": [
+      "osc",
+      "rpcb_composite",
+      "ssrp",
+      "hard"
+    ],
+    "failures": [
+      62,
+      61,
+      8,
+      13
+    ],
+    "seed": 20270101,
+    "draws": 100000,
+    "method": "Equal mixture of Beta(failures + 0.5, successes + 0.5)",
+    "four": {
+      "median_pct": 50.31,
+      "mean_pct": 48.62,
+      "ci50_lo_pct": 37.78,
+      "ci50_hi_pct": 59.33,
+      "ci80_lo_pct": 30.25,
+      "ci80_hi_pct": 65.33,
+      "ci95_lo_pct": 23.69,
+      "ci95_hi_pct": 70.04
+    },
+    "first_three": {
+      "median_pct": 54.78,
+      "mean_pct": 52.24,
+      "ci50_lo_pct": 44.64,
+      "ci50_hi_pct": 61.62,
+      "ci80_lo_pct": 32.87,
+      "ci80_hi_pct": 66.48,
+      "ci95_lo_pct": 24.08,
+      "ci95_hi_pct": 70.68
+    }
+  },
+  "outcomes": {
+    "osc": {
+      "field": "Psychology and social science",
+      "name": "OSC 2015",
+      "doi": "10.1126/science.aac4716",
+      "success": 35,
+      "n": 97,
+      "criterion": "Originally significant targets, same direction and significance",
+      "role": "direct",
+      "success_pct": 36.08247422680412,
+      "unmet_pct": 63.91752577319588
+    },
+    "ml1": {
+      "field": "Psychology and social science",
+      "name": "Many Labs 1",
+      "doi": "10.1027/1864-9335/a000178",
+      "success": 11,
+      "n": 13,
+      "criterion": "Aggregate support including weak imagined contact effect",
+      "role": "direct",
+      "success_pct": 84.61538461538461,
+      "unmet_pct": 15.384615384615385
+    },
+    "ml2": {
+      "field": "Psychology and social science",
+      "name": "Many Labs 2",
+      "doi": "10.1177/2515245918810225",
+      "success": 15,
+      "n": 28,
+      "criterion": "Same direction at nominal p < .05",
+      "role": "direct",
+      "success_pct": 53.57142857142857,
+      "unmet_pct": 46.42857142857143
+    },
+    "ml3": {
+      "field": "Psychology and social science",
+      "name": "Many Labs 3",
+      "doi": "10.1016/j.jesp.2015.10.012",
+      "success": 3,
+      "n": 10,
+      "criterion": "Original target effects supported, excluding added main effects",
+      "role": "direct",
+      "success_pct": 30.0,
+      "unmet_pct": 70.0
+    },
+    "ssrp": {
+      "field": "Psychology and social science",
+      "name": "Camerer 2018",
+      "doi": "10.1038/s41562-018-0399-z",
+      "success": 13,
+      "n": 21,
+      "criterion": "Nature and Science experiments, same direction and significance",
+      "role": "direct",
+      "success_pct": 61.904761904761905,
+      "unmet_pct": 38.095238095238095
+    },
+    "score": {
+      "field": "Psychology and social science",
+      "name": "SCORE 2026",
+      "doi": "10.1038/s41586-025-10078-y",
+      "success": 151,
+      "n": 274,
+      "criterion": "Significant original pattern, claims nested in 164 papers",
+      "role": "direct",
+      "success_pct": 55.10948905109489,
+      "unmet_pct": 44.89051094890511
+    },
+    "econ": {
+      "field": "Experimental economics",
+      "name": "Camerer 2016",
+      "doi": "10.1126/science.aaf0918",
+      "success": 11,
+      "n": 18,
+      "criterion": "Lab experiments, same direction and significance",
+      "role": "direct",
+      "success_pct": 61.111111111111114,
+      "unmet_pct": 38.888888888888886
+    },
+    "rpcb": {
+      "field": "Preclinical biology",
+      "name": "Cancer RP:CB",
+      "doi": "10.7554/eLife.71601",
+      "success": 42,
+      "n": 97,
+      "criterion": "Original positive effects, same direction and significance",
+      "role": "direct",
+      "success_pct": 43.29896907216495,
+      "unmet_pct": 56.70103092783505
+    },
+    "bri": {
+      "field": "Preclinical biology",
+      "name": "Brazil 2026",
+      "doi": "10.7554/eLife.111001.1",
+      "success": 9,
+      "n": 45,
+      "criterion": "Significant aggregate in original direction, reviewed preprint",
+      "role": "direct",
+      "success_pct": 20.0,
+      "unmet_pct": 80.0
+    },
+    "xphi": {
+      "field": "Psychology and social science",
+      "name": "Experimental philosophy",
+      "doi": "10.1007/s13164-018-0400-9",
+      "success": 29,
+      "n": 37,
+      "criterion": "Table 2, significance criterion",
+      "role": "extension",
+      "success_pct": 78.37837837837837,
+      "unmet_pct": 21.62162162162162
+    },
+    "marketing": {
+      "field": "Psychology and social science",
+      "name": "Sensory marketing",
+      "doi": "10.3389/fcomm.2022.1048896",
+      "success": 2,
+      "n": 10,
+      "criterion": "Influential targets, online in Japan",
+      "role": "extension",
+      "success_pct": 20.0,
+      "unmet_pct": 80.0
+    },
+    "amgen": {
+      "field": "Preclinical biology",
+      "name": "Amgen 2012",
+      "doi": "10.1038/483531a",
+      "success": 6,
+      "n": 53,
+      "criterion": "Landmark papers confirmed internally",
+      "role": "proprietary",
+      "success_pct": 11.320754716981131,
+      "unmet_pct": 88.67924528301887
+    },
+    "protzko": {
+      "field": "Psychology and social science",
+      "name": "Protzko 2023",
+      "doi": "10.1038/s41562-023-01749-9",
+      "success": 55,
+      "n": 64,
+      "criterion": "Reported successes across attempts on 16 discoveries",
+      "role": "retracted",
+      "success_pct": 85.9375,
+      "unmet_pct": 14.0625
+    },
+    "clinical": {
+      "field": "Clinical follow-up",
+      "name": "Ioannidis 2005",
+      "doi": "10.1001/jama.294.2.218",
+      "success": 20,
+      "n": 45,
+      "criterion": "Replicated among positive claims, 11 unchallenged",
+      "role": "follow-up",
+      "success_pct": 44.44444444444444,
+      "unmet_pct": 55.55555555555556
+    },
+    "hard": {
+      "field": "Computational reproduction",
+      "name": "Hardwicke 2018",
+      "doi": "10.1098/rsos.180448",
+      "success": 22,
+      "n": 35,
+      "criterion": "All target values reproduced with help allowed",
+      "role": "reanalysis",
+      "success_pct": 62.857142857142854,
+      "unmet_pct": 37.142857142857146
+    },
+    "chang": {
+      "field": "Computational reproduction",
+      "name": "Chang and Li 2022",
+      "doi": "10.1561/104.00000053",
+      "success": 29,
+      "n": 59,
+      "criterion": "Key qualitative conclusions with help, eligible papers",
+      "role": "reanalysis",
+      "success_pct": 49.152542372881356,
+      "unmet_pct": 50.847457627118644
+    },
+    "raff": {
+      "field": "Computational reproduction",
+      "name": "Raff 2019",
+      "doi": "10.48550/arXiv.1909.06674",
+      "success": 162,
+      "n": 255,
+      "criterion": "Independent implementations of machine learning papers",
+      "role": "reimplementation",
+      "success_pct": 63.529411764705884,
+      "unmet_pct": 36.470588235294116
+    },
+    "r": {
+      "field": "Computational reproduction",
+      "name": "Trisovic 2022",
+      "doi": "10.1038/s41597-022-01143-6",
+      "success": 1472,
+      "n": 3695,
+      "criterion": "Cleaned R files, success vs error only, time limits excluded",
+      "role": "execution",
+      "success_pct": 39.83761840324763,
+      "unmet_pct": 60.16238159675237
+    },
+    "osc_judged": {
+      "field": "Psychology and social science",
+      "name": "OSC 2015",
+      "doi": "10.1126/science.aac4716",
+      "success": 39,
+      "n": 100,
+      "criterion": "Team judgment across all targets",
+      "role": "alternative",
+      "success_pct": 39.0,
+      "unmet_pct": 61.0,
+      "project": "osc"
+    },
+    "ml1_consistent": {
+      "field": "Psychology and social science",
+      "name": "Many Labs 1",
+      "doi": "10.1027/1864-9335/a000178",
+      "success": 10,
+      "n": 13,
+      "criterion": "Consistent effects only",
+      "role": "alternative",
+      "success_pct": 76.92307692307692,
+      "unmet_pct": 23.076923076923077,
+      "project": "ml1"
+    },
+    "ml2_adjusted": {
+      "field": "Psychology and social science",
+      "name": "Many Labs 2",
+      "doi": "10.1177/2515245918810225",
+      "success": 14,
+      "n": 28,
+      "criterion": "Multiplicity-adjusted",
+      "role": "alternative",
+      "success_pct": 50.0,
+      "unmet_pct": 50.0,
+      "project": "ml2"
+    },
+    "rpcb_composite": {
+      "field": "Preclinical biology",
+      "name": "Cancer RP:CB",
+      "doi": "10.7554/eLife.71601",
+      "success": 51,
+      "n": 112,
+      "criterion": "At least three of five criteria, including nulls",
+      "role": "alternative",
+      "success_pct": 45.535714285714285,
+      "unmet_pct": 54.464285714285715,
+      "project": "rpcb"
+    },
+    "rpcb_positive": {
+      "field": "Preclinical biology",
+      "name": "Cancer RP:CB",
+      "doi": "10.7554/eLife.71601",
+      "success": 39,
+      "n": 97,
+      "criterion": "At least three of five criteria, positive effects",
+      "role": "alternative",
+      "success_pct": 40.20618556701031,
+      "unmet_pct": 59.79381443298969,
+      "project": "rpcb"
+    },
+    "bri_2025": {
+      "field": "Preclinical biology",
+      "name": "Brazil 2026",
+      "doi": "10.1101/2025.04.02.645026",
+      "success": 9,
+      "n": 47,
+      "criterion": "Original preprint, aggregate significance",
+      "role": "alternative",
+      "success_pct": 19.148936170212767,
+      "unmet_pct": 80.85106382978724,
+      "project": "bri"
+    },
+    "bri_composite": {
+      "field": "Preclinical biology",
+      "name": "Brazil 2026",
+      "doi": "10.7554/eLife.111001.1",
+      "success": 12,
+      "n": 45,
+      "criterion": "At least half of applicable criteria",
+      "role": "alternative",
+      "success_pct": 26.666666666666668,
+      "unmet_pct": 73.33333333333333,
+      "project": "bri"
+    },
+    "xphi_cited": {
+      "field": "Psychology and social science",
+      "name": "Experimental philosophy",
+      "doi": "10.1007/s13164-018-0400-9",
+      "success": 9,
+      "n": 14,
+      "criterion": "Most cited, significance criterion",
+      "role": "alternative",
+      "success_pct": 64.28571428571429,
+      "unmet_pct": 35.714285714285715,
+      "project": "xphi"
+    },
+    "xphi_random": {
+      "field": "Psychology and social science",
+      "name": "Experimental philosophy",
+      "doi": "10.1007/s13164-018-0400-9",
+      "success": 20,
+      "n": 23,
+      "criterion": "Random selection, significance criterion",
+      "role": "alternative",
+      "success_pct": 86.95652173913044,
+      "unmet_pct": 13.043478260869565,
+      "project": "xphi"
+    },
+    "clinical_challenged": {
+      "field": "Clinical follow-up",
+      "name": "Ioannidis 2005",
+      "doi": "10.1001/jama.294.2.218",
+      "success": 20,
+      "n": 34,
+      "criterion": "Replicated among challenged claims",
+      "role": "alternative",
+      "success_pct": 58.8235294117647,
+      "unmet_pct": 41.1764705882353,
+      "project": "clinical"
+    },
+    "hard_alone": {
+      "field": "Computational reproduction",
+      "name": "Hardwicke 2018",
+      "doi": "10.1098/rsos.180448",
+      "success": 11,
+      "n": 35,
+      "criterion": "All values without help",
+      "role": "alternative",
+      "success_pct": 31.428571428571427,
+      "unmet_pct": 68.57142857142857,
+      "project": "hard"
+    },
+    "chang_alone": {
+      "field": "Computational reproduction",
+      "name": "Chang and Li 2022",
+      "doi": "10.17016/FEDS.2015.083",
+      "success": 22,
+      "n": 67,
+      "criterion": "Without contact, all papers",
+      "role": "alternative",
+      "success_pct": 32.83582089552239,
+      "unmet_pct": 67.16417910447761,
+      "project": "chang"
+    },
+    "r_raw": {
+      "field": "Computational reproduction",
+      "name": "Trisovic 2022",
+      "doi": "10.1038/s41597-022-01143-6",
+      "success": 952,
+      "n": 3830,
+      "criterion": "Original R files, success vs error only",
+      "role": "alternative",
+      "success_pct": 24.856396866840733,
+      "unmet_pct": 75.14360313315927,
+      "project": "r"
+    }
+  },
+  "context": {
+    "protzko_retraction_doi": "10.1038/s41562-024-01997-3",
+    "bayer": {
+      "doi": "10.1038/nrd3439-c1",
+      "projects": 67,
+      "complete_agreement_pct": [
+        20,
+        25
+      ],
+      "role": "Proprietary, approximate range only"
+    },
+    "rpcb_completion": {
+      "doi": "10.7554/eLife.67995",
+      "planned": 193,
+      "completed": 50,
+      "papers": 23
+    },
+    "bri_validation": {
+      "attempts": 143,
+      "valid": 90,
+      "experiments": 45,
+      "with_multiple_valid_attempts": 36,
+      "reported_pi_denominator": 39,
+      "note": "Unresolved denominator difference outside the pooled endpoint"
+    },
+    "clinical_categories": {
+      "replicated": 20,
+      "contradicted": 7,
+      "initially_stronger": 7,
+      "unchallenged": 11
+    },
+    "r_time_limits": {
+      "raw": 3829,
+      "cleaned": 3719
+    },
+    "no_comparable_rate": [
+      "Mathematics",
+      "Physics",
+      "Chemistry"
+    ]
+  },
+  "primary": [
+    "osc",
+    "ml1",
+    "ml2",
+    "ml3",
+    "ssrp",
+    "score",
+    "econ",
+    "rpcb",
+    "bri"
+  ],
+  "pooled": {
+    "k": 9,
+    "weights_pct": {
+      "osc": 14.975411988957985,
+      "ml1": 5.339239818269738,
+      "ml2": 11.28728873226452,
+      "ml3": 6.173568957456204,
+      "ssrp": 9.85551745434875,
+      "score": 16.620026485326928,
+      "econ": 9.217274739736277,
+      "rpcb": 15.110674822552065,
+      "bri": 11.420997001087528
+    },
+    "Q": 33.78860115527997,
+    "df": 8,
+    "I2_pct": 76.3233761491488,
+    "tau2_logit": 0.2579444914550467,
+    "mean_logit": -0.1062427616186583,
+    "se_logit": 0.2547064841775248,
+    "replicated_pct": 47.346426513050325,
+    "ci95_pct": [
+      33.323338819726374,
+      61.801029175273
+    ],
+    "pi95_pct": [
+      19.003896442019844,
+      77.50887208943202
+    ],
+    "not_replicated_pct": 52.653573486949675,
+    "not_replicated_ci95_pct": [
+      38.198970824727,
+      66.67666118027363
+    ],
+    "not_replicated_pi95_pct": [
+      22.491127910567982,
+      80.99610355798015
+    ]
+  },
+  "fields": {
+    "Psychology and social science": {
+      "outcomes": [
+        "osc",
+        "ml1",
+        "ml2",
+        "ml3",
+        "ssrp",
+        "score",
+        "xphi",
+        "marketing",
+        "protzko",
+        "osc_judged",
+        "ml1_consistent",
+        "ml2_adjusted",
+        "xphi_cited",
+        "xphi_random"
+      ],
+      "direct": [
+        "osc",
+        "ml1",
+        "ml2",
+        "ml3",
+        "ssrp",
+        "score"
+      ],
+      "estimate": {
+        "k": 6,
+        "weights_pct": {
+          "osc": 23.849578404342314,
+          "ml1": 7.808724750472967,
+          "ml2": 17.384213100229967,
+          "ml3": 9.093245152072742,
+          "ssrp": 14.987532945772035,
+          "score": 26.876705647109976
+        },
+        "Q": 17.602960689124522,
+        "df": 5,
+        "I2_pct": 71.59568729202978,
+        "tau2_logit": 0.22119516671372347,
+        "mean_logit": 0.07246909535097225,
+        "se_logit": 0.2881429387669003,
+        "replicated_pct": 51.810934902037744,
+        "ci95_pct": [
+          33.88942031756295,
+          69.27833446336048
+        ],
+        "pi95_pct": [
+          18.86333698336712,
+          83.25561959432032
+        ],
+        "not_replicated_pct": 48.189065097962256,
+        "not_replicated_ci95_pct": [
+          30.72166553663952,
+          66.11057968243705
+        ],
+        "not_replicated_pi95_pct": [
+          16.744380405679678,
+          81.13666301663288
+        ]
+      }
+    },
+    "Experimental economics": {
+      "outcomes": [
+        "econ"
+      ],
+      "direct": [
+        "econ"
+      ],
+      "estimate": null
+    },
+    "Preclinical biology": {
+      "outcomes": [
+        "rpcb",
+        "bri",
+        "amgen",
+        "rpcb_composite",
+        "rpcb_positive",
+        "bri_2025",
+        "bri_composite"
+      ],
+      "direct": [
+        "rpcb",
+        "bri"
+      ],
+      "estimate": {
+        "k": 2,
+        "weights_pct": {
+          "rpcb": 53.88564916519144,
+          "bri": 46.114350834808555
+        },
+        "Q": 6.8933145674503855,
+        "df": 1,
+        "I2_pct": 85.49319068185412,
+        "tau2_logit": 0.5329920498051269,
+        "mean_logit": -0.7845906089025286,
+        "se_logit": 0.5566269246645938,
+        "replicated_pct": 31.333134908982178,
+        "ci95_pct": [
+          0.03868037289518381,
+          99.81450207322968
+        ],
+        "pi95_pct": null,
+        "not_replicated_pct": 68.66686509101783,
+        "not_replicated_ci95_pct": [
+          0.18549792677032428,
+          99.96131962710481
+        ],
+        "not_replicated_pi95_pct": null
+      }
+    },
+    "Clinical follow-up": {
+      "outcomes": [
+        "clinical",
+        "clinical_challenged"
+      ],
+      "direct": [],
+      "estimate": null
+    },
+    "Computational reproduction": {
+      "outcomes": [
+        "hard",
+        "chang",
+        "raff",
+        "r",
+        "hard_alone",
+        "chang_alone",
+        "r_raw"
+      ],
+      "direct": [],
+      "estimate": null
+    }
+  },
+  "xphi_citation_contrast": {
+    "cited_minus_random_pp": -22.670807453416142,
+    "fisher_two_sided": 0.21523382965508203
+  },
+  "selection_ratio_to_implied_replication_pct": {
+    "0.5": 64.26545608672349,
+    "1": 47.346426513050325,
+    "2": 31.01560312775643
+  },
+  "leave_one_out": {
+    "osc": {
+      "k": 8,
+      "weights_pct": {
+        "ml1": 6.375418309280828,
+        "ml2": 13.292942405505151,
+        "ml3": 7.357313234305398,
+        "ssrp": 11.645204188714263,
+        "score": 19.335500325442247,
+        "econ": 10.907166792566414,
+        "rpcb": 17.64019094160618,
+        "bri": 13.446263802579518
+      },
+      "Q": 26.899096992075055,
+      "df": 7,
+      "I2_pct": 73.97682159344485,
+      "tau2_logit": 0.26867451705112555,
+      "mean_logit": -0.02311180256988381,
+      "se_logit": 0.2852047870695675,
+      "replicated_pct": 49.42223065374283,
+      "ci95_pct": [
+        33.23636454573176,
+        65.73011819696829
+      ],
+      "pi95_pct": [
+        18.6827420134916,
+        80.60482915904925
+      ],
+      "not_replicated_pct": 50.57776934625716,
+      "not_replicated_ci95_pct": [
+        34.26988180303171,
+        66.76363545426824
+      ],
+      "not_replicated_pi95_pct": [
+        19.395170840950755,
+        81.3172579865084
+      ]
+    },
+    "ml1": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 16.1512061657075,
+        "ml2": 11.748556485985489,
+        "ml3": 6.12919762174066,
+        "ssrp": 10.121115926771989,
+        "score": 18.218804139821366,
+        "econ": 9.409590123516264,
+        "rpcb": 16.318737094229135,
+        "bri": 11.902792442227591
+      },
+      "Q": 28.43782564776983,
+      "df": 7,
+      "I2_pct": 75.38489726077577,
+      "tau2_logit": 0.2191875177481601,
+      "mean_logit": -0.20744939328148476,
+      "se_logit": 0.2228187713053046,
+      "replicated_pct": 44.83228471575275,
+      "ci95_pct": [
+        32.424480670496465,
+        57.91861312192534
+      ],
+      "pi95_pct": [
+        18.600846459986652,
+        74.29310681884526
+      ],
+      "not_replicated_pct": 55.167715284247244,
+      "not_replicated_ci95_pct": [
+        42.08138687807466,
+        67.57551932950354
+      ],
+      "not_replicated_pi95_pct": [
+        25.70689318115474,
+        81.39915354001334
+      ]
+    },
+    "ml2": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 16.601226896918853,
+        "ml1": 6.3101102081738185,
+        "ml3": 7.2546346466857115,
+        "ssrp": 11.297639486940241,
+        "score": 18.231478877269602,
+        "econ": 10.611062094094942,
+        "rpcb": 16.736609399330195,
+        "bri": 12.957238390586637
+      },
+      "Q": 33.478291565814736,
+      "df": 7,
+      "I2_pct": 79.09092826245703,
+      "tau2_logit": 0.29021330574234544,
+      "mean_logit": -0.13337514452364965,
+      "se_logit": 0.2901016047522037,
+      "replicated_pct": 46.67055552853473,
+      "ci95_pct": [
+        30.590028804934338,
+        63.47400250477484
+      ],
+      "pi95_pct": [
+        16.37561529724018,
+        79.63752273225663
+      ],
+      "not_replicated_pct": 53.32944447146527,
+      "not_replicated_ci95_pct": [
+        36.52599749522516,
+        69.40997119506567
+      ],
+      "not_replicated_pi95_pct": [
+        20.362477267743373,
+        83.62438470275981
+      ]
+    },
+    "ml3": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 15.930431039344441,
+        "ml1": 5.72689567753416,
+        "ml2": 12.045069874627663,
+        "ssrp": 10.530100202442577,
+        "score": 17.65511371421466,
+        "econ": 9.853569484433047,
+        "rpcb": 16.072462093574156,
+        "bri": 12.1863579138293
+      },
+      "Q": 32.47637175293338,
+      "df": 7,
+      "I2_pct": 78.44586811219841,
+      "tau2_logit": 0.2618677757390261,
+      "mean_logit": -0.056631683523651576,
+      "se_logit": 0.27151418267098937,
+      "replicated_pct": 48.58458617844079,
+      "ci95_pct": [
+        33.21092337382575,
+        64.23083857362322
+      ],
+      "pi95_pct": [
+        18.631627585487962,
+        79.58998799059152
+      ],
+      "not_replicated_pct": 51.41541382155921,
+      "not_replicated_ci95_pct": [
+        35.76916142637678,
+        66.78907662617425
+      ],
+      "not_replicated_pi95_pct": [
+        20.410012009408476,
+        81.36837241451204
+      ]
+    },
+    "ssrp": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 16.516308687840525,
+        "ml1": 6.030292261768402,
+        "ml2": 12.56164637394172,
+        "ml3": 6.958113692262699,
+        "score": 18.25694287461814,
+        "econ": 10.31042976982841,
+        "rpcb": 16.659995380307798,
+        "bri": 12.706270959432313
+      },
+      "Q": 32.24606924075867,
+      "df": 7,
+      "I2_pct": 78.29192777657353,
+      "tau2_logit": 0.26941288225954846,
+      "mean_logit": -0.16964331042233094,
+      "se_logit": 0.27724249586659944,
+      "replicated_pct": 45.769059177802625,
+      "ci95_pct": [
+        30.465722363288723,
+        61.91474170154573
+      ],
+      "pi95_pct": [
+        16.66532410874435,
+        78.07851914276823
+      ],
+      "not_replicated_pct": 54.23094082219738,
+      "not_replicated_ci95_pct": [
+        38.08525829845427,
+        69.53427763671128
+      ],
+      "not_replicated_pi95_pct": [
+        21.92148085723177,
+        83.33467589125564
+      ]
+    },
+    "score": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 17.362077991960465,
+        "ml1": 6.8019330681594266,
+        "ml2": 13.552700341682016,
+        "ml3": 7.798100502222756,
+        "ssrp": 11.999640694058664,
+        "econ": 11.293195510252524,
+        "rpcb": 17.4968084730783,
+        "bri": 13.695543418585837
+      },
+      "Q": 24.435681699597325,
+      "df": 7,
+      "I2_pct": 71.3533672354418,
+      "tau2_logit": 0.3071199516611333,
+      "mean_logit": -0.15773758023985648,
+      "se_logit": 0.29655136892316325,
+      "replicated_pct": 46.06471664176492,
+      "ci95_pct": [
+        29.755455802352113,
+        63.26250636255935
+      ],
+      "pi95_pct": [
+        15.502510872061105,
+        79.90302902695457
+      ],
+      "not_replicated_pct": 53.93528335823508,
+      "not_replicated_ci95_pct": [
+        36.73749363744065,
+        70.24454419764788
+      ],
+      "not_replicated_pi95_pct": [
+        20.09697097304543,
+        84.49748912793889
+      ]
+    },
+    "econ": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 16.389603934293014,
+        "ml1": 6.002924294658389,
+        "ml2": 12.480093485183609,
+        "ml3": 6.924600405932738,
+        "ssrp": 10.940647323552106,
+        "score": 18.10742465418447,
+        "rpcb": 16.531475376449965,
+        "bri": 12.623230525745717
+      },
+      "Q": 32.61994521986793,
+      "df": 7,
+      "I2_pct": 78.54073649474896,
+      "tau2_logit": 0.27097780876352545,
+      "mean_logit": -0.1615109399196435,
+      "se_logit": 0.27832241517224027,
+      "replicated_pct": 45.970981039666455,
+      "ci95_pct": [
+        30.58403225926708,
+        62.166398320283655
+      ],
+      "pi95_pct": [
+        16.715914665328718,
+        78.29386586874628
+      ],
+      "not_replicated_pct": 54.02901896033355,
+      "not_replicated_ci95_pct": [
+        37.833601679716345,
+        69.41596774073292
+      ],
+      "not_replicated_pi95_pct": [
+        21.70613413125372,
+        83.28408533467129
+      ]
+    },
+    "rpcb": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 16.713808492534607,
+        "ml1": 7.030818328702911,
+        "ml2": 13.37809612041518,
+        "ml3": 8.004823252732509,
+        "ssrp": 11.969005838061534,
+        "score": 18.078971849433447,
+        "econ": 11.318242859373713,
+        "bri": 13.506233258746105
+      },
+      "Q": 32.5616582910749,
+      "df": 7,
+      "I2_pct": 78.5023233846825,
+      "tau2_logit": 0.3519015786937699,
+      "mean_logit": -0.06527982041770226,
+      "se_logit": 0.3008135385666117,
+      "replicated_pct": 48.368583798967975,
+      "ci95_pct": [
+        31.505510949224334,
+        65.61155389763063
+      ],
+      "pi95_pct": [
+        15.54105395018342,
+        82.66717874532786
+      ],
+      "not_replicated_pct": 51.631416201032025,
+      "not_replicated_ci95_pct": [
+        34.38844610236937,
+        68.49448905077567
+      ],
+      "not_replicated_pi95_pct": [
+        17.33282125467214,
+        84.45894604981657
+      ]
+    },
+    "bri": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 18.22836719024131,
+        "ml1": 4.76108635603489,
+        "ml2": 12.054909448937453,
+        "ml3": 5.635554846723985,
+        "ssrp": 10.047614305497527,
+        "score": 21.57430579399063,
+        "econ": 9.210420402204985,
+        "rpcb": 18.48774165636923
+      },
+      "Q": 20.497180055095207,
+      "df": 7,
+      "I2_pct": 65.84896077809526,
+      "tau2_logit": 0.14840061786897618,
+      "mean_logit": 0.031242865249443783,
+      "se_logit": 0.2087140215390574,
+      "replicated_pct": 50.78100810268658,
+      "ci95_pct": [
+        38.64433361792565,
+        62.82631981916815
+      ],
+      "pi95_pct": [
+        26.09890028210386,
+        75.08817053942151
+      ],
+      "not_replicated_pct": 49.21899189731342,
+      "not_replicated_ci95_pct": [
+        37.17368018083185,
+        61.35566638207435
+      ],
+      "not_replicated_pi95_pct": [
+        24.91182946057849,
+        73.90109971789614
+      ]
+    }
+  },
+  "sensitivity": {
+    "Consistent ML1 and adjusted ML2": {
+      "k": 9,
+      "weights_pct": {
+        "osc": 14.97725217698369,
+        "ml1_consistent": 6.2992220781855295,
+        "ml2_adjusted": 11.111148333959068,
+        "ml3": 5.920901038629056,
+        "ssrp": 9.617284411373642,
+        "score": 16.75607564067745,
+        "econ": 8.96731410626718,
+        "rpcb": 15.122478631751509,
+        "bri": 11.228323582172877
+      },
+      "Q": 31.929217262179783,
+      "df": 8,
+      "I2_pct": 74.9445783956752,
+      "tau2_logit": 0.23740097727497866,
+      "mean_logit": -0.13481251141145845,
+      "se_logit": 0.23436908866254494,
+      "replicated_pct": 46.634782409470056,
+      "ci95_pct": [
+        33.73181190280613,
+        60.00428315795365
+      ],
+      "pi95_pct": [
+        19.57130449860297,
+        75.83549367592452
+      ],
+      "not_replicated_pct": 53.36521759052994,
+      "not_replicated_ci95_pct": [
+        39.99571684204635,
+        66.26818809719387
+      ],
+      "not_replicated_pi95_pct": [
+        24.164506324075475,
+        80.42869550139703
+      ]
+    },
+    "Subjective OSC": {
+      "k": 9,
+      "weights_pct": {
+        "osc_judged": 15.343546861736794,
+        "ml1": 5.104886110979191,
+        "ml2": 11.190715560119992,
+        "ml3": 5.9322522467745005,
+        "ssrp": 9.685031451640944,
+        "score": 17.042543402159165,
+        "econ": 9.022363948682527,
+        "rpcb": 15.345965216874736,
+        "bri": 11.332695201032159
+      },
+      "Q": 31.474767146219023,
+      "df": 8,
+      "I2_pct": 74.58281434510623,
+      "tau2_logit": 0.23162851423133302,
+      "mean_logit": -0.09159012695373947,
+      "se_logit": 0.2482264210040334,
+      "replicated_pct": 47.71184616536074,
+      "ci95_pct": [
+        33.98413530517707,
+        61.79417294340331
+      ],
+      "pi95_pct": [
+        20.228342655980487,
+        76.65448617793528
+      ],
+      "not_replicated_pct": 52.28815383463926,
+      "not_replicated_ci95_pct": [
+        38.20582705659669,
+        66.01586469482294
+      ],
+      "not_replicated_pi95_pct": [
+        23.345513822064717,
+        79.77165734401952
+      ]
+    },
+    "Cancer composite including nulls": {
+      "k": 9,
+      "weights_pct": {
+        "osc": 15.065709767488679,
+        "ml1": 5.190446129954407,
+        "ml2": 11.205797391412807,
+        "ml3": 6.019084144218146,
+        "ssrp": 9.73459240532622,
+        "score": 16.820342041213195,
+        "econ": 9.08358346144673,
+        "rpcb_composite": 15.536488004390822,
+        "bri": 11.343956654548986
+      },
+      "Q": 33.124744302515836,
+      "df": 8,
+      "I2_pct": 75.84887017711289,
+      "tau2_logit": 0.24238721340420738,
+      "mean_logit": -0.09488564121358625,
+      "se_logit": 0.2520343896363343,
+      "replicated_pct": 47.62963712388287,
+      "ci95_pct": [
+        33.71372168769193,
+        61.923600094647895
+      ],
+      "pi95_pct": [
+        19.73823613876135,
+        77.08230422580584
+      ],
+      "not_replicated_pct": 52.370362876117134,
+      "not_replicated_ci95_pct": [
+        38.076399905352105,
+        66.28627831230807
+      ],
+      "not_replicated_pi95_pct": [
+        22.917695774194158,
+        80.26176386123865
+      ]
+    },
+    "Original Brazil preprint": {
+      "k": 9,
+      "weights_pct": {
+        "osc": 14.870529597124557,
+        "ml1": 5.43203832637522,
+        "ml2": 11.312004759343008,
+        "ml3": 6.267542817497665,
+        "ssrp": 9.912726019955258,
+        "score": 16.43639170687169,
+        "econ": 9.28570938120534,
+        "rpcb": 14.999798684227063,
+        "bri_2025": 11.483258707400207
+      },
+      "Q": 34.98378640712018,
+      "df": 8,
+      "I2_pct": 77.13226376670373,
+      "tau2_logit": 0.2696534043888113,
+      "mean_logit": -0.11138432435731432,
+      "se_logit": 0.2597549390931213,
+      "replicated_pct": 47.21826725302759,
+      "ci95_pct": [
+        32.95148158804646,
+        61.954363442901496
+      ],
+      "pi95_pct": [
+        18.477194096998222,
+        77.92974496519086
+      ],
+      "not_replicated_pct": 52.78173274697241,
+      "not_replicated_ci95_pct": [
+        38.045636557098504,
+        67.04851841195354
+      ],
+      "not_replicated_pi95_pct": [
+        22.070255034809136,
+        81.52280590300178
+      ]
+    },
+    "Without reviewed preprint": {
+      "k": 8,
+      "weights_pct": {
+        "osc": 18.22836719024131,
+        "ml1": 4.76108635603489,
+        "ml2": 12.054909448937453,
+        "ml3": 5.635554846723985,
+        "ssrp": 10.047614305497527,
+        "score": 21.57430579399063,
+        "econ": 9.210420402204985,
+        "rpcb": 18.48774165636923
+      },
+      "Q": 20.497180055095207,
+      "df": 7,
+      "I2_pct": 65.84896077809526,
+      "tau2_logit": 0.14840061786897618,
+      "mean_logit": 0.031242865249443783,
+      "se_logit": 0.2087140215390574,
+      "replicated_pct": 50.78100810268658,
+      "ci95_pct": [
+        38.64433361792565,
+        62.82631981916815
+      ],
+      "pi95_pct": [
+        26.09890028210386,
+        75.08817053942151
+      ],
+      "not_replicated_pct": 49.21899189731342,
+      "not_replicated_ci95_pct": [
+        37.17368018083185,
+        61.35566638207435
+      ],
+      "not_replicated_pi95_pct": [
+        24.91182946057849,
+        73.90109971789614
+      ]
+    },
+    "SCORE paper weights and cancer CI": {
+      "k": 9,
+      "weights_pct": {
+        "osc": 15.959671956660388,
+        "ml1": 5.350991361504716,
+        "ml2": 11.744235517843375,
+        "ml3": 6.2192538382346,
+        "ssrp": 10.161072292931292,
+        "score": 18.073650965824537,
+        "econ": 9.464601966695732,
+        "rpcb": 11.13295268590109,
+        "bri": 11.893569414404272
+      },
+      "Q": 27.25598264760136,
+      "df": 8,
+      "I2_pct": 70.6486458278398,
+      "tau2_logit": 0.2308057753060256,
+      "mean_logit": -0.14377476230326477,
+      "se_logit": 0.25351678055522725,
+      "replicated_pct": 46.41180982508116,
+      "ci95_pct": [
+        32.55491168191347,
+        60.84582104849369
+      ],
+      "pi95_pct": [
+        19.33697758799882,
+        75.78102537518774
+      ],
+      "not_replicated_pct": 53.58819017491884,
+      "not_replicated_ci95_pct": [
+        39.15417895150631,
+        67.44508831808653
+      ],
+      "not_replicated_pi95_pct": [
+        24.21897462481226,
+        80.66302241200118
+      ]
+    },
+    "Omit both clustered projects": {
+      "k": 7,
+      "weights_pct": {
+        "osc": 18.925523049684138,
+        "ml1": 9.489141722500559,
+        "ml2": 16.038033984361867,
+        "ml3": 10.599086477812062,
+        "ssrp": 14.713799598422419,
+        "econ": 14.07921224977813,
+        "bri": 16.155202917440814
+      },
+      "Q": 24.377960252850944,
+      "df": 6,
+      "I2_pct": 75.38760446826836,
+      "tau2_logit": 0.5045621135799644,
+      "mean_logit": -0.10218893610138717,
+      "se_logit": 0.36067006845335625,
+      "replicated_pct": 47.44749743670609,
+      "ci95_pct": [
+        27.195687048460403,
+        68.5753156246414
+      ],
+      "pi95_pct": [
+        10.432814547279417,
+        87.49720973126524
+      ],
+      "not_replicated_pct": 52.55250256329391,
+      "not_replicated_ci95_pct": [
+        31.424684375358595,
+        72.8043129515396
+      ],
+      "not_replicated_pi95_pct": [
+        12.502790268734756,
+        89.56718545272058
+      ]
+    },
+    "Omit Nature/Science and high-impact cancer": {
+      "k": 7,
+      "weights_pct": {
+        "osc": 18.737480781876858,
+        "ml1": 8.226051729195786,
+        "ml2": 15.217078607901163,
+        "ml3": 9.3247059964569,
+        "score": 20.149154865064816,
+        "econ": 12.991318251375397,
+        "bri": 15.354209768129087
+      },
+      "Q": 31.23664897932571,
+      "df": 6,
+      "I2_pct": 80.79179362686708,
+      "tau2_logit": 0.3827524024728479,
+      "mean_logit": -0.13694787125829824,
+      "se_logit": 0.33707624754372223,
+      "replicated_pct": 46.58164407485591,
+      "ci95_pct": [
+        27.65292057231911,
+        66.54880313535413
+      ],
+      "pi95_pct": [
+        12.476956579993473,
+        84.21247369596543
+      ],
+      "not_replicated_pct": 53.4183559251441,
+      "not_replicated_ci95_pct": [
+        33.451196864645866,
+        72.34707942768088
+      ],
+      "not_replicated_pi95_pct": [
+        15.787526304034571,
+        87.52304342000653
+      ]
+    },
+    "High-impact pair only": {
+      "k": 2,
+      "weights_pct": {
+        "ssrp": 35.97788240860698,
+        "rpcb": 64.02211759139301
+      },
+      "Q": 2.3380488116844234,
+      "df": 1,
+      "I2_pct": 57.229293289238036,
+      "tau2_logit": 0.1631846991905674,
+      "mean_logit": 0.002031105113237298,
+      "se_logit": 0.36243350611504865,
+      "replicated_pct": 50.05077761037449,
+      "ci95_pct": [
+        0.9921076502649256,
+        99.0118745828327
+      ],
+      "pi95_pct": null,
+      "not_replicated_pct": 49.94922238962552,
+      "not_replicated_ci95_pct": [
+        0.9881254171672964,
+        99.00789234973507
+      ],
+      "not_replicated_pi95_pct": null
+    },
+    "Many Labs series only": {
+      "k": 3,
+      "weights_pct": {
+        "ml1": 27.804374695334733,
+        "ml2": 41.7819260663636,
+        "ml3": 30.41369923830166
+      },
+      "Q": 6.157507989624759,
+      "df": 2,
+      "I2_pct": 67.51932756936819,
+      "tau2_logit": 0.7462252469756755,
+      "mean_logit": 0.2760902129571018,
+      "se_logit": 0.692356713595052,
+      "replicated_pct": 56.85874280709117,
+      "ci95_pct": [
+        6.2803610475318035,
+        96.28545371928216
+      ],
+      "pi95_pct": [
+        0.0001025378401082489,
+        99.9999409696386
+      ],
+      "not_replicated_pct": 43.14125719290884,
+      "not_replicated_ci95_pct": [
+        3.7145462807178404,
+        93.7196389524682
+      ],
+      "not_replicated_pi95_pct": [
+        5.903036139898177e-05,
+        99.9998974621599
+      ]
+    },
+    "Add proprietary Amgen (stress only)": {
+      "k": 10,
+      "weights_pct": {
+        "osc": 12.590360903177814,
+        "ml1": 5.815125405832548,
+        "ml2": 10.397192149485306,
+        "ml3": 6.556107317102244,
+        "ssrp": 9.428382146492917,
+        "score": 13.449532219629928,
+        "econ": 8.972017515200836,
+        "rpcb": 12.66354048983809,
+        "bri": 10.48400594211778,
+        "amgen": 9.643735911122537
+      },
+      "Q": 54.20993431804829,
+      "df": 9,
+      "I2_pct": 83.39787695148783,
+      "tau2_logit": 0.42410563202224894,
+      "mean_logit": -0.27760956381062213,
+      "se_logit": 0.3069189414900964,
+      "replicated_pct": 43.103992050469344,
+      "ci95_pct": [
+        27.4500271973674,
+        60.269076197630916
+      ],
+      "pi95_pct": [
+        12.589192843254002,
+        79.94020034080607
+      ],
+      "not_replicated_pct": 56.896007949530656,
+      "not_replicated_ci95_pct": [
+        39.730923802369084,
+        72.5499728026326
+      ],
+      "not_replicated_pi95_pct": [
+        20.059799659193928,
+        87.410807156746
+      ]
+    },
+    "Add philosophy and sensory marketing": {
+      "k": 11,
+      "weights_pct": {
+        "osc": 12.284261297362942,
+        "ml1": 5.107836078655478,
+        "ml2": 9.79319043760567,
+        "ml3": 5.822203865528688,
+        "ssrp": 8.746885996206077,
+        "score": 13.30953898080778,
+        "econ": 8.264861854694564,
+        "rpcb": 12.370465163016576,
+        "bri": 9.888512981623977,
+        "xphi": 9.484096789499437,
+        "marketing": 4.928146554998807
+      },
+      "Q": 47.758121216132636,
+      "df": 10,
+      "I2_pct": 79.06115285661193,
+      "tau2_logit": 0.3440647059726,
+      "mean_logit": -0.027981040364978154,
+      "se_logit": 0.2694012380666892,
+      "replicated_pct": 49.300519627796476,
+      "ci95_pct": [
+        34.79087199853573,
+        63.928964275664505
+      ],
+      "pi95_pct": [
+        18.419903584548447,
+        80.7242537636521
+      ],
+      "not_replicated_pct": 50.699480372203524,
+      "not_replicated_ci95_pct": [
+        36.071035724335495,
+        65.20912800146428
+      ],
+      "not_replicated_pi95_pct": [
+        19.2757462363479,
+        81.58009641545155
+      ]
+    }
+  }
+}
