@@ -1,5 +1,7 @@
 # How Much of Published Science Is Wrong? (v5 Preprint Bundle)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25867554.svg)](https://doi.org/10.5281/zenodo.25867554) (Version DOI `10.5281/zenodo.25867554` | Concept DOI [`10.5281/zenodo.25867553`](https://doi.org/10.5281/zenodo.25867553) | Interactive Site: [rpinho.github.io/science](https://rpinho.github.io/science/))
+
 A reproducible open-science meta-audit triangulating **18 published meta-science reference sources** and **52 open-science audit projects** (`51` external sources plus `rpinho/science` as `1` entry) to bound the prevalence of deliberate fabrication/falsification, serious honest bugs, and non-reproducible findings in published science.
 
 **Conflict disclosure:** Compiled by Ricardo Pinho, who operates one of the 52 tracked audit projects (`rpinho/science`). Our own work enters the model in three disclosed places: (1) our independent re-audit of 30 Simmons ledger papers (`6/30` Tier-3) is one of four streams in the serious-error scenario (removing it shifts the scenario median from `7.29%` to `6.81%`, 95% sensitivity interval `5.10%-9.20%`); (2) project experience informs the assumed clean-paper false-positive range (`0.1%-0.8%`); and (3) our Fatal detection yield (`0.053%`) is shown separately as an observed surface indicator.
