@@ -1,0 +1,13 @@
+{
+  "started_utc": "2027-01-02T00:06:19.346080+00:00",
+  "finished_utc": "2027-01-02T00:12:42.394295+00:00",
+  "total_trials": 5019,
+  "trials_queried_pubmed": 1632,
+  "pubmed_extra_matched_trials": 161,
+  "trials_queried_epmc": 867,
+  "epmc_extra_matched_trials": 15,
+  "unique_ctgov_pmids_esummary": 9172,
+  "has_results_count": 2873,
+  "has_any_linked_pub_count": 3548,
+  "silent_raw_count": 867
+}

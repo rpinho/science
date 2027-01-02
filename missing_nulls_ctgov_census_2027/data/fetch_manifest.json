@@ -1,0 +1,13 @@
+{
+  "source": "ClinicalTrials.gov REST API v2",
+  "base_url": "https://clinicaltrials.gov/api/v2/studies",
+  "query_term": "AREA[StudyType]INTERVENTIONAL AND AREA[Phase]PHASE3 AND AREA[CompletionDate]RANGE[2018-01-01,2023-12-31] AND AREA[EnrollmentCount]RANGE[100,MAX]",
+  "filter_overall_status": "COMPLETED",
+  "started_utc": "2027-01-02T00:05:16.489219+00:00",
+  "finished_utc": "2027-01-02T00:05:27.778331+00:00",
+  "reported_total_count": 5019,
+  "fetched_unique_records": 5019,
+  "pages_fetched": 6,
+  "output_file": "ctgov_census_2018_2023.jsonl",
+  "sha256": "c15f48b4a1c45b52bf99a09c020a974e565d1021b81d76cd11af96806b77527e"
+}

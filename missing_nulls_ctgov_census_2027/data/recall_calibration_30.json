@@ -1,0 +1,1659 @@
+{
+  "seed": 20270102,
+  "total_silent_pool": 867,
+  "sample_size": 30,
+  "audited_trials": [
+    {
+      "nct_id": "NCT03343145",
+      "brief_title": "A Study to Evaluate the Efficacy, Safety and Immunogenicity of Leucostim\u00ae Versus Neupogen\u00ae in Breast Cancer Patients",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Dong-A ST Co., Ltd.",
+      "completion_date": "2019-07-29",
+      "enrollment_count": 143,
+      "conditions": [
+        "Breast Cancer"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1093/annonc/mdu356.22",
+          "title": "Comparison of the Efficacy of Filgrastim (Neupogen\u00ae) and Biosimilar Filgrastim (Leucostim\u00ae) in Patients with Chemotherapy-Induced Neutropenia: a Nationwide Observational Study",
+          "year": 2014,
+          "score": 45.4
+        },
+        {
+          "doi": "10.1016/j.transci.2017.11.016",
+          "title": "Biosimilar filgrastim (leucostim\u00ae) have similar efficacy in steady-state hematopoietic progenitor cell mobilization compared to original filgrastim (neupogen\u00ae) and lenograstim (granocyte\u00ae): A retrospe",
+          "year": 2017,
+          "score": 41.4
+        },
+        {
+          "doi": "10.1016/s0515-3700(08)70312-4",
+          "title": "Neupogen\u00ae \u2013 filgrastim",
+          "year": 2008,
+          "score": 41.1
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT02161991",
+      "brief_title": "Aprepitant for Chemotherapy Induced Nausea and Vomiting in Chinese Advanced Non-small Cell Lung Cancers",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Hunan Province Tumor Hospital",
+      "completion_date": "2018-01-31",
+      "enrollment_count": 244,
+      "conditions": [
+        "Carcinoma, Non-small Cell Lung"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "43197987",
+          "title": "Comparative Efficacy of Oral Versus Intravenous Ondansetron and Dexamethasone in a Four-Drug Antiemetic Regimen for Highly Emetogenic Chemotherapy: A Phase III Randomized Noninferiority Trial.",
+          "pubdate": "2026 Dec",
+          "source": "JCO Glob Oncol"
+        },
+        {
+          "pmid": "43123259",
+          "title": "Dexamethasone-free neurokinin-1 receptor antagonist plus tropisetron versus dexamethasone plus tropisetron for moderately emetogenic chemotherapy: an open-label randomized non-inferiority trial.",
+          "pubdate": "2026 Dec 2",
+          "source": "Int J Clin Oncol"
+        },
+        {
+          "pmid": "43068082",
+          "title": "Efficacy and safety of a two- versus single-dose submicron aprepitant injection regimen in preventing chemotherapy-induced nausea and vomiting in patients undergoing highly emetogenic chemotherapy: a randomized controlled trial.",
+          "pubdate": "2026",
+          "source": "Am J Transl Res"
+        },
+        {
+          "pmid": "42936389",
+          "title": "Comparison of Mirtazapine versus Olanzapine for the Prevention of Chemotherapy-induced Nausea and Vomiting in Highly Emetogenic Chemotherapy: A Double-blind Randomized Crossover Trial.",
+          "pubdate": "2026",
+          "source": "J Res Pharm Pract"
+        },
+        {
+          "pmid": "42911316",
+          "title": "Clinical benefit and economic value of fosnetupitant versus aprepitant in carboplatin-Based chemotherapy: a real-world study.",
+          "pubdate": "2026 Dec",
+          "source": "Int J Clin Oncol"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1188/04.cjon.303-306",
+          "title": "Aprepitant for Chemotherapy-Induced Nausea and Vomiting",
+          "year": 2004,
+          "score": 49.8
+        },
+        {
+          "doi": "10.1016/s1470-2045(15)70205-6",
+          "title": "Aprepitant for paediatric chemotherapy-induced nausea and vomiting",
+          "year": 2015,
+          "score": 47.7
+        },
+        {
+          "doi": "10.1016/s1470-2045(15)70244-5",
+          "title": "Aprepitant for paediatric chemotherapy-induced nausea and vomiting",
+          "year": 2015,
+          "score": 47.7
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT02942173",
+      "brief_title": "CD45RA Depleted T-cell Infusion for Prevention of Infections After TCRab/CD19-depleted Allo-HSCT",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Federal Research Institute of Pediatric Hematology, Oncology and Immunology",
+      "completion_date": "2020-08-21",
+      "enrollment_count": 150,
+      "conditions": [
+        "Leukemia",
+        "Lymphoma",
+        "Myelodysplastic Syndromes"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "33836878",
+          "title": "Serotherapy-Free Regimen Improves Non-Relapse Mortality and Immune Recovery Among the Recipients of \u03b1\u03b2 TCell-Depleted Haploidentical Grafts: Retrospective Study in Childhood Leukemia.",
+          "pubdate": "2021 Apr",
+          "source": "Transplant Cell Ther"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "31931115",
+          "pmcid": "PMC7217731",
+          "doi": "10.1016/j.bbmt.2020.01.004",
+          "source": "MED",
+          "pubYear": "2020",
+          "title": "Prevention and Treatment of Acute Graft-versus-Host Disease in Children, Adolescents, and Young Adults."
+        },
+        {
+          "pmid": "34027097",
+          "pmcid": "PMC8126820",
+          "doi": "10.1002/btm2.10214",
+          "source": "MED",
+          "pubYear": "2021",
+          "title": "Cell therapies in the clinic."
+        },
+        {
+          "pmid": "31270397",
+          "pmcid": "PMC7092200",
+          "doi": "10.1038/s41409-019-0562-9",
+          "source": "MED",
+          "pubYear": "2019",
+          "title": "The 45th Annual Meeting of the European Society for Blood and Marrow Transplantation: Physicians - Oral Session."
+        },
+        {
+          "pmid": "33311610",
+          "pmcid": "PMC7729707",
+          "doi": "10.1038/s41409-020-01119-3",
+          "source": "MED",
+          "pubYear": "2020",
+          "title": "The 46<sup>th</sup> Annual Meeting of the European Society for Blood and Marrow Transplantation: Physicians Oral Session (O010-O173)."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1038/s41409-020-01081-0",
+          "title": "HLA-haplotype loss after TCR\u03b1\u03b2/CD19-depleted haploidentical HSCT",
+          "year": 2020,
+          "score": 48.3
+        },
+        {
+          "doi": "10.1038/s41409-021-01260-7",
+          "title": "High rate of invasive fungal infections after non-T cell depleted haploidentical allo-HSCT even under antifungal prophylaxis",
+          "year": 2021,
+          "score": 44.8
+        },
+        {
+          "doi": "10.4049/jimmunol.190.supp.69.33",
+          "title": "Development of gammadelta T-cell receptor repertoire after TCRab/CD19 depleted haploidentical stem cell transplantation in children (P2190)",
+          "year": 2013,
+          "score": 44.3
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT02659085",
+      "brief_title": "Ketamine as an Alternative Treatment to ECT in Major Depressive Disorder",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Pouya Movahed Rad",
+      "completion_date": "2019-08",
+      "enrollment_count": 198,
+      "conditions": [
+        "Depressive Disorder, Major"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "42613710",
+          "title": "Therapeutic Potential of Ketamine in Major Depressive Disorder: Pharmacological Insights and Clinical Evidence.",
+          "pubdate": "2026 Jul 31",
+          "source": "Curr Pharm Des"
+        },
+        {
+          "pmid": "42377806",
+          "title": "Psychedelics in treatment-resistant depression: a\u00a0comprehensive review of mechanisms, clinical evidence, and recommendations.",
+          "pubdate": "2026 Jun 30",
+          "source": "Neuropsychiatr"
+        },
+        {
+          "pmid": "42345469",
+          "title": "Pharmacokinetics and pharmacodynamics of orally administered S-ketamine in healthy participants.",
+          "pubdate": "2026 Jun 25",
+          "source": "J Psychopharmacol"
+        },
+        {
+          "pmid": "42215446",
+          "title": "Differences in how NMDA antagonists modulate negative affective biases in male rats may serve as a predictor of clinical efficacy in major depressive disorder.",
+          "pubdate": "2026 May 29",
+          "source": "Transl Psychiatry"
+        },
+        {
+          "pmid": "42117097",
+          "title": "Ketamine and Esketamine in Neurology and Psychiatry: An Overview.",
+          "pubdate": "2026 May",
+          "source": "Cureus"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "35020871",
+          "pmcid": "PMC9154276",
+          "doi": "10.1093/ijnp/pyab088",
+          "source": "MED",
+          "pubYear": "2022",
+          "title": "Racemic Ketamine as an Alternative to Electroconvulsive Therapy for Unipolar Depression: A Randomized, Open-Label, Non-Inferiority Trial (KetECT)."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1016/j.nurpra.2019.07.016",
+          "title": "Ketamine in the Treatment of Major Depressive Disorder",
+          "year": 2020,
+          "score": 38.3
+        },
+        {
+          "doi": "10.1345/aph.1q371",
+          "title": "Intravenous Ketamine for Treatment-Resistant Major Depressive Disorder",
+          "year": 2012,
+          "score": 38.2
+        },
+        {
+          "doi": "10.1007/7854_2023_453",
+          "title": "Ketamine for Major Depressive Disorder",
+          "year": 2023,
+          "score": 37.8
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT05076799",
+      "brief_title": "Effect of Lactulose and/or Polyethylene Glycol Solution for Bowel Preparation for Colonscopy Procedures",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Sichuan University",
+      "completion_date": "2022-11-30",
+      "enrollment_count": 200,
+      "conditions": [
+        "Colonoscopy"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "39955567",
+          "title": "A prospective, single-blinded, non-inferiority, randomized controlled study comparing the effectiveness and safety of oral lactulose combined with carbohydrate-containing clear liquids versus 3-L polyethylene glycol electrolyte for colonoscopy bowel preparation.",
+          "pubdate": "2025 Feb 15",
+          "source": "Eur J Med Res"
+        },
+        {
+          "pmid": "37795904",
+          "title": "Lactulose vs Polyethylene Glycol for Bowel Preparation: A Single-Center, Prospective, Randomized Controlled Study Based on BMI.",
+          "pubdate": "2024 Jan 1",
+          "source": "Clin Transl Gastroenterol"
+        },
+        {
+          "pmid": "33972914",
+          "title": "Oral Lactulose vs. Polyethylene Glycol for Bowel Preparation in Colonoscopy: A Randomized Controlled Study.",
+          "pubdate": "2021 Apr 8",
+          "source": "Cureus"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1155/2019/2651450",
+          "title": "Comparison of Polyethylene Glycol versus Lactulose Oral Solution for Bowel Preparation prior to Colonoscopy",
+          "year": 2019,
+          "score": 41.8
+        },
+        {
+          "doi": "10.1016/j.gie.2023.04.409",
+          "title": "ORAL LACTULOSE IS SUPERIOR TO POLYETHYLENE GLYCOL FOR COLONOSCOPY BOWEL PREPARATION",
+          "year": 2023,
+          "score": 40.8
+        },
+        {
+          "doi": "10.1016/j.gie.2023.04.250",
+          "title": "ORAL LACTULOSE IS SUPERIOR TO POLYETHYLENE GLYCOL FOR COLONOSCOPY BOWEL PREPARATION",
+          "year": 2023,
+          "score": 40.7
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT03806998",
+      "brief_title": "Effects of a Ketoacid Supplementation in Patients With Stage III to IV Renal Failure",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "University of Chile",
+      "completion_date": "2018-10-01",
+      "enrollment_count": 147,
+      "conditions": [
+        "Renal Failure"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1093/ajcn/50.4.807",
+          "title": "Branched-chain-ketoacid metabolism in patients with chronic renal failure",
+          "year": 1989,
+          "score": 30.1
+        },
+        {
+          "doi": "10.1136/bmj.293.6546.565",
+          "title": "Markers of HTLV-III in patients with end stage renal failure.",
+          "year": 1986,
+          "score": 28.2
+        },
+        {
+          "doi": "10.1038/ki.1982.131",
+          "title": "Long-term effects of a new ketoacid\u2013amino acid supplement in patients with chronic renal failure",
+          "year": 1982,
+          "score": 28.1
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04640376",
+      "brief_title": "Paracetamol UNIFLASH for Buccal Use Phase III Trial in Acute Pain Due to a Tooth Extraction",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Unither Pharmaceuticals, France",
+      "completion_date": "2022-11-10",
+      "enrollment_count": 407,
+      "conditions": [
+        "Acute Pain"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "39305453",
+          "pmcid": "PMC11543979",
+          "doi": "10.1007/s40122-024-00645-y",
+          "source": "MED",
+          "pubYear": "2024",
+          "title": "Present and Future of Pharmacological Management for Acute Moderate-to-Severe Postoperative, Traumatic, or Musculoskeletal Pain in Europe: A Narrative Review."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1177/2229411220150203",
+          "title": "Diclofenac + Paracetamol versus Paracetamol; A Study in Post-Operative Dental           Pain Following Tooth Extraction",
+          "year": 2015,
+          "score": 30.5
+        },
+        {
+          "doi": "10.1016/j.clinthera.2013.07.027",
+          "title": "Oc028\u2014A New Pharmaceutical Form Of Paracetamol: Efficacy Of Transmucous Buccal Paracetamol In Acute Pain Patients",
+          "year": 2013,
+          "score": 29.5
+        },
+        {
+          "doi": "10.1136/emermed-2017-206990",
+          "title": "Image challenge: acute chest pain after tooth extraction",
+          "year": 2018,
+          "score": 29.1
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04952051",
+      "brief_title": "Enalapril Folic Acid Tablets Combined With CCB or Diuretic to Prevent Stroke in Patients With Type H Hypertension",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Second Affiliated Hospital, Zhejiang University, School of Medicine",
+      "completion_date": "2020-07-01",
+      "enrollment_count": 1000,
+      "conditions": [
+        "Hypertension"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "36034944",
+          "title": "Effect of Enalapril Combined with Bisoprolol on Cardiac Function and Inflammatory Indexes in Patients with Acute Myocardial Infarction.",
+          "pubdate": "2022",
+          "source": "Evid Based Complement Alternat Med"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.62347/ixhy4633",
+          "title": "Efficacy, safety, and vascular endothelial function improvement of enalapril maleate-folic acid tablets in H-Type hypertension",
+          "year": 2025,
+          "score": 37.5
+        },
+        {
+          "doi": "10.7326/acpjc-2015-163-2-008",
+          "title": "In Chinese adults with hypertension, adding folic acid to enalapril reduced incident stroke",
+          "year": 2015,
+          "score": 35.9
+        },
+        {
+          "doi": "10.62347/isji4324",
+          "title": "Amlodipine Besylate-Folic Acid demonstrates superior efficacy to Enalapril Maleate-Folic Acid in treating H-type hypertension",
+          "year": 2026,
+          "score": 35.8
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT06127355",
+      "brief_title": "Gestational Treatment With Ursodeoxycholic Acid Compared to Placebo to Reduce Severity of Gestational Diabetes Mellitus Diagnosed at 24-28 Weeks' Gestation",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Fundacion para la Formacion e Investigacion Sanitarias de la Region de Murcia",
+      "completion_date": "2022-05-10",
+      "enrollment_count": 113,
+      "conditions": [
+        "Gestational Diabetes"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1093/qjmed/hcaa167",
+          "title": "Early gestational diabetes mellitus (GDM) is associated with worse pregnancy outcomes compared with GDM diagnosed at 24\u201328\u2009weeks gestation despite early treatment",
+          "year": 2020,
+          "score": 56.3
+        },
+        {
+          "doi": "10.3390/biomedicines14102340",
+          "title": "Early-Diagnosed Gestational Diabetes Mellitus: Molecular and Metabolic Evidence Before 24 Weeks of Gestation",
+          "year": 2026,
+          "score": 55.7
+        },
+        {
+          "doi": "10.1055/s-2007-994495",
+          "title": "Factors Predictive of Recurrent Gestational Diabetes Diagnosed Before 24 Weeks' Gestation",
+          "year": 1995,
+          "score": 54.8
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04456387",
+      "brief_title": "An Open Label Study to Determine the Safety and Efficacy of Recombinant Human Coagulation Factor VIII-Fc Fusion Protein for Injection in Adolescent and Adult Patients With Hemophilia A.",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Zhengzhou Gensciences Inc",
+      "completion_date": "2021-09-30",
+      "enrollment_count": 119,
+      "conditions": [
+        "Hemophilia A"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "42911026",
+          "title": "Designing for success in early-phase hemophilia clinical trials: historical lessons and emerging principles for next-generation therapeutics.",
+          "pubdate": "2026 Nov",
+          "source": "Expert Opin Investig Drugs"
+        },
+        {
+          "pmid": "41850309",
+          "title": "In Vitro Stability Study Supports the Use of Efmoroctocog Alfa and Rurioctocog Alfa Pegol for Continuous Infusion in Hemophilia A.",
+          "pubdate": "2026 Mar 18",
+          "source": "Semin Thromb Hemost"
+        },
+        {
+          "pmid": "41043166",
+          "title": "Extended Release of rhPDGF-\u03b2\u03b2 and rhBMP-2 From the Heparin Binding Site of Fibrin: An In Vitro Pilot Study.",
+          "pubdate": "2025 Sep",
+          "source": "Compend Contin Educ Dent"
+        },
+        {
+          "pmid": "40697485",
+          "title": "SARS-CoV-2 ORF7a activates the endothelium to release von Willebrand factor that promotes thrombosis.",
+          "pubdate": "2025 May",
+          "source": "Res Pract Thromb Haemost"
+        },
+        {
+          "pmid": "40204021",
+          "title": "Sialylated glycoproteins bind to Siglec-9 in a cis manner on platelets to suppress platelet activation.",
+          "pubdate": "2025 Jul",
+          "source": "J Thromb Haemost"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1097/nan.0000000000000205",
+          "title": "Pharmacokinetics, Safety, and Efficacy of Recombinant Factor VIII Fc Fusion Protein",
+          "year": 2017,
+          "score": 53.0
+        },
+        {
+          "doi": "10.1182/blood-2023-180649",
+          "title": "Pharmacokinetics, Safety and Preliminary Efficacy of Multiple Doses of Pegylated Recombinant Human Coagulation Factor VIII-Fc Fusion Protein (FRSW117) in Previously Treated Adult and Adolescent Subjec",
+          "year": 2023,
+          "score": 47.2
+        },
+        {
+          "doi": "10.1007/s40274-019-6055-7",
+          "title": "Recombinant Factor VIII Fc-fusion protein cost\u00a0effective",
+          "year": 2019,
+          "score": 46.8
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT03533803",
+      "brief_title": "Indomethacin Prior to Difficult Embryo Transfer is it a Solution?",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Cairo University",
+      "completion_date": "2018-12-02",
+      "enrollment_count": 200,
+      "conditions": [
+        "Difficult Embryo Transfer"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.21608/ebwhj.2022.150089.1189",
+          "title": "Indomethacin Prior to Difficult Embryo Transfer is it a Solution?",
+          "year": 2023,
+          "score": 47.3
+        },
+        {
+          "doi": "10.1002/9781119622215.ch65",
+          "title": "Difficult embryo transfer",
+          "year": 2021,
+          "score": 31.5
+        },
+        {
+          "doi": "10.1002/9781444398854.ch60",
+          "title": "Difficult Embryo Transfer",
+          "year": 2012,
+          "score": 31.3
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT03661489",
+      "brief_title": "Efficacy and Safety of Remimazolam (CNS7056) Compared to Propofol for Intravenous Anesthesia During Elective Surgery",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Paion UK Ltd.",
+      "completion_date": "2020-04-02",
+      "enrollment_count": 469,
+      "conditions": [
+        "Anesthesia, Intravenous"
+      ],
+      "pubmed_nct_allfields_pmids": [
+        "38992570"
+      ],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "32417976",
+          "title": "Efficacy and safety of remimazolam versus propofol for general anesthesia: a multicenter, single-blind, randomized, parallel-group, phase IIb/III trial.",
+          "pubdate": "2020 Aug",
+          "source": "J Anesth"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "38992570",
+          "pmcid": "PMC11238419",
+          "doi": "10.1186/s12871-024-02613-7",
+          "source": "MED",
+          "pubYear": "2024",
+          "title": "Incompatibility of the short-acting benzodiazepine remimazolam with common perioperative medication."
+        },
+        {
+          "pmid": "35743563",
+          "pmcid": "PMC9224877",
+          "doi": "10.3390/jcm11123493",
+          "source": "MED",
+          "pubYear": "2022",
+          "title": "What's New in Intravenous Anaesthesia? New Hypnotics, New Models and New Applications."
+        },
+        {
+          "pmid": "34354587",
+          "pmcid": "PMC8329483",
+          "doi": "10.3389/fphar.2021.690875",
+          "source": "MED",
+          "pubYear": "2021",
+          "title": "Remimazolam: Non-Clinical and Clinical Profile of a New Sedative/Anesthetic Agent."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.31525/ct1-nct03921775",
+          "title": "A Clinical Study of Remimazolam Tosilate Compared to Propofol for General Anesthesia During Elective Surgery",
+          "year": 2019,
+          "score": 47.0
+        },
+        {
+          "doi": "10.1007/s40122-023-00483-4",
+          "title": "Remimazolam Compared to Propofol During Hysteroscopy: A Safety and Efficacy Analysis",
+          "year": 2023,
+          "score": 43.6
+        },
+        {
+          "doi": "10.23736/s0375-9393.21.15517-8",
+          "title": "Safety and efficacy of remimazolam compared with propofol in induction of general anesthesia",
+          "year": 2021,
+          "score": 43.5
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT02114359",
+      "brief_title": "Chemotherapy Options for the First Line Chemotherapy in Elderly Patient With Advanced Gastric Cancer",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Seoul National University Hospital",
+      "completion_date": "2020-02",
+      "enrollment_count": 111,
+      "conditions": [
+        "Gastric Cancer"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "43264963",
+          "title": "Exploring the effect and mechanism of zanubrutinib, lenalidomide and temozolomide in the treatment of primary central nervous system lymphoma.",
+          "pubdate": "2026 Dec",
+          "source": "J Transl Int Med"
+        },
+        {
+          "pmid": "43261091",
+          "title": "Disitamab vedotin (RC48) and intraperitoneal M701 for gastric cancer with liver metastases and malignant ascites: a case report and literature review.",
+          "pubdate": "2026",
+          "source": "Front Oncol"
+        },
+        {
+          "pmid": "43258635",
+          "title": "Economic evaluation of first-line treatment strategies for locally advanced or metastatic urothelial carcinoma in France.",
+          "pubdate": "2026 Dec 30",
+          "source": "Fr J Urol"
+        },
+        {
+          "pmid": "43256280",
+          "title": "Comparative efficacy of Chinese-developed versus imported PD-1/PD-L1 inhibitors in first-line combination therapy for advanced NSCLC: a systematic review and network meta-analysis.",
+          "pubdate": "2026 Dec",
+          "source": "J Natl Cancer Cent"
+        },
+        {
+          "pmid": "43253850",
+          "title": "Vorasidenib in IDH-mutant glioma: Why are we moving so fast?",
+          "pubdate": "2026 Dec 24",
+          "source": "Eur J Cancer"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "37232070",
+          "pmcid": "PMC10645518",
+          "doi": "10.4143/crt.2023.333",
+          "source": "MED",
+          "pubYear": "2023",
+          "title": "A Phase 3 Randomized Clinical Trial to Compare Efficacy and Safety between Combination Therapy and Monotherapy in Elderly Patients with Advanced Gastric Cancer (KCSG ST13-10)."
+        },
+        {
+          "pmid": "29696197",
+          "pmcid": "PMC5898575",
+          "doi": "10.1016/j.conctc.2017.08.006",
+          "source": "MED",
+          "pubYear": "2017",
+          "title": "Comparison of efficacy and tolerance between combination therapy and monotherapy as first-line chemotherapy in elderly patients with advanced gastric cancer: Study protocol for a randomized controlled"
+        },
+        {
+          "pmid": "26137404",
+          "pmcid": "PMC4485780",
+          "doi": "10.1080/2162402x.2015.1008866",
+          "source": "MED",
+          "pubYear": "2015",
+          "title": "Trial Watch: Immunogenic cell death inducers for anticancer chemotherapy."
+        },
+        {
+          "pmid": "26567125",
+          "pmcid": "PMC11819045",
+          "doi": "10.1007/s00432-015-2075-2",
+          "source": "MED",
+          "pubYear": "2016",
+          "title": "Population-based outcomes research on treatment patterns and impact of chemotherapy in older patients with metastatic gastric cancer."
+        },
+        {
+          "pmid": "28850174",
+          "pmcid": "PMC6483552",
+          "doi": "10.1002/14651858.cd004064.pub4",
+          "source": "MED",
+          "pubYear": "2017",
+          "title": "Chemotherapy for advanced gastric cancer."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1001/jama.2024.28463",
+          "title": "First-Line Sugemalimab Plus Chemotherapy for Advanced Gastric Cancer",
+          "year": 2025,
+          "score": 45.5
+        },
+        {
+          "doi": "10.1097/md.0000000000006884",
+          "title": "Third-line chemotherapy in advanced gastric cancer",
+          "year": 2017,
+          "score": 43.1
+        },
+        {
+          "doi": "10.3904/kjm.2014.87.5.521",
+          "title": "Chemotherapy for Advanced Gastric Cancer in Elderly Patients",
+          "year": 2014,
+          "score": 41.9
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT05255458",
+      "brief_title": "A Study to Evaluate the Long-term Efficacy and Safety of AK102 in Patients With Hyperlipidemia",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Akeso",
+      "completion_date": "2023-01-09",
+      "enrollment_count": 122,
+      "conditions": [
+        "Hyperlipidemia"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.31525/ct1-nct04173403",
+          "title": "A Long-term Study of AK102 in Patients With Hypercholesterolemia",
+          "year": 2019,
+          "score": 35.0
+        },
+        {
+          "doi": "10.31525/ct1-nct03933293",
+          "title": "A Study to Evaluate the Safety and Efficacy of the PCSK9 Inhibitor AK102 in Patients With HoFH",
+          "year": 2019,
+          "score": 34.7
+        },
+        {
+          "doi": "10.1016/s0002-9149(97)00430-x",
+          "title": "Safety and Efficacy of Long-Term Statin-Fibrate Combinations in Patients With Refractory Familial Combined Hyperlipidemia",
+          "year": 1997,
+          "score": 30.8
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04312698",
+      "brief_title": "Clinical Trial to Evaluate the Efficacy and Safety of CKD-386",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Chong Kun Dang Pharmaceutical",
+      "completion_date": "2021-06-18",
+      "enrollment_count": 100,
+      "conditions": [
+        "Dyslipidemia Patients With Hypertension"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.31525/ct1-nct04255589",
+          "title": "A Clinical Trial to Evaluate the Efficacy and Safety of CKD-495",
+          "year": 2020,
+          "score": 37.6
+        },
+        {
+          "doi": "10.31525/ct1-nct03950843",
+          "title": "A Clinical Trial to Evaluate the Efficacy and Safety of CKD-825 in Patients With Atrial Fibrillation",
+          "year": 2019,
+          "score": 31.9
+        },
+        {
+          "doi": "10.31525/ct1-nct04223895",
+          "title": "A Clinical Trial to Investigate the Pharmacokinetics and Safety/Tolerability of CKD-386 in Healthy Adult Volunteers",
+          "year": 2020,
+          "score": 29.8
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04353128",
+      "brief_title": "Efficacy of Melatonin in the Prophylaxis of Coronavirus Disease 2019 (COVID-19) Among Healthcare Workers.",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Instituto de Investigaci\u00f3n Hospital Universitario La Paz",
+      "completion_date": "2020-12-01",
+      "enrollment_count": 450,
+      "conditions": [
+        "Covid19",
+        "SARS-CoV 2",
+        "Coronavirus Infection"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "35567287",
+          "title": "Melatonin as a complementary and prophylactic agent against COVID-19 in high-risk populations: A narrative review of recent findings from clinical and preclinical studies.",
+          "pubdate": "2022 Dec",
+          "source": "Fundam Clin Pharmacol"
+        },
+        {
+          "pmid": "33669456",
+          "title": "Adjunctive Nutraceutical Therapies for COVID-19.",
+          "pubdate": "2021 Feb 16",
+          "source": "Int J Mol Sci"
+        },
+        {
+          "pmid": "32493475",
+          "title": "A randomized multicenter clinical trial to evaluate the efficacy of melatonin in the prophylaxis of SARS-CoV-2 infection in high-risk contacts (MeCOVID Trial): A structured summary of a study protocol for a randomised controlled trial.",
+          "pubdate": "2020 Jun 3",
+          "source": "Trials"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "42771218",
+          "pmcid": "PMC13597596",
+          "doi": "10.1007/s11033-026-12765-z",
+          "source": "MED",
+          "pubYear": "2026",
+          "title": "Melatonin beyond chronobiology: integrating pharmacokinetics, dose-exposure forecasting, and clinical evidence."
+        },
+        {
+          "pmid": "34119679",
+          "pmcid": "PMC8190272",
+          "doi": "10.1016/j.eprac.2021.06.001",
+          "source": "MED",
+          "pubYear": "2021",
+          "title": "Melatonin for the Early Treatment of COVID-19: A Narrative Review of Current Evidence and Possible Efficacy."
+        },
+        {
+          "pmid": "33576451",
+          "pmcid": "PMC7891824",
+          "doi": "10.3892/ijmm.2021.4880",
+          "source": "MED",
+          "pubYear": "2021",
+          "title": "Pineal hormone melatonin as an adjuvant treatment for COVID\u201119 (Review)."
+        },
+        {
+          "pmid": "35207411",
+          "pmcid": "PMC8876218",
+          "doi": "10.3390/jcm11041139",
+          "source": "MED",
+          "pubYear": "2022",
+          "title": "Melatonin in the Prophylaxis of SARS-CoV-2 Infection in Healthcare Workers (MeCOVID): A Randomised Clinical Trial."
+        },
+        {
+          "pmid": "35052644",
+          "pmcid": "PMC8772978",
+          "doi": "10.3390/antiox11010140",
+          "source": "MED",
+          "pubYear": "2022",
+          "title": "Potential and Possible Therapeutic Effects of Melatonin on SARS-CoV-2 Infection."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1017/ice.2021.421",
+          "title": "Coronavirus disease 2019 (COVID-19) vaccination uptake among healthcare workers",
+          "year": 2021,
+          "score": 50.1
+        },
+        {
+          "doi": "10.1093/ofid/ofaa439.637",
+          "title": "444. Coronavirus Disease 2019 (COVID-19) Among Healthcare Workers in Southeast Michigan",
+          "year": 2020,
+          "score": 46.5
+        },
+        {
+          "doi": "10.1017/ice.2021.354",
+          "title": "Coronavirus disease 2019 (COVID-19) risk among healthcare workers performing nasopharyngeal testing",
+          "year": 2021,
+          "score": 46.5
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT03487354",
+      "brief_title": "Medical Abortion With Single Daily Dose of Misoprostol",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Ain Shams University",
+      "completion_date": "2019-01-10",
+      "enrollment_count": 200,
+      "conditions": [
+        "Miscarriage"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "35788070",
+          "title": "Effect of folic acid supplementation on diminished ovarian reserve: study protocol of a single-centre, open-label, randomised, placebo-controlled clinical trial.",
+          "pubdate": "2022 Jul 4",
+          "source": "BMJ Open"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "35608608",
+          "pmcid": "PMC9128719",
+          "doi": "10.1002/14651858.cd002855.pub5",
+          "source": "MED",
+          "pubYear": "2022",
+          "title": "Medical methods for first trimester abortion."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1016/j.contraception.2006.03.017",
+          "title": "Mifepristone dose in the regimen with misoprostol for medical abortion",
+          "year": 2006,
+          "score": 32.2
+        },
+        {
+          "doi": "10.2165/00128413-199409600-00027",
+          "title": "Methotrexate + misoprostol for medical abortion",
+          "year": 1994,
+          "score": 31.4
+        },
+        {
+          "doi": "10.1016/0140-6736(91)92106-c",
+          "title": "Misoprostol and legal medical abortion",
+          "year": 1991,
+          "score": 31.4
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04342065",
+      "brief_title": "Pregabalin Versus Celecoxib on Sevoflurane and Analgesic Consumption in Spine Fixation Surgery",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "South Egypt Cancer Institute",
+      "completion_date": "2020-02-01",
+      "enrollment_count": 200,
+      "conditions": [
+        "Post-Operative Pain"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1016/s1073-5437(08)70871-4",
+          "title": "The Analgesic Efficacy of Celecoxib, Pregabalin, and Their Combination for Spinal Fusion Surgery",
+          "year": 2008,
+          "score": 33.2
+        },
+        {
+          "doi": "10.4103/1687-7934.128406",
+          "title": "Pregabalin/celecoxib versus midazolam/celecoxib as pre-emptive analgesia for minor day-case surgery",
+          "year": 2014,
+          "score": 32.9
+        },
+        {
+          "doi": "10.1213/01.ane.0000237279.08847.2d",
+          "title": "The Analgesic Efficacy of Celecoxib, Pregabalin, and Their Combination for Spinal Fusion Surgery: Retracted",
+          "year": 2006,
+          "score": 32.2
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT02527109",
+      "brief_title": "The Effect of Intra-anal Nifedipine, Used As Add-on to Conservative Therapy, on Pain in Patients With Anal Fissure",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "RDD Pharma Ltd",
+      "completion_date": "2018-08-22",
+      "enrollment_count": 339,
+      "conditions": [
+        "Chronic Anal Fissure"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1016/s0016-5085(15)31109-4",
+          "title": "Sa1793 Effectiveness of Once Daily Intra-Anal Administration of Nifedipine in Patients With Chronic Anal Fissure",
+          "year": 2015,
+          "score": 48.8
+        },
+        {
+          "doi": "10.1007/bf02586401",
+          "title": "Conservative treatment of anal fissure",
+          "year": 1978,
+          "score": 46.6
+        },
+        {
+          "doi": "10.1007/978-3-319-65942-8_10",
+          "title": "Anal Conditions: Anal Fissure/Recurrent Anal Fissure",
+          "year": 2020,
+          "score": 46.0
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT03787069",
+      "brief_title": "Intravenous Lignocaine vs Placebo",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Indus Hospital and Health Network",
+      "completion_date": "2018-07-20",
+      "enrollment_count": 120,
+      "conditions": [
+        "Hemodynamic Stability Post Intubation in Laryngoscopy Surgery"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "43202843",
+          "title": "Parenteral Local Anaesthetic Exposures: A Review of NSW and Queensland Poisons Information Centre Enquiries.",
+          "pubdate": "2026 Dec",
+          "source": "Emerg Med Australas"
+        },
+        {
+          "pmid": "43095380",
+          "title": "Nebulised Versus Intravenous Dexmedetomidine for Awake Fibreoptic Bronchoscope-Guided Intubation in Head and Neck Surgery: A Prospective, Double-Blind, Randomised Clinical Trial.",
+          "pubdate": "2026 Oct",
+          "source": "Cureus"
+        },
+        {
+          "pmid": "42791055",
+          "title": "Comparison of ketamine versus lignocaine intravenous infusion in refractory cancer pain: a prospective randomised double-blind controlled study.",
+          "pubdate": "2026 Nov 30",
+          "source": "BMJ Support Palliat Care"
+        },
+        {
+          "pmid": "42782716",
+          "title": "Comparative Study of Efficacy of Preemptive Use of Opioid-free Anesthesia Using Paracetamol, Magnesium Sulfate, Lignocaine, Dexamethasone versus Intravenous Fentanyl for Attenuating Hemodynamic Response, Perioperative Analgesia, and Postoperative Recovery Profile during Laparoscopic Cholecystectomy: A Randomized Parallel Group Trial.",
+          "pubdate": "2026 Sep 24",
+          "source": "Ann Afr Med"
+        },
+        {
+          "pmid": "42745214",
+          "title": "Postoperative Analgesic Efficacy of Extended Opioid-free Anesthesia Regimen with Intravenous Lignocaine versus Morphine Following Major Head and Neck Surgeries.",
+          "pubdate": "2026 Nov 1",
+          "source": "Ann Afr Med"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.53350/pjmhs2023172184",
+          "title": "Effect of Intravenous Lignocaine vs Placebo on Hemodynamic Responses during Direct Laryngoscopy",
+          "year": 2023,
+          "score": 32.3
+        },
+        {
+          "doi": "10.1007/bf03287614",
+          "title": "INTRAVENOUS LIGNOCAINE",
+          "year": 1976,
+          "score": 28.4
+        },
+        {
+          "doi": "10.37185/lns.1.1.204",
+          "title": "Lignocaine Alone Vs Lignocaine plus Ketorolac in Reducing Perioperative Pain in Intravenous Regional Anesthesia",
+          "year": 2022,
+          "score": 27.2
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT02897219",
+      "brief_title": "A Study of ASP1941 in Combination With Insulin in Patients With Type 1 Diabetes Mellitus",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Astellas Pharma Inc",
+      "completion_date": "2018-03-15",
+      "enrollment_count": 175,
+      "conditions": [
+        "Type 1 Diabetes Mellitus"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "39957850",
+          "pmcid": "PMC11826237",
+          "doi": "10.3389/fendo.2024.1453067",
+          "source": "MED",
+          "pubYear": "2024",
+          "title": "Risk of diabetic ketoacidosis caused by sodium glucose cotransporter-2 inhibitors in patients with type 1 diabetes: a systematic review and network meta-analysis of randomized controlled trials."
+        },
+        {
+          "pmid": "34922687",
+          "pmcid": "PMC8849139",
+          "doi": "10.1053/j.ackd.2021.05.001",
+          "source": "MED",
+          "pubYear": "2021",
+          "title": "Sodium-Glucose Transporter Inhibition in Adult and Pediatric Patients with Type 1 Diabetes Mellitus."
+        },
+        {
+          "pmid": "31743569",
+          "pmcid": "PMC7232286",
+          "doi": "10.1111/jdi.13181",
+          "source": "MED",
+          "pubYear": "2020",
+          "title": "Long-term (52-week) efficacy and safety of ipragliflozin add-on therapy to insulin in Japanese patients with type\u00a01 diabetes mellitus: An uncontrolled, open-label extension of a phase\u00a0III study."
+        },
+        {
+          "pmid": "33245620",
+          "pmcid": "PMC8015835",
+          "doi": "10.1111/jdi.13387",
+          "source": "MED",
+          "pubYear": "2021",
+          "title": "Sodium-glucose cotransporter inhibitors as add-on therapy in addition to insulin for type\u00a01 diabetes mellitus: A meta-analysis of randomized controlled trials."
+        },
+        {
+          "pmid": "31173455",
+          "pmcid": "PMC6772182",
+          "doi": "10.1111/dom.13807",
+          "source": "MED",
+          "pubYear": "2019",
+          "title": "Efficacy and safety of ipragliflozin add-on therapy to insulin in Japanese patients with type 1 diabetes mellitus: A randomized, double-blind, phase 3 trial."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.7326/0003-4819-140-8-200404200-00023",
+          "title": "Insulin Combination Therapy in Type 2 Diabetes Mellitus",
+          "year": 2004,
+          "score": 35.2
+        },
+        {
+          "doi": "10.7326/0003-4819-140-8-200404200-00024",
+          "title": "Insulin Combination Therapy in Type 2 Diabetes Mellitus",
+          "year": 2004,
+          "score": 35.2
+        },
+        {
+          "doi": "10.7326/0003-4819-140-8-200404200-00025",
+          "title": "Insulin Combination Therapy in Type 2 Diabetes Mellitus",
+          "year": 2004,
+          "score": 35.2
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT03173391",
+      "brief_title": "Long-term Efficacy and Safety of HMS5552 in T2DM Subjects",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Hua Medicine Limited",
+      "completion_date": "2020-11-30",
+      "enrollment_count": 463,
+      "conditions": [
+        "Diabetes Mellitus, Type 2"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "42791034",
+          "title": "Resetting the glucose sensor: dorzagliatin and the evolution of glucokinase activation in diabetes therapy.",
+          "pubdate": "2026 Sep 25",
+          "source": "BMJ Open Diabetes Res Care"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "10.21203/rs.3.rs-733611/v1",
+          "source": "PPR",
+          "pubYear": "2021",
+          "title": "The SEED study of dorzagliatin in drug-na\u00efve patients with type 2 diabetes: a randomized, double-blind, placebo-controlled, phase 3 trial"
+        },
+        {
+          "pmid": "41096980",
+          "pmcid": "PMC12525337",
+          "doi": "10.3390/ijms26199715",
+          "source": "MED",
+          "pubYear": "2025",
+          "title": "Obesity-Driven Metabolic Disorders: The Interplay of Inflammation and Mitochondrial Dysfunction."
+        },
+        {
+          "pmid": "37537410",
+          "pmcid": "PMC10520121",
+          "doi": "10.1007/s40262-023-01286-8",
+          "source": "MED",
+          "pubYear": "2023",
+          "title": "Population Pharmacokinetic Analysis of Dorzagliatin in Healthy Subjects and Patients with Type 2 Diabetes Mellitus."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1378/chest.134.4_meetingabstracts.p106001",
+          "title": "LONG-TERM SAFETY AND EFFICACY OF NEBULIZED ARFORMOTEROL IN SUBJECTS WITH COPD",
+          "year": 2008,
+          "score": 28.5
+        },
+        {
+          "doi": "10.1002/mds.25395",
+          "title": "Long\u2010term safety and efficacy of preladenant in subjects with fluctuating Parkinson's disease",
+          "year": 2013,
+          "score": 27.5
+        },
+        {
+          "doi": "10.1016/s0037-6337(08)70164-5",
+          "title": "Adalimumab Shows Long-Term Safety, Efficacy",
+          "year": 2008,
+          "score": 27.4
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT02825108",
+      "brief_title": "Intrauterine Injection of Human Chorionic Gonadotropin Injection (hCG) Before Embryo Transfer on Pregnancy Outcomes in Frozen Embryo Transfer Cycles.",
+      "sponsor_class": "OTHER_GOV",
+      "sponsor_name": "Royan Institute",
+      "completion_date": "2018-12",
+      "enrollment_count": 180,
+      "conditions": [
+        "Infertility"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [
+        {
+          "pmid": "42571060",
+          "title": "The Effect of Intramuscular Human Chorionic Gonadotropin on Endometrial Preparation in Frozen-Thawed Embryo Transfer: A Randomized Clinical Trial.",
+          "pubdate": "2026 Jul 27",
+          "source": "Int J Fertil Steril"
+        },
+        {
+          "pmid": "40985294",
+          "title": "Synchronised approach for intrauterine insemination in subfertile couples.",
+          "pubdate": "2025 Sep 23",
+          "source": "Cochrane Database Syst Rev"
+        },
+        {
+          "pmid": "40869294",
+          "title": "The Role of \u03b2-Core Fragment hCG in Embryo Implantation and Early Pregnancy.",
+          "pubdate": "2025 Aug 18",
+          "source": "Int J Mol Sci"
+        },
+        {
+          "pmid": "40322432",
+          "title": "Successful Pregnancy Outcome of a Suspected Molar Pregnancy After a Trial of In Vitro Fertilization/Intracytoplasmic Sperm Injection (IVF/ICSI): A Case Report and Literature Review.",
+          "pubdate": "2025 Apr",
+          "source": "Cureus"
+        },
+        {
+          "pmid": "41624117",
+          "title": "Effects of human chorionic gonadotropin on reproductive outcomes in estrus-synchronized ewes subjected to two different insemination methods.",
+          "pubdate": "2025",
+          "source": "Vet Res Forum"
+        }
+      ],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "40458990",
+          "pmcid": "PMC12131296",
+          "doi": "10.1002/14651858.cd003414.pub4",
+          "source": "MED",
+          "pubYear": "2025",
+          "title": "Cycle regimens for endometrial preparation prior to frozen embryo transfer."
+        },
+        {
+          "pmid": "30341915",
+          "pmcid": "PMC6517300",
+          "doi": "10.1002/14651858.cd011537.pub3",
+          "source": "MED",
+          "pubYear": "2018",
+          "title": "Intrauterine administration of human chorionic gonadotropin (hCG) for subfertile women undergoing assisted reproduction."
+        },
+        {
+          "pmid": "28675921",
+          "pmcid": "PMC6483463",
+          "doi": "10.1002/14651858.cd003414.pub3",
+          "source": "MED",
+          "pubYear": "2017",
+          "title": "Cycle regimens for frozen-thawed embryo transfer."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1016/j.amsu.2022.104091",
+          "title": "The effect of intrauterine hCG injection before embryo transfer on pregnancy rate in frozen embryo transfer cycles",
+          "year": 2022,
+          "score": 83.4
+        },
+        {
+          "doi": "10.21203/rs.3.rs-2533163/v1",
+          "title": "Effect of Human Chorionic Gonadotropin Injection before Frozen-Thawed Embryo Transfer",
+          "year": 2023,
+          "score": 79.1
+        },
+        {
+          "doi": "10.21203/rs.3.rs-15724/v1",
+          "title": "Effect of human chorionic gonadotropin injection before frozen embryo transfer on pregnancy outcomes in endometriosis infertility",
+          "year": 2020,
+          "score": 77.0
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT03074045",
+      "brief_title": "LCS16 vs. COC User Satisfaction and Tolerability Study",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Bayer",
+      "completion_date": "2022-08-05",
+      "enrollment_count": 145,
+      "conditions": [
+        "Contraception"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1007/978-3-319-56608-5_68",
+          "title": "Search Costs vs. User Satisfaction on Mobile",
+          "year": 2017,
+          "score": 23.7
+        },
+        {
+          "doi": "10.17718/tojde.557726",
+          "title": "Comparative Study SPOC vs. MOOC for Socio-Technical Contents from Usability and User Satisfaction",
+          "year": 2019,
+          "score": 21.4
+        },
+        {
+          "doi": "10.55248/gengpi.6.0425.1337",
+          "title": "Digital Vs. Traditional Savings: A Comparative Study Of User Preferences, Satisfaction And Perceived Benefits",
+          "year": 2025,
+          "score": 21.3
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04318015",
+      "brief_title": "Hydroxychloroquine Chemoprophylaxis in Healthcare Personnel in Contact With COVID-19 Patients (PHYDRA Trial)",
+      "sponsor_class": "OTHER_GOV",
+      "sponsor_name": "National Institute of Respiratory Diseases, Mexico",
+      "completion_date": "2021-03-31",
+      "enrollment_count": 289,
+      "conditions": [
+        "COVID-19",
+        "Severe Acute Respiratory Syndrome"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "37328184",
+          "pmcid": "PMC10276967",
+          "doi": "10.1136/bmjopen-2022-065305",
+          "source": "MED",
+          "pubYear": "2023",
+          "title": "Safety and efficacy of hydroxychloroquine as prophylactic against COVID-19 in healthcare workers: a meta-analysis of randomised clinical trials."
+        },
+        {
+          "pmid": "",
+          "pmcid": "PMC8040521",
+          "doi": "",
+          "source": "PMC",
+          "pubYear": "2021",
+          "title": "Antimalarials (chloroquine and hydroxychloroquine) in the COVID-19 pandemic\u2606 Los antimal\u00e1ricos (cloroquina e hidroxicloroquina) en la pandemia COVID-19"
+        },
+        {
+          "pmid": "",
+          "pmcid": "",
+          "doi": "10.1101/2021.05.14.21257059",
+          "source": "PPR",
+          "pubYear": "2021",
+          "title": "Hydroxychloroquine For Prophylaxis Of COVID-19 In Health Workers: A Randomized Clinical Trial"
+        },
+        {
+          "pmid": "40477029",
+          "pmcid": "PMC7284280",
+          "doi": "10.1016/j.rcreu.2020.05.004",
+          "source": "MED",
+          "pubYear": "2021",
+          "title": "[Antimalarials (chloroquine and hydroxychloroquine) in the COVID-19 pandemic]."
+        },
+        {
+          "pmid": "36556412",
+          "pmcid": "PMC9786013",
+          "doi": "10.3390/life12122047",
+          "source": "MED",
+          "pubYear": "2022",
+          "title": "Hospital-Based Quasi-Experimental Study on Hydroxychloroquine Pre-Exposure Prophylaxis for COVID-19 in Healthcare Providers with Its Potential Side-Effects."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.4103/ijmr.ijmr_2396_20",
+          "title": "Hydroxychloroquine for chemoprophylaxis in COVID-19",
+          "year": 2020,
+          "score": 40.0
+        },
+        {
+          "doi": "10.1016/j.jaad.2020.04.017",
+          "title": "Hydroxychloroquine and ivermectin: A synergistic combination for COVID-19 chemoprophylaxis and treatment?",
+          "year": 2020,
+          "score": 31.5
+        },
+        {
+          "doi": "10.1177/20101058241282708",
+          "title": "Irritant contact dermatitis in military healthcare personnel during COVID-19: Case report",
+          "year": 2024,
+          "score": 30.9
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT05585645",
+      "brief_title": "A Study to Compare Efficacy and Safety of Nanogen's Darbepoetin Alfa With Aranesp\u00ae (Amgen) in the Treatment of Anemia in Chronic Kidney Disease Patients on Dialysis (CKD)",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Nanogen Pharmaceutical Biotechnology Joint Stock Company",
+      "completion_date": "2022-11-23",
+      "enrollment_count": 214,
+      "conditions": [
+        "Anemia",
+        "Chronic Kidney Disease Requiring Chronic Dialysis"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.5272/jimab.2017231.1421",
+          "title": "USE OF DARBEPOETIN ALFA (ARANESP\u00ae) FOR ANEMIA TREATMENT IN CHILDREN WITH CHRONIC KIDNEY DISEASE \u2013 CLINICAL EXPERIENCE OF BULGARIAN PEDIATRIC GROUP",
+          "year": 2017,
+          "score": 52.8
+        },
+        {
+          "doi": "10.1586/17512433.1.3.369",
+          "title": "Darbepoetin alfa for anemia in chronic kidney disease",
+          "year": 2008,
+          "score": 52.0
+        },
+        {
+          "doi": "10.1080/08998280.2002.11927861",
+          "title": "Darbepoetin Alfa (Aranesp)",
+          "year": 2002,
+          "score": 51.3
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT05470582",
+      "brief_title": "Trial of Tolerability, Safety and Immunogenicity of the Flu-M Vaccine in Children Between 6 Months and 9 Years Old",
+      "sponsor_class": "OTHER_GOV",
+      "sponsor_name": "St. Petersburg Research Institute of Vaccines and Sera",
+      "completion_date": "2021-12-24",
+      "enrollment_count": 1066,
+      "conditions": [
+        "Influenza, Human",
+        "Vaccination; Infection",
+        "Vaccines"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.22625/2072-6732-2023-15-3-67-76",
+          "title": "Clinical trial of tolerability, safety, and immunogenicity of the Russian influenza inactivated split vaccine Flu-m in children from 6 months to 9 years of age",
+          "year": 2023,
+          "score": 42.2
+        },
+        {
+          "doi": "10.22625/2072-6732-2024-16-1-30-38",
+          "title": "Clinical trial of tolerability, safety and immunogenicity of influenza inactivated split-vaccine Flu-M in children aged 6 to 17 years",
+          "year": 2024,
+          "score": 42.0
+        },
+        {
+          "doi": "10.1093/infdis/167.1.191",
+          "title": "Immunogenicity and Safety of Respiratory Syncytial Virus Subunit Vaccine in Seropositive Children 18-36 Months Old",
+          "year": 1993,
+          "score": 35.0
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT05608343",
+      "brief_title": "This Study is to Assess the Efficacy of Difamilast Ointment in Mild to Moderate Atopic Dermatitis(AD)",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Acrotech Biopharma Inc.",
+      "completion_date": "2023-10-27",
+      "enrollment_count": 153,
+      "conditions": [
+        "Atopic Dermatitis"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "39105474",
+          "pmcid": "PMC11301992",
+          "doi": "10.1002/14651858.cd015064.pub2",
+          "source": "MED",
+          "pubYear": "2024",
+          "title": "Topical anti-inflammatory treatments for eczema: network meta-analysis."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1016/j.tips.2026.03.004",
+          "title": "Topical difamilast for the treatment of mild-to-moderate atopic dermatitis",
+          "year": 2026,
+          "score": 46.9
+        },
+        {
+          "doi": "10.31525/ct1-nct04214197",
+          "title": "Study of Crisaborole Ointment 2% in Mild to Moderate Atopic Dermatitis",
+          "year": 2019,
+          "score": 45.4
+        },
+        {
+          "doi": "10.3329/jssmc.v16i2.88262",
+          "title": "Efficacy and Safety of Crisaborole Ointment 2% in Mild to Moderate Atopic dermatitis",
+          "year": 2026,
+          "score": 44.4
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT03213639",
+      "brief_title": "Esomeprazole in Treatment of Early Onset Preeclampsia (ESOPE Trial)",
+      "sponsor_class": "OTHER",
+      "sponsor_name": "Assiut University",
+      "completion_date": "2020-10-15",
+      "enrollment_count": 205,
+      "conditions": [
+        "Preeclampsia"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [
+        {
+          "pmid": "36076929",
+          "pmcid": "PMC9455231",
+          "doi": "10.3390/ijms23179533",
+          "source": "MED",
+          "pubYear": "2022",
+          "title": "Assessment of the Proton Pump Inhibitor, Esomeprazole Magnesium Hydrate and Trihydrate, on Pathophysiological Markers of Preeclampsia in Preclinical Human Models of Disease."
+        },
+        {
+          "pmid": "37569476",
+          "pmcid": "PMC10418829",
+          "doi": "10.3390/ijms241512100",
+          "source": "MED",
+          "pubYear": "2023",
+          "title": "New Ideas for the Prevention and Treatment of Preeclampsia and Their Molecular Inspirations."
+        },
+        {
+          "pmid": "30277556",
+          "pmcid": "PMC6517078",
+          "doi": "10.1002/14651858.cd002252.pub4",
+          "source": "MED",
+          "pubYear": "2018",
+          "title": "Antihypertensive drug therapy for mild to moderate hypertension during pregnancy."
+        }
+      ],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.26420/austiniobstetgynecol.2021.1189",
+          "title": "Role of Esomeprazole in Early Preeclampsia: A Randomized Controlled Trial",
+          "year": 2021,
+          "score": 32.4
+        },
+        {
+          "doi": "10.1016/j.placenta.2017.07.302",
+          "title": "Treatment of early onset preeclampsia with sildenafil",
+          "year": 2017,
+          "score": 30.0
+        },
+        {
+          "doi": "10.1097/grf.0000000000000249",
+          "title": "Novel Therapy for the Treatment of Early-Onset Preeclampsia",
+          "year": 2017,
+          "score": 27.6
+        }
+      ]
+    },
+    {
+      "nct_id": "NCT04898387",
+      "brief_title": "Efficacy and Safety Assessment of T4030 Eye Drops Versus Ganfort\u00ae UD in Ocular Hypertensive or Glaucomatous Patients.",
+      "sponsor_class": "INDUSTRY",
+      "sponsor_name": "Laboratoires Thea",
+      "completion_date": "2023-05-30",
+      "enrollment_count": 554,
+      "conditions": [
+        "Ocular Hypertension Glaucoma"
+      ],
+      "pubmed_nct_allfields_pmids": [],
+      "pubmed_keyword_candidates": [],
+      "epmc_fulltext_nct_hits": [],
+      "crossref_nct_hits": [],
+      "crossref_title_candidates": [
+        {
+          "doi": "10.1186/isrctn17779071",
+          "title": "Efficacy and safety assessment of T4032 (unpreserved bimatoprost 0.01%) versus Lumigan\u00ae 0.01% in ocular hypertensive or glaucomatous patients",
+          "year": 2023,
+          "score": 46.6
+        },
+        {
+          "doi": "10.1111/j.1755-3768.2012.f030.x",
+          "title": "Efficacy and safety assessment of preservative\u2010free latanoprost (T2345) versus Xalatan\u2122 in ocular hypertensive or glaucomatous patients",
+          "year": 2012,
+          "score": 42.1
+        },
+        {
+          "doi": "10.1007/s10792-025-03411-x",
+          "title": "Efficacy and safety of preservative-free anti-glaucomatous eye drops (dorzolamide/timolol) in ocular hypertension and/or glaucoma",
+          "year": 2025,
+          "score": 37.1
+        }
+      ]
+    }
+  ]
+}

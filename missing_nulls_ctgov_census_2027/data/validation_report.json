@@ -1,0 +1,24 @@
+{
+  "python_optimize_flag": 1,
+  "ast_check": {
+    "scripts_checked": 6,
+    "ast_assert_count": 0
+  },
+  "clopper_pearson_check": {
+    "exact_cases_passed": 4
+  },
+  "synthetic_injection_recovery": {
+    "group1_median_recovered": 13.79,
+    "group1_median_analytical": 14.04,
+    "group2_median_recovered": 41.21,
+    "group2_median_analytical": 41.05,
+    "injected_log_rank_chi2": 255.08,
+    "injected_log_rank_p": 2.0228976779591732e-57,
+    "null_log_rank_p": 0.1427
+  },
+  "dataset_integrity": {
+    "records_verified": 5019,
+    "unique_ncts": 5019
+  },
+  "status": "PASS"
+}

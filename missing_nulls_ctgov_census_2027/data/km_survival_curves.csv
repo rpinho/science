@@ -1,0 +1,101 @@
+mode,group,month,reported_pct,unreported_pct,reported_ci95_lo_pct,reported_ci95_hi_pct
+ctgov_results,Industry,0,10.93,89.07,9.85,12.02
+ctgov_results,Industry,3,11.94,88.06,10.81,13.06
+ctgov_results,Industry,6,14.1,85.9,12.89,15.31
+ctgov_results,Industry,9,19.33,80.67,17.96,20.7
+ctgov_results,Industry,12,26.41,73.59,24.88,27.94
+ctgov_results,Industry,15,44.36,55.64,42.64,46.08
+ctgov_results,Industry,18,50.22,49.78,48.48,51.95
+ctgov_results,Industry,21,54.45,45.55,52.72,56.18
+ctgov_results,Industry,24,57.64,42.36,55.93,59.36
+ctgov_results,Industry,27,60.71,39.29,59.02,62.41
+ctgov_results,Industry,30,62.69,37.31,61.01,64.37
+ctgov_results,Industry,33,64.76,35.24,63.1,66.41
+ctgov_results,Industry,36,66.89,33.11,65.25,68.52
+ctgov_results,Industry,39,69.06,30.94,67.45,70.66
+ctgov_results,Industry,42,70.04,29.96,68.44,71.63
+ctgov_results,Industry,45,70.96,29.04,69.38,72.54
+ctgov_results,Industry,48,71.34,28.66,69.76,72.92
+ctgov_results,Industry,51,71.7,28.3,70.12,73.28
+ctgov_results,Industry,54,72.35,27.65,70.77,73.92
+ctgov_results,Industry,57,72.72,27.28,71.14,74.29
+ctgov_results,Industry,60,73.02,26.98,71.44,74.59
+ctgov_results,Industry,63,73.34,26.66,71.76,74.92
+ctgov_results,Industry,66,73.74,26.26,72.16,75.32
+ctgov_results,Industry,69,73.99,26.01,72.4,75.58
+ctgov_results,Industry,72,74.51,25.49,72.92,76.11
+ctgov_results,Academic / NIH / Other,0,5.36,94.64,4.33,6.4
+ctgov_results,Academic / NIH / Other,3,6.57,93.43,5.43,7.7
+ctgov_results,Academic / NIH / Other,6,7.88,92.12,6.65,9.12
+ctgov_results,Academic / NIH / Other,9,9.96,90.04,8.59,11.33
+ctgov_results,Academic / NIH / Other,12,12.32,87.68,10.81,13.82
+ctgov_results,Academic / NIH / Other,15,17.19,82.81,15.46,18.92
+ctgov_results,Academic / NIH / Other,18,19.87,80.13,18.04,21.7
+ctgov_results,Academic / NIH / Other,21,21.67,78.33,19.79,23.56
+ctgov_results,Academic / NIH / Other,24,22.5,77.5,20.58,24.41
+ctgov_results,Academic / NIH / Other,27,23.32,76.68,21.38,25.26
+ctgov_results,Academic / NIH / Other,30,24.69,75.31,22.71,26.66
+ctgov_results,Academic / NIH / Other,33,25.23,74.77,23.24,27.22
+ctgov_results,Academic / NIH / Other,36,26.0,74.0,23.99,28.01
+ctgov_results,Academic / NIH / Other,39,26.62,73.38,24.59,28.64
+ctgov_results,Academic / NIH / Other,42,27.19,72.81,25.15,29.23
+ctgov_results,Academic / NIH / Other,45,27.61,72.39,25.56,29.67
+ctgov_results,Academic / NIH / Other,48,27.99,72.01,25.92,30.06
+ctgov_results,Academic / NIH / Other,51,28.32,71.68,26.24,30.39
+ctgov_results,Academic / NIH / Other,54,28.39,71.61,26.31,30.47
+ctgov_results,Academic / NIH / Other,57,28.46,71.54,26.38,30.54
+ctgov_results,Academic / NIH / Other,60,28.62,71.38,26.53,30.71
+ctgov_results,Academic / NIH / Other,63,28.86,71.14,26.76,30.96
+ctgov_results,Academic / NIH / Other,66,29.04,70.96,26.93,31.15
+ctgov_results,Academic / NIH / Other,69,29.32,70.68,27.2,31.45
+ctgov_results,Academic / NIH / Other,72,29.43,70.57,27.29,31.56
+any_report,Industry,0,20.49,79.51,19.09,21.89
+any_report,Industry,3,22.93,77.07,21.47,24.39
+any_report,Industry,6,26.44,73.56,24.91,27.97
+any_report,Industry,9,32.42,67.58,30.8,34.05
+any_report,Industry,12,40.48,59.52,38.77,42.18
+any_report,Industry,15,55.2,44.8,53.48,56.93
+any_report,Industry,18,61.37,38.63,59.68,63.06
+any_report,Industry,21,66.29,33.71,64.65,67.93
+any_report,Industry,24,70.46,29.54,68.87,72.04
+any_report,Industry,27,73.68,26.32,72.16,75.21
+any_report,Industry,30,75.91,24.09,74.42,77.39
+any_report,Industry,33,78.2,21.8,76.76,79.63
+any_report,Industry,36,80.08,19.92,78.69,81.46
+any_report,Industry,39,81.77,18.23,80.43,83.11
+any_report,Industry,42,82.75,17.25,81.43,84.06
+any_report,Industry,45,83.62,16.38,82.33,84.91
+any_report,Industry,48,83.95,16.05,82.66,85.23
+any_report,Industry,51,84.33,15.67,83.06,85.61
+any_report,Industry,54,84.87,15.13,83.6,86.13
+any_report,Industry,57,85.26,14.74,84.0,86.52
+any_report,Industry,60,85.64,14.36,84.39,86.89
+any_report,Industry,63,86.13,13.87,84.89,87.38
+any_report,Industry,66,86.45,13.55,85.2,87.69
+any_report,Industry,69,86.56,13.44,85.32,87.81
+any_report,Industry,72,87.04,12.96,85.8,88.28
+any_report,Academic / NIH / Other,0,26.11,73.89,24.09,28.12
+any_report,Academic / NIH / Other,3,29.61,70.39,27.52,31.7
+any_report,Academic / NIH / Other,6,34.21,65.79,32.03,36.38
+any_report,Academic / NIH / Other,9,38.59,61.41,36.36,40.82
+any_report,Academic / NIH / Other,12,44.01,55.99,41.73,46.28
+any_report,Academic / NIH / Other,15,50.41,49.59,48.12,52.7
+any_report,Academic / NIH / Other,18,55.77,44.23,53.5,58.05
+any_report,Academic / NIH / Other,21,59.39,40.61,57.13,61.64
+any_report,Academic / NIH / Other,24,61.9,38.1,59.68,64.13
+any_report,Academic / NIH / Other,27,64.53,35.47,62.34,66.73
+any_report,Academic / NIH / Other,30,67.0,33.0,64.84,69.15
+any_report,Academic / NIH / Other,33,68.64,31.36,66.51,70.76
+any_report,Academic / NIH / Other,36,70.06,29.94,67.96,72.16
+any_report,Academic / NIH / Other,39,71.33,28.67,69.26,73.41
+any_report,Academic / NIH / Other,42,72.46,27.54,70.41,74.51
+any_report,Academic / NIH / Other,45,73.04,26.96,71.0,75.08
+any_report,Academic / NIH / Other,48,74.2,25.8,72.18,76.22
+any_report,Academic / NIH / Other,51,74.58,25.42,72.57,76.59
+any_report,Academic / NIH / Other,54,75.04,24.96,73.03,77.04
+any_report,Academic / NIH / Other,57,75.31,24.69,73.31,77.31
+any_report,Academic / NIH / Other,60,75.75,24.25,73.75,77.74
+any_report,Academic / NIH / Other,63,76.05,23.95,74.06,78.05
+any_report,Academic / NIH / Other,66,76.55,23.45,74.57,78.54
+any_report,Academic / NIH / Other,69,76.91,23.09,74.92,78.89
+any_report,Academic / NIH / Other,72,77.2,22.8,75.21,79.19

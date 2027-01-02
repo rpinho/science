@@ -1,0 +1,2177 @@
+{
+  "censor_date": "2027-01-02",
+  "overall": {
+    "n_trials": 5019,
+    "enrolled_patients": 5519316,
+    "silent_enrolled_patients": 460880,
+    "ctgov_results_posted": {
+      "count": 2873,
+      "rate": 0.572425,
+      "pct": 57.24,
+      "ci95_lo_pct": 55.86,
+      "ci95_hi_pct": 58.62
+    },
+    "ctgov_linked_pub": {
+      "count": 3387,
+      "rate": 0.674836,
+      "pct": 67.48,
+      "ci95_lo_pct": 66.17,
+      "ci95_hi_pct": 68.78
+    },
+    "any_linked_pub": {
+      "count": 3548,
+      "rate": 0.706914,
+      "pct": 70.69,
+      "ci95_lo_pct": 69.41,
+      "ci95_hi_pct": 71.95
+    },
+    "non_protocol_linked_pub": {
+      "count": 3510,
+      "rate": 0.699342,
+      "pct": 69.93,
+      "ci95_lo_pct": 68.64,
+      "ci95_hi_pct": 71.2
+    },
+    "both_results_and_pub": {
+      "count": 2269,
+      "rate": 0.452082,
+      "pct": 45.21,
+      "ci95_lo_pct": 43.82,
+      "ci95_hi_pct": 46.6
+    },
+    "completely_silent_raw": {
+      "count": 867,
+      "rate": 0.172744,
+      "pct": 17.27,
+      "ci95_lo_pct": 16.24,
+      "ci95_hi_pct": 18.35
+    },
+    "completely_silent_excl_protocol": {
+      "count": 898,
+      "rate": 0.17892,
+      "pct": 17.89,
+      "ci95_lo_pct": 16.84,
+      "ci95_hi_pct": 18.98
+    }
+  },
+  "sensitivity_actual_enrollment_only": {
+    "n_trials": 4978,
+    "enrolled_patients": 5498699,
+    "silent_enrolled_patients": 456770,
+    "ctgov_results_posted": {
+      "count": 2873,
+      "rate": 0.577139,
+      "pct": 57.71,
+      "ci95_lo_pct": 56.33,
+      "ci95_hi_pct": 59.09
+    },
+    "ctgov_linked_pub": {
+      "count": 3360,
+      "rate": 0.67497,
+      "pct": 67.5,
+      "ci95_lo_pct": 66.18,
+      "ci95_hi_pct": 68.8
+    },
+    "any_linked_pub": {
+      "count": 3519,
+      "rate": 0.70691,
+      "pct": 70.69,
+      "ci95_lo_pct": 69.4,
+      "ci95_hi_pct": 71.95
+    },
+    "non_protocol_linked_pub": {
+      "count": 3482,
+      "rate": 0.699478,
+      "pct": 69.95,
+      "ci95_lo_pct": 68.65,
+      "ci95_hi_pct": 71.22
+    },
+    "both_results_and_pub": {
+      "count": 2269,
+      "rate": 0.455806,
+      "pct": 45.58,
+      "ci95_lo_pct": 44.19,
+      "ci95_hi_pct": 46.98
+    },
+    "completely_silent_raw": {
+      "count": 855,
+      "rate": 0.171756,
+      "pct": 17.18,
+      "ci95_lo_pct": 16.14,
+      "ci95_hi_pct": 18.25
+    },
+    "completely_silent_excl_protocol": {
+      "count": 885,
+      "rate": 0.177782,
+      "pct": 17.78,
+      "ci95_lo_pct": 16.73,
+      "ci95_hi_pct": 18.87
+    }
+  },
+  "by_sponsor_type": {
+    "Industry": {
+      "n_trials": 3192,
+      "enrolled_patients": 2840376,
+      "silent_enrolled_patients": 247155,
+      "ctgov_results_posted": {
+        "count": 2344,
+        "rate": 0.734336,
+        "pct": 73.43,
+        "ci95_lo_pct": 71.86,
+        "ci95_hi_pct": 74.96
+      },
+      "ctgov_linked_pub": {
+        "count": 2121,
+        "rate": 0.664474,
+        "pct": 66.45,
+        "ci95_lo_pct": 64.78,
+        "ci95_hi_pct": 68.09
+      },
+      "any_linked_pub": {
+        "count": 2250,
+        "rate": 0.704887,
+        "pct": 70.49,
+        "ci95_lo_pct": 68.87,
+        "ci95_hi_pct": 72.07
+      },
+      "non_protocol_linked_pub": {
+        "count": 2244,
+        "rate": 0.703008,
+        "pct": 70.3,
+        "ci95_lo_pct": 68.68,
+        "ci95_hi_pct": 71.88
+      },
+      "both_results_and_pub": {
+        "count": 1845,
+        "rate": 0.578008,
+        "pct": 57.8,
+        "ci95_lo_pct": 56.07,
+        "ci95_hi_pct": 59.52
+      },
+      "completely_silent_raw": {
+        "count": 443,
+        "rate": 0.138784,
+        "pct": 13.88,
+        "ci95_lo_pct": 12.7,
+        "ci95_hi_pct": 15.13
+      },
+      "completely_silent_excl_protocol": {
+        "count": 446,
+        "rate": 0.139724,
+        "pct": 13.97,
+        "ci95_lo_pct": 12.79,
+        "ci95_hi_pct": 15.22
+      }
+    },
+    "Academic / NIH / Other": {
+      "n_trials": 1827,
+      "enrolled_patients": 2678940,
+      "silent_enrolled_patients": 213725,
+      "ctgov_results_posted": {
+        "count": 529,
+        "rate": 0.289546,
+        "pct": 28.95,
+        "ci95_lo_pct": 26.88,
+        "ci95_hi_pct": 31.09
+      },
+      "ctgov_linked_pub": {
+        "count": 1266,
+        "rate": 0.692939,
+        "pct": 69.29,
+        "ci95_lo_pct": 67.12,
+        "ci95_hi_pct": 71.4
+      },
+      "any_linked_pub": {
+        "count": 1298,
+        "rate": 0.710454,
+        "pct": 71.05,
+        "ci95_lo_pct": 68.91,
+        "ci95_hi_pct": 73.12
+      },
+      "non_protocol_linked_pub": {
+        "count": 1266,
+        "rate": 0.692939,
+        "pct": 69.29,
+        "ci95_lo_pct": 67.12,
+        "ci95_hi_pct": 71.4
+      },
+      "both_results_and_pub": {
+        "count": 424,
+        "rate": 0.232074,
+        "pct": 23.21,
+        "ci95_lo_pct": 21.29,
+        "ci95_hi_pct": 25.21
+      },
+      "completely_silent_raw": {
+        "count": 424,
+        "rate": 0.232074,
+        "pct": 23.21,
+        "ci95_lo_pct": 21.29,
+        "ci95_hi_pct": 25.21
+      },
+      "completely_silent_excl_protocol": {
+        "count": 452,
+        "rate": 0.2474,
+        "pct": 24.74,
+        "ci95_lo_pct": 22.78,
+        "ci95_hi_pct": 26.79
+      }
+    }
+  },
+  "by_sponsor_subgroup": {
+    "Industry": {
+      "n_trials": 3192,
+      "enrolled_patients": 2840376,
+      "silent_enrolled_patients": 247155,
+      "ctgov_results_posted": {
+        "count": 2344,
+        "rate": 0.734336,
+        "pct": 73.43,
+        "ci95_lo_pct": 71.86,
+        "ci95_hi_pct": 74.96
+      },
+      "ctgov_linked_pub": {
+        "count": 2121,
+        "rate": 0.664474,
+        "pct": 66.45,
+        "ci95_lo_pct": 64.78,
+        "ci95_hi_pct": 68.09
+      },
+      "any_linked_pub": {
+        "count": 2250,
+        "rate": 0.704887,
+        "pct": 70.49,
+        "ci95_lo_pct": 68.87,
+        "ci95_hi_pct": 72.07
+      },
+      "non_protocol_linked_pub": {
+        "count": 2244,
+        "rate": 0.703008,
+        "pct": 70.3,
+        "ci95_lo_pct": 68.68,
+        "ci95_hi_pct": 71.88
+      },
+      "both_results_and_pub": {
+        "count": 1845,
+        "rate": 0.578008,
+        "pct": 57.8,
+        "ci95_lo_pct": 56.07,
+        "ci95_hi_pct": 59.52
+      },
+      "completely_silent_raw": {
+        "count": 443,
+        "rate": 0.138784,
+        "pct": 13.88,
+        "ci95_lo_pct": 12.7,
+        "ci95_hi_pct": 15.13
+      },
+      "completely_silent_excl_protocol": {
+        "count": 446,
+        "rate": 0.139724,
+        "pct": 13.97,
+        "ci95_lo_pct": 12.79,
+        "ci95_hi_pct": 15.22
+      }
+    },
+    "Academic / Hospital (OTHER)": {
+      "n_trials": 1581,
+      "enrolled_patients": 2307771,
+      "silent_enrolled_patients": 163002,
+      "ctgov_results_posted": {
+        "count": 413,
+        "rate": 0.261227,
+        "pct": 26.12,
+        "ci95_lo_pct": 23.97,
+        "ci95_hi_pct": 28.36
+      },
+      "ctgov_linked_pub": {
+        "count": 1096,
+        "rate": 0.693232,
+        "pct": 69.32,
+        "ci95_lo_pct": 66.98,
+        "ci95_hi_pct": 71.59
+      },
+      "any_linked_pub": {
+        "count": 1124,
+        "rate": 0.710942,
+        "pct": 71.09,
+        "ci95_lo_pct": 68.79,
+        "ci95_hi_pct": 73.32
+      },
+      "non_protocol_linked_pub": {
+        "count": 1094,
+        "rate": 0.691967,
+        "pct": 69.2,
+        "ci95_lo_pct": 66.86,
+        "ci95_hi_pct": 71.47
+      },
+      "both_results_and_pub": {
+        "count": 328,
+        "rate": 0.207464,
+        "pct": 20.75,
+        "ci95_lo_pct": 18.77,
+        "ci95_hi_pct": 22.83
+      },
+      "completely_silent_raw": {
+        "count": 372,
+        "rate": 0.235294,
+        "pct": 23.53,
+        "ci95_lo_pct": 21.46,
+        "ci95_hi_pct": 25.7
+      },
+      "completely_silent_excl_protocol": {
+        "count": 399,
+        "rate": 0.252372,
+        "pct": 25.24,
+        "ci95_lo_pct": 23.11,
+        "ci95_hi_pct": 27.45
+      }
+    },
+    "NIH / Gov": {
+      "n_trials": 145,
+      "enrolled_patients": 161898,
+      "silent_enrolled_patients": 18912,
+      "ctgov_results_posted": {
+        "count": 50,
+        "rate": 0.344828,
+        "pct": 34.48,
+        "ci95_lo_pct": 26.79,
+        "ci95_hi_pct": 42.82
+      },
+      "ctgov_linked_pub": {
+        "count": 86,
+        "rate": 0.593103,
+        "pct": 59.31,
+        "ci95_lo_pct": 50.85,
+        "ci95_hi_pct": 67.38
+      },
+      "any_linked_pub": {
+        "count": 89,
+        "rate": 0.613793,
+        "pct": 61.38,
+        "ci95_lo_pct": 52.94,
+        "ci95_hi_pct": 69.34
+      },
+      "non_protocol_linked_pub": {
+        "count": 87,
+        "rate": 0.6,
+        "pct": 60.0,
+        "ci95_lo_pct": 51.54,
+        "ci95_hi_pct": 68.04
+      },
+      "both_results_and_pub": {
+        "count": 37,
+        "rate": 0.255172,
+        "pct": 25.52,
+        "ci95_lo_pct": 18.65,
+        "ci95_hi_pct": 33.42
+      },
+      "completely_silent_raw": {
+        "count": 43,
+        "rate": 0.296552,
+        "pct": 29.66,
+        "ci95_lo_pct": 22.36,
+        "ci95_hi_pct": 37.8
+      },
+      "completely_silent_excl_protocol": {
+        "count": 44,
+        "rate": 0.303448,
+        "pct": 30.34,
+        "ci95_lo_pct": 22.99,
+        "ci95_hi_pct": 38.52
+      }
+    },
+    "Cooperative Network": {
+      "n_trials": 101,
+      "enrolled_patients": 209271,
+      "silent_enrolled_patients": 31811,
+      "ctgov_results_posted": {
+        "count": 66,
+        "rate": 0.653465,
+        "pct": 65.35,
+        "ci95_lo_pct": 55.23,
+        "ci95_hi_pct": 74.54
+      },
+      "ctgov_linked_pub": {
+        "count": 84,
+        "rate": 0.831683,
+        "pct": 83.17,
+        "ci95_lo_pct": 74.42,
+        "ci95_hi_pct": 89.88
+      },
+      "any_linked_pub": {
+        "count": 85,
+        "rate": 0.841584,
+        "pct": 84.16,
+        "ci95_lo_pct": 75.55,
+        "ci95_hi_pct": 90.67
+      },
+      "non_protocol_linked_pub": {
+        "count": 85,
+        "rate": 0.841584,
+        "pct": 84.16,
+        "ci95_lo_pct": 75.55,
+        "ci95_hi_pct": 90.67
+      },
+      "both_results_and_pub": {
+        "count": 59,
+        "rate": 0.584158,
+        "pct": 58.42,
+        "ci95_lo_pct": 48.18,
+        "ci95_hi_pct": 68.14
+      },
+      "completely_silent_raw": {
+        "count": 9,
+        "rate": 0.089109,
+        "pct": 8.91,
+        "ci95_lo_pct": 4.16,
+        "ci95_hi_pct": 16.24
+      },
+      "completely_silent_excl_protocol": {
+        "count": 9,
+        "rate": 0.089109,
+        "pct": 8.91,
+        "ci95_lo_pct": 4.16,
+        "ci95_hi_pct": 16.24
+      }
+    }
+  },
+  "by_disease_area": {
+    "Infectious Diseases": {
+      "n_trials": 1053,
+      "enrolled_patients": 2933119,
+      "silent_enrolled_patients": 245669,
+      "ctgov_results_posted": {
+        "count": 529,
+        "rate": 0.502374,
+        "pct": 50.24,
+        "ci95_lo_pct": 47.17,
+        "ci95_hi_pct": 53.3
+      },
+      "ctgov_linked_pub": {
+        "count": 698,
+        "rate": 0.662868,
+        "pct": 66.29,
+        "ci95_lo_pct": 63.34,
+        "ci95_hi_pct": 69.14
+      },
+      "any_linked_pub": {
+        "count": 732,
+        "rate": 0.695157,
+        "pct": 69.52,
+        "ci95_lo_pct": 66.64,
+        "ci95_hi_pct": 72.29
+      },
+      "non_protocol_linked_pub": {
+        "count": 731,
+        "rate": 0.694207,
+        "pct": 69.42,
+        "ci95_lo_pct": 66.54,
+        "ci95_hi_pct": 72.19
+      },
+      "both_results_and_pub": {
+        "count": 424,
+        "rate": 0.402659,
+        "pct": 40.27,
+        "ci95_lo_pct": 37.29,
+        "ci95_hi_pct": 43.3
+      },
+      "completely_silent_raw": {
+        "count": 216,
+        "rate": 0.205128,
+        "pct": 20.51,
+        "ci95_lo_pct": 18.11,
+        "ci95_hi_pct": 23.08
+      },
+      "completely_silent_excl_protocol": {
+        "count": 217,
+        "rate": 0.206078,
+        "pct": 20.61,
+        "ci95_lo_pct": 18.2,
+        "ci95_hi_pct": 23.18
+      }
+    },
+    "Other / Multi-System": {
+      "n_trials": 1038,
+      "enrolled_patients": 611463,
+      "silent_enrolled_patients": 84618,
+      "ctgov_results_posted": {
+        "count": 468,
+        "rate": 0.450867,
+        "pct": 45.09,
+        "ci95_lo_pct": 42.03,
+        "ci95_hi_pct": 48.17
+      },
+      "ctgov_linked_pub": {
+        "count": 563,
+        "rate": 0.542389,
+        "pct": 54.24,
+        "ci95_lo_pct": 51.15,
+        "ci95_hi_pct": 57.3
+      },
+      "any_linked_pub": {
+        "count": 581,
+        "rate": 0.55973,
+        "pct": 55.97,
+        "ci95_lo_pct": 52.89,
+        "ci95_hi_pct": 59.02
+      },
+      "non_protocol_linked_pub": {
+        "count": 568,
+        "rate": 0.547206,
+        "pct": 54.72,
+        "ci95_lo_pct": 51.63,
+        "ci95_hi_pct": 57.78
+      },
+      "both_results_and_pub": {
+        "count": 302,
+        "rate": 0.290944,
+        "pct": 29.09,
+        "ci95_lo_pct": 26.35,
+        "ci95_hi_pct": 31.96
+      },
+      "completely_silent_raw": {
+        "count": 291,
+        "rate": 0.280347,
+        "pct": 28.03,
+        "ci95_lo_pct": 25.32,
+        "ci95_hi_pct": 30.88
+      },
+      "completely_silent_excl_protocol": {
+        "count": 302,
+        "rate": 0.290944,
+        "pct": 29.09,
+        "ci95_lo_pct": 26.35,
+        "ci95_hi_pct": 31.96
+      }
+    },
+    "Oncology": {
+      "n_trials": 1031,
+      "enrolled_patients": 592113,
+      "silent_enrolled_patients": 47480,
+      "ctgov_results_posted": {
+        "count": 598,
+        "rate": 0.580019,
+        "pct": 58.0,
+        "ci95_lo_pct": 54.92,
+        "ci95_hi_pct": 61.04
+      },
+      "ctgov_linked_pub": {
+        "count": 788,
+        "rate": 0.764306,
+        "pct": 76.43,
+        "ci95_lo_pct": 73.72,
+        "ci95_hi_pct": 78.99
+      },
+      "any_linked_pub": {
+        "count": 825,
+        "rate": 0.800194,
+        "pct": 80.02,
+        "ci95_lo_pct": 77.45,
+        "ci95_hi_pct": 82.42
+      },
+      "non_protocol_linked_pub": {
+        "count": 817,
+        "rate": 0.792435,
+        "pct": 79.24,
+        "ci95_lo_pct": 76.64,
+        "ci95_hi_pct": 81.68
+      },
+      "both_results_and_pub": {
+        "count": 517,
+        "rate": 0.501455,
+        "pct": 50.15,
+        "ci95_lo_pct": 47.05,
+        "ci95_hi_pct": 53.24
+      },
+      "completely_silent_raw": {
+        "count": 125,
+        "rate": 0.121242,
+        "pct": 12.12,
+        "ci95_lo_pct": 10.19,
+        "ci95_hi_pct": 14.27
+      },
+      "completely_silent_excl_protocol": {
+        "count": 132,
+        "rate": 0.128031,
+        "pct": 12.8,
+        "ci95_lo_pct": 10.82,
+        "ci95_hi_pct": 15.0
+      }
+    },
+    "Immune / Resp. / Derm.": {
+      "n_trials": 565,
+      "enrolled_patients": 310189,
+      "silent_enrolled_patients": 23812,
+      "ctgov_results_posted": {
+        "count": 436,
+        "rate": 0.771681,
+        "pct": 77.17,
+        "ci95_lo_pct": 73.48,
+        "ci95_hi_pct": 80.57
+      },
+      "ctgov_linked_pub": {
+        "count": 411,
+        "rate": 0.727434,
+        "pct": 72.74,
+        "ci95_lo_pct": 68.87,
+        "ci95_hi_pct": 76.38
+      },
+      "any_linked_pub": {
+        "count": 436,
+        "rate": 0.771681,
+        "pct": 77.17,
+        "ci95_lo_pct": 73.48,
+        "ci95_hi_pct": 80.57
+      },
+      "non_protocol_linked_pub": {
+        "count": 434,
+        "rate": 0.768142,
+        "pct": 76.81,
+        "ci95_lo_pct": 73.11,
+        "ci95_hi_pct": 80.23
+      },
+      "both_results_and_pub": {
+        "count": 365,
+        "rate": 0.646018,
+        "pct": 64.6,
+        "ci95_lo_pct": 60.5,
+        "ci95_hi_pct": 68.55
+      },
+      "completely_silent_raw": {
+        "count": 58,
+        "rate": 0.102655,
+        "pct": 10.27,
+        "ci95_lo_pct": 7.89,
+        "ci95_hi_pct": 13.07
+      },
+      "completely_silent_excl_protocol": {
+        "count": 59,
+        "rate": 0.104425,
+        "pct": 10.44,
+        "ci95_lo_pct": 8.04,
+        "ci95_hi_pct": 13.26
+      }
+    },
+    "Psychiatry / Neurology": {
+      "n_trials": 547,
+      "enrolled_patients": 263130,
+      "silent_enrolled_patients": 25519,
+      "ctgov_results_posted": {
+        "count": 400,
+        "rate": 0.731261,
+        "pct": 73.13,
+        "ci95_lo_pct": 69.2,
+        "ci95_hi_pct": 76.8
+      },
+      "ctgov_linked_pub": {
+        "count": 373,
+        "rate": 0.681901,
+        "pct": 68.19,
+        "ci95_lo_pct": 64.11,
+        "ci95_hi_pct": 72.08
+      },
+      "any_linked_pub": {
+        "count": 390,
+        "rate": 0.71298,
+        "pct": 71.3,
+        "ci95_lo_pct": 67.31,
+        "ci95_hi_pct": 75.06
+      },
+      "non_protocol_linked_pub": {
+        "count": 385,
+        "rate": 0.703839,
+        "pct": 70.38,
+        "ci95_lo_pct": 66.36,
+        "ci95_hi_pct": 74.18
+      },
+      "both_results_and_pub": {
+        "count": 304,
+        "rate": 0.555759,
+        "pct": 55.58,
+        "ci95_lo_pct": 51.3,
+        "ci95_hi_pct": 59.79
+      },
+      "completely_silent_raw": {
+        "count": 61,
+        "rate": 0.111517,
+        "pct": 11.15,
+        "ci95_lo_pct": 8.64,
+        "ci95_hi_pct": 14.09
+      },
+      "completely_silent_excl_protocol": {
+        "count": 65,
+        "rate": 0.11883,
+        "pct": 11.88,
+        "ci95_lo_pct": 9.29,
+        "ci95_hi_pct": 14.89
+      }
+    },
+    "Cardiovascular": {
+      "n_trials": 416,
+      "enrolled_patients": 619377,
+      "silent_enrolled_patients": 13206,
+      "ctgov_results_posted": {
+        "count": 226,
+        "rate": 0.543269,
+        "pct": 54.33,
+        "ci95_lo_pct": 49.4,
+        "ci95_hi_pct": 59.19
+      },
+      "ctgov_linked_pub": {
+        "count": 310,
+        "rate": 0.745192,
+        "pct": 74.52,
+        "ci95_lo_pct": 70.05,
+        "ci95_hi_pct": 78.64
+      },
+      "any_linked_pub": {
+        "count": 325,
+        "rate": 0.78125,
+        "pct": 78.12,
+        "ci95_lo_pct": 73.84,
+        "ci95_hi_pct": 82.01
+      },
+      "non_protocol_linked_pub": {
+        "count": 318,
+        "rate": 0.764423,
+        "pct": 76.44,
+        "ci95_lo_pct": 72.06,
+        "ci95_hi_pct": 80.44
+      },
+      "both_results_and_pub": {
+        "count": 188,
+        "rate": 0.451923,
+        "pct": 45.19,
+        "ci95_lo_pct": 40.34,
+        "ci95_hi_pct": 50.11
+      },
+      "completely_silent_raw": {
+        "count": 53,
+        "rate": 0.127404,
+        "pct": 12.74,
+        "ci95_lo_pct": 9.69,
+        "ci95_hi_pct": 16.33
+      },
+      "completely_silent_excl_protocol": {
+        "count": 58,
+        "rate": 0.139423,
+        "pct": 13.94,
+        "ci95_lo_pct": 10.76,
+        "ci95_hi_pct": 17.65
+      }
+    },
+    "Metabolic / Endocrine": {
+      "n_trials": 369,
+      "enrolled_patients": 189925,
+      "silent_enrolled_patients": 20576,
+      "ctgov_results_posted": {
+        "count": 216,
+        "rate": 0.585366,
+        "pct": 58.54,
+        "ci95_lo_pct": 53.32,
+        "ci95_hi_pct": 63.61
+      },
+      "ctgov_linked_pub": {
+        "count": 244,
+        "rate": 0.661247,
+        "pct": 66.12,
+        "ci95_lo_pct": 61.05,
+        "ci95_hi_pct": 70.94
+      },
+      "any_linked_pub": {
+        "count": 259,
+        "rate": 0.701897,
+        "pct": 70.19,
+        "ci95_lo_pct": 65.24,
+        "ci95_hi_pct": 74.81
+      },
+      "non_protocol_linked_pub": {
+        "count": 257,
+        "rate": 0.696477,
+        "pct": 69.65,
+        "ci95_lo_pct": 64.68,
+        "ci95_hi_pct": 74.3
+      },
+      "both_results_and_pub": {
+        "count": 169,
+        "rate": 0.457995,
+        "pct": 45.8,
+        "ci95_lo_pct": 40.63,
+        "ci95_hi_pct": 51.03
+      },
+      "completely_silent_raw": {
+        "count": 63,
+        "rate": 0.170732,
+        "pct": 17.07,
+        "ci95_lo_pct": 13.38,
+        "ci95_hi_pct": 21.31
+      },
+      "completely_silent_excl_protocol": {
+        "count": 65,
+        "rate": 0.176152,
+        "pct": 17.62,
+        "ci95_lo_pct": 13.87,
+        "ci95_hi_pct": 21.89
+      }
+    }
+  },
+  "by_disease_area_multilabel_order_independent": {
+    "Immune / Resp. / Derm.": {
+      "n_trials": 1634,
+      "enrolled_patients": 2720715,
+      "silent_enrolled_patients": 215258,
+      "ctgov_results_posted": {
+        "count": 1055,
+        "rate": 0.645655,
+        "pct": 64.57,
+        "ci95_lo_pct": 62.19,
+        "ci95_hi_pct": 66.89
+      },
+      "ctgov_linked_pub": {
+        "count": 1168,
+        "rate": 0.71481,
+        "pct": 71.48,
+        "ci95_lo_pct": 69.22,
+        "ci95_hi_pct": 73.66
+      },
+      "any_linked_pub": {
+        "count": 1225,
+        "rate": 0.749694,
+        "pct": 74.97,
+        "ci95_lo_pct": 72.79,
+        "ci95_hi_pct": 77.05
+      },
+      "non_protocol_linked_pub": {
+        "count": 1221,
+        "rate": 0.747246,
+        "pct": 74.72,
+        "ci95_lo_pct": 72.54,
+        "ci95_hi_pct": 76.82
+      },
+      "both_results_and_pub": {
+        "count": 880,
+        "rate": 0.538556,
+        "pct": 53.86,
+        "ci95_lo_pct": 51.4,
+        "ci95_hi_pct": 56.29
+      },
+      "completely_silent_raw": {
+        "count": 234,
+        "rate": 0.143207,
+        "pct": 14.32,
+        "ci95_lo_pct": 12.66,
+        "ci95_hi_pct": 16.11
+      },
+      "completely_silent_excl_protocol": {
+        "count": 236,
+        "rate": 0.144431,
+        "pct": 14.44,
+        "ci95_lo_pct": 12.77,
+        "ci95_hi_pct": 16.24
+      }
+    },
+    "Infectious Diseases": {
+      "n_trials": 1097,
+      "enrolled_patients": 2985655,
+      "silent_enrolled_patients": 249411,
+      "ctgov_results_posted": {
+        "count": 551,
+        "rate": 0.502279,
+        "pct": 50.23,
+        "ci95_lo_pct": 47.23,
+        "ci95_hi_pct": 53.23
+      },
+      "ctgov_linked_pub": {
+        "count": 731,
+        "rate": 0.666363,
+        "pct": 66.64,
+        "ci95_lo_pct": 63.76,
+        "ci95_hi_pct": 69.42
+      },
+      "any_linked_pub": {
+        "count": 766,
+        "rate": 0.698268,
+        "pct": 69.83,
+        "ci95_lo_pct": 67.01,
+        "ci95_hi_pct": 72.53
+      },
+      "non_protocol_linked_pub": {
+        "count": 765,
+        "rate": 0.697356,
+        "pct": 69.74,
+        "ci95_lo_pct": 66.92,
+        "ci95_hi_pct": 72.44
+      },
+      "both_results_and_pub": {
+        "count": 442,
+        "rate": 0.402917,
+        "pct": 40.29,
+        "ci95_lo_pct": 37.37,
+        "ci95_hi_pct": 43.26
+      },
+      "completely_silent_raw": {
+        "count": 222,
+        "rate": 0.20237,
+        "pct": 20.24,
+        "ci95_lo_pct": 17.9,
+        "ci95_hi_pct": 22.74
+      },
+      "completely_silent_excl_protocol": {
+        "count": 223,
+        "rate": 0.203282,
+        "pct": 20.33,
+        "ci95_lo_pct": 17.98,
+        "ci95_hi_pct": 22.83
+      }
+    },
+    "Other / Multi-System": {
+      "n_trials": 1038,
+      "enrolled_patients": 611463,
+      "silent_enrolled_patients": 84618,
+      "ctgov_results_posted": {
+        "count": 468,
+        "rate": 0.450867,
+        "pct": 45.09,
+        "ci95_lo_pct": 42.03,
+        "ci95_hi_pct": 48.17
+      },
+      "ctgov_linked_pub": {
+        "count": 563,
+        "rate": 0.542389,
+        "pct": 54.24,
+        "ci95_lo_pct": 51.15,
+        "ci95_hi_pct": 57.3
+      },
+      "any_linked_pub": {
+        "count": 581,
+        "rate": 0.55973,
+        "pct": 55.97,
+        "ci95_lo_pct": 52.89,
+        "ci95_hi_pct": 59.02
+      },
+      "non_protocol_linked_pub": {
+        "count": 568,
+        "rate": 0.547206,
+        "pct": 54.72,
+        "ci95_lo_pct": 51.63,
+        "ci95_hi_pct": 57.78
+      },
+      "both_results_and_pub": {
+        "count": 302,
+        "rate": 0.290944,
+        "pct": 29.09,
+        "ci95_lo_pct": 26.35,
+        "ci95_hi_pct": 31.96
+      },
+      "completely_silent_raw": {
+        "count": 291,
+        "rate": 0.280347,
+        "pct": 28.03,
+        "ci95_lo_pct": 25.32,
+        "ci95_hi_pct": 30.88
+      },
+      "completely_silent_excl_protocol": {
+        "count": 302,
+        "rate": 0.290944,
+        "pct": 29.09,
+        "ci95_lo_pct": 26.35,
+        "ci95_hi_pct": 31.96
+      }
+    },
+    "Oncology": {
+      "n_trials": 1031,
+      "enrolled_patients": 592113,
+      "silent_enrolled_patients": 47480,
+      "ctgov_results_posted": {
+        "count": 598,
+        "rate": 0.580019,
+        "pct": 58.0,
+        "ci95_lo_pct": 54.92,
+        "ci95_hi_pct": 61.04
+      },
+      "ctgov_linked_pub": {
+        "count": 788,
+        "rate": 0.764306,
+        "pct": 76.43,
+        "ci95_lo_pct": 73.72,
+        "ci95_hi_pct": 78.99
+      },
+      "any_linked_pub": {
+        "count": 825,
+        "rate": 0.800194,
+        "pct": 80.02,
+        "ci95_lo_pct": 77.45,
+        "ci95_hi_pct": 82.42
+      },
+      "non_protocol_linked_pub": {
+        "count": 817,
+        "rate": 0.792435,
+        "pct": 79.24,
+        "ci95_lo_pct": 76.64,
+        "ci95_hi_pct": 81.68
+      },
+      "both_results_and_pub": {
+        "count": 517,
+        "rate": 0.501455,
+        "pct": 50.15,
+        "ci95_lo_pct": 47.05,
+        "ci95_hi_pct": 53.24
+      },
+      "completely_silent_raw": {
+        "count": 125,
+        "rate": 0.121242,
+        "pct": 12.12,
+        "ci95_lo_pct": 10.19,
+        "ci95_hi_pct": 14.27
+      },
+      "completely_silent_excl_protocol": {
+        "count": 132,
+        "rate": 0.128031,
+        "pct": 12.8,
+        "ci95_lo_pct": 10.82,
+        "ci95_hi_pct": 15.0
+      }
+    },
+    "Psychiatry / Neurology": {
+      "n_trials": 734,
+      "enrolled_patients": 473097,
+      "silent_enrolled_patients": 36226,
+      "ctgov_results_posted": {
+        "count": 491,
+        "rate": 0.668937,
+        "pct": 66.89,
+        "ci95_lo_pct": 63.36,
+        "ci95_hi_pct": 70.29
+      },
+      "ctgov_linked_pub": {
+        "count": 524,
+        "rate": 0.713896,
+        "pct": 71.39,
+        "ci95_lo_pct": 67.97,
+        "ci95_hi_pct": 74.64
+      },
+      "any_linked_pub": {
+        "count": 547,
+        "rate": 0.745232,
+        "pct": 74.52,
+        "ci95_lo_pct": 71.21,
+        "ci95_hi_pct": 77.64
+      },
+      "non_protocol_linked_pub": {
+        "count": 537,
+        "rate": 0.731608,
+        "pct": 73.16,
+        "ci95_lo_pct": 69.8,
+        "ci95_hi_pct": 76.34
+      },
+      "both_results_and_pub": {
+        "count": 386,
+        "rate": 0.525886,
+        "pct": 52.59,
+        "ci95_lo_pct": 48.9,
+        "ci95_hi_pct": 56.25
+      },
+      "completely_silent_raw": {
+        "count": 82,
+        "rate": 0.111717,
+        "pct": 11.17,
+        "ci95_lo_pct": 8.98,
+        "ci95_hi_pct": 13.68
+      },
+      "completely_silent_excl_protocol": {
+        "count": 89,
+        "rate": 0.121253,
+        "pct": 12.13,
+        "ci95_lo_pct": 9.85,
+        "ci95_hi_pct": 14.71
+      }
+    },
+    "Metabolic / Endocrine": {
+      "n_trials": 573,
+      "enrolled_patients": 384307,
+      "silent_enrolled_patients": 28554,
+      "ctgov_results_posted": {
+        "count": 338,
+        "rate": 0.589878,
+        "pct": 58.99,
+        "ci95_lo_pct": 54.84,
+        "ci95_hi_pct": 63.05
+      },
+      "ctgov_linked_pub": {
+        "count": 394,
+        "rate": 0.687609,
+        "pct": 68.76,
+        "ci95_lo_pct": 64.79,
+        "ci95_hi_pct": 72.54
+      },
+      "any_linked_pub": {
+        "count": 416,
+        "rate": 0.726003,
+        "pct": 72.6,
+        "ci95_lo_pct": 68.75,
+        "ci95_hi_pct": 76.21
+      },
+      "non_protocol_linked_pub": {
+        "count": 411,
+        "rate": 0.717277,
+        "pct": 71.73,
+        "ci95_lo_pct": 67.85,
+        "ci95_hi_pct": 75.38
+      },
+      "both_results_and_pub": {
+        "count": 278,
+        "rate": 0.485166,
+        "pct": 48.52,
+        "ci95_lo_pct": 44.35,
+        "ci95_hi_pct": 52.69
+      },
+      "completely_silent_raw": {
+        "count": 97,
+        "rate": 0.169284,
+        "pct": 16.93,
+        "ci95_lo_pct": 13.95,
+        "ci95_hi_pct": 20.25
+      },
+      "completely_silent_excl_protocol": {
+        "count": 101,
+        "rate": 0.176265,
+        "pct": 17.63,
+        "ci95_lo_pct": 14.59,
+        "ci95_hi_pct": 21.0
+      }
+    },
+    "Cardiovascular": {
+      "n_trials": 478,
+      "enrolled_patients": 678963,
+      "silent_enrolled_patients": 15308,
+      "ctgov_results_posted": {
+        "count": 269,
+        "rate": 0.562762,
+        "pct": 56.28,
+        "ci95_lo_pct": 51.7,
+        "ci95_hi_pct": 60.78
+      },
+      "ctgov_linked_pub": {
+        "count": 356,
+        "rate": 0.74477,
+        "pct": 74.48,
+        "ci95_lo_pct": 70.32,
+        "ci95_hi_pct": 78.33
+      },
+      "any_linked_pub": {
+        "count": 376,
+        "rate": 0.786611,
+        "pct": 78.66,
+        "ci95_lo_pct": 74.71,
+        "ci95_hi_pct": 82.25
+      },
+      "non_protocol_linked_pub": {
+        "count": 369,
+        "rate": 0.771967,
+        "pct": 77.2,
+        "ci95_lo_pct": 73.17,
+        "ci95_hi_pct": 80.88
+      },
+      "both_results_and_pub": {
+        "count": 227,
+        "rate": 0.474895,
+        "pct": 47.49,
+        "ci95_lo_pct": 42.94,
+        "ci95_hi_pct": 52.07
+      },
+      "completely_silent_raw": {
+        "count": 60,
+        "rate": 0.125523,
+        "pct": 12.55,
+        "ci95_lo_pct": 9.72,
+        "ci95_hi_pct": 15.86
+      },
+      "completely_silent_excl_protocol": {
+        "count": 65,
+        "rate": 0.135983,
+        "pct": 13.6,
+        "ci95_lo_pct": 10.65,
+        "ci95_hi_pct": 17.0
+      }
+    }
+  },
+  "by_completion_year": {
+    "2018": {
+      "n_trials": 866,
+      "enrolled_patients": 621063,
+      "silent_enrolled_patients": 46825,
+      "ctgov_results_posted": {
+        "count": 499,
+        "rate": 0.576212,
+        "pct": 57.62,
+        "ci95_lo_pct": 54.25,
+        "ci95_hi_pct": 60.94
+      },
+      "ctgov_linked_pub": {
+        "count": 577,
+        "rate": 0.666282,
+        "pct": 66.63,
+        "ci95_lo_pct": 63.38,
+        "ci95_hi_pct": 69.77
+      },
+      "any_linked_pub": {
+        "count": 598,
+        "rate": 0.690531,
+        "pct": 69.05,
+        "ci95_lo_pct": 65.86,
+        "ci95_hi_pct": 72.12
+      },
+      "non_protocol_linked_pub": {
+        "count": 592,
+        "rate": 0.683603,
+        "pct": 68.36,
+        "ci95_lo_pct": 65.15,
+        "ci95_hi_pct": 71.45
+      },
+      "both_results_and_pub": {
+        "count": 383,
+        "rate": 0.442263,
+        "pct": 44.23,
+        "ci95_lo_pct": 40.89,
+        "ci95_hi_pct": 47.61
+      },
+      "completely_silent_raw": {
+        "count": 152,
+        "rate": 0.17552,
+        "pct": 17.55,
+        "ci95_lo_pct": 15.07,
+        "ci95_hi_pct": 20.25
+      },
+      "completely_silent_excl_protocol": {
+        "count": 157,
+        "rate": 0.181293,
+        "pct": 18.13,
+        "ci95_lo_pct": 15.62,
+        "ci95_hi_pct": 20.86
+      }
+    },
+    "2019": {
+      "n_trials": 807,
+      "enrolled_patients": 640806,
+      "silent_enrolled_patients": 90768,
+      "ctgov_results_posted": {
+        "count": 512,
+        "rate": 0.634449,
+        "pct": 63.44,
+        "ci95_lo_pct": 60.02,
+        "ci95_hi_pct": 66.78
+      },
+      "ctgov_linked_pub": {
+        "count": 545,
+        "rate": 0.675341,
+        "pct": 67.53,
+        "ci95_lo_pct": 64.18,
+        "ci95_hi_pct": 70.76
+      },
+      "any_linked_pub": {
+        "count": 574,
+        "rate": 0.711276,
+        "pct": 71.13,
+        "ci95_lo_pct": 67.87,
+        "ci95_hi_pct": 74.23
+      },
+      "non_protocol_linked_pub": {
+        "count": 565,
+        "rate": 0.700124,
+        "pct": 70.01,
+        "ci95_lo_pct": 66.72,
+        "ci95_hi_pct": 73.16
+      },
+      "both_results_and_pub": {
+        "count": 397,
+        "rate": 0.491945,
+        "pct": 49.19,
+        "ci95_lo_pct": 45.69,
+        "ci95_hi_pct": 52.7
+      },
+      "completely_silent_raw": {
+        "count": 118,
+        "rate": 0.146221,
+        "pct": 14.62,
+        "ci95_lo_pct": 12.26,
+        "ci95_hi_pct": 17.25
+      },
+      "completely_silent_excl_protocol": {
+        "count": 127,
+        "rate": 0.157373,
+        "pct": 15.74,
+        "ci95_lo_pct": 13.29,
+        "ci95_hi_pct": 18.44
+      }
+    },
+    "2020": {
+      "n_trials": 797,
+      "enrolled_patients": 532388,
+      "silent_enrolled_patients": 47793,
+      "ctgov_results_posted": {
+        "count": 448,
+        "rate": 0.562108,
+        "pct": 56.21,
+        "ci95_lo_pct": 52.69,
+        "ci95_hi_pct": 59.69
+      },
+      "ctgov_linked_pub": {
+        "count": 539,
+        "rate": 0.676286,
+        "pct": 67.63,
+        "ci95_lo_pct": 64.26,
+        "ci95_hi_pct": 70.87
+      },
+      "any_linked_pub": {
+        "count": 557,
+        "rate": 0.698871,
+        "pct": 69.89,
+        "ci95_lo_pct": 66.57,
+        "ci95_hi_pct": 73.06
+      },
+      "non_protocol_linked_pub": {
+        "count": 552,
+        "rate": 0.692597,
+        "pct": 69.26,
+        "ci95_lo_pct": 65.93,
+        "ci95_hi_pct": 72.45
+      },
+      "both_results_and_pub": {
+        "count": 356,
+        "rate": 0.446675,
+        "pct": 44.67,
+        "ci95_lo_pct": 41.18,
+        "ci95_hi_pct": 48.2
+      },
+      "completely_silent_raw": {
+        "count": 148,
+        "rate": 0.185696,
+        "pct": 18.57,
+        "ci95_lo_pct": 15.93,
+        "ci95_hi_pct": 21.45
+      },
+      "completely_silent_excl_protocol": {
+        "count": 153,
+        "rate": 0.19197,
+        "pct": 19.2,
+        "ci95_lo_pct": 16.52,
+        "ci95_hi_pct": 22.11
+      }
+    },
+    "2021": {
+      "n_trials": 806,
+      "enrolled_patients": 648666,
+      "silent_enrolled_patients": 63889,
+      "ctgov_results_posted": {
+        "count": 445,
+        "rate": 0.552109,
+        "pct": 55.21,
+        "ci95_lo_pct": 51.7,
+        "ci95_hi_pct": 58.68
+      },
+      "ctgov_linked_pub": {
+        "count": 539,
+        "rate": 0.668734,
+        "pct": 66.87,
+        "ci95_lo_pct": 63.5,
+        "ci95_hi_pct": 70.12
+      },
+      "any_linked_pub": {
+        "count": 558,
+        "rate": 0.692308,
+        "pct": 69.23,
+        "ci95_lo_pct": 65.92,
+        "ci95_hi_pct": 72.4
+      },
+      "non_protocol_linked_pub": {
+        "count": 556,
+        "rate": 0.689826,
+        "pct": 68.98,
+        "ci95_lo_pct": 65.66,
+        "ci95_hi_pct": 72.16
+      },
+      "both_results_and_pub": {
+        "count": 343,
+        "rate": 0.425558,
+        "pct": 42.56,
+        "ci95_lo_pct": 39.11,
+        "ci95_hi_pct": 46.05
+      },
+      "completely_silent_raw": {
+        "count": 146,
+        "rate": 0.181141,
+        "pct": 18.11,
+        "ci95_lo_pct": 15.51,
+        "ci95_hi_pct": 20.95
+      },
+      "completely_silent_excl_protocol": {
+        "count": 148,
+        "rate": 0.183623,
+        "pct": 18.36,
+        "ci95_lo_pct": 15.75,
+        "ci95_hi_pct": 21.21
+      }
+    },
+    "2022": {
+      "n_trials": 902,
+      "enrolled_patients": 1360572,
+      "silent_enrolled_patients": 88696,
+      "ctgov_results_posted": {
+        "count": 527,
+        "rate": 0.584257,
+        "pct": 58.43,
+        "ci95_lo_pct": 55.13,
+        "ci95_hi_pct": 61.67
+      },
+      "ctgov_linked_pub": {
+        "count": 616,
+        "rate": 0.682927,
+        "pct": 68.29,
+        "ci95_lo_pct": 65.14,
+        "ci95_hi_pct": 71.32
+      },
+      "any_linked_pub": {
+        "count": 648,
+        "rate": 0.718404,
+        "pct": 71.84,
+        "ci95_lo_pct": 68.78,
+        "ci95_hi_pct": 74.76
+      },
+      "non_protocol_linked_pub": {
+        "count": 642,
+        "rate": 0.711752,
+        "pct": 71.18,
+        "ci95_lo_pct": 68.1,
+        "ci95_hi_pct": 74.11
+      },
+      "both_results_and_pub": {
+        "count": 430,
+        "rate": 0.476718,
+        "pct": 47.67,
+        "ci95_lo_pct": 44.37,
+        "ci95_hi_pct": 50.99
+      },
+      "completely_silent_raw": {
+        "count": 157,
+        "rate": 0.174058,
+        "pct": 17.41,
+        "ci95_lo_pct": 14.99,
+        "ci95_hi_pct": 20.04
+      },
+      "completely_silent_excl_protocol": {
+        "count": 160,
+        "rate": 0.177384,
+        "pct": 17.74,
+        "ci95_lo_pct": 15.3,
+        "ci95_hi_pct": 20.39
+      }
+    },
+    "2023": {
+      "n_trials": 841,
+      "enrolled_patients": 1715821,
+      "silent_enrolled_patients": 122909,
+      "ctgov_results_posted": {
+        "count": 442,
+        "rate": 0.525565,
+        "pct": 52.56,
+        "ci95_lo_pct": 49.12,
+        "ci95_hi_pct": 55.98
+      },
+      "ctgov_linked_pub": {
+        "count": 571,
+        "rate": 0.678954,
+        "pct": 67.9,
+        "ci95_lo_pct": 64.62,
+        "ci95_hi_pct": 71.04
+      },
+      "any_linked_pub": {
+        "count": 613,
+        "rate": 0.728894,
+        "pct": 72.89,
+        "ci95_lo_pct": 69.75,
+        "ci95_hi_pct": 75.87
+      },
+      "non_protocol_linked_pub": {
+        "count": 603,
+        "rate": 0.717004,
+        "pct": 71.7,
+        "ci95_lo_pct": 68.52,
+        "ci95_hi_pct": 74.72
+      },
+      "both_results_and_pub": {
+        "count": 360,
+        "rate": 0.428062,
+        "pct": 42.81,
+        "ci95_lo_pct": 39.43,
+        "ci95_hi_pct": 46.23
+      },
+      "completely_silent_raw": {
+        "count": 146,
+        "rate": 0.173603,
+        "pct": 17.36,
+        "ci95_lo_pct": 14.86,
+        "ci95_hi_pct": 20.09
+      },
+      "completely_silent_excl_protocol": {
+        "count": 153,
+        "rate": 0.181926,
+        "pct": 18.19,
+        "ci95_lo_pct": 15.64,
+        "ci95_hi_pct": 20.97
+      }
+    }
+  },
+  "by_phase": {
+    "Phase 3": {
+      "n_trials": 4507,
+      "enrolled_patients": 5127254,
+      "silent_enrolled_patients": 416801,
+      "ctgov_results_posted": {
+        "count": 2682,
+        "rate": 0.595074,
+        "pct": 59.51,
+        "ci95_lo_pct": 58.06,
+        "ci95_hi_pct": 60.95
+      },
+      "ctgov_linked_pub": {
+        "count": 3083,
+        "rate": 0.684047,
+        "pct": 68.4,
+        "ci95_lo_pct": 67.02,
+        "ci95_hi_pct": 69.76
+      },
+      "any_linked_pub": {
+        "count": 3230,
+        "rate": 0.716663,
+        "pct": 71.67,
+        "ci95_lo_pct": 70.33,
+        "ci95_hi_pct": 72.98
+      },
+      "non_protocol_linked_pub": {
+        "count": 3198,
+        "rate": 0.709563,
+        "pct": 70.96,
+        "ci95_lo_pct": 69.61,
+        "ci95_hi_pct": 72.28
+      },
+      "both_results_and_pub": {
+        "count": 2125,
+        "rate": 0.471489,
+        "pct": 47.15,
+        "ci95_lo_pct": 45.68,
+        "ci95_hi_pct": 48.62
+      },
+      "completely_silent_raw": {
+        "count": 720,
+        "rate": 0.159751,
+        "pct": 15.98,
+        "ci95_lo_pct": 14.92,
+        "ci95_hi_pct": 17.08
+      },
+      "completely_silent_excl_protocol": {
+        "count": 745,
+        "rate": 0.165298,
+        "pct": 16.53,
+        "ci95_lo_pct": 15.46,
+        "ci95_hi_pct": 17.65
+      }
+    },
+    "Phase 2/3": {
+      "n_trials": 512,
+      "enrolled_patients": 392062,
+      "silent_enrolled_patients": 44079,
+      "ctgov_results_posted": {
+        "count": 191,
+        "rate": 0.373047,
+        "pct": 37.3,
+        "ci95_lo_pct": 33.1,
+        "ci95_hi_pct": 41.66
+      },
+      "ctgov_linked_pub": {
+        "count": 304,
+        "rate": 0.59375,
+        "pct": 59.38,
+        "ci95_lo_pct": 54.98,
+        "ci95_hi_pct": 63.66
+      },
+      "any_linked_pub": {
+        "count": 318,
+        "rate": 0.621094,
+        "pct": 62.11,
+        "ci95_lo_pct": 57.75,
+        "ci95_hi_pct": 66.33
+      },
+      "non_protocol_linked_pub": {
+        "count": 312,
+        "rate": 0.609375,
+        "pct": 60.94,
+        "ci95_lo_pct": 56.56,
+        "ci95_hi_pct": 65.19
+      },
+      "both_results_and_pub": {
+        "count": 144,
+        "rate": 0.28125,
+        "pct": 28.12,
+        "ci95_lo_pct": 24.27,
+        "ci95_hi_pct": 32.24
+      },
+      "completely_silent_raw": {
+        "count": 147,
+        "rate": 0.287109,
+        "pct": 28.71,
+        "ci95_lo_pct": 24.83,
+        "ci95_hi_pct": 32.84
+      },
+      "completely_silent_excl_protocol": {
+        "count": 153,
+        "rate": 0.298828,
+        "pct": 29.88,
+        "ci95_lo_pct": 25.95,
+        "ci95_hi_pct": 34.05
+      }
+    }
+  },
+  "survival_curves": {
+    "ctgov_results": {
+      "All Trials": {
+        "n": 5019,
+        "events": 2873,
+        "pre_completion_events": 446,
+        "median_months": 32.16,
+        "milestones": [
+          {
+            "month": 0,
+            "unreported_pct": 91.09,
+            "reported_pct": 8.91,
+            "reported_ci95_lo_pct": 8.12,
+            "reported_ci95_hi_pct": 9.69
+          },
+          {
+            "month": 6,
+            "unreported_pct": 88.16,
+            "reported_pct": 11.84,
+            "reported_ci95_lo_pct": 10.94,
+            "reported_ci95_hi_pct": 12.73
+          },
+          {
+            "month": 12,
+            "unreported_pct": 78.72,
+            "reported_pct": 21.28,
+            "reported_ci95_lo_pct": 20.15,
+            "reported_ci95_hi_pct": 22.41
+          },
+          {
+            "month": 18,
+            "unreported_pct": 60.83,
+            "reported_pct": 39.17,
+            "reported_ci95_lo_pct": 37.82,
+            "reported_ci95_hi_pct": 40.52
+          },
+          {
+            "month": 24,
+            "unreported_pct": 55.15,
+            "reported_pct": 44.85,
+            "reported_ci95_lo_pct": 43.47,
+            "reported_ci95_hi_pct": 46.23
+          },
+          {
+            "month": 30,
+            "unreported_pct": 51.15,
+            "reported_pct": 48.85,
+            "reported_ci95_lo_pct": 47.47,
+            "reported_ci95_hi_pct": 50.24
+          },
+          {
+            "month": 36,
+            "unreported_pct": 48.0,
+            "reported_pct": 52.0,
+            "reported_ci95_lo_pct": 50.62,
+            "reported_ci95_hi_pct": 53.38
+          },
+          {
+            "month": 48,
+            "unreported_pct": 44.46,
+            "reported_pct": 55.54,
+            "reported_ci95_lo_pct": 54.16,
+            "reported_ci95_hi_pct": 56.92
+          },
+          {
+            "month": 60,
+            "unreported_pct": 43.21,
+            "reported_pct": 56.79,
+            "reported_ci95_lo_pct": 55.4,
+            "reported_ci95_hi_pct": 58.17
+          },
+          {
+            "month": 72,
+            "unreported_pct": 42.02,
+            "reported_pct": 57.98,
+            "reported_ci95_lo_pct": 56.57,
+            "reported_ci95_hi_pct": 59.38
+          }
+        ]
+      },
+      "Industry": {
+        "n": 3192,
+        "events": 2344,
+        "pre_completion_events": 349,
+        "median_months": 17.91,
+        "milestones": [
+          {
+            "month": 0,
+            "unreported_pct": 89.07,
+            "reported_pct": 10.93,
+            "reported_ci95_lo_pct": 9.85,
+            "reported_ci95_hi_pct": 12.02
+          },
+          {
+            "month": 6,
+            "unreported_pct": 85.9,
+            "reported_pct": 14.1,
+            "reported_ci95_lo_pct": 12.89,
+            "reported_ci95_hi_pct": 15.31
+          },
+          {
+            "month": 12,
+            "unreported_pct": 73.59,
+            "reported_pct": 26.41,
+            "reported_ci95_lo_pct": 24.88,
+            "reported_ci95_hi_pct": 27.94
+          },
+          {
+            "month": 18,
+            "unreported_pct": 49.78,
+            "reported_pct": 50.22,
+            "reported_ci95_lo_pct": 48.48,
+            "reported_ci95_hi_pct": 51.95
+          },
+          {
+            "month": 24,
+            "unreported_pct": 42.36,
+            "reported_pct": 57.64,
+            "reported_ci95_lo_pct": 55.93,
+            "reported_ci95_hi_pct": 59.36
+          },
+          {
+            "month": 30,
+            "unreported_pct": 37.31,
+            "reported_pct": 62.69,
+            "reported_ci95_lo_pct": 61.01,
+            "reported_ci95_hi_pct": 64.37
+          },
+          {
+            "month": 36,
+            "unreported_pct": 33.11,
+            "reported_pct": 66.89,
+            "reported_ci95_lo_pct": 65.25,
+            "reported_ci95_hi_pct": 68.52
+          },
+          {
+            "month": 48,
+            "unreported_pct": 28.66,
+            "reported_pct": 71.34,
+            "reported_ci95_lo_pct": 69.76,
+            "reported_ci95_hi_pct": 72.92
+          },
+          {
+            "month": 60,
+            "unreported_pct": 26.98,
+            "reported_pct": 73.02,
+            "reported_ci95_lo_pct": 71.44,
+            "reported_ci95_hi_pct": 74.59
+          },
+          {
+            "month": 72,
+            "unreported_pct": 25.49,
+            "reported_pct": 74.51,
+            "reported_ci95_lo_pct": 72.92,
+            "reported_ci95_hi_pct": 76.11
+          }
+        ]
+      },
+      "Academic / NIH / Other": {
+        "n": 1827,
+        "events": 529,
+        "pre_completion_events": 97,
+        "median_months": null,
+        "milestones": [
+          {
+            "month": 0,
+            "unreported_pct": 94.64,
+            "reported_pct": 5.36,
+            "reported_ci95_lo_pct": 4.33,
+            "reported_ci95_hi_pct": 6.4
+          },
+          {
+            "month": 6,
+            "unreported_pct": 92.12,
+            "reported_pct": 7.88,
+            "reported_ci95_lo_pct": 6.65,
+            "reported_ci95_hi_pct": 9.12
+          },
+          {
+            "month": 12,
+            "unreported_pct": 87.68,
+            "reported_pct": 12.32,
+            "reported_ci95_lo_pct": 10.81,
+            "reported_ci95_hi_pct": 13.82
+          },
+          {
+            "month": 18,
+            "unreported_pct": 80.13,
+            "reported_pct": 19.87,
+            "reported_ci95_lo_pct": 18.04,
+            "reported_ci95_hi_pct": 21.7
+          },
+          {
+            "month": 24,
+            "unreported_pct": 77.5,
+            "reported_pct": 22.5,
+            "reported_ci95_lo_pct": 20.58,
+            "reported_ci95_hi_pct": 24.41
+          },
+          {
+            "month": 30,
+            "unreported_pct": 75.31,
+            "reported_pct": 24.69,
+            "reported_ci95_lo_pct": 22.71,
+            "reported_ci95_hi_pct": 26.66
+          },
+          {
+            "month": 36,
+            "unreported_pct": 74.0,
+            "reported_pct": 26.0,
+            "reported_ci95_lo_pct": 23.99,
+            "reported_ci95_hi_pct": 28.01
+          },
+          {
+            "month": 48,
+            "unreported_pct": 72.01,
+            "reported_pct": 27.99,
+            "reported_ci95_lo_pct": 25.92,
+            "reported_ci95_hi_pct": 30.06
+          },
+          {
+            "month": 60,
+            "unreported_pct": 71.38,
+            "reported_pct": 28.62,
+            "reported_ci95_lo_pct": 26.53,
+            "reported_ci95_hi_pct": 30.71
+          },
+          {
+            "month": 72,
+            "unreported_pct": 70.57,
+            "reported_pct": 29.43,
+            "reported_ci95_lo_pct": 27.29,
+            "reported_ci95_hi_pct": 31.56
+          }
+        ]
+      },
+      "log_rank_industry_vs_academic": {
+        "chi2": 847.19,
+        "p_value": 2.9658583189955516e-186
+      }
+    },
+    "any_report": {
+      "All Trials": {
+        "n": 5019,
+        "events": 4151,
+        "pre_completion_events": 1128,
+        "median_months": 13.8,
+        "milestones": [
+          {
+            "month": 0,
+            "unreported_pct": 77.47,
+            "reported_pct": 22.53,
+            "reported_ci95_lo_pct": 21.38,
+            "reported_ci95_hi_pct": 23.69
+          },
+          {
+            "month": 6,
+            "unreported_pct": 70.73,
+            "reported_pct": 29.27,
+            "reported_ci95_lo_pct": 28.01,
+            "reported_ci95_hi_pct": 30.53
+          },
+          {
+            "month": 12,
+            "unreported_pct": 58.24,
+            "reported_pct": 41.76,
+            "reported_ci95_lo_pct": 40.4,
+            "reported_ci95_hi_pct": 43.13
+          },
+          {
+            "month": 18,
+            "unreported_pct": 40.67,
+            "reported_pct": 59.33,
+            "reported_ci95_lo_pct": 57.98,
+            "reported_ci95_hi_pct": 60.69
+          },
+          {
+            "month": 24,
+            "unreported_pct": 32.66,
+            "reported_pct": 67.34,
+            "reported_ci95_lo_pct": 66.05,
+            "reported_ci95_hi_pct": 68.64
+          },
+          {
+            "month": 30,
+            "unreported_pct": 27.34,
+            "reported_pct": 72.66,
+            "reported_ci95_lo_pct": 71.43,
+            "reported_ci95_hi_pct": 73.9
+          },
+          {
+            "month": 36,
+            "unreported_pct": 23.57,
+            "reported_pct": 76.43,
+            "reported_ci95_lo_pct": 75.26,
+            "reported_ci95_hi_pct": 77.6
+          },
+          {
+            "month": 48,
+            "unreported_pct": 19.61,
+            "reported_pct": 80.39,
+            "reported_ci95_lo_pct": 79.29,
+            "reported_ci95_hi_pct": 81.5
+          },
+          {
+            "month": 60,
+            "unreported_pct": 17.99,
+            "reported_pct": 82.01,
+            "reported_ci95_lo_pct": 80.93,
+            "reported_ci95_hi_pct": 83.1
+          },
+          {
+            "month": 72,
+            "unreported_pct": 16.58,
+            "reported_pct": 83.42,
+            "reported_ci95_lo_pct": 82.34,
+            "reported_ci95_hi_pct": 84.5
+          }
+        ]
+      },
+      "Industry": {
+        "n": 3192,
+        "events": 2749,
+        "pre_completion_events": 651,
+        "median_months": 13.5,
+        "milestones": [
+          {
+            "month": 0,
+            "unreported_pct": 79.51,
+            "reported_pct": 20.49,
+            "reported_ci95_lo_pct": 19.09,
+            "reported_ci95_hi_pct": 21.89
+          },
+          {
+            "month": 6,
+            "unreported_pct": 73.56,
+            "reported_pct": 26.44,
+            "reported_ci95_lo_pct": 24.91,
+            "reported_ci95_hi_pct": 27.97
+          },
+          {
+            "month": 12,
+            "unreported_pct": 59.52,
+            "reported_pct": 40.48,
+            "reported_ci95_lo_pct": 38.77,
+            "reported_ci95_hi_pct": 42.18
+          },
+          {
+            "month": 18,
+            "unreported_pct": 38.63,
+            "reported_pct": 61.37,
+            "reported_ci95_lo_pct": 59.68,
+            "reported_ci95_hi_pct": 63.06
+          },
+          {
+            "month": 24,
+            "unreported_pct": 29.54,
+            "reported_pct": 70.46,
+            "reported_ci95_lo_pct": 68.87,
+            "reported_ci95_hi_pct": 72.04
+          },
+          {
+            "month": 30,
+            "unreported_pct": 24.09,
+            "reported_pct": 75.91,
+            "reported_ci95_lo_pct": 74.42,
+            "reported_ci95_hi_pct": 77.39
+          },
+          {
+            "month": 36,
+            "unreported_pct": 19.92,
+            "reported_pct": 80.08,
+            "reported_ci95_lo_pct": 78.69,
+            "reported_ci95_hi_pct": 81.46
+          },
+          {
+            "month": 48,
+            "unreported_pct": 16.05,
+            "reported_pct": 83.95,
+            "reported_ci95_lo_pct": 82.66,
+            "reported_ci95_hi_pct": 85.23
+          },
+          {
+            "month": 60,
+            "unreported_pct": 14.36,
+            "reported_pct": 85.64,
+            "reported_ci95_lo_pct": 84.39,
+            "reported_ci95_hi_pct": 86.89
+          },
+          {
+            "month": 72,
+            "unreported_pct": 12.96,
+            "reported_pct": 87.04,
+            "reported_ci95_lo_pct": 85.8,
+            "reported_ci95_hi_pct": 88.28
+          }
+        ]
+      },
+      "Academic / NIH / Other": {
+        "n": 1827,
+        "events": 1402,
+        "pre_completion_events": 477,
+        "median_months": 14.82,
+        "milestones": [
+          {
+            "month": 0,
+            "unreported_pct": 73.89,
+            "reported_pct": 26.11,
+            "reported_ci95_lo_pct": 24.09,
+            "reported_ci95_hi_pct": 28.12
+          },
+          {
+            "month": 6,
+            "unreported_pct": 65.79,
+            "reported_pct": 34.21,
+            "reported_ci95_lo_pct": 32.03,
+            "reported_ci95_hi_pct": 36.38
+          },
+          {
+            "month": 12,
+            "unreported_pct": 55.99,
+            "reported_pct": 44.01,
+            "reported_ci95_lo_pct": 41.73,
+            "reported_ci95_hi_pct": 46.28
+          },
+          {
+            "month": 18,
+            "unreported_pct": 44.23,
+            "reported_pct": 55.77,
+            "reported_ci95_lo_pct": 53.5,
+            "reported_ci95_hi_pct": 58.05
+          },
+          {
+            "month": 24,
+            "unreported_pct": 38.1,
+            "reported_pct": 61.9,
+            "reported_ci95_lo_pct": 59.68,
+            "reported_ci95_hi_pct": 64.13
+          },
+          {
+            "month": 30,
+            "unreported_pct": 33.0,
+            "reported_pct": 67.0,
+            "reported_ci95_lo_pct": 64.84,
+            "reported_ci95_hi_pct": 69.15
+          },
+          {
+            "month": 36,
+            "unreported_pct": 29.94,
+            "reported_pct": 70.06,
+            "reported_ci95_lo_pct": 67.96,
+            "reported_ci95_hi_pct": 72.16
+          },
+          {
+            "month": 48,
+            "unreported_pct": 25.8,
+            "reported_pct": 74.2,
+            "reported_ci95_lo_pct": 72.18,
+            "reported_ci95_hi_pct": 76.22
+          },
+          {
+            "month": 60,
+            "unreported_pct": 24.25,
+            "reported_pct": 75.75,
+            "reported_ci95_lo_pct": 73.75,
+            "reported_ci95_hi_pct": 77.74
+          },
+          {
+            "month": 72,
+            "unreported_pct": 22.8,
+            "reported_pct": 77.2,
+            "reported_ci95_lo_pct": 75.21,
+            "reported_ci95_hi_pct": 79.19
+          }
+        ]
+      },
+      "log_rank_industry_vs_academic": {
+        "chi2": 41.42,
+        "p_value": 1.2298674545835632e-10
+      }
+    }
+  },
+  "survival_sensitivity_primary_completion_anchor": {
+    "ctgov_results": {
+      "all_median_months": 37.45,
+      "industry_median_months": 23.03,
+      "academic_median_months": null,
+      "pre_primary_completion_events": 14,
+      "log_rank_industry_vs_academic": {
+        "chi2": 911.54,
+        "p_value": 3.0430238315042974e-200
+      }
+    },
+    "any_report": {
+      "all_median_months": 17.64,
+      "industry_median_months": 16.79,
+      "academic_median_months": 19.75,
+      "pre_primary_completion_events": 593,
+      "log_rank_industry_vs_academic": {
+        "chi2": 49.62,
+        "p_value": 1.86970493947395e-12
+      }
+    }
+  },
+  "recall_calibration": {
+    "referee_model": "gpt-6.3-astra (blind independent cross-lab referee)",
+    "audit_seed": 20270102,
+    "audit_sample_size": 30,
+    "candidate_dossier_strict_6_of_30": {
+      "missed_in_audit": 6,
+      "audited_sample_n": 30,
+      "audit_missed_pct": 20.0,
+      "audit_missed_ci95_lo_pct": 7.71,
+      "audit_missed_ci95_hi_pct": 38.57,
+      "calibrated_silent_pct": 13.82,
+      "calibrated_silent_ci95_lo_pct": 10.88,
+      "calibrated_silent_ci95_hi_pct": 15.99,
+      "implied_silent_trials": 694
+    },
+    "independent_verified_peer_reviewed_8_of_30": {
+      "missed_in_audit": 8,
+      "audited_sample_n": 30,
+      "audit_missed_pct": 26.67,
+      "audit_missed_ci95_lo_pct": 12.28,
+      "audit_missed_ci95_hi_pct": 45.89,
+      "calibrated_silent_pct": 12.67,
+      "calibrated_silent_ci95_lo_pct": 9.59,
+      "calibrated_silent_ci95_hi_pct": 15.12,
+      "implied_silent_trials": 636
+    },
+    "including_eu_registry_and_ambiguous_11_of_30": {
+      "missed_in_audit": 11,
+      "audited_sample_n": 30,
+      "audit_missed_pct": 36.67,
+      "audit_missed_ci95_lo_pct": 19.93,
+      "audit_missed_ci95_hi_pct": 56.14,
+      "calibrated_silent_pct": 10.94,
+      "calibrated_silent_ci95_lo_pct": 7.82,
+      "calibrated_silent_ci95_hi_pct": 13.73,
+      "implied_silent_trials": 549
+    }
+  }
+}
